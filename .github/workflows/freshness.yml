@@ -1,7 +1,9 @@
 # Backstop alarm: fails (GitHub emails the owner) when the live board is more than 4 days old.
-# Normal cadence is about 3 days, so one missed run does not fire; two do. It reads the deployed
-# data/meta.json, so it also catches a dead desktop, a stopped task or a failed deploy, which the
-# private repo's run-record check cannot see. It checks out nothing and needs no token.
+# The update runs daily (since 2026-11-23), so this fires after about four missed days. It reads
+# the deployed data/meta.json, so it also catches a dead desktop, a stopped task or a failed deploy,
+# which the private repo's run-record check cannot see. `now` is checked against the real clock
+# on purpose: every check inside the build measures age from `now` itself (issue #30).
+# It checks out nothing and needs no token.
 name: Freshness
 
 on:
@@ -28,7 +30,11 @@ jobs:
             age=$(( ( $(date -u +%s) - stamp ) / 3600 ))
             echo "$field: $value ($age h ago)"
             if [ "$age" -gt 96 ]; then
-              echo "::error::The live board's $field is $age hours old (more than 4 days). The automated update has stopped."
+              if [ "$field" = now ]; then
+                echo "::error::The live board's date (now) is $age hours old (more than 4 days). Either the update has stopped, or it ran without moving the board's date."
+              else
+                echo "::error::The live build (last_built) is $age hours old (more than 4 days). The update, publish or deploy has stopped."
+              fi
               fail=1
             fi
           done

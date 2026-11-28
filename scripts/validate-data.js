@@ -17,6 +17,7 @@
  */
 const fs = require('node:fs');
 const path = require('node:path');
+const { effectiveDateKey } = require('./lib/meta-now');
 
 const ROOT = path.resolve(__dirname, '..');
 const DATA = path.join(ROOT, 'data');
@@ -507,7 +508,7 @@ function lintCodes(file, label, text) {
   let mkt = null, cs = null, mnow = '';
   try { mkt = JSON.parse(fs.readFileSync(marketsPath, 'utf8')); } catch (_) {}
   try { cs = JSON.parse(fs.readFileSync(chartPath, 'utf8')); } catch (_) {}
-  try { mnow = (JSON.parse(fs.readFileSync(metaPath, 'utf8')).now || '').slice(0, 10); } catch (_) {}
+  try { mnow = effectiveDateKey(JSON.parse(fs.readFileSync(metaPath, 'utf8'))); } catch (_) {}
   const nowMs = /^\d{4}-\d{2}-\d{2}$/.test(mnow) ? Date.parse(`${mnow}T00:00:00Z`) : NaN;
   const isIso = (d) => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d);
   const lastDate = (rows) => {
@@ -603,7 +604,7 @@ function lintCodes(file, label, text) {
 // ---------------------------------------------------------------------------
 {
   let mnow = '';
-  try { mnow = (JSON.parse(fs.readFileSync(path.join(DATA, 'meta.json'), 'utf8')).now || '').slice(0, 10); } catch (_) {}
+  try { mnow = effectiveDateKey(JSON.parse(fs.readFileSync(path.join(DATA, 'meta.json'), 'utf8'))); } catch (_) {}
   const hasNow = /^\d{4}-\d{2}-\d{2}$/.test(mnow);
   const nowMs = hasNow ? Date.parse(`${mnow}T00:00:00Z`) : Date.now();
   const refLabel = hasNow ? mnow : new Date().toISOString().slice(0, 10);
@@ -662,6 +663,33 @@ function lintCodes(file, label, text) {
         if (!staleWatchAsOf) staleWatchAsOf = refLabel;
       });
     });
+  }
+}
+
+// ---------------------------------------------------------------------------
+// The board's "today" must not trail its own data (issue #30). From 23 to 28 Nov 2026
+// meta.now stayed on 22 Nov while every run added events dated after it, and every
+// staleness check above measures from that date, so none of them could see it. This
+// compares the data with itself, never with the wall clock, so it is safe in CI and on
+// a rebuild without new data. Blocking: a run that adds news must also stamp it.
+// ---------------------------------------------------------------------------
+{
+  let metaObj = null;
+  try { metaObj = JSON.parse(fs.readFileSync(path.join(DATA, 'meta.json'), 'utf8')); } catch (_) {}
+  if (metaObj) {
+    const key = effectiveDateKey(metaObj);
+    if (!key) {
+      err('meta.json', 'neither `now` nor `base_last_update` gives a valid date, so the board has no "today"');
+    } else {
+      let newest = '';
+      for (const e of (Array.isArray(events) ? events : [])) {
+        const d = e && typeof e.event_date === 'string' ? e.event_date.slice(0, 10) : '';
+        if (/^\d{4}-\d{2}-\d{2}$/.test(d) && d > newest) newest = d;
+      }
+      if (newest > key) err('meta.json', `the board's date (${key}, the later of now and base_last_update) is behind the newest event (${newest}); set base_last_update and now to this run's time`);
+      const rawKey = typeof metaObj.now === 'string' ? metaObj.now.slice(0, 10) : '';
+      if (rawKey && rawKey < key) warn('meta.json', `now (${rawKey}) is behind base_last_update (${key}); the build aligns it, but the plan should set both`);
+    }
   }
 }
 

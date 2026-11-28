@@ -14,7 +14,7 @@
     "validate:html": "node scripts/validate-html.js",
     "sort:events": "node scripts/sort-events.js",
     "changelog": "node scripts/generate-changelog.js",
-    "test": "npm run validate:data && npm run build && npm run validate:html",
+    "test": "node scripts/test/meta-now.test.js && npm run validate:data && npm run build && npm run validate:html",
     "should-run": "node scripts/should-run.js",
     "publish": "node scripts/publish.js",
     "test:publish": "node scripts/test/publish-fixtures.js"

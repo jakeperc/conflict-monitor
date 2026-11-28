@@ -47,6 +47,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { parsePlanSummaries } = require('./lib/plan-summaries');
+const { effectiveDateKey } = require('./lib/meta-now');
 
 const ROOT = path.resolve(__dirname, '..');
 const DATA = path.join(ROOT, 'data');
@@ -229,9 +230,9 @@ function writeIfChanged(file, obj) {
 
 function main() {
   const meta = readJsonSafe(path.join(DATA, 'meta.json'));
-  const dateKey = (meta && meta.now || '').slice(0, 10);
+  const dateKey = effectiveDateKey(meta);
   if (!isIsoDate(dateKey)) {
-    console.error('reconcile-escalation-history: data/meta.json has no valid `now` date — aborting.');
+    console.error('reconcile-escalation-history: data/meta.json has no valid `now` or `base_last_update` date — aborting.');
     process.exit(1);
   }
   const escalation = readJsonSafe(path.join(DATA, 'escalation.json'));

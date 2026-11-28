@@ -35,6 +35,7 @@ const esbuild = require('esbuild');
 const { renderStaticContent, renderJsonLd, scrubCodes } = require('./render-static');
 const { renderLlms } = require('./render-llms');
 const { reconcileEscalationHistory, buildBackfillQueue } = require('./reconcile-escalation-history');
+const { effectiveNow } = require('./lib/meta-now');
 
 const ROOT = path.resolve(__dirname, '..');
 const DATA = path.join(ROOT, 'data');
@@ -63,6 +64,18 @@ const actors     = readJson('actors.json');
 const escalation = readJson('escalation.json');
 const markets    = readJson('markets.json');
 const meta       = readJson('meta.json');
+// meta.now is the board's "today": it keys escalation_history, ww3_history and the
+// page's own date. It is set by hand in the plan and has gone stale before (issue #30),
+// so align it with base_last_update, which every run sets. The later of the two wins;
+// never the wall clock, so a rebuild without new data does not move it. The aligned
+// value is persisted with last_built below.
+{
+  const aligned = effectiveNow(meta);
+  if (aligned && aligned !== meta.now) {
+    log(`meta.now ${meta.now || '(missing)'} is behind base_last_update; aligned to ${aligned}`);
+    meta.now = aligned;
+  }
+}
 // Dated, event-anchored chart series (rule #1: real dates + real/editorial values
 // only). ww3_milestones are the pre-daily-tracking historical anchors; the recent
 // trajectory comes from the dated daily escalation_history. Optional file — absent

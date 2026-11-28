@@ -48,6 +48,7 @@
  */
 const fs = require('node:fs');
 const path = require('node:path');
+const { effectiveDateKey } = require('./lib/meta-now');
 
 const ROOT = path.resolve(__dirname, '..');
 const DATA = path.join(ROOT, 'data');
@@ -267,9 +268,10 @@ async function main() {
     return; // exit 0; never block the pipeline
   }
 
-  // Day key from meta.now (the pipeline's canonical "today"); fall back to system date.
+  // Day key: the board's canonical "today", the later of meta.now and base_last_update
+  // (issue #30: a stale meta.now overwrote one gas row for six days); fall back to system date.
   let dateKey;
-  try { dateKey = (readJson(META).now || '').slice(0, 10); } catch (_) { dateKey = ''; }
+  try { dateKey = effectiveDateKey(readJson(META)); } catch (_) { dateKey = ''; }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(dateKey)) dateKey = new Date().toISOString().slice(0, 10);
 
   let changed = false;

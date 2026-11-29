@@ -89,9 +89,9 @@
     "kicker": "Epic Fury · Lead Development",
     "pillar": "iran",
     "salience": 1,
-    "updated_at": "11/28/2026 · 05:30 EST",
-    "title": "US disables blockade runner as Kuwait summons Iran's envoy",
-    "summary": "US aircraft disabled the merchant ship Pacific Archer in the Gulf of Oman on 26 November after it left Bandar Abbas, the first blockade runner hit since 7 November. Kuwait summoned Iran's ambassador over the drone attack that killed two Italians; Italy says the drone was Iranian-made. Iran denies launching it.",
+    "updated_at": "11/29/2026 · 05:30 EST",
+    "title": "Pakistan sends troops to Saudi Arabia as Houthi missiles target Abqaiq",
+    "summary": "Pakistan's military said on 29 November it is deploying troops to Saudi Arabia after Houthi attacks. The same day the Saudi-led coalition said it intercepted missiles aimed at Riyadh and the Abqaiq and Al-Ahsa energy areas. Iran says a US drone hit a fishing boat off Sirik; the US has not commented.",
     "facts": [
       "26 Nov: US aircraft disable the blockade runner Pacific Archer in the Gulf of Oman.",
       "27 Nov: Kuwait summons Iran's ambassador; Italy says the Kuwait drone was Iranian-made.",
@@ -99,18 +99,18 @@
       "28 Nov: armed people seize a cargo ship off Balhaf, Yemen (UKMTO).",
       "27 Nov: Mecca pact ministers pledge to intensify support for Saudi Arabia."
     ],
-    "changed": "The blockade was enforced with fire again: CENTCOM says aircraft hit the Pacific Archer's stern and disabled it, at least the 15th ship disabled since April by Al Jazeera's count, as Iran's navy chief vowed to break the blockade. Kuwait protested what it called continued Iranian attacks. The Financial Times reports US counter-drone systems repelled about six drones over RAF Lakenheath on 13 November, with Iran suspected. CENTCOM called Iranian claims of hitting USS Abraham Lincoln false and said that carrier returned home in October. No US strike on Iranian territory has been reported since 17 November.",
-    "watch": "Whether Iran tries to break the blockade at sea; any US strike on Iranian soil; Italy's diplomatic response to the Kuwait deaths; who seized the cargo ship off Balhaf; OPEC+ on 29-30 November; Israel's coalition talks, as Mossad's chief backs acting alone."
+    "changed": "The Saudi front widened: Pakistan's ISPR announced it is deploying troops to Saudi territory, after Turkey completed ratification of the Mecca pact, and coalition air defences intercepted missiles aimed at Abqaiq, the centre of Saudi oil processing. In Hormuz, Iran claimed a US drone struck a fishing boat off Sirik and that a tanker hit a mine; neither is confirmed. The Washington Post reported Iran used Starlink in attacks on US forces. An adviser to Iran's supreme leader warned Iraq not to serve the US blockade as Baghdad takes over Kurdish border crossings. No US strike on Iranian territory has been reported since 17 November.",
+    "watch": "Whether the US confirms or denies the Sirik boat strike; any maritime confirmation of the reported mine strike; where Pakistani troops deploy and whether they engage Houthi fire; OPEC+ on 29-30 November; Italy's response to the Kuwait deaths; Eisenkot's 6 December deadline in Israel."
   },
   "brics_lead": {
     "kicker": "US-BRICS Rivalry · Lead Development",
     "pillar": "brics",
-    "salience": 3,
-    "updated_at": "11/28/2026 · 05:30 EST",
-    "title": "Taiwan votes as Chinese military aircraft fly near the island",
-    "summary": "Taiwan held local elections on 28 November as its defence ministry counted about 33 Chinese military aircraft sorties over two days; results were due that evening. Seoul is watching for a possible Kim Jong Un visit to China. Putin commissioned a nuclear submarine Moscow says carries Zircon hypersonic missiles.",
-    "changed": "Taiwan accused Beijing of interfering in the vote; China rejects that. China has not announced a countermeasure to the US tariff proposal. In the CRINK lens, North Korea and Russia held their economic committee and agreed new projects, and state media said nothing about the arms pause Ukrainian intelligence claims. In Allies Cohesion, the FT reported the Lakenheath drone swarm, the IISS said Russian sabotage in Europe rose 16% in a year, and a Croatian court halted a Nord Stream suspect's extradition to Germany. Hackers breached a US Air Force cloud platform; no attacker was named.",
-    "watch": "Taiwan's results and Beijing's reaction; any Kim visit to China; Beijing's formal response to the tariff proposal; Spain's 29 November election.",
+    "salience": 2,
+    "updated_at": "11/29/2026 · 05:30 EST",
+    "title": "Taiwan's governing party gains in local polls as the opposition holds Taipei",
+    "summary": "Taiwan's governing DPP won 10 of 22 local races on 28 November, doubling its 2022 tally and retaking Taichung, while the opposition KMT held Taipei. China's Taiwan Affairs Office said the vote cannot change cross-strait trends and pledged to advance reunification. Yonhap reports signs of preparation for a Kim Jong Un trip to China in early December.",
+    "changed": "Taiwan's governing party posted its best local result in a decade but fell short in Taipei; Taiwan's Mainland Affairs Council urged Beijing to talk to its elected government. Kyodo and Yonhap report fencing near the Dandong rail link, a possible sign of a Kim visit to China; Seoul sees no unusual movement yet, and President Lee called a summit difficult to predict. The Philippine Coast Guard challenged a Chinese research ship off northern Luzon, and Chinese state media showed tanks landing at Cambodia's Ream base. Japan is expected to commit to considering nuclear-powered submarines, and Seoul's spy agency denied offering Beijing a halt to Taiwan intelligence work.",
+    "watch": "Whether Kim travels to China and meets Xi; Beijing's formal response to the US tariff proposal; Chinese activity around Taiwan after the vote; Spain's election result; Japan's year-end security documents.",
     "lenses": [
       {
         "label": "Bilateral US-China",
@@ -140,10 +140,10 @@
   "ukraine_lead": {
     "kicker": "Russia-Ukraine · Lead Development",
     "pillar": "ukraine",
-    "salience": 2,
-    "updated_at": "11/28/2026 · 05:30 EST",
-    "title": "Hundreds of drones fly at Moscow; Russian strike kills seven in Nizhyn",
-    "summary": "Moscow's mayor said 462 drones flew toward the capital region overnight into 28 November, suspending flights at two airports. Ukraine says it hit a Tula plant making Iskander fuel and a Rostov refinery. A Russian strike killed seven in Nizhyn. Kyiv has offered Russia a Black Sea ceasefire and awaits a reply.",
+    "salience": 3,
+    "updated_at": "11/29/2026 · 05:30 EST",
+    "title": "Zelensky restates front-line ceasefire offer as Russia claims 1,017 drones downed",
+    "summary": "Zelensky told Al Jazeera on 29 November that Ukraine is ready for a ceasefire on the current front line but will not accept a deal that makes only Ukraine pay. Russia said it downed 1,017 Ukrainian drones overnight, with fires reported at industrial plants in Tolyatti and Nizhnekamsk. A Russian drone attack killed a woman in Kyiv on 28 November.",
     "facts": [
       "28 Nov: Moscow's mayor says 462 drones flew toward the capital region.",
       "27 Nov: Ukraine's General Staff confirms strikes on a Tula missile-fuel plant and the Novoshakhtinsk refinery.",
@@ -151,7 +151,7 @@
       "27 Nov: Ukraine proposes a Black Sea ceasefire.",
       "27 Nov: Russia extends its jet fuel export ban to March 2027."
     ],
-    "changed": "Ukraine's strike campaign reached Russia's missile industry: the General Staff named the Yefremov rubber plant, which it says makes Iskander fuel, and Russia extended its jet fuel export ban to March 2027. Kyiv proposed a Black Sea ceasefire; Moscow wants oil included. A Russian convoy bound for Libya turned back after the Merkury sinking, Reuters reports. Bulgaria wants some Russian import bans lifted before backing the EU's new package. Germany approved €11.6 billion for Ukraine in 2027. A civilian exchange took place; the agreed prisoner exchange has not.",
-    "watch": "Russia's reply to the Black Sea offer; the expected Russian mass strike and US approval of the 48 stalled Patriot interceptors; Estonia's 1 December border closure; whether the prisoner exchange happens; EU unanimity on the new sanctions package."
+    "changed": "Kyiv restated its readiness for a front-line freeze, two days after offering a Black Sea ceasefire that Russia has not answered. Ukraine's strike campaign kept its pace: the New York Times counts 40 Russian oil and defence sites hit in 50 days, with refining down about 30%. Ukraine's Southern Forces claim more than 30 killed at a Rubicon drone unit in Berdiansk. At the OPCW, 35 states and the EU backed Ukraine's report blaming Russian troops for a 2024 tear-gas attack. A Vienna court re-detained two Ukrainians linked to military intelligence on espionage suspicion. The agreed prisoner exchange has not happened.",
+    "watch": "Russia's reply to the ceasefire offers; the expected Russian mass strike; Estonia's 1 December border closure; whether the prisoner exchange happens by 30 November; US approval of the stalled Patriot interceptors."
   }
 }

@@ -1,11 +1,11 @@
 {
   "dashboard_title": "Global Conflict Monitor",
   "war_start": "2026-02-28T00:00:00",
-  "now": "2026-11-28T05:30:00-05:00",
+  "now": "2026-11-29T05:30:00-05:00",
   "ww3_pct": 66,
-  "ww3_now_label": "Nov 28 · US disables blockade runner; drones fly at Moscow",
-  "base_last_update": "11/28/2026 · 05:30 EST",
-  "last_built": "2026-11-28T09:53:39.233Z",
+  "ww3_now_label": "Nov 29 · Pakistan troops to Saudi; Zelensky restates front-line truce",
+  "base_last_update": "11/29/2026 · 05:30 EST",
+  "last_built": "2026-11-29T09:45:18.081Z",
   "version": "2.0.0",
   "notes": "Generated from index.html via scripts/extract-data.js. Future automations edit data/ files only.",
   "hormuz_status": {

@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "US aircraft disabled a blockade runner off Oman; Ukrainian drones flew at Moscow and a Russian strike killed seven in Nizhyn; Houthi and Saudi strikes continue."
+      "currentLabel": "Houthi missiles targeted Riyadh and Abqaiq; Iran claims a US drone hit a boat off Sirik; Ukraine and Russia trade nightly drone strikes, killing a woman in Kyiv."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "Putin commissioned a nuclear submarine Moscow says carries Zircon missiles; CENTCOM rebutted Iranian claims about USS Abraham Lincoln; no US strike on Iranian territory since 17 November."
+      "currentLabel": "The US enforces its Iran blockade at sea but has not struck Iranian territory since 17 November; Beijing restated reunification after Taiwan voted."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "Russia commissioned a nuclear-powered submarine Moscow says carries Zircon missiles; Iran's fast-built underground complex near Natanz remains unexplained."
+      "currentLabel": "An Iranian bill would leave the NPT if nuclear sites are hit again but has no vote scheduled; Russia commissioned a submarine it says carries Zircon missiles."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Kuwait summoned Iran's envoy; Mecca pact ministers pledged more support for Saudi Arabia; Bulgaria is withholding backing for the EU's new Russia sanctions package to win concessions."
+      "currentLabel": "Pakistan is deploying troops to Saudi Arabia under the Mecca pact; Zelensky rejects a US-mediated deal that makes only Ukraine pay; Bulgaria still holds up the EU package."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "title": "Human Cost",
   "scope_note": "Iran arc (Iran, Lebanon, US forces) and the Russia-Ukraine war. Iran and Lebanon are health-ministry totals with no military/civilian split. Ukraine civilians are UN-verified; Ukraine's military figure counts named dead and Russia's is a leaked-registry floor, so neither is a full toll.",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-11-29",
   "groups": [
     {
       "key": "iran",
@@ -63,11 +63,11 @@
       "rows": [
         {
           "k": "Civilians killed",
-          "value": "16,874",
-          "secondary": "51,173 injured · 820 children killed · UN-verified since Feb 2022",
+          "value": "17,994",
+          "secondary": "57,854 injured · UN-verified since Feb 2022",
           "basis": "confirmed",
-          "as_of": "2026-08-13",
-          "note": "UN Human Rights Monitoring Mission total since 24 Feb 2022, through July, published 13 Aug (UN News); the UN says the real toll is likely higher. Its later monthly reports add 372 killed in August and 328 in September but state no new cumulative total."
+          "as_of": "2026-11-17",
+          "note": "UN Human Rights Monitoring Mission total since 24 Feb 2022, published 17 November with its October update (372 killed in October). The UN says the first ten months of 2026 killed more civilians than all of 2025."
         },
         {
           "k": "Military deaths",

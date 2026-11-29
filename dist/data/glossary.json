@@ -1439,6 +1439,54 @@
       "expansion": "International Institute for Strategic Studies",
       "definition": "A London-based security think tank; in November 2026 it published reports on Russian sabotage and Iranian operations in Europe.",
       "category": "institution"
+    },
+    {
+      "term": "ISPR",
+      "aliases": [
+        "ISPR",
+        "Inter-Services Public Relations"
+      ],
+      "expansion": "Inter-Services Public Relations",
+      "definition": "The Pakistani armed forces' media wing, which issues the military's official statements.",
+      "category": "institution"
+    },
+    {
+      "term": "KMT",
+      "aliases": [
+        "KMT",
+        "Kuomintang"
+      ],
+      "expansion": "Kuomintang",
+      "definition": "Taiwan's main opposition party, which favours closer ties with Beijing.",
+      "category": "politics"
+    },
+    {
+      "term": "DPP",
+      "aliases": [
+        "DPP",
+        "Democratic Progressive Party"
+      ],
+      "expansion": "Democratic Progressive Party",
+      "definition": "Taiwan's governing party, led by President Lai Ching-te, which Beijing calls separatist.",
+      "category": "politics"
+    },
+    {
+      "term": "OPCW",
+      "aliases": [
+        "OPCW"
+      ],
+      "expansion": "Organisation for the Prohibition of Chemical Weapons",
+      "definition": "The Hague-based body that implements the Chemical Weapons Convention.",
+      "category": "institution"
+    },
+    {
+      "term": "UNIFIL",
+      "aliases": [
+        "UNIFIL"
+      ],
+      "expansion": "United Nations Interim Force in Lebanon",
+      "definition": "The UN peacekeeping force in southern Lebanon, whose current mandate runs to the end of 2026.",
+      "category": "institution"
     }
   ]
 }

@@ -54800,6 +54800,34 @@
     ]
   },
   {
+    "id": "2026-11-22-an-iranian-mp-registered-a-double-urgency",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "nuclear"
+    ],
+    "event_date": "2026-11-22",
+    "severity": 1,
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "An Iranian MP registered a 'double-urgency' bill on 22 November that would take Iran out of the nuclear Non-Proliferation Treaty automatically if its nuclear sites are attacked again; no withdrawal bill has reached a floor vote.",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202611271353",
+        "published_date": "2026-11-28"
+      }
+    ]
+  },
+  {
     "body": "",
     "source_time": "23:00",
     "feed_visibility": true,
@@ -55774,6 +55802,96 @@
     ]
   },
   {
+    "id": "2026-11-24-britain-sanctioned-the-houthi-movement-and",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-24",
+    "severity": 1,
+    "theaters": [
+      "red-sea-shipping",
+      "sanctions-financial-warfare"
+    ],
+    "headline": "Britain sanctioned the Houthi movement and four senior Houthi officials over attacks on Red Sea shipping and Saudi civilian infrastructure; on 29 November a UK spokesperson said London is working through the UN Security Council to curb arms flows to the group.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/26/symbolic-why-did-uk-sanction-yemens-houthis-amid-attacks-on-saudi",
+        "published_date": "2026-11-26"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/britain-is-working-to-restrict-the-flow-of-weapons-to-the-houthis-uk-official-3014459",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-24-two-libyan-national-army-naval-officers",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-24",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war",
+      "secondary-flashpoints"
+    ],
+    "headline": "Two Libyan National Army naval officers died of wounds from the 22 November Ukrainian drone attack on the Russian corvette Merkury at Benghazi; Libya's Tripoli government demanded an explanation from Kyiv.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/25/two-libyan-soldiers-die-after-ukraine-attack-on-russian-vessel",
+        "published_date": "2026-11-25"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-24-chinas-military-said-its-amphibious-ship",
+    "source_time": null,
+    "body": "",
+    "status": "developing",
+    "confidence": "low",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone"
+    ],
+    "event_date": "2026-11-24",
+    "severity": 1,
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "bilateral-us-china"
+    ],
+    "headline": "China's military said its amphibious ship Kunlunshan docked at Cambodia's Ream naval base and landed Type 96 tanks ahead of the Golden Dragon-2026 exercise, Chinese state media reported; no independent outlet has confirmed it.",
+    "sources": [
+      {
+        "name": "Global Times",
+        "url": "https://www.globaltimes.cn/page/202611/1374972.shtml",
+        "published_date": "2026-11-24"
+      }
+    ]
+  },
+  {
     "id": "2026-11-25-north-korea-shut-switzerlands-diplomatic-office",
     "event_date": "2026-11-25",
     "source_time": null,
@@ -56505,6 +56623,34 @@
     ],
     "theaters": [
       "russia-ukraine-war"
+    ]
+  },
+  {
+    "id": "2026-11-25-thirty-five-states-and-the-eu-backed",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "chemical"
+    ],
+    "event_date": "2026-11-25",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Thirty-five states and the EU backed a Ukrainian report blaming Russian troops for a 2024 tear-gas attack near Illinka; the OPCW chief said Kyiv's evidence handling meets its standards, and Russia rejected the report.",
+    "sources": [
+      {
+        "name": "Euromaidan Press",
+        "url": "https://euromaidanpress.com/2026/11/26/ukraines-own-probe-blames-russian-troops-for-a-2024-tear-gas-attack-and-the-opcw-says-kyivs-evidence-handling-meets-its-standards/",
+        "published_date": "2026-11-26"
+      }
     ]
   },
   {
@@ -58212,6 +58358,66 @@
     ]
   },
   {
+    "id": "2026-11-27-a-vienna-court-ordered-two-ukrainians",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "espionage"
+    ],
+    "event_date": "2026-11-27",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "A Vienna court ordered two Ukrainians linked to Ukraine's military intelligence back into custody on 27 November on suspicion of espionage; prosecutors say their devices show plans for operations in the UK.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/austrian-court-again-remands-2-ukrainians-linked-to-military-intelligence-on-suspicion-of-espionage/",
+        "published_date": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-27-japans-year-end-security-document-revision-is",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "nuclear"
+    ],
+    "event_date": "2026-11-27",
+    "severity": 1,
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "Japan's year-end security document revision is expected to commit to considering nuclear-powered submarines, sources told the Japan Times.",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/japan-nuclear-submarines-security-documents/",
+        "published_date": "2026-11-28"
+      }
+    ]
+  },
+  {
     "id": "2026-11-28-centcom-rejected-an-iranian-commanders-claims",
     "source_time": null,
     "body": "",
@@ -58436,6 +58642,605 @@
     "theaters": [
       "russia-ukraine-war",
       "markets-risk-transmission"
+    ]
+  },
+  {
+    "id": "2026-11-28-the-washington-post-reported-on-28",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone"
+    ],
+    "event_date": "2026-11-28",
+    "severity": 1,
+    "theaters": [
+      "iran-hormuz",
+      "cyber-infrastructure"
+    ],
+    "headline": "The Washington Post reported on 28 November, citing unnamed sources, that Iran used SpaceX's Starlink in attacks on US forces; the Pentagon said it was not aware of the report.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/iran-reportedly-used-elon-musks-starlink-system-in-attacks-on-us-forces/",
+        "published_date": "2026-11-29"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/world/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-3014440",
+        "published_date": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-28-mohammad-mokhber-an-adviser-to-irans",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-28",
+    "severity": 1,
+    "theaters": [
+      "iran-hormuz",
+      "secondary-flashpoints"
+    ],
+    "headline": "Mohammad Mokhber, an adviser to Iran's supreme leader, warned Iraq against becoming a US 'instrument' as Baghdad moves border crossings and oil fields in the Kurdistan region under federal control to curb smuggling, a step Trump praised.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/iran-warns-iraq-not-to-be-tool-of-us-blockade-efforts-amid-oil-smuggling-crackdown/",
+        "published_date": "2026-11-28"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown",
+        "published_date": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-28-istanbul-ground-handling-firm-fugo-said-it",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-28",
+    "severity": 1,
+    "theaters": [
+      "sanctions-financial-warfare",
+      "iran-hormuz"
+    ],
+    "headline": "Istanbul ground-handling firm FUGO said it will stop operating on 30 November after the US Treasury sanctioned it on 4 November over services to Iranian airlines.",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202611281650",
+        "published_date": "2026-11-28"
+      },
+      {
+        "name": "OFAC",
+        "url": "https://ofac.treasury.gov/recent-actions/20261104",
+        "published_date": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-28-afp-named-the-ship-boarded-off",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-28",
+    "severity": 1,
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "headline": "AFP named the ship boarded off Balhaf as the Panama-flagged, UAE-owned Marsa Virgo and, citing three Puntland security officials, said Somali pirates briefly seized it; UKMTO said the boarders left and the crew was safe.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/in-reported-first-somali-pirates-hijack-uae-ship-from-yemen-security-officials-say/",
+        "published_date": "2026-11-28"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/armed-individuals-exit-ship-off-yemen-with-crew-safe/",
+        "published_date": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-28-netanyahu-offered-gadi-eisenkot-the-first",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-28",
+    "severity": 2,
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "headline": "Netanyahu offered Gadi Eisenkot the first turn as prime minister in a rotating unity government on 28 November; talks began on 29 November and Eisenkot says he will announce a government by 6 December.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/in-major-concession-netanyahu-offers-eisenkot-first-turn-as-pm-in-unity-government/",
+        "published_date": "2026-11-28"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness",
+        "published_date": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-28-a-russian-drone-attack-on-kyiv",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-28",
+    "severity": 2,
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "A Russian drone attack on Kyiv killed a 47-year-old woman and injured five, including a five-year-old boy, on 28 November, Kyiv police said.",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/91515",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-28-zelensky-signed-a-decree-on-28",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-28",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Zelensky signed a decree on 28 November enforcing winter protection measures that bar media from publishing the consequences of Russian strikes on critical infrastructure and repair timelines.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/zelensky-restricts-media-coverage-of-critical-infrastructure-targeted-by-russian-attacks/",
+        "published_date": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-28-ukraines-southern-forces-said-a-strike",
+    "source_time": null,
+    "body": "",
+    "status": "developing",
+    "confidence": "low",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-28",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Ukraine's Southern Forces said a strike on a Rubicon drone-unit position in occupied Berdiansk killed more than 30 Russian personnel; the toll is preliminary and unverified.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
+        "published_date": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-28-taiwans-governing-dpp-won-10-of",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-28",
+    "severity": 2,
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "bilateral-us-china"
+    ],
+    "headline": "Taiwan's governing DPP won 10 of 22 local races on 28 November, double its 2022 tally, retaking Taichung, while the opposition KMT held Taipei; China's Taiwan Affairs Office said the island's politics cannot change cross-strait trends and pledged to advance 'reunification'.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains",
+        "published_date": "2026-11-29"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo",
+        "published_date": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-28-the-philippine-coast-guard-said-it",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone"
+    ],
+    "event_date": "2026-11-28",
+    "severity": 1,
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "bilateral-us-china",
+      "allies-cohesion"
+    ],
+    "headline": "The Philippine Coast Guard said it challenged the Chinese research ship Tan Suo Er Hao about 49 nautical miles off Burgos, Ilocos Norte, on 28 November, calling its survey illegal; the ship ignored radio calls.",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/philippines-chinese-illegal-survey/",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-pakistans-military-said-on-29-november",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "high",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "mecca-pact",
+      "deployment"
+    ],
+    "event_date": "2026-11-29",
+    "severity": 2,
+    "theaters": [
+      "iran-hormuz",
+      "red-sea-shipping"
+    ],
+    "headline": "Pakistan's military said on 29 November it is deploying troops to Saudi Arabia after Houthi attacks, to carry out assigned duties on Saudi territory; it gave no numbers, and Pakistan has ruled out attacking the Houthis inside Yemen.",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-amid-heightened-regional-security-concerns-3014460",
+        "published_date": "2026-11-29"
+      },
+      {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-the-saudi-led-coalition-said-it-intercepted",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-29",
+    "severity": 2,
+    "theaters": [
+      "red-sea-shipping",
+      "iran-hormuz"
+    ],
+    "headline": "The Saudi-led coalition said it intercepted ballistic missiles fired at Riyadh and the Al-Ahsa and Abqaiq energy areas on 29 November and destroyed a launch platform in Saada; it reported no casualties.",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-intercepts-missiles-as-houthis-target-riyadh-energy-sites-3014443",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-irans-military-said-a-us-drone",
+    "source_time": null,
+    "body": "",
+    "status": "developing",
+    "confidence": "low",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-29",
+    "severity": 2,
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "Iran's military said a US drone struck a fishing boat carrying three people off Sirik in the Strait of Hormuz on 29 November, hospitalising two, with the owner missing; the US has not commented.",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/iran-says-us-drone-struck-fishing-boat-in-hormuz-state-media-3014452",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-irans-navy-said-an-unnamed-oil",
+    "source_time": null,
+    "body": "",
+    "status": "developing",
+    "confidence": "low",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-29",
+    "severity": 1,
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "Iran's navy said an unnamed oil tanker caught fire after hitting a naval mine in the Strait of Hormuz on 29 November; no maritime authority has confirmed it.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-hezbollah-leader-naim-qassem-rejected-folding",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-29",
+    "severity": 1,
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "headline": "Hezbollah leader Naim Qassem rejected folding the Lebanon-Israel framework agreement into a new international resolution, saying any force outside UN resolution 1701 would be treated as an occupier.",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/hezbollah-rejects-internationalizing-the-framework-agreement-between-lebanon-and-israel-3014457",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-zelensky-told-al-jazeera-that-ukraine",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-29",
+    "severity": 2,
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Zelensky told Al Jazeera that Ukraine is ready for a ceasefire along the current front line, calling it 'a very big compromise', but will not accept a US-mediated deal that makes only Ukraine pay for the war.",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/91521",
+        "published_date": "2026-11-29"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-russias-defence-ministry-said-it-downed",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-29",
+    "severity": 2,
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Russia's defence ministry said it downed 1,017 Ukrainian drones overnight into 29 November; Samara's governor said industrial plants in Tolyatti were targeted, and fires were reported there and in Nizhnekamsk.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russia-claims-over-1-000-ukrainian-drones-downed-in-one-night-as-fires-rage-across-industrial-towns/",
+        "published_date": "2026-11-29"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/91518",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-the-new-york-times-counts-40",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-29",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war",
+      "markets-risk-transmission"
+    ],
+    "headline": "The New York Times counts 40 Russian oil and military-industrial sites hit by Ukraine in 50 days, with Russian refining down by roughly 30%, Kyiv Post reports.",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/91517",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-yonhap-citing-kyodo-reports-signs-of",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-29",
+    "severity": 1,
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "crink"
+    ],
+    "headline": "Yonhap, citing Kyodo, reports signs of preparation for a possible Kim Jong Un trip to China in early December, including fencing near the Dandong rail link; a South Korean official said no unusual movements were seen yet, and President Lee called a summit difficult to predict.",
+    "sources": [
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261129001900315",
+        "published_date": "2026-11-29"
+      },
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261129002351315",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-south-koreas-spy-agency-denied-reports",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone"
+    ],
+    "event_date": "2026-11-29",
+    "severity": 1,
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "bilateral-us-china",
+      "allies-cohesion"
+    ],
+    "headline": "South Korea's spy agency denied reports that it offered China a halt to intelligence work on Taiwan in exchange for the release of a South Korean detained in China.",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/south-korea-china-intelligence-taiwan/",
+        "published_date": "2026-11-29"
+      }
     ]
   }
 ]

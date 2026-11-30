@@ -55319,6 +55319,68 @@
     ]
   },
   {
+    "id": "2026-11-23-germanys-defence-minister-pistorius-privately-warned",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "baltic"
+    ],
+    "event_date": "2026-11-23",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "Germany's defence minister Pistorius privately warned Ukraine's defence minister on 23 November that strikes on Russian ships in the Baltic risk escalation with NATO, and Merz and Wadephul urged restraint publicly, Der Spiegel reported on 29 November.",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/91531",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-23-qatars-prime-minister-met-rubio-at",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "qatar",
+      "mediation"
+    ],
+    "event_date": "2026-11-23",
+    "severity": 1,
+    "theaters": [
+      "iran-hormuz",
+      "israel-lebanon-gaza"
+    ],
+    "headline": "Qatar's prime minister met Rubio at the US-Qatar strategic dialogue and Vance at the White House on 23 November; the State Department praised Qatar's mediation, and the joint statement announced no new step on Iran.",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/vance-and-rubio-meet-qatar-pm-uncertainty-mounts-iran",
+        "published_date": "2026-11-24"
+      }
+    ]
+  },
+  {
     "body": "",
     "source_time": null,
     "feed_visibility": true,
@@ -55887,6 +55949,58 @@
       {
         "name": "Global Times",
         "url": "https://www.globaltimes.cn/page/202611/1374972.shtml",
+        "published_date": "2026-11-24"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-24-board-of-peace-envoy-nickolay-mladenov",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-24",
+    "severity": 1,
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "headline": "Board of Peace envoy Nickolay Mladenov warned Netanyahu in a letter on 24 November that the board would hand its Gaza mandate back to the UN if Israel does not meet its ceasefire commitments, The Times of Israel reported on 28 November.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/board-of-peace-warns-pm-it-will-return-gaza-mandate-if-he-doesnt-uphold-commitments/",
+        "published_date": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-24-hungarys-prime-minister-magyar-met-zelensky",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "high",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-24",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Hungary's prime minister Magyar met Zelensky in Zakarpattia on 24 November on his first official visit to Ukraine; they agreed gas and diesel supplies, new border crossings and direct trains, and Hungary pledged about $22 million in aid.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/zelensky-hungary-leader-magyar-to-hold-first-formal-meeting-in-zakarpattia/",
         "published_date": "2026-11-24"
       }
     ]
@@ -56649,6 +56763,65 @@
       {
         "name": "Euromaidan Press",
         "url": "https://euromaidanpress.com/2026/11/26/ukraines-own-probe-blames-russian-troops-for-a-2024-tear-gas-attack-and-the-opcw-says-kyivs-evidence-handling-meets-its-standards/",
+        "published_date": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-bosnia-declared-four-iranians-three-with",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "espionage"
+    ],
+    "event_date": "2026-11-25",
+    "severity": 1,
+    "theaters": [
+      "iran-hormuz",
+      "secondary-flashpoints"
+    ],
+    "headline": "Bosnia declared four Iranians, three with diplomatic status, persona non grata over intelligence activity at the request of its security agency, and they left by 25 November, broadcaster BHRT reported; Araghchi blamed US pressure.",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/bosnia-expels-four-iranians-over-security-concerns-media",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-a-suicide-attack-blamed-on-isis",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "syria",
+      "isis"
+    ],
+    "event_date": "2026-11-25",
+    "severity": 1,
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "headline": "A suicide attack blamed on ISIS killed two Syrian security personnel at a checkpoint in Hasakah province on 25 November; four attackers died, local authorities said.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/26/two-syrian-security-personnel-killed-in-isil-suicide-attack",
         "published_date": "2026-11-26"
       }
     ]
@@ -57495,6 +57668,34 @@
     ],
     "lenses": [
       "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-11-26-a-cyberattack-detected-around-26-november",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone"
+    ],
+    "event_date": "2026-11-26",
+    "severity": 1,
+    "theaters": [
+      "cyber-infrastructure"
+    ],
+    "headline": "A cyberattack detected around 26 November forced Britain's Department for Work and Pensions to take several online services offline for more than 72 hours; the government is working with the NCSC to identify the attackers and will not speculate on Russia.",
+    "sources": [
+      {
+        "name": "Politico",
+        "url": "https://www.politico.eu/article/expect-more-frequent-cyberattacks-warns-minister-after-uk-government-hack/",
+        "published_date": "2026-11-29"
+      }
     ]
   },
   {
@@ -58418,6 +58619,88 @@
     ]
   },
   {
+    "id": "2026-11-27-usa-today-reported-that-threats-from",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "homeland-security"
+    ],
+    "event_date": "2026-11-27",
+    "severity": 1,
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "USA Today reported that threats from Iran are among the reasons senior US officials, including Rubio, Hegseth and Miller, have moved into housing on military bases; Treasury Secretary Bessent said on 20 November he lives on a base after Iranian threats.",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202611289049",
+        "published_date": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-27-lebanons-prime-minister-nawaf-salam-told",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "unifil"
+    ],
+    "event_date": "2026-11-27",
+    "severity": 1,
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "headline": "Lebanon's prime minister Nawaf Salam told the AP on 27 November that France is preparing a Security Council resolution to let UNIFIL keep some tasks, such as mine clearance, after its mandate ends on 31 December; he said Washington may be open to it.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/lebanese-pm-says-proposal-in-works-to-keep-unifil-operating-beyond-mandate-expiry/",
+        "published_date": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-27-hungary-has-reportedly-lifted-its-entry",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "low",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-27",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Hungary has reportedly lifted its entry ban on Robert Brovdi, commander of Ukraine's drone forces, imposed in 2025 after Ukrainian strikes on the Druzhba pipeline, Hungarian outlet Magyar Hang reported on 27 November.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/hungary-reportedly-lifts-entry-ban-on-ukraines-drone-forces-commander/",
+        "published_date": "2026-11-28"
+      }
+    ]
+  },
+  {
     "id": "2026-11-28-centcom-rejected-an-iranian-commanders-claims",
     "source_time": null,
     "body": "",
@@ -58664,7 +58947,7 @@
       "iran-hormuz",
       "cyber-infrastructure"
     ],
-    "headline": "The Washington Post reported on 28 November, citing unnamed sources, that Iran used SpaceX's Starlink in attacks on US forces; the Pentagon said it was not aware of the report.",
+    "headline": "The Washington Post reported on 28 November, citing unnamed sources, that Iran used SpaceX's Starlink in attacks on US forces; the Pentagon said it was not aware of the report, and SpaceX called it 'patently false' on 29 November.",
     "sources": [
       {
         "name": "Times of Israel",
@@ -58675,6 +58958,11 @@
         "name": "Arab News",
         "url": "https://www.arabnews.com/world/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-3014440",
         "published_date": "2026-11-28"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us",
+        "published_date": "2026-11-29"
       }
     ]
   },
@@ -58949,6 +59237,32 @@
     ]
   },
   {
+    "id": "2026-11-28-the-wall-street-journal-reported-that",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-28",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "The Wall Street Journal reported that Ukraine fitted drones with satellite terminals from Israeli firm HiSKY for its 17 November Crimean Bridge strike, to work around Starshield restrictions over occupied territory, Kyiv Post said on 28 November.",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/91499",
+        "published_date": "2026-11-28"
+      }
+    ]
+  },
+  {
     "id": "2026-11-29-pakistans-military-said-on-29-november",
     "source_time": null,
     "body": "",
@@ -58980,6 +59294,173 @@
         "name": "SCMP",
         "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
         "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-us-central-command-said-a-us",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "high",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "blockade",
+      "mines"
+    ],
+    "event_date": "2026-11-29",
+    "severity": 3,
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "US Central Command said a US aircraft destroyed a Revolutionary Guard sea drone that was trying to lay mines in the Strait of Hormuz on 29 November, before any mines were laid; it says the main transit routes remain free of mines.",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/us-says-it-destroyed-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-3014544",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-the-houthis-said-they-attacked-jeddah",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-29",
+    "severity": 2,
+    "theaters": [
+      "red-sea-shipping",
+      "iran-hormuz"
+    ],
+    "headline": "The Houthis said they attacked Jeddah port and gas facilities in Saudi Arabia on 29 November; Riyadh has not confirmed any damage. The Saudi-led coalition said it struck five targets at the port of Ras Isa and 19 launch sites, and intercepted three cruise missiles.",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
+        "published_date": "2026-11-29"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings",
+        "published_date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-israels-security-cabinet-approved-a-pilot",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "high",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gaza-stabilisation-force"
+    ],
+    "event_date": "2026-11-29",
+    "severity": 2,
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "headline": "Israel's security cabinet approved a pilot deployment of the International Stabilization Force in Gaza on 29 November, tasked with disarming Hamas; The Times of Israel says hundreds of Moroccan and Ugandan troops would deploy along the ceasefire line, likely in January.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/israel-approves-initial-deployment-of-international-force-in-gaza-after-us-pressure/",
+        "published_date": "2026-11-30"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-a-drone-exploded-on-a-tea",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "nato-territory"
+    ],
+    "event_date": "2026-11-29",
+    "severity": 2,
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "A drone exploded on a tea plantation in Cayeli, in Turkey's Rize province, on 29 November, damaging four houses without injuries; CNN Turk reported that fragments recovered by Turkish authorities point to Ukrainian manufacture.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/apparent-ukrainian-drone-crashes-in-turkey-media-reports/",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-spains-peoples-party-won-at-least",
+    "source_time": null,
+    "body": "",
+    "status": "confirmed",
+    "confidence": "high",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "election"
+    ],
+    "event_date": "2026-11-29",
+    "severity": 2,
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "Spain's People's Party won at least 132 seats and Vox 52 in the 29 November election, a combined 184 of 350; Pedro Sánchez conceded after eight years in power, and PP leader Feijóo will need Vox to govern.",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+        "published_date": "2026-11-29"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/conservatives-far-right-set-to-form-government-in-spain-following-election-victory/",
+        "published_date": "2026-11-30"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo",
+        "published_date": "2026-11-30"
       }
     ]
   },
@@ -59053,12 +59534,22 @@
     "theaters": [
       "iran-hormuz"
     ],
-    "headline": "Iran's navy said an unnamed oil tanker caught fire after hitting a naval mine in the Strait of Hormuz on 29 November; no maritime authority has confirmed it.",
+    "headline": "Iran's Revolutionary Guards said three oil tankers exploded after hitting naval mines in the Strait of Hormuz on 29 November, one about 2 km off Ghanam Island, and Iran's navy blamed 'unauthorised' routes; no ship is named and no maritime authority has confirmed any of them.",
     "sources": [
       {
         "name": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
         "published_date": "2026-11-29"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+        "published_date": "2026-11-30"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202611302813",
+        "published_date": "2026-11-30"
       }
     ]
   },
@@ -59136,7 +59627,7 @@
     "theaters": [
       "russia-ukraine-war"
     ],
-    "headline": "Russia's defence ministry said it downed 1,017 Ukrainian drones overnight into 29 November; Samara's governor said industrial plants in Tolyatti were targeted, and fires were reported there and in Nizhnekamsk.",
+    "headline": "Russia's defence ministry said it downed 1,017 Ukrainian drones overnight into 29 November; Ukraine's military intelligence said it hit the KuibyshevAzot chemical plant in Tolyatti, which it says makes explosives components, and fires were also reported in Nizhnekamsk.",
     "sources": [
       {
         "name": "Kyiv Independent",
@@ -59146,6 +59637,11 @@
       {
         "name": "Kyiv Post",
         "url": "https://www.kyivpost.com/post/91518",
+        "published_date": "2026-11-29"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/91537",
         "published_date": "2026-11-29"
       }
     ]
@@ -59240,6 +59736,393 @@
         "name": "Japan Times",
         "url": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/south-korea-china-intelligence-taiwan/",
         "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-irans-foreign-minister-araghchi-said-on",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "diplomacy"
+    ],
+    "event_date": "2026-11-29",
+    "severity": 1,
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "Iran's foreign minister Araghchi said on 29 November that Tehran's offer to reopen the Strait of Hormuz within two days if the US meets its terms is still on the table, and that there are no new developments in talks with Washington.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+        "published_date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-yemens-presidential-council-chairman-al-alimi-said",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-29",
+    "severity": 1,
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "headline": "Yemen's presidential council chairman al-Alimi said on 29 November that government operations will continue until the Houthis are defeated, aiming to lift the siege of Taiz; the government claims 723 operations so far.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated",
+        "published_date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-opec-put-off-its-decision-on",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "opec"
+    ],
+    "event_date": "2026-11-29",
+    "severity": 1,
+    "theaters": [
+      "markets-risk-transmission",
+      "iran-hormuz"
+    ],
+    "headline": "OPEC+ put off its decision on 2027 output quotas on 29 November after Iraq disputed its capacity assessment, setting capacity talks to end by March and a decision by 6 June; Iran International, citing Reuters, says delegates expect first-quarter targets to stay unchanged. Seven producers said shipping and insurance costs exceed a third of cargo value.",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202611302813",
+        "published_date": "2026-11-30"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/energy/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-3014557",
+        "published_date": "2026-11-30"
+      },
+      {
+        "name": "OPEC",
+        "url": "https://www.opec.org/pr-detail/2055623-29-november-2026.html",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-eisenkot-and-netanyahu-met-for-two",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-29",
+    "severity": 1,
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "headline": "Eisenkot and Netanyahu met for two hours on 29 November without agreeing a unity government; Eisenkot's spokesperson said no further meetings are planned, and Channel 12 reported Eisenkot told Netanyahu he is committed to his opposition partners.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-president-herzog-invited-netanyahus-lawyers-and",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-29",
+    "severity": 1,
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "headline": "President Herzog invited Netanyahu's lawyers and prosecutors on 29 November to talks on a deal to end Netanyahu's corruption trial; both sides accepted, and the court paused hearings for a week.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/herzog-invites-netanyahu-prosecution-for-talks-on-potential-deal-to-end-trial/",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-zelensky-said-russia-launched-more-than",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-29",
+    "severity": 2,
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Zelensky said Russia launched more than 1,960 attack drones, 1,600 glide bombs and eight missiles at Ukraine in the past week; Russian attacks killed at least three and injured 25 on 29 November, hitting substations in five regions.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russia-attacked-ukraine-with-over-3-500-drones-bombs-missiles-in-past-week-zelensky-says/",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-gagauzia-moldovas-pro-russian-autonomous-region-elected",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "moldova"
+    ],
+    "event_date": "2026-11-29",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Gagauzia, Moldova's pro-Russian autonomous region, elected Alexandr Stoianoglo, who backs Moldova joining the EU, as its leader in a 29 November run-off with about 58% of the vote, preliminary results show.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/autonomous-pro-russian-moldovan-region-elects-leader-open-to-eu-accession/",
+        "published_date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-two-drone-attacks-killed-14-civilians",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "sudan"
+    ],
+    "event_date": "2026-11-29",
+    "severity": 2,
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "headline": "Two drone attacks killed 14 civilians in Sudan's West Kordofan on 29 November, eight in a vehicle and six at a restaurant; local monitors and an RSF source blamed army drones, which the army denies.",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/drone-attacks-kill-14-civilians-sudans-west-kordofan",
+        "published_date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-estonias-road-and-pedestrian-crossings-with",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "border"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 2,
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "Estonia's road and pedestrian crossings with Russia, including Narva, took their last traffic on 30 November before a closure from 1 December for at least six months, which Tallinn ties to a foiled arson plot at a drone factory; Moscow calls it a 'new Iron Curtain'.",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot",
+        "published_date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-china-and-north-korea-announced-on",
+    "source_time": null,
+    "body": "",
+    "status": "confirmed",
+    "confidence": "high",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-30",
+    "severity": 2,
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "crink"
+    ],
+    "headline": "China and North Korea announced on 30 November that Kim Jong Un will make a state visit to China at Xi Jinping's invitation; Seoul's spy agency expects him to leave by train on Monday and return on Thursday.",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+        "published_date": "2026-11-30"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
+        "published_date": "2026-11-30"
+      },
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261130003756315",
+        "published_date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-russian-strikes-on-zaporizhzhia-early-on",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [],
+    "event_date": "2026-11-30",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Russian strikes on Zaporizhzhia early on 30 November destroyed a residential building and injured 11 people, including two children, Ukraine's emergency service said.",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/91560",
+        "published_date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-papua-new-guineas-prime-minister-marape",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "taiwan"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 1,
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "bilateral-us-china"
+    ],
+    "headline": "Papua New Guinea's prime minister Marape said on 30 November he closed Taiwan's trade office to win China's backing for a UN Security Council seat, saying he told Xi 'I'll give you Taiwan'; Taiwan has cut spot gas purchases from PNG.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing",
+        "published_date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-chinas-consul-general-in-osaka-xue",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "japan"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 1,
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "China's consul general in Osaka, Xue Jian, who threatened Japanese Prime Minister Takaichi over her Taiwan remarks in 2025, has left Japan at the end of his term, the consulate said on 30 November.",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/politics/china-osaka-consul-general-leaves-japan/",
+        "published_date": "2026-11-30"
       }
     ]
   }

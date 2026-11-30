@@ -56,13 +56,13 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Houthi missiles targeted Riyadh and Abqaiq; Iran claims a US drone hit a boat off Sirik; Ukraine and Russia trade nightly drone strikes, killing a woman in Kyiv."
+      "currentLabel": "The US destroyed an Iranian mine-laying sea drone in Hormuz; Houthis and the Saudi coalition traded strikes; Zelensky says Russia fired over 1,960 drones in a week."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "The US enforces its Iran blockade at sea but has not struck Iranian territory since 17 November; Beijing restated reunification after Taiwan voted."
+      "currentLabel": "The US struck an Iranian craft at sea but not Iranian territory since 17 November; Kim Jong Un will make a state visit to China."
     },
     {
       "key": "wmd",
@@ -74,7 +74,7 @@
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Pakistan is deploying troops to Saudi Arabia under the Mecca pact; Zelensky rejects a US-mediated deal that makes only Ukraine pay; Bulgaria still holds up the EU package."
+      "currentLabel": "Spain's right won a majority needing Vox; Germany urged Kyiv to rein in Baltic strikes; Estonia closes its Russian border on 1 December."
     }
   ]
 }

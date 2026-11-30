@@ -1487,6 +1487,25 @@
       "expansion": "United Nations Interim Force in Lebanon",
       "definition": "The UN peacekeeping force in southern Lebanon, whose current mandate runs to the end of 2026.",
       "category": "institution"
+    },
+    {
+      "term": "ISF",
+      "aliases": [
+        "ISF",
+        "International Stabilization Force"
+      ],
+      "expansion": "International Stabilization Force",
+      "category": "military",
+      "definition": "International Stabilization Force: the multinational force under the US-led Board of Peace meant to deploy in Gaza and help disarm Hamas."
+    },
+    {
+      "term": "NCSC",
+      "aliases": [
+        "NCSC"
+      ],
+      "expansion": "National Cyber Security Centre",
+      "category": "cyber",
+      "definition": "National Cyber Security Centre: the UK's lead agency for cyber defence and incident response, part of GCHQ."
     }
   ]
 }

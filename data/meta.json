@@ -1,16 +1,16 @@
 {
   "dashboard_title": "Global Conflict Monitor",
   "war_start": "2026-02-28T00:00:00",
-  "now": "2026-11-30T05:30:00-05:00",
+  "now": "2026-12-01T05:30:00-05:00",
   "ww3_pct": 66,
-  "ww3_now_label": "Nov 30 · US hits Iranian mine drone; Kim to visit China",
-  "base_last_update": "11/30/2026 · 05:30 EST",
-  "last_built": "2026-11-30T09:37:06.921Z",
+  "ww3_now_label": "Dec 1 · Kim in Beijing; Trump holds back Israel on Iran",
+  "base_last_update": "12/01/2026 · 05:30 EST",
+  "last_built": "2026-12-01T09:38:04.882Z",
   "version": "2.0.0",
   "notes": "Generated from index.html via scripts/extract-data.js. Future automations edit data/ files only.",
   "hormuz_status": {
     "label": "CONTESTED",
-    "note": "CENTCOM destroyed a Guard sea drone laying mines on 29 November and says main routes are clear; Iran claims three tankers hit mines that day, none confirmed.",
-    "as_of": "2026-11-29"
+    "note": "Iran's Guards claim two more tankers hit mines north of Khasab on 1 December, none named or confirmed; CENTCOM says main routes are clear.",
+    "as_of": "2026-12-01"
   }
 }

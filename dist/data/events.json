@@ -54828,6 +54828,39 @@
     ]
   },
   {
+    "id": "2026-11-22-the-coalition-of-the-willings-first",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "coalition-of-the-willing",
+      "poland"
+    ],
+    "event_date": "2026-11-22",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "The Coalition of the Willing's first major exercise, KOALICJA 26.2, brought 2,800 troops from 11 nations to Poland under French and British command from 9 to 22 November to rehearse a force for Ukraine after a ceasefire.",
+    "sources": [
+      {
+        "name": "Defense News",
+        "url": "https://www.defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/",
+        "published_date": "2026-11-30"
+      }
+    ]
+  },
+  {
     "body": "",
     "source_time": "23:00",
     "feed_visibility": true,
@@ -57699,6 +57732,35 @@
     ]
   },
   {
+    "id": "2026-11-26-ethiopian-federal-forces-took-gual-gemhalo",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "low",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "ethiopia",
+      "eritrea"
+    ],
+    "event_date": "2026-11-26",
+    "severity": 2,
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "headline": "Ethiopian federal forces took Gual Gemhalo, about 10 km from Eritrea, on 26 November and fought Tigrayan forces in northern Tigray on 28-29 November, with shelling reported near Badme, Asharq Al-Awsat reported citing RFI; Abiy told parliament Ethiopia does not intend to invade Eritrea.",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/world/fears-of-an-ethiopian-eritrean-clash-after-renewed-border-tensions-3014710",
+        "published_date": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "2026-11-27-erdogan-signed-off-turkeys-ratification-of",
     "source_time": null,
     "body": "",
@@ -58697,6 +58759,37 @@
         "name": "Kyiv Independent",
         "url": "https://kyivindependent.com/hungary-reportedly-lifts-entry-ban-on-ukraines-drone-forces-commander/",
         "published_date": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-28-germanys-domestic-intelligence-agency-concluded-russian",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "sabotage",
+      "germany"
+    ],
+    "event_date": "2026-11-28",
+    "severity": 2,
+    "theaters": [
+      "russia-ukraine-war",
+      "cyber-infrastructure"
+    ],
+    "headline": "Germany's domestic intelligence agency concluded Russian intelligence ordered the arson attacks on Starlink sites in Poland, Bulgaria and Lithuania, carried out by a Turkish criminal gang, Bild reported on 28 November, citing a confidential report.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/german-intelligence-links-starlink-sabotage-attacks-across-europe-to-russia-media-reports/",
+        "published_date": "2026-11-30"
       }
     ]
   },
@@ -59967,6 +60060,39 @@
     ]
   },
   {
+    "id": "2026-11-29-after-a-call-between-trump-and",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "poland",
+      "patriot"
+    ],
+    "event_date": "2026-11-29",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "After a call between Trump and Polish President Nawrocki on 29 November, Nawrocki's aide said Trump reaffirmed NATO's Article 5 and that Washington will site Europe's first PAC-3 missile service centre in Poland; no US readout was published.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/trump-reassured-polands-president-of-article-5-commitments-warsaw-says/",
+        "published_date": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "2026-11-30-estonias-road-and-pedestrian-crossings-with",
     "source_time": null,
     "body": "",
@@ -59990,11 +60116,16 @@
     "lenses": [
       "allies-cohesion"
     ],
-    "headline": "Estonia's road and pedestrian crossings with Russia, including Narva, took their last traffic on 30 November before a closure from 1 December for at least six months, which Tallinn ties to a foiled arson plot at a drone factory; Moscow calls it a 'new Iron Curtain'.",
+    "headline": "Estonia closed its road crossings with Russia, including Narva, at 7 pm on 30 November for at least six months, citing a growing sabotage campaign and a foiled arson plot at a drone factory; Moscow calls it a 'new Iron Curtain'.",
     "sources": [
       {
         "name": "France 24",
         "url": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot",
+        "published_date": "2026-11-30"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/estonia-closes-road-border-crossings-with-russia-citing-growing-sabotage-campaign/",
         "published_date": "2026-11-30"
       }
     ]
@@ -60034,6 +60165,70 @@
       {
         "name": "Yonhap",
         "url": "https://en.yna.co.kr/view/AEN20261130003756315",
+        "published_date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-trump-told-axios-on-30-november",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "israel",
+      "us-israel"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 2,
+    "theaters": [
+      "iran-hormuz",
+      "israel-lebanon-gaza"
+    ],
+    "headline": "Trump told Axios on 30 November that Israel should not strike Iran before a new Israeli government is in place and that he has given Netanyahu no green light; Channel 12 reported CENTCOM was told to stay ready. Netanyahu's office denied pressing Eisenkot to back a strike.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/trump-says-he-doesnt-support-an-israeli-strike-on-iran-until-new-government-in-place/",
+        "published_date": "2026-11-30"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612016142",
+        "published_date": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-a-houthi-drone-set-a-small",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "saudi-arabia",
+      "houthis"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 2,
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "headline": "A Houthi drone set a small fire at a civilian gas plant in Khamis Mushait, Saudi Arabia, on 30 November with no injuries, the Saudi-led coalition said; on 1 December it said air defences destroyed two cruise missiles aimed at the Riyadh area and six drones.",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attack-sparks-fire-at-saudi-gas-plant-3014662",
         "published_date": "2026-11-30"
       }
     ]
@@ -60123,6 +60318,459 @@
         "name": "Japan Times",
         "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/politics/china-osaka-consul-general-leaves-japan/",
         "published_date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-irans-foreign-ministry-spokesman-baghaei-called",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "kuwait",
+      "italy"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 1,
+    "theaters": [
+      "iran-hormuz",
+      "russia-ukraine-war"
+    ],
+    "headline": "Iran's foreign ministry spokesman Baghaei called the 26 November drone strike in Kuwait that killed two Italian technicians a 'false flag' and hinted at Ukraine; Kyiv rejected the claim, while Italy and Kuwait blame Iran.",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/91667",
+        "published_date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-us-southern-command-said-a-strike",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "caribbean",
+      "venezuela"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 1,
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "headline": "US Southern Command said a strike on an alleged drug boat in the Caribbean killed six on 30 November, bringing deaths in the campaign begun in September 2025 to at least 246; it gave no evidence the boat carried drugs.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea",
+        "published_date": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-chinas-taiwan-affairs-office-head-song",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "taiwan"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 1,
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "bilateral-us-china"
+    ],
+    "headline": "China's Taiwan Affairs Office head Song Tao met a Kuomintang delegation in Beijing on 30 November and repeated the call for 'reunification', two days after the KMT lost five cities and counties in Taiwan's local elections, Xinhua said.",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/china-taiwan-opposition-reunification/",
+        "published_date": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-taiwan-condemned-a-patrol-by-two",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "taiwan",
+      "gray-zone",
+      "coast-guard"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 1,
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "bilateral-us-china"
+    ],
+    "headline": "Taiwan condemned a patrol by two Chinese coast guard ships east of the island, one 53 nautical miles off Orchid Island, as a breach of international law on 30 November; Beijing called it routine law enforcement.",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/taiwan-condemns-post-election-chinese-coast-guard-patrol/",
+        "published_date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-canadas-government-said-on-30-november",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "canada"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 1,
+    "theaters": [
+      "cyber-infrastructure"
+    ],
+    "headline": "Canada's government said on 30 November it had detected an 'AI-enabled' intrusion into its networks over several weeks and some services may go offline; the export-permits portal was taken down and restored. No attacker was named.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks",
+        "published_date": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-russias-central-bank-barred-non-residents-from",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "crypto",
+      "russia"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 1,
+    "theaters": [
+      "sanctions-financial-warfare",
+      "russia-ukraine-war"
+    ],
+    "headline": "Russia's central bank barred non-residents from 'unfriendly' states, including the US, UK, EU members and Ukraine, from buying crypto through Russian intermediaries from 1 December to 31 May 2027.",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/11/30/russian-central-bank-suspends-crypto-operations-for-unfriendly-foreigners",
+        "published_date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-merz-and-meloni-warned-kyiv-in",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "germany",
+      "italy"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "Merz and Meloni warned Kyiv in Rome on 30 November against widening the war after Ukraine's strikes on Russian ships off Libya and in the Baltic; Merz said the strikes 'may be legitimate, but we don't want this'.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes",
+        "published_date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-two-senior-polish-officials-told-onet",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "poland",
+      "baltic"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "Two senior Polish officials told Onet that Poland would send troops to the Baltic states if Russia attacked them, without waiting for NATO's Article 5; one said special forces were more likely than armour.",
+    "sources": [
+      {
+        "name": "Politico",
+        "url": "https://www.politico.eu/article/poland-troops-baltic-states-russia-attack-nato-article-5/",
+        "published_date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-lithuanias-foreign-ministry-political-director-met",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "lithuania",
+      "belarus"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Lithuania's foreign ministry political director met Belarus's deputy foreign minister for working-level talks on migration and balloons from Belarus, the president's adviser confirmed on 1 December, saying it marked no warming.",
+    "sources": [
+      {
+        "name": "LRT",
+        "url": "https://www.lrt.lt/en/news-in-english/19/3131078/vilnius-held-first-meeting-with-belarus-official-since-2020-president-s-adviser-confirms",
+        "published_date": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-irans-revolutionary-guards-navy-said-on",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "low",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "mines",
+      "shipping"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 2,
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "Iran's Revolutionary Guards navy said on 1 December that two tankers exploded on mines east of Musandam, north of Oman's Khasab port, while leaving Hormuz by a route Iran calls unauthorised under US air cover; it named no ship, and no maritime authority has confirmed it.",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/iran-says-two-tankers-exploded-after-hitting-naval-mines-near-strait-of-hormuz-3014702",
+        "published_date": "2026-12-01"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack",
+        "published_date": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-kim-jong-un-arrived-in-beijing",
+    "source_time": null,
+    "body": "",
+    "status": "confirmed",
+    "confidence": "high",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "north-korea",
+      "china"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 2,
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "crink"
+    ],
+    "headline": "Kim Jong Un arrived in Beijing by armoured train on 1 December for his first state visit to China, with Foreign Minister Choe Son Hui; Xi held a welcome ceremony and talks with him that day, Xinhua said. Seoul expects him home on Thursday.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+        "published_date": "2026-12-01"
+      },
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/kim-jong-un-china-xi-visit/",
+        "published_date": "2026-12-01"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/world/north-koreas-kim-jong-un-arrives-in-beijing-for-state-visit-with-xi-3014690",
+        "published_date": "2026-12-01"
+      },
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261201011800315",
+        "published_date": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-russia-launched-a-rare-daytime-missile",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "kyiv"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 2,
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Russia launched a rare daytime missile and drone attack on Kyiv on 1 December after a night of drone strikes; police closed the city's bridges, explosions shook the capital around 11:20 local time, and at least nine people were injured, city authorities said.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/",
+        "published_date": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-irans-navy-commander-shahram-irani-said",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "blockade"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 1,
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "Iran's navy commander Shahram Irani said Tehran will 'soon' take new actions at sea to counter the US naval blockade, Fars reported; he gave no detail.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack",
+        "published_date": "2026-12-01"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/iran-says-counter-us-naval-blockade-soon",
+        "published_date": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-the-head-of-greeces-cybersecurity-authority",
+    "source_time": null,
+    "body": "",
+    "status": "reported",
+    "confidence": "medium",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "greece",
+      "china"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 1,
+    "theaters": [
+      "cyber-infrastructure",
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "bilateral-us-china"
+    ],
+    "headline": "The head of Greece's cybersecurity authority said on 1 December that a 'known' Chinese group was likely behind a breach of files at the foreign and justice ministries, found by a private firm; the government spokesman called it nothing concerning.",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/world/chinese-group-likely-behind-greek-ministries-hacking-official-3014717",
+        "published_date": "2026-12-01"
       }
     ]
   }

@@ -1506,6 +1506,16 @@
       "expansion": "National Cyber Security Centre",
       "category": "cyber",
       "definition": "National Cyber Security Centre: the UK's lead agency for cyber defence and incident response, part of GCHQ."
+    },
+    {
+      "term": "Article 5",
+      "aliases": [
+        "Article 5",
+        "Article Five"
+      ],
+      "expansion": "Article 5 of the North Atlantic Treaty",
+      "category": "military",
+      "definition": "NATO's collective-defence clause: an armed attack on one member is treated as an attack on all, and each responds as it deems necessary."
     }
   ]
 }

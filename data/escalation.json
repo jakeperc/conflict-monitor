@@ -56,13 +56,13 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "The US destroyed an Iranian mine-laying sea drone in Hormuz; Houthis and the Saudi coalition traded strikes; Zelensky says Russia fired over 1,960 drones in a week."
+      "currentLabel": "Russia struck Kyiv with missiles and drones in daylight; Iran claims more tanker mine hits off Oman; Houthi drones and missiles target Saudi Arabia."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "The US struck an Iranian craft at sea but not Iranian territory since 17 November; Kim Jong Un will make a state visit to China."
+      "currentLabel": "Trump says Israel must wait for a new government before striking Iran; CENTCOM stays ready; Kim Jong Un arrived in Beijing for a state visit."
     },
     {
       "key": "wmd",
@@ -74,7 +74,7 @@
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Spain's right won a majority needing Vox; Germany urged Kyiv to rein in Baltic strikes; Estonia closes its Russian border on 1 December."
+      "currentLabel": "Merz and Meloni urged Kyiv not to widen the war; Trump publicly restrains Israel on Iran; Polish officials say Poland would defend the Baltics."
     }
   ]
 }

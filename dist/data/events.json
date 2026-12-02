@@ -59356,6 +59356,39 @@
     ]
   },
   {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "russia-military",
+      "arms"
+    ],
+    "confidence": "medium",
+    "status": "reported",
+    "event_date": "2026-11-28",
+    "severity": 1,
+    "theaters": [
+      "us-brics-rivalry",
+      "secondary-flashpoints"
+    ],
+    "lenses": [
+      "crink"
+    ],
+    "headline": "Russian T-90S tanks have arrived in Myanmar under an export deal, Russia's defence ministry TV channel Zvezda reported on 28 November; Reuters could not determine how many.",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/11/30/russia-delivers-t-90-battle-tanks-to-myanmar-defense-ministry-tv-reports-a812414",
+        "published_date": "2026-11-30"
+      }
+    ],
+    "id": "2026-11-28-russian-t-90s-tanks-have-arrived"
+  },
+  {
     "id": "2026-11-29-pakistans-military-said-on-29-november",
     "source_time": null,
     "body": "",
@@ -59922,6 +59955,11 @@
         "name": "OPEC",
         "url": "https://www.opec.org/pr-detail/2055623-29-november-2026.html",
         "published_date": "2026-11-29"
+      },
+      {
+        "name": "OPEC",
+        "url": "https://www.opec.org/pr-detail/2063628-29-november-2026.html",
+        "published_date": "2026-11-29"
       }
     ]
   },
@@ -60091,6 +60129,70 @@
         "published_date": "2026-11-30"
       }
     ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "south-china-sea",
+      "philippines",
+      "pla"
+    ],
+    "event_date": "2026-11-29",
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "bilateral-us-china"
+    ],
+    "headline": "China's Southern Theater Command published its monthly Scarborough Shoal patrol review on 29 November, showing at least a destroyer, two frigates and three coast guard cutters there in November and H-6 bombers with anti-ship missiles over the shoal.",
+    "sources": [
+      {
+        "name": "USNI News",
+        "url": "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces",
+        "published_date": "2026-11-30"
+      }
+    ],
+    "id": "2026-11-29-chinas-southern-theater-command-published-its"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "libya",
+      "diplomatic",
+      "out-of-area"
+    ],
+    "confidence": "medium",
+    "status": "reported",
+    "event_date": "2026-11-29",
+    "severity": 1,
+    "theaters": [
+      "russia-ukraine-war",
+      "secondary-flashpoints"
+    ],
+    "headline": "Libya's internationally recognised government in Tripoli recalled its ambassador to Ukraine for consultations over Ukraine's 22 November drone strike in Benghazi, its foreign ministry said on 29 November.",
+    "sources": [
+      {
+        "name": "Euromaidan Press",
+        "url": "https://euromaidanpress.com/2026/11/30/libyas-internationally-recognized-government-recalls-its-ambassador-to-ukraine-for-consultations-over-benghazi-strike/",
+        "published_date": "2026-11-30"
+      }
+    ],
+    "id": "2026-11-29-libyas-internationally-recognised-government-in-tripoli"
   },
   {
     "id": "2026-11-30-estonias-road-and-pedestrian-crossings-with",
@@ -60599,6 +60701,135 @@
     ]
   },
   {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "carrier",
+      "us-posture",
+      "south-china-sea"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "bilateral-us-china"
+    ],
+    "headline": "The USS George Washington carrier strike group has left the Middle East and was in the South China Sea on 30 November, a Navy official told USNI News, leaving the George H.W. Bush and Theodore Roosevelt groups in the region.",
+    "sources": [
+      {
+        "name": "USNI News",
+        "url": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
+        "published_date": "2026-11-30"
+      }
+    ],
+    "id": "2026-11-30-the-uss-george-washington-carrier-strike"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "export-controls",
+      "economic-coercion",
+      "china"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "bilateral-us-china"
+    ],
+    "headline": "China's Commerce Ministry and customs announced licence requirements for exports of advanced humanoid robots and key components from 29 December, citing national security and dual use.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-11-30-chinas-commerce-ministry-and-customs-announced"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "economic-coercion",
+      "china"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "bilateral-us-china"
+    ],
+    "headline": "The US State Department, Homeland Security and the trade representative's office warned on 30 November of 'a significant deterioration' in China's investment climate, citing asset-seizure, exit-ban and prosecution risks.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate",
+        "published_date": "2026-11-30"
+      }
+    ],
+    "id": "2026-11-30-the-us-state-department-homeland-security"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "sanctions-effect",
+      "united-kingdom"
+    ],
+    "confidence": "medium",
+    "status": "reported",
+    "event_date": "2026-11-30",
+    "severity": 1,
+    "theaters": [
+      "sanctions-financial-warfare",
+      "iran-hormuz"
+    ],
+    "headline": "The Bank of England said on 30 November that the British arm of Iran's Bank Sepah, which serves Iran's armed forces, will seek a court administration order after regulators found it failing under sanctions.",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612012346",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-11-30-the-bank-of-england-said-on"
+  },
+  {
     "id": "2026-12-01-irans-revolutionary-guards-navy-said-on",
     "source_time": null,
     "body": "",
@@ -60618,7 +60849,7 @@
     "theaters": [
       "iran-hormuz"
     ],
-    "headline": "Iran's Revolutionary Guards navy said on 1 December that two tankers exploded on mines east of Musandam, north of Oman's Khasab port, while leaving Hormuz by a route Iran calls unauthorised under US air cover; it named no ship, and no maritime authority has confirmed it.",
+    "headline": "Iran's Revolutionary Guards navy said on 1 December that three tankers struck mines while leaving Hormuz by a route Iran calls unauthorised, and that the third caught fire north of Oman's Musandam peninsula; it named no ship, and no maritime authority has confirmed it.",
     "sources": [
       {
         "name": "Arab News",
@@ -60629,6 +60860,11 @@
         "name": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack",
         "published_date": "2026-12-01"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+        "published_date": "2026-12-02"
       }
     ]
   },
@@ -60694,18 +60930,269 @@
       "kyiv"
     ],
     "event_date": "2026-12-01",
-    "severity": 2,
+    "severity": 3,
     "theaters": [
       "russia-ukraine-war"
     ],
-    "headline": "Russia launched a rare daytime missile and drone attack on Kyiv on 1 December after a night of drone strikes; police closed the city's bridges, explosions shook the capital around 11:20 local time, and at least nine people were injured, city authorities said.",
+    "headline": "Russia's rare daytime attack on 1 December, which Zelensky said used 40 missiles and up to 100 drones, killed five people and injured 62 in Kyiv and hit a key Dnipro bridge at Cherkasy; debris damaged the British ambassador's residence, and Britain summoned Russia's chargé d'affaires.",
     "sources": [
       {
         "name": "Kyiv Independent",
-        "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/",
+        "url": "https://kyivindependent.com/ukraine-war-latest-kyiv-cherkasy-hit-in-deadly-day-time-russian-barrage-on-ukraine/",
+        "published_date": "2026-12-01"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/91701",
+        "published_date": "2026-12-01"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/91792",
+        "published_date": "2026-12-02"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/91793",
+        "published_date": "2026-12-02"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo",
         "published_date": "2026-12-01"
       }
     ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "negotiations",
+      "blockade",
+      "energy"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "Trump said on 1 December the US no longer needs an agreement with Iran and is 'not looking' for one. Iran's parliament speaker Ghalibaf said that if Iran cannot export oil from the Gulf, nobody else can, whether oil is hit on a ship, at a dock or in a pipeline.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+        "published_date": "2026-12-02"
+      }
+    ],
+    "id": "2026-12-01-trump-said-on-1-december-the"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "saudi-arabia",
+      "qatar",
+      "alliance"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "red-sea-shipping"
+    ],
+    "headline": "Saudi Arabia and Qatar signed a defence cooperation agreement in Riyadh on 1 December; Al Jazeera reports it includes a collective-defence clause. Its terms were not published.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement",
+        "published_date": "2026-12-02"
+      }
+    ],
+    "id": "2026-12-01-saudi-arabia-and-qatar-signed-a"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "israel-politics"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza",
+      "iran-hormuz"
+    ],
+    "headline": "Gadi Eisenkot said on 1 December he had reached coalition agreements with his main partners, including Bennett and Lapid's list, for a 48-seat minority government, and aims to tell the president he can govern; no Knesset vote has been held. Trump said Eisenkot shares his views on Iran.",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-12-01-gadi-eisenkot-said-on-1-december"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "yemen",
+      "houthi-saudi-war",
+      "casualties"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 3,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "headline": "A Houthi missile attack overnight into 1 December on Al-Thuwaylah, a village near the border in southern Saudi Arabia, killed at least 60 Yemeni government soldiers and wounded over 150, three Yemeni military sources told AFP; the Houthis have not claimed it. Houthi media report Saudi strikes on Sanaa and Hodeidah.",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border",
+        "published_date": "2026-12-01"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border",
+        "published_date": "2026-12-01"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20261202-live-saudi-arabia-strikes-cities-across-yemen-houthi-media-reports",
+        "published_date": "2026-12-02"
+      }
+    ],
+    "id": "2026-12-01-a-missile-attack-overnight-into-1"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "diplomatic-expulsion",
+      "denmark"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "Russia's Foreign Ministry summoned Denmark's chargé on 1 December and gave Denmark's defence attaché a week to leave, retaliating for Copenhagen's 20 November expulsion of Russia's attaché over an alleged murder plot.",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/01/russia-expels-denmark-s-defense-attache-in-tit-for-tat-move-a812422",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-12-01-russias-foreign-ministry-summoned-denmarks-charg"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "assassination-plot",
+      "germany"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "Germany's federal prosecutor said on 1 December that two people, a Ukrainian and a Romanian-Moldovan-Turkish national, are charged with working for a foreign intelligence service to prepare the assassination of a businessman who supplies drones to Ukraine; Kyiv Independent reports the plot was Russian. Both were detained earlier this year.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/two-charged-for-assisting-russian-assassination-plot-against-german-drone-manufacturer/",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-12-01-germanys-federal-prosecutor-charged-two-people"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "space",
+      "strategic",
+      "china"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "bilateral-us-china"
+    ],
+    "headline": "The Pentagon said China recently tested a space-based weapon system, giving no details; Reuters had reported a late-October test of a system in low orbit able to hit satellites. Trump said the US is 'testing a lot of things in space' too.",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do",
+        "published_date": "2026-12-02"
+      }
+    ],
+    "id": "2026-12-01-the-pentagon-said-china-recently-tested"
   },
   {
     "id": "2026-12-01-irans-navy-commander-shahram-irani-said",
@@ -60773,5 +61260,694 @@
         "published_date": "2026-12-01"
       }
     ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "lebanon",
+      "hezbollah",
+      "court"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "headline": "Lebanon's cabinet referred the case of 780 kg of Hezbollah explosives seized in October to the Judicial Council on 1 December over Hezbollah and Amal objections; supporters blocked Beirut roads, and a soldier died after being hit by a car the army says was fleeing a checkpoint.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-12-01-lebanons-cabinet-referred-the-case-of"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "un",
+      "lebanon",
+      "israel"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "headline": "A UN human rights office report found reasonable grounds to believe Israel committed war crimes in Lebanon since March, possibly amounting to crimes against humanity, and that Hezbollah also committed war crimes; Israel rejected it.",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-12-01-a-un-human-rights-office-report"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "deep-strike",
+      "missile-industry"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Ukraine's Special Operations Forces said they struck the Morozov plant in Russia's Leningrad region overnight on 1 December, which makes explosives and solid propellant for Iskander-M missiles, more than 900 km from Ukraine.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-war-latest-kyiv-cherkasy-hit-in-deadly-day-time-russian-barrage-on-ukraine/",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-12-01-ukraines-special-operations-forces-said-they"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "peace-talks",
+      "us-ukraine"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Jared Kushner told the Senate Foreign Relations Committee on 1 December that talks with Europeans and Ukrainians show 'very, very positive progress'; Merz said Europeans would soon join initial talks at US invitation. No session with Russian officials has been reported.",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
+        "published_date": "2026-12-02"
+      }
+    ],
+    "id": "2026-12-01-jared-kushner-told-the-senate-foreign"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "statement"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "Russia's embassy in the Netherlands said on 1 December that civilians who take a direct part in hostilities lose protection from attack, after Dutch firm Destinus said its missiles were used against the Crimean Bridge; it said Russia is not threatening the Dutch people.",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/01/mfa-warns-that-employees-of-dutch-drone-supplier-could-be-targeted-a812418",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-12-01-russias-embassy-in-the-netherlands-said"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "kaliningrad",
+      "lithuania",
+      "deployment"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "Lithuania's President Nauseda said on 1 December that Vilnius is immediately strengthening border security and deploying military units to the Kaliningrad border, citing the threat of provocations; he gave no numbers.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/lithuania-to-reinforce-troops-along-russias-kaliningrad-border-amid-threat-of-provocations/",
+        "published_date": "2026-12-02"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/91821",
+        "published_date": "2026-12-02"
+      }
+    ],
+    "id": "2026-12-01-lithuanias-president-nauseda-said-on-1"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "poland",
+      "airspace",
+      "baltic"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "Polish jets intercepted a Russian Il-20 reconnaissance plane flying without a transponder or flight plan over the Baltic about 50 km north of Ustka on 1 December; it did not enter Polish airspace.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/polish-jets-intercept-russian-plane-amid-heightened-tensions-with-moscow/",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-12-01-polish-jets-intercepted-a-russian-il"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "nato",
+      "arctic",
+      "finland"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "russia-ukraine-war"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "NATO's new forward land force for Finland held its first drill with Finnish troops on 1 December, moving from Boden in Sweden across the border, Reuters reported via Defense News.",
+    "sources": [
+      {
+        "name": "Defense News",
+        "url": "https://www.defensenews.com/global/europe/2026/12/01/natos-new-arctic-force-drills-with-finnish-troops-for-first-time/",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-12-01-natos-new-forward-land-force-for"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "shadow-fleet",
+      "sanctions-enforcement",
+      "eu",
+      "first-of-kind"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "russia-ukraine-war"
+    ],
+    "headline": "The EU's naval operation Atalanta boarded a suspected Russian shadow-fleet tanker in the Arabian Sea for the first time on 1 December and found it flagless, EU foreign policy chief Kallas said.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/eu-naval-operation-boards-russian-shadow-fleet-ship-in-arabian-sea-for-first-time/",
+        "published_date": "2026-12-01"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/eu-takes-russian-shadow-fleet-crackdown-to-indian-ocean-with-first-tanker-boarding/",
+        "published_date": "2026-12-01"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612014990",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-12-01-the-eus-naval-operation-atalanta-boarded"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "espionage",
+      "lithuania",
+      "court"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "A Lithuanian court sentenced FSB officer Piotr Chagin in absentia to seven years for espionage on 1 December; he ran agents in Lithuania from the FSB's Kaliningrad branch.",
+    "sources": [
+      {
+        "name": "LRT",
+        "url": "https://www.lrt.lt/en/news-in-english/19/3131224/russian-fsb-officer-sentenced-in-absentia-to-seven-years-in-lithuania-for-espionage",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-12-01-a-lithuanian-court-sentenced-fsb-officer"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "espionage",
+      "semiconductors"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "bilateral-us-china"
+    ],
+    "headline": "Nvidia chief executive Jensen Huang, reinstated by the company's board after resigning in November, told two House committees on 1 December he does not believe he gave sensitive information to a woman alleged to work with Chinese intelligence; committee chairs Mast and Moolenaar called his account 'wilful blindness' and 'not credible'.",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
+        "published_date": "2026-12-02"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-12-01-nvidias-jensen-huang-told-two-house"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "turkey",
+      "nato"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "Trump said on 1 December that Turkey agreed to get rid of its Russian S-400 air defence systems, clearing the way for an F-35 sale; Turkey's defence minister said Ankara is ready to do so but has not announced a deal.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/trump-says-turkey-agreed-to-scrap-russian-s-400s-paving-way-for-f-35-deal/",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-12-01-trump-said-on-1-december-that"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "sanctions-relief",
+      "caucasus"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "secondary-flashpoints"
+    ],
+    "headline": "Trump said on 1 December, hosting Azerbaijan's Aliyev, that he is permanently ending the 1992 Section 907 restriction on US aid to Azerbaijan's government; the Armenia-Azerbaijan peace deal remains unsigned. The legal instrument was not published.",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-12-01-trump-said-on-1-december-hosting"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "dr-congo"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "headline": "Rebels of a coalition led by former president Joseph Kabila took Luvungi and Lubarika, about 50-60 km north of Uvira in eastern DR Congo, and thousands fled into Burundi, the BBC reported on 1 December.",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-12-01-rebels-of-a-coalition-led-by"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "canada",
+      "cyber-intrusion",
+      "data-leak"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "cyber-infrastructure"
+    ],
+    "headline": "Global Affairs Canada said up to 125,000 documents were breached in the AI-enabled intrusion, affecting about 4,600 people or entities; ministers named no attacker and Anand will raise it with NATO foreign ministers.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
+        "published_date": "2026-12-02"
+      }
+    ],
+    "id": "2026-12-01-global-affairs-canada-said-up-to"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "sanctions",
+      "canada",
+      "missile-industry"
+    ],
+    "confidence": "medium",
+    "status": "reported",
+    "event_date": "2026-12-01",
+    "severity": 1,
+    "theaters": [
+      "sanctions-financial-warfare",
+      "russia-ukraine-war"
+    ],
+    "headline": "Canada sanctioned 41 entities and one individual involved in Russia's missile development and production on 1 December, Foreign Minister Anand said, as NATO-Ukraine Council foreign ministers met in Brussels.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/canada-unveils-new-sanctions-targeting-russias-missile-program/",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-12-01-canada-sanctioned-41-entities-and-one"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "espionage",
+      "court"
+    ],
+    "confidence": "medium",
+    "status": "reported",
+    "event_date": "2026-12-01",
+    "severity": 2,
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "bilateral-us-china"
+    ],
+    "headline": "A US grand jury charged Chinese citizen Di Jin on 1 December with acting as an unregistered agent of China's government from 2022 to September 2026; the FBI says she was tasked to learn about rare earths, Treasury bonds and tariff exemptions.",
+    "sources": [
+      {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3376499/fbi-accuses-chinese-citizen-gathering-intel-us-rare-earths-treasury-bonds",
+        "published_date": "2026-12-02"
+      }
+    ],
+    "id": "2026-12-01-a-us-grand-jury-charged-chinese"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "north-korea",
+      "china",
+      "summit"
+    ],
+    "event_date": "2026-12-02",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "crink"
+    ],
+    "headline": "State media reported on 2 December that Kim Jong Un told Xi Jinping ties with China are North Korea's 'first strategic task', and Xi cited new, important consensus on exchanges and practical cooperation. No joint statement or signed agreement was reported as Kim left Beijing, reportedly for Tianjin.",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/asia-pacific/20261202-xi-says-china-and-north-korea-reached-important-agreements-during-kim-s-state-visit",
+        "published_date": "2026-12-02"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/world/north-koreas-kim-tells-xi-ties-with-china-are-first-strategic-task-3014844",
+        "published_date": "2026-12-02"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi",
+        "published_date": "2026-12-02"
+      }
+    ],
+    "id": "2026-12-02-kim-jong-un-told-xi-jinping"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "strike-on-cities",
+      "civilian-toll"
+    ],
+    "event_date": "2026-12-02",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "A Russian strike on Kharkiv's bus station on the morning of 2 December killed six people and injured 13, Mayor Terekhov said, identifying a 'Banderol'-type munition.",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/91825",
+        "published_date": "2026-12-02"
+      }
+    ],
+    "id": "2026-12-02-a-russian-strike-on-kharkivs-bus"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "sanctions",
+      "space",
+      "united-kingdom"
+    ],
+    "event_date": "2026-12-02",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "russia-ukraine-war"
+    ],
+    "headline": "Britain added 17 sanctions listings on 2 December aimed at Rassvet, Russia's answer to Starlink, including its parent Bureau 1440 and Gazprom Space Systems.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/new-uk-sanctions-follow-russia-into-outer-space-in-bid-to-thwart-moscows-answer-to-starlink/",
+        "published_date": "2026-12-02"
+      }
+    ],
+    "id": "2026-12-02-britain-added-17-sanctions-listings-on"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "sudan",
+      "uae",
+      "mediation"
+    ],
+    "event_date": "2026-12-02",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "headline": "The UAE withdrew on 2 December, effective immediately, from the four-country mediation group on Sudan it shared with the US, Saudi Arabia and Egypt, saying its peace vision 'did not win consensus'.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+        "published_date": "2026-12-02"
+      }
+    ],
+    "id": "2026-12-02-the-uae-withdrew-from-the-quad"
   }
 ]

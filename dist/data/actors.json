@@ -16,9 +16,9 @@
       "risk": 80,
       "level": "EXTREME",
       "alignment": "ally",
-      "note": "Trump said on 30 November Israel should not strike Iran before a new government; Eisenkot's deadline to form one is 6 December.",
-      "details": "President Herzog gave opposition leader Gadi Eisenkot the mandate to form a government on 7 November. Likud-Yashar unity talks collapsed on 22 November over who would lead. On 28 November Netanyahu publicly offered Eisenkot the first turn as prime minister in a rotating unity government, with himself as alternate. Eisenkot said he would test the offer's seriousness, talks began on 29 November with a security briefing, and he pledged to announce a government by 6 December without using the 14-day extension (Al Jazeera, Times of Israel).\n\nNetanyahu remains caretaker prime minister with authority over military decisions, including on Iran. Strikes continue in Gaza and southern Lebanon; an Israeli strike on a Doctors Without Borders clinic in Gaza killed two staff on 27 November.",
-      "as_of": "2026-12-01"
+      "note": "Eisenkot says he has coalition deals for a 48-seat minority government; no Knesset vote yet, and his deadline is 6 December.",
+      "details": "President Herzog gave opposition leader Gadi Eisenkot the mandate to form a government on 7 November. Likud-Yashar unity talks collapsed on 22 November over who would lead. On 28 November Netanyahu publicly offered Eisenkot the first turn as prime minister in a rotating unity government, with himself as alternate. Eisenkot said he would test the offer's seriousness, talks began on 29 November with a security briefing, and he pledged to announce a government by 6 December without using the 14-day extension (Al Jazeera, Times of Israel). On 1 December Eisenkot said he had coalition agreements with his main partners for a 48-seat minority government and aims to tell the president he can govern; no Knesset vote has been held (New York Times).\n\nNetanyahu remains caretaker prime minister with authority over military decisions, including on Iran. Strikes continue in Gaza and southern Lebanon; an Israeli strike on a Doctors Without Borders clinic in Gaza killed two staff on 27 November.",
+      "as_of": "2026-12-02"
     },
     {
       "name": "Lebanon",
@@ -76,9 +76,9 @@
       "risk": 70,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "The Houthis claimed strikes on Jeddah and Jazan ports and Ras Tanura on 25 November; two missiles were intercepted over Riyadh on 26 November.",
-      "details": "Saudi Arabia is fighting a renewed war with Yemen's Houthis alongside its role as a US partner in the Iran war. On 19 November a Houthi attack damaged the 80-storey Public Investment Fund tower in Riyadh's financial district; civil defence reported no injuries and called it a flagrant violation of international law. Earlier in November a strike damaged an Aramco tower in the same district. The Saudi-led coalition said it hit 60 Houthi targets on 17 November.",
-      "as_of": "2026-11-26"
+      "note": "Signed a defence pact with Qatar on 1 December; Yemeni military sources say a Houthi missile attack near its southern border killed 60 Yemeni soldiers.",
+      "details": "Saudi Arabia is fighting a renewed war with Yemen's Houthis alongside its role as a US partner in the Iran war. On 1 December it signed a defence cooperation agreement with Qatar in Riyadh, which Al Jazeera reports includes a collective-defence clause. The same day, three Yemeni military sources told AFP that a Houthi missile attack on Al-Thuwaylah, near the border in southern Saudi Arabia, killed at least 60 Yemeni government soldiers; Houthi media say Saudi strikes then hit Sanaa and Hodeidah, which the coalition has not confirmed (France 24).\n\nPakistan began deploying troops to the kingdom in late November to bolster its defences, saying they will not strike inside Yemen (Al Jazeera). A Houthi drone set a small fire at a civilian gas plant in Khamis Mushait on 30 November, and on 1 December the coalition said it destroyed two cruise missiles aimed at the Riyadh area. On 30 November the Houthis said they had sent a ceasefire proposal through Oman; Riyadh has not responded publicly.",
+      "as_of": "2026-12-02"
     },
     {
       "name": "UAE",
@@ -86,9 +86,9 @@
       "risk": 58,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "An ADNOC-managed tanker was hit near Hormuz on 17 November, and Somalia expelled the UAE ambassador on 19 November, alleging an 'open invasion'.",
-      "details": "The UAE sits on both of the board's main tracks. It hosted the US-mediated Russia-Ukraine talks in Abu Dhabi on 10-11 November, which ended with agreement on the war's largest prisoner exchange but no breakthrough on territory (The Guardian).\n\nIts shipping is exposed in the Strait: on 17 November the LPG tanker Tara Gas, managed by ADNOC Logistics & Services, was hit by a projectile north of Khasab; one crew member is missing and 11 were injured, and Omani rescuers took off 24 crew (Reuters, via gCaptain).\n\nOn 19 November Somalia ordered the UAE ambassador out within 72 hours, recalled its own envoy and accused Abu Dhabi of an 'open invasion' of its sovereignty (Al Jazeera). Earlier, the UAE attorney general said the FlyDubai co-pilot who attacked his captain had planned a suicide attack on Ben Gurion airport and acted alone.",
-      "as_of": "2026-11-23",
+      "note": "Withdrew from the four-country mediation group on Sudan on 2 December, saying its peace vision did not win consensus.",
+      "details": "The UAE sits on several of the board's tracks. On 2 December it withdrew from the four-country mediation group on Sudan it shared with the US, Saudi Arabia and Egypt, effective immediately, saying its vision for peace 'did not win consensus' (Al Jazeera). It hosted the US-mediated Russia-Ukraine talks in Abu Dhabi on 10-11 November, which agreed the war's largest prisoner exchange (The Guardian).\n\nIts shipping is exposed in the Strait: on 17 November the LPG tanker Tara Gas, managed by ADNOC Logistics & Services, was hit by a projectile north of Khasab; one crew member is missing and 11 were injured (Reuters, via gCaptain).\n\nOn 19 November Somalia ordered the UAE ambassador out and accused Abu Dhabi of an 'open invasion' of its sovereignty (Al Jazeera).",
+      "as_of": "2026-12-02",
       "stale_ok": false
     },
     {
@@ -254,9 +254,9 @@
       "risk": 28,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-11-26",
-      "note": "Protested Chinese coast-guard approaches near the Senkakus and a proposed 15% US tariff, both on 26 November.",
-      "details": "Japan is under pressure from both directions. On 26 November its coast guard said two Chinese vessels repeatedly approached a Japanese fishing boat near the Senkaku Islands, the fifth such approach this year, and Tokyo protested; Beijing said it lodged serious representations of its own (Arab News, AFP). The same day Chief Cabinet Secretary Kihara called the US proposal of a 15% tariff on Japan over alleged excess capacity regrettable (Japan Times, France 24).\n\nOn 17 November Japan scrambled jets after two suspected Russian aircraft violated its airspace near Okinoshima. Putin placed Japan Tobacco International's Russian operations under state control on 5 November, and Tokyo demanded the return of four businesses."
+      "as_of": "2026-12-02",
+      "note": "Passed a law on 2 December subsidising crude imports by routes that avoid Hormuz; it protested Chinese coast-guard approaches near the Senkakus on 26 November.",
+      "details": "Japan is under pressure from both directions. On 2 December the Diet enacted a law to diversify crude-oil procurement routes and cut reliance on shipping through the Strait of Hormuz, subsidising the extra transport cost for buyers using other routes (Japan Times). On 26 November its coast guard said two Chinese vessels repeatedly approached a Japanese fishing boat near the Senkaku Islands, and Tokyo protested; the same day Chief Cabinet Secretary Kihara called a proposed 15% US tariff on Japan regrettable (Arab News, Japan Times).\n\nOn 17 November Japan scrambled jets after two suspected Russian aircraft violated its airspace near Okinoshima. Putin placed Japan Tobacco International's Russian operations under state control on 5 November."
     },
     {
       "name": "Romania",
@@ -487,11 +487,11 @@
       "name": "UAE",
       "flag": "🇦🇪",
       "goal": "Keep the Strait open and stay out of the war, while holding the US relationship without joining an American campaign against Iran.",
-      "move": "Hosted Russia-Ukraine talks that agreed a large prisoner swap, while an ADNOC-managed tanker was hit near Hormuz and Somalia expelled its ambassador.",
-      "as_of": "2026-11-23",
+      "move": "Quit the four-country Sudan mediation group on 2 December after its peace plan won no consensus, while its Gulf shipping stays exposed near Hormuz.",
+      "as_of": "2026-12-02",
       "stale_ok": false,
       "color": "var(--text-mid)",
-      "details": "Abu Dhabi's strategy through this war has been to absorb rather than escalate and to stay useful to Washington. It hosted the US-mediated Russia-Ukraine talks on 10-11 November, which agreed the war's largest prisoner exchange (The Guardian).\n\nThe costs are rising. The ADNOC-managed LPG tanker Tara Gas was hit north of Khasab on 17 November, leaving one crew member missing and 11 injured (Reuters, via gCaptain), and on 19 November Somalia expelled the UAE ambassador, accusing it of an 'open invasion' (Al Jazeera). It is also redesigning a planned AI data-centre campus into a dispersed network because of the Iranian threat."
+      "details": "Abu Dhabi's strategy through this war has been to absorb rather than escalate and to stay useful to Washington, but it is now parting ways with its partners on Sudan. On 2 December it withdrew from the four-country Sudan mediation group with the US, Saudi Arabia and Egypt, saying its peace vision 'did not win consensus' (Al Jazeera). It hosted the US-mediated Russia-Ukraine talks on 10-11 November, which agreed the war's largest prisoner exchange (The Guardian).\n\nThe costs of the Gulf war are rising: the ADNOC-managed LPG tanker Tara Gas was hit north of Khasab on 17 November (Reuters, via gCaptain), and on 19 November Somalia expelled the UAE ambassador, accusing it of an 'open invasion' (Al Jazeera)."
     },
     {
       "name": "Qatar",
@@ -594,9 +594,9 @@
       "name": "China",
       "start": "2026-05-14",
       "threat": 62,
-      "status": "The US proposed a 20% tariff on China on 25 November, a week after Shenzhen; Beijing called it unilateral and reserves the right to respond.",
+      "status": "Hosted Kim Jong Un's state visit 1-2 December; the Pentagon says China tested a space-based weapon, and Beijing set robot export licences.",
       "color": "#c97a1a",
-      "as_of": "2026-11-26"
+      "as_of": "2026-12-02"
     },
     {
       "flag": "🇹🇼",

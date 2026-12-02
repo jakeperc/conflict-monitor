@@ -56,13 +56,13 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Russia struck Kyiv with missiles and drones in daylight; Iran claims more tanker mine hits off Oman; Houthi drones and missiles target Saudi Arabia."
+      "currentLabel": "Russian strikes killed five in Kyiv on 1 December and six in Kharkiv on 2 December; Iran claims three tankers hit mines; 60 Yemeni soldiers reported killed."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "Trump says Israel must wait for a new government before striking Iran; CENTCOM stays ready; Kim Jong Un arrived in Beijing for a state visit."
+      "currentLabel": "Trump says the US no longer seeks an Iran deal; Iran threatens Gulf oil exports; the Pentagon says China tested a space weapon."
     },
     {
       "key": "wmd",
@@ -74,7 +74,7 @@
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Merz and Meloni urged Kyiv not to widen the war; Trump publicly restrains Israel on Iran; Polish officials say Poland would defend the Baltics."
+      "currentLabel": "Trump says Turkey will give up its S-400s; the UAE quit the four-country Sudan mediation group; Lithuania deploys units to the Kaliningrad border."
     }
   ]
 }

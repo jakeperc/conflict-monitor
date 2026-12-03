@@ -29,12 +29,12 @@
       "icon": "🎯",
       "color": "var(--c-iran)",
       "arc": "iran-hormuz",
-      "updated_at": "12/02/2026 · 05:30 EST",
+      "updated_at": "12/03/2026 · 05:30 EST",
       "confidence": "MODERATE",
-      "confidenceNote": "Pacific Archer via Al Jazeera (with AP) and Iran International citing CENTCOM; Kuwait summons via The New Arab; Italy's attribution via an Al Jazeera liveblog; Lakenheath via Reuters (Arab News), with the FT's anonymous sourcing.",
-      "title": "US disables blockade runner as Kuwait protests Iranian attacks",
-      "summary": "US aircraft disabled the merchant ship Pacific Archer in the Gulf of Oman on 26 November, at least the 15th ship disabled since April. Kuwait summoned Iran's ambassador on 27 November; Italy says the drone that killed two Italians was Iranian-made. The FT reports a drone swarm was repelled at RAF Lakenheath on 13 November.",
-      "body": "The blockade is the part of the war that is still being fought every week. On 26 November US aircraft fired precision munitions at the stern of the Palau-flagged Pacific Archer in the Gulf of Oman and disabled its propulsion, CENTCOM said, after the ship left Bandar Abbas apparently bound for Singapore; the crew was unharmed. By Al Jazeera's count of US statements it is at least the 15th ship disabled since the blockade began in April and the sixth since it resumed in July; CENTCOM says 158 ships have been redirected. The previous one was on 7 November. A day later Iran's navy commander said on state television that Iran would 'break the naval blockade' and drive US forces out of the region's waters, and the Guard said two tankers using an 'unauthorised' route met a mine and a forced turnaround; neither claim has been verified.\n\nThe Kuwait deaths moved into diplomacy. Kuwait's foreign ministry summoned Iran's ambassador on 27 November to protest continued Iranian attacks, and Italy's foreign minister said Kuwaiti investigators had found the drone was made in Iran. Iran denies launching it and has offered a joint investigation. Manufacture is not the same as launch point, which is why the board still records the attribution as Kuwait's and Italy's, beside Iran's denial.\n\nThe war's reach into allied homelands also came into sharper view. The Financial Times, citing people familiar with the matter, reported that US forces used counter-drone systems to repel about six drones swarming RAF Lakenheath on 13 November and that Iran is suspected; Britain's defence ministry confirmed only an incident that was quickly resolved. The board already carried the incident with its origin unknown; the new elements are the swarm and the suspicion.\n\nThe information contest sharpened too. CENTCOM rejected an Iranian commander's claims that Iran had struck USS Abraham Lincoln and retaken two seized tankers, saying the Lincoln group was never hit and went home in October. USNI News reported on 30 November that the George Washington group had moved to the South China Sea, leaving two US carriers in the region; Trump's 'extra carrier' did not add a third.\n\nSouth of the Gulf, armed people seized a cargo ship 64 nautical miles off Balhaf on 28 November, UKMTO said, with no group named, while the Saudi-led coalition kept striking Houthi areas. The tactical questions now are whether Iran attempts anything at sea against the blockade, whether the US answers on Iranian soil, and who took the ship off Yemen."
+      "confidenceNote": "Glasgow via gCaptain citing UKMTO Warning 229-26 and India's shipping minister; Leader via the same minister; mine claims are Iranian navy and Guards statements via gCaptain and Al Jazeera; Riyadh via Al Jazeera citing Saudi Civil Defence; Pacific Archer via CENTCOM as carried by Al Jazeera.",
+      "title": "Projectile hits LNG carrier as attacks on Hormuz shipping resume",
+      "summary": "UKMTO confirmed a projectile struck a ship leaving Hormuz on 2 December, which India named as the LNG carrier Glasgow; India says the tanker Leader was hit by a drone on 1 December. Iran's forces claim more mine hits. US aircraft disabled the blockade runner Pacific Archer on 26 November.",
+      "body": "A maritime authority has again confirmed a hit on a merchant ship leaving the Strait of Hormuz. On 2 December the UK Maritime Trade Operations centre issued Warning 229-26, confirming that a vessel leaving the strait had been attacked; gCaptain described the weapon as an unidentified projectile. India's shipping minister named it as the Liberia-flagged LNG carrier Glasgow, a 174,000-cubic-metre ship that maritime databases list as managed by Abu Dhabi's ADNOC; the crew, including two Indians, is safe and the damage is not known. The minister also said the crude tanker Leader was hit by a drone while leaving the strait on 1 December, with all crew safe.\n\nNo one has named the attacker. The strikes came a day after Iran's chief negotiator Ghalibaf said on 1 December that if Iran cannot export oil from the Gulf nobody else can, but the board does not attribute the Glasgow or Leader strikes until a government or maritime authority does. Iran's own forces describe a different picture: its navy said on 2 December that a tanker caught fire after hitting a mine in the eastern strait, and the Revolutionary Guards navy claimed another mine strike on a route it calls unauthorised on 3 December. The Guards have claimed mine hits repeatedly since 25 November; no maritime authority has confirmed one.\n\nThe blockade itself continues. US aircraft disabled the Palau-flagged Pacific Archer in the Gulf of Oman on 26 November, the first such action since 7 November, and US Central Command said on 29 November that it destroyed a Guards sea drone trying to lay mines. Two US carrier groups remain in the region. No US strike on Iranian territory has been reported since 17 November, even after Trump said on 1 December that Washington no longer seeks a deal.\n\nThe second front is Saudi Arabia. A Houthi cruise missile intercepted over Riyadh on 3 December dropped debris on an office tower and injured four people; the Saudi-led coalition says it also shot down a ballistic missile aimed at Jazan and a cruise missile aimed at the west, and destroyed a launch platform in Hajjah.\n\nWhat would change the read: a government naming Iran for the Glasgow or Leader; a strike on a Gulf terminal or loading tanker; a hit on a US warship; or a US strike on Iranian territory in response."
     },
     {
       "lens": "EPIC FURY · DIPLOMATIC TRACK",
@@ -77,45 +77,45 @@
       "icon": "🌻",
       "color": "var(--c-ukraine-war)",
       "arc": "russia-ukraine-war",
-      "updated_at": "12/02/2026 · 05:30 EST",
+      "updated_at": "12/03/2026 · 05:30 EST",
       "confidence": "MODERATE",
-      "confidenceNote": "Kyiv attack via Kyiv Independent (developing story; no Air Force count by late morning on 1 December); Merz and Meloni via Al Jazeera; Estonia via Kyiv Independent and France 24; Starlink attribution is Bild via Kyiv Independent; Poland call is a Polish readout.",
-      "title": "Russia strikes Kyiv as European allies urge Ukraine to limit war",
-      "summary": "Russia's daytime missile and drone attack on Kyiv on 1 December killed five people, injured 62 and damaged the British ambassador's residence. Merz and Meloni urged Kyiv on 30 November not to widen the war. Estonia closed its road border with Russia, and Russia expelled Denmark's defence attaché.",
-      "body": "The war is being contested at its edges and its allies are trying to hold those edges in place. On 30 November Zelensky said Ukraine has clear intelligence that Russia is preparing new large-scale strikes, possibly within days, after talks with NATO's top commander. Early on 1 December drones started fires in Kyiv, including at a warehouse, and injured several people at a medical facility. Kyiv's mayor said bombers were airborne and that the capital's bridges were the likely targets, and police closed them when a red alert was issued. The Air Force then warned of cruise and ballistic missiles, and three large explosions shook the city around 11:20 local time; five people were killed and 62 injured in the capital, and drone fragments damaged the British ambassador's residence; Britain summoned Russia's chargé d'affaires. Zelensky said Russia used 40 missiles and up to 100 drones, and a key Dnipro bridge at Cherkasy was hit (BBC).\n\nThe second track is restraint. In Rome on 30 November, Merz said Ukraine's strikes on Russian ships in the Baltic and off Libya 'may be legitimate, but we don't want this', and Meloni warned against bringing the war into the Mediterranean. Germany is one of Ukraine's largest military backers, so its caution carries weight; it follows Berlin's private warning on the Baltic strikes reported on 29 November and Libya's anger over the Benghazi attack. Kyiv's case is that the ships directly supported Russia's war effort.\n\nThe third track is the hybrid campaign against the NATO states that back Ukraine. Bild reports Germany's domestic intelligence agency concluded that Russian intelligence ordered the arson attacks on Starlink sites in Poland, Bulgaria and Lithuania, carried out by members of a Turkish criminal gang who were paid and directed by a Russia-based coordinator; Berlin has not confirmed it on the record. Estonia closed its road crossings with Russia at 7 pm on 30 November for at least six months, citing a growing sabotage and espionage campaign. Two senior Polish officials told Onet that Poland would send troops to defend the Baltic states without waiting for NATO's Article 5, and Warsaw says Trump reaffirmed Article 5 in a 29 November call with President Nawrocki. The Coalition of the Willing finished its first major exercise in Poland on 22 November, rehearsing a post-ceasefire force.\n\nDiplomacy remains thin. The prisoner exchange agreed in Abu Dhabi on 11 November has not taken place, Russia has not answered Zelensky's offer of a ceasefire on the current line, and 48 allied-funded Patriot interceptors still await US approval. Leaked Rosstat records analysed by Meduza and Mediazona show at least 490,000 Russian military deaths registered by late September, with an estimate above 700,000 once the missing are counted.\n\nWhat would change the picture: a Russian strike that crosses into NATO territory again, a Russian measure against Estonia, or a public German attribution of the Starlink sabotage."
+      "confidenceNote": "Kyiv toll and embassy damage via the BBC and Kyiv Independent; Obolon strike via Euromaidan Press; NATO split via France 24; Patriots via Kyiv Post citing Reuters; Albania claim via Kyiv Post; Black Sea tally via Politico.",
+      "title": "Russian drones kill 10 in Kyiv as NATO splits on interceptions",
+      "summary": "Russian drones killed at least 10 people in central Kyiv on 2 December and damaged the German embassy and National Opera; 25 died across Ukraine. A shopping-centre strike killed four on 3 December. NATO ministers reached no consensus on Poland's proposal to shoot down Russian missiles over Ukraine.",
+      "body": "Russia has shifted to daytime attacks on Kyiv. On 1 December a daytime salvo, which Zelensky said used 40 missiles and up to 100 drones, killed five people, hit the Cherkasy bridge and damaged the British ambassador's residence. On 2 December about 35 jet-powered drones struck the centre of the capital in daylight, killing at least 10 people. Germany said its embassy facade was damaged with no one hurt, and a drone hit the National Opera during a rehearsal, killing an 80-year-old orchestra member. Officials put the day's national toll at 25, including six at Kharkiv's bus station and four in the Zaporizhzhia region. On the morning of 3 December, after an overnight attack by 88 drones, a strike on a shopping centre in Kyiv's Obolon district killed four more.\n\nUkraine is answering with long-range drones. Russia's defence ministry said it downed 918 Ukrainian drones overnight into 3 December; a monitoring channel reported a hit on the Taneco refinery in Tatarstan, which Ukraine has not confirmed. Ukraine's strike on a Russian warship at Benghazi on 22 November is now a diplomatic problem: Russia summoned Libya's and Albania's ambassadors on 2 December and says the sea drones came from the Albanian coast, which Albania denies. Politico counts at least 13 commercial ships struck in the Black Sea since October, including the LPG tanker Gas Husky off Bulgaria on 17 November; Bulgaria has not attributed it.\n\nThe alliance is divided on how to respond. At the NATO foreign ministers' meeting on 2 December, Rutte said there was no consensus on Poland's proposal to shoot down Russian missiles over Ukraine; Germany, Sweden and Finland were wary while Lithuania, Canada and France were open, according to France 24. Rubio said states may act over Ukraine if they coordinate with Kyiv and warned the war could spread. Sixty Patriot interceptors for Ukraine, 40 of them paid for by allies through NATO's PURL scheme, still await Defense Secretary Hegseth's approval. Talks continue in parallel: Kushner told senators on 1 December of 'very positive progress', and Merz said Europeans would soon join at US invitation, but no session with Russian officials has been held.\n\nWhat to watch: a large overnight missile salvo; whether any ally moves on interception; the Patriot decision; and whether Europeans sit down with Russia."
     }
   ],
   "iran_lead": {
     "kicker": "Epic Fury · Lead Development",
     "pillar": "iran",
     "salience": 1,
-    "updated_at": "12/02/2026 · 05:30 EST",
-    "title": "Trump drops pursuit of an Iran deal as Iran threatens Gulf oil",
-    "summary": "Trump said on 1 December the US no longer needs an agreement with Iran. Parliament speaker Ghalibaf, Iran's chief negotiator, said that if Iran cannot export oil from the Gulf, nobody else can. Iran's Guards now claim three tankers hit mines leaving Hormuz that day; none has been named or confirmed.",
+    "updated_at": "12/03/2026 · 05:30 EST",
+    "title": "Projectile hits LNG carrier leaving Hormuz; second tanker struck in two days",
+    "summary": "UKMTO confirmed a projectile struck a ship leaving the Strait of Hormuz on 2 December; India named it as the Liberia-flagged LNG carrier Glasgow, listed as managed by Abu Dhabi's ADNOC, and said the crew is safe and the tanker Leader was hit by a drone on 1 December. Iran's forces claim more tankers hit mines.",
     "facts": [
-      "1 Dec: Trump says the US no longer needs an agreement with Iran.",
-      "1 Dec: Ghalibaf says if Iran cannot export Gulf oil, nobody else can.",
-      "1 Dec: Iran's Guards claim three tankers hit mines; none named or confirmed.",
-      "1 Dec: Saudi Arabia and Qatar sign a defence cooperation agreement.",
-      "30 Nov: George Washington carrier group in the South China Sea; two US carriers remain in the Middle East.",
-      "1 Dec: Eisenkot reports coalition deals for a 48-seat minority government."
+      "2 Dec: UKMTO confirms a projectile hit a ship leaving Hormuz; India names it as the LNG carrier Glasgow; crew safe.",
+      "1 Dec: India's shipping minister says the tanker Leader was hit by a drone leaving the strait.",
+      "2-3 Dec: Iran's navy and Guards claim more tankers hit mines; none named or confirmed.",
+      "3 Dec: Debris from a Houthi cruise missile downed over Riyadh injures four.",
+      "3 Dec: All six MPs in Bennett's faction leave him to keep talking to Eisenkot.",
+      "2 Dec: US Treasury moves against a Pakistani bank's UAE branches over Iranian payments."
     ],
-    "changed": "Trump said 'we're not looking for an agreement in any way, shape or form'. Ghalibaf called the blockade a form of war and said oil could be targeted on a ship, at a dock or in a pipeline. The Guards say three tankers hit mines on 1 December, one catching fire north of Musandam. Saudi Arabia and Qatar signed a defence pact. The George Washington carrier group has moved to the South China Sea, leaving two US carriers in the region. No US strike on Iranian territory has been reported since 17 November.",
-    "watch": "Whether Iran acts against Gulf oil shipping or the blockade; any maritime confirmation of the claimed mine hits; whether Washington resumes strikes now that it says it is not seeking a deal; Eisenkot's bid to form a government in Israel by 6 December; strikes across the Saudi-Yemen border."
+    "changed": "UKMTO's warning confirms a ship leaving the strait was hit, which India identified as the Glasgow, unlike the Guards' mine claims, which no maritime authority has confirmed; it names no attacker. India said the tanker Leader was hit by a drone on 1 December. Iran's navy and Guards claim further mine hits but name no ship. Saudi Arabia intercepted a Houthi cruise missile over Riyadh; falling debris injured four. Treasury proposed cutting off a Pakistani bank's UAE branches over Iranian shadow-banking payments. No US strike on Iranian territory has been reported since 17 November.",
+    "watch": "Whether anyone names who fired at the Glasgow and the Leader, and whether attacks spread to Gulf ports or terminals; any US military response now that Washington says it is not seeking a deal; whether Eisenkot can still form a government by 6 December after Bennett's split; further Houthi fire at Riyadh and Saudi strikes in Yemen."
   },
   "brics_lead": {
     "kicker": "US-BRICS Rivalry · Lead Development",
     "pillar": "brics",
-    "salience": 2,
-    "updated_at": "12/02/2026 · 05:30 EST",
-    "title": "Pentagon says China tested space weapon; Kim and Xi pledge closer ties",
-    "summary": "The Pentagon said China recently tested a space-based weapon system, without giving details. Kim Jong Un and Xi Jinping held talks in Beijing; Xi spoke of 'important' consensus and Kim called ties with China his 'first strategic task', but no joint statement or signed agreement was reported.",
-    "changed": "Reuters had reported a late-October Chinese test of a system in low orbit able to hit satellites; Trump said the US is testing in space too. China set export licences for advanced humanoid robots from 29 December, and Washington warned on 30 November of a 'significant deterioration' in China's investment climate. House committee chairs accused Nvidia's reinstated chief executive Jensen Huang of 'wilful blindness' over an alleged Chinese spy; he denies passing secrets. Trump said Turkey agreed to give up its Russian S-400s for F-35s, and the George Washington carrier group is back in the South China Sea.",
-    "watch": "Whether Beijing or Pyongyang publishes any agreement after Kim's return on 3 December; US detail on the Chinese space weapon; China's response to the US tariff proposal; Turkey's own confirmation on the S-400s; Chinese patrols at Scarborough Shoal.",
+    "salience": 3,
+    "updated_at": "12/03/2026 · 05:30 EST",
+    "title": "Kim ends China visit with no joint statement published",
+    "summary": "Kim Jong Un ended his state visit to China; Xi said the two sides reached 'important' agreements, but no joint statement or signed text was published, and neither side publicly mentioned denuclearisation. The Wall Street Journal reported Russian experts are helping Iran with ICBM engine technology.",
+    "changed": "Kim's visit, the first by a North Korean leader in 44 years, ended after a Tianjin stop with readouts of 'consensus' but no document. The WSJ report on Russian help for Iran's long-range missiles rests on one unnamed official; Moscow and Tehran did not respond. NATO split on Poland's interception proposal, and Rubio warned the war could spread. A leaked Pentagon Arctic draft accuses Canada of neglecting NORAD and asks the UK to share the burden in the North Atlantic.",
+    "watch": "Any text or follow-up deliveries after Kim's visit; US or Israeli comment on the Russia-Iran missile report; Huang's Senate testimony; publication of the Arctic strategy; China's response to the US tariff proposal; Turkey's own word on its S-400s.",
     "lenses": [
       {
         "label": "Bilateral US-China",
-        "oneline": "Pentagon says China tested a space-based weapon; China licenses humanoid-robot exports; Washington warns of China investment risks."
+        "oneline": "A congressman says Nvidia's Huang floated hiring a suspected Chinese asset; Huang faces the Senate; Pentagon space-weapon claim stands without detail."
       },
       {
         "label": "BRICS bloc",
@@ -123,38 +123,38 @@
       },
       {
         "label": "CRINK",
-        "oneline": "Kim called ties with China his 'first strategic task'; Xi cited important consensus, but no signed agreement was reported."
+        "oneline": "Kim left China with no published agreement; a WSJ report says Russian experts help Iran's ICBM engine work."
       },
       {
         "label": "Allies Cohesion",
-        "oneline": "Trump says Turkey will give up Russian S-400s for F-35s; Lithuania sends troops to the Kaliningrad border; NATO drills in Finland."
+        "oneline": "NATO split on intercepting Russian missiles over Ukraine; a Pentagon Arctic draft presses Canada and the UK to spend more."
       }
     ],
     "facts": [
-      "1 Dec: Pentagon says China recently tested a space-based weapon system.",
-      "1-2 Dec: Kim and Xi pledge closer ties; no joint statement reported.",
-      "30 Nov: China sets export licences for humanoid robots from 29 Dec.",
-      "30 Nov: US warns of a 'significant deterioration' in China's investment climate.",
-      "1 Dec: Trump says Turkey will give up its S-400s for F-35s.",
-      "1 Dec: Huang tells House committees he does not believe he gave away secrets."
+      "3 Dec: Kim ends his China state visit; Xi cites 'important' agreements, but no joint statement or signed text is published.",
+      "2 Dec: WSJ, citing an unnamed Western official, says Russian experts help Iran with ICBM engine technology.",
+      "2 Dec: Draft Pentagon Arctic strategy would rename Alaskan Command and press allies to spend more.",
+      "2 Dec: NATO ministers reach no consensus on shooting down Russian missiles over Ukraine.",
+      "3 Dec: Rep. Meeks says Huang floated hiring a suspected Chinese asset; Nvidia did not respond.",
+      "1 Dec: Pentagon says China recently tested a space-based weapon system."
     ]
   },
   "ukraine_lead": {
     "kicker": "Russia-Ukraine · Lead Development",
     "pillar": "ukraine",
-    "salience": 3,
-    "updated_at": "12/02/2026 · 05:30 EST",
-    "title": "Russian strike on Kyiv kills five and damages British envoy's residence",
-    "summary": "Russia's daytime attack on 1 December killed five people and injured 62 in Kyiv, hit a Dnipro bridge at Cherkasy and damaged the British ambassador's residence; London summoned Russia's chargé d'affaires. A strike on Kharkiv's bus station on 2 December killed six. Russia expelled Denmark's defence attaché in retaliation for a Danish expulsion.",
+    "salience": 2,
+    "updated_at": "12/03/2026 · 05:30 EST",
+    "title": "Russian drones kill 10 in Kyiv and damage German embassy",
+    "summary": "Russian jet-powered drones struck central Kyiv in daytime on 2 December, killing at least 10 people, damaging the German embassy and killing an orchestra member at the National Opera; officials say 25 died across Ukraine. A strike on a Kyiv shopping centre killed four on 3 December. NATO ministers split over intercepting Russian missiles over Ukraine.",
     "facts": [
-      "1 Dec: Kyiv daytime strike kills five, injures 62; British ambassador's residence damaged.",
-      "2 Dec: Strike on Kharkiv bus station kills six.",
-      "1 Dec: Russia gives Denmark's defence attaché a week to leave.",
-      "1 Dec: Germany charges two over a plot to kill a drone supplier to Ukraine.",
-      "1 Dec: Lithuania deploys units to the Kaliningrad border.",
-      "1 Dec: EU operation Atalanta boards a shadow-fleet tanker in the Arabian Sea."
+      "2 Dec: Drones kill at least 10 in Kyiv; German embassy and National Opera damaged; 25 killed nationwide.",
+      "2 Dec: Kharkiv bus station strike kills six.",
+      "3 Dec: Strike on an Obolon shopping centre in Kyiv kills four after an 88-drone night.",
+      "2 Dec: NATO ministers reach no consensus on Poland's missile-interception proposal.",
+      "2 Dec: Russia summons Libyan and Albanian envoys over the Benghazi warship strike.",
+      "3 Dec: 60 Patriot interceptors for Ukraine still await US approval."
     ],
-    "changed": "Zelensky said Russia waited for a US delegation to leave Kyiv before striking. Kushner told senators talks with Europeans and Ukrainians show 'very, very positive progress', and Merz said Europeans would soon join talks at US invitation. German prosecutors charged two people with helping a foreign intelligence service, reported to be Russia's, plot to kill a drone supplier to Ukraine, and Russia's embassy in the Netherlands said staff of the Dutch firm Destinus could lose protection from attack. Lithuania is sending troops to the Kaliningrad border. Ukraine's special forces say they hit a Russian plant making Iskander missile propellant.",
-    "watch": "The size of Russia's next mass strike and the Air Force count; whether Europeans join a negotiating session with Russia; any Russian measures against Estonia; NATO foreign ministers in Brussels; further shadow-fleet boardings after the EU's first in the Arabian Sea."
+    "changed": "The daytime drone raid on 2 December hit the government quarter of Kyiv; Germany said its embassy facade was damaged with no one hurt. Rutte said allies have no consensus on Poland's plan to shoot down Russian missiles over Ukraine; Rubio said states may act if they coordinate with Kyiv and warned the war could spread. Russia accused Albania of hosting the sea drones used at Benghazi. Sixty Patriot interceptors, 40 of them paid for by allies, still await Hegseth's sign-off. Politico counts 13 commercial ships struck in the Black Sea since October.",
+    "watch": "Whether Russia launches a large overnight missile salvo; Germany's response to the embassy damage; any ally moving on missile interception; US approval of the Patriot deliveries; Europeans joining talks with Russia; further shadow-fleet boardings."
   }
 }

@@ -16,9 +16,9 @@
       "risk": 80,
       "level": "EXTREME",
       "alignment": "ally",
-      "note": "Eisenkot says he has coalition deals for a 48-seat minority government; no Knesset vote yet, and his deadline is 6 December.",
+      "note": "All six of Bennett's MPs broke with him on 3 December to keep negotiating with Eisenkot, whose 48-seat bloc faces a 6 December deadline.",
       "details": "President Herzog gave opposition leader Gadi Eisenkot the mandate to form a government on 7 November. Likud-Yashar unity talks collapsed on 22 November over who would lead. On 28 November Netanyahu publicly offered Eisenkot the first turn as prime minister in a rotating unity government, with himself as alternate. Eisenkot said he would test the offer's seriousness, talks began on 29 November with a security briefing, and he pledged to announce a government by 6 December without using the 14-day extension (Al Jazeera, Times of Israel). On 1 December Eisenkot said he had coalition agreements with his main partners for a 48-seat minority government and aims to tell the president he can govern; no Knesset vote has been held (New York Times).\n\nNetanyahu remains caretaker prime minister with authority over military decisions, including on Iran. Strikes continue in Gaza and southern Lebanon; an Israeli strike on a Doctors Without Borders clinic in Gaza killed two staff on 27 November.",
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     {
       "name": "Lebanon",
@@ -76,9 +76,9 @@
       "risk": 70,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "Signed a defence pact with Qatar on 1 December; Yemeni military sources say a Houthi missile attack near its southern border killed 60 Yemeni soldiers.",
+      "note": "Intercepted a Houthi cruise missile over Riyadh on 3 December; debris injured four. Signed a defence pact with Qatar on 1 December.",
       "details": "Saudi Arabia is fighting a renewed war with Yemen's Houthis alongside its role as a US partner in the Iran war. On 1 December it signed a defence cooperation agreement with Qatar in Riyadh, which Al Jazeera reports includes a collective-defence clause. The same day, three Yemeni military sources told AFP that a Houthi missile attack on Al-Thuwaylah, near the border in southern Saudi Arabia, killed at least 60 Yemeni government soldiers; Houthi media say Saudi strikes then hit Sanaa and Hodeidah, which the coalition has not confirmed (France 24).\n\nPakistan began deploying troops to the kingdom in late November to bolster its defences, saying they will not strike inside Yemen (Al Jazeera). A Houthi drone set a small fire at a civilian gas plant in Khamis Mushait on 30 November, and on 1 December the coalition said it destroyed two cruise missiles aimed at the Riyadh area. On 30 November the Houthis said they had sent a ceasefire proposal through Oman; Riyadh has not responded publicly.",
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     {
       "name": "UAE",
@@ -161,9 +161,9 @@
       "risk": 24,
       "level": "ELEVATED",
       "alignment": "neutral",
-      "note": "Ordered tighter protection for Indian seafarers on 19 November, tracking nine India-linked vessels west of Hormuz after 15 deaths since March.",
+      "note": "The US proposed on 25 November a 25% tariff on Indian goods, falling to 17% if a trade deal is signed.",
       "details": "India is shifting from appeals to protection for its seafarers. On 19 November Shipping Minister Sonowal directed the Directorate General of Shipping to tighten monitoring and advisories; the ministry is tracking nine India-flagged or Indian-interest vessels west of Hormuz and says 86 India-linked transits have been completed (BusinessToday).\n\nAn Indian crewman died when the dhow Al-Jusufi was hit near Limah in Omani waters on 3 November; India says 15 Indian seafarers have been killed near Hormuz since March. New Delhi has called for de-escalation and earlier warned that US tariffs on buyers of Russian oil would hurt ties.",
-      "as_of": "2026-11-23",
+      "as_of": "2026-11-26",
       "stale_ok": false
     },
     {
@@ -172,9 +172,9 @@
       "risk": 18,
       "level": "MODERATE",
       "alignment": "neutral",
-      "note": "Its foreign minister said on 10 November Egyptian forces are already in Saudi Arabia at Riyadh's request, for air defence and site protection.",
+      "note": "Stays in the Sudan mediation group with the US and Saudi Arabia after the UAE quit on 2 December; Rubio urged members to press their allies.",
       "details": "Egypt is already part of Saudi Arabia's defence. In a France 24 interview on 10 November, Foreign Minister Badr Abdelatty said Egyptian forces have been in Saudi Arabia for months at Riyadh's request, after attacks on the kingdom during the escalation with Iran; he described the mission as defensive, including air defence and protection of sensitive sites such as the holy places (Euronews). The deployment predates parliament's 26 October authorisation; some lawmakers told AFP they had received no details. Sisi says Egypt will not attack Yemen.\n\nOn 4 October Egypt, Eritrea, Sudan's army leader and Somalia's president declared at El Alamein that Red Sea governance belongs to littoral states, as Ethiopia presses for sea access.",
-      "as_of": "2026-11-24",
+      "as_of": "2026-12-03",
       "stale_ok": false
     },
     {
@@ -234,8 +234,8 @@
       "risk": 46,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "An Iranian attack set fire to a civilian industrial site on 21 November, with no injuries; air defences intercepted several other attacks.",
-      "details": "Bahrain hosts the US Navy's Fifth Fleet and has been attacked repeatedly since the war began in February. After a lull of several weeks, Iranian drones and missiles have targeted it again since 13 November. On 21 November its air defences intercepted several attacks, but the Interior Ministry said one caused a fire at a civilian industrial facility, which it did not name, with material damage and no injuries. Iran's Guard said it targeted US Patriot radars at two bases. The Gulf Cooperation Council and Jordan condemned the attack.",
+      "note": "An Iranian attack set fire to a civilian industrial site on 21 November; air defences intercepted several other attacks.",
+      "details": "Bahrain hosts the US Navy's Fifth Fleet and has been attacked repeatedly since the war began in February. After a lull of several weeks, Iranian drones and missiles have targeted it again since 13 November. On 21 November its air defences intercepted several attacks, but the Interior Ministry said one caused a fire at a civilian industrial facility, which it did not name, with material damage. Iran's Guard said it targeted US Patriot radars at two bases. The Gulf Cooperation Council and Jordan condemned the attack.",
       "as_of": "2026-11-22"
     },
     {
@@ -337,8 +337,8 @@
       "risk": 74,
       "level": "EXTREME",
       "alignment": "partner",
-      "as_of": "2026-11-29",
-      "note": "Zelensky restated on 29 November that Ukraine would accept a ceasefire on the current front line but not a deal making only Ukraine pay; drone strikes continue.",
+      "as_of": "2026-12-03",
+      "note": "Russian drones killed at least 10 in Kyiv on 2 December and damaged the German embassy; 25 died nationwide; 60 Patriot interceptors await US approval.",
       "details": "Kyiv restated its readiness for a front-line freeze. Zelensky told Al Jazeera on 29 November that Ukraine is ready to stop where forces stand and go to diplomacy, calling it a very big compromise, but will not accept a US-mediated deal under which only Ukraine pays (Kyiv Post). Two days earlier it offered Russia a Black Sea ceasefire; Moscow has not accepted either.\n\nIts strike campaign continues: the New York Times counts 40 Russian oil and defence sites hit in 50 days, and Russia said it downed 1,017 Ukrainian drones overnight into 29 November. Ukraine confirmed sinking the corvette Merkury at Benghazi on 22 November. Russian attacks killed a woman in Kyiv on 28 November and seven in Nizhyn on 27 November. The prisoner exchange agreed in Abu Dhabi has not happened."
     },
     {
@@ -565,8 +565,8 @@
       "flag": "🇧🇭",
       "color": "var(--c-amber)",
       "goal": "Keep the Fifth Fleet’s home port out of the exchange while the war is fought from its neighbours’ soil.",
-      "move": "An Iranian strike set a civilian industrial site in Sitra ablaze on 21 November, with no injuries; the Guard claimed hits on US radars.",
-      "details": "Bahrain hosts the US Fifth Fleet and spent most of this war as the quietest of the exposed Gulf states. That changed in November: US forces downed two Guard drones aimed at Bahrain on 13 November, its air defences intercepted more on 15 and 18 November, and on 21 November an Iranian strike set fire to a civilian industrial facility in Sitra, with no injuries reported. The Guard said it hit US Patriot radars at the al-Riffa and Awali bases (Al Jazeera).\n\nManama has condemned the attacks and holds Iran responsible, but its options remain interception, statements and reliance on the US response.",
+      "move": "An Iranian strike set a civilian industrial site in Sitra ablaze on 21 November; the Guard claimed hits on US radars.",
+      "details": "Bahrain hosts the US Fifth Fleet and spent most of this war as the quietest of the exposed Gulf states. That changed in November: US forces downed two Guard drones aimed at Bahrain on 13 November, its air defences intercepted more on 15 and 18 November, and on 21 November an Iranian strike set fire to a civilian industrial facility in Sitra. The Guard said it hit US Patriot radars at the al-Riffa and Awali bases (Al Jazeera).\n\nManama has condemned the attacks and holds Iran responsible, but its options remain interception, statements and reliance on the US response.",
       "as_of": "2026-11-23"
     },
     {

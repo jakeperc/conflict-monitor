@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Russian strikes killed five in Kyiv on 1 December and six in Kharkiv on 2 December; Iran claims three tankers hit mines; 60 Yemeni soldiers reported killed."
+      "currentLabel": "Russian strikes killed 25 across Ukraine on 2 December; UKMTO confirmed a projectile hit a ship leaving Hormuz; a Houthi missile was downed over Riyadh."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "Trump says the US no longer seeks an Iran deal; Iran threatens Gulf oil exports; the Pentagon says China tested a space weapon."
+      "currentLabel": "Washington no longer seeks an Iran deal; NATO split on shooting down Russian missiles over Ukraine; Kim left China with no joint statement published."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "An Iranian bill would leave the NPT if nuclear sites are hit again but has no vote scheduled; Russia commissioned a submarine it says carries Zircon missiles."
+      "currentLabel": "A WSJ report says Russian experts help Iran with ICBM engine technology; the Pentagon says China tested a space weapon; no nuclear test or posture change."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Trump says Turkey will give up its S-400s; the UAE quit the four-country Sudan mediation group; Lithuania deploys units to the Kaliningrad border."
+      "currentLabel": "NATO ministers split over intercepting Russian missiles over Ukraine; a Pentagon Arctic draft presses Canada and the UK to spend more."
     }
   ]
 }

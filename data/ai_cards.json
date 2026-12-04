@@ -29,12 +29,12 @@
       "icon": "🎯",
       "color": "var(--c-iran)",
       "arc": "iran-hormuz",
-      "updated_at": "12/03/2026 · 05:30 EST",
+      "updated_at": "12/04/2026 · 05:30 EST",
       "confidence": "MODERATE",
-      "confidenceNote": "Glasgow via gCaptain citing UKMTO Warning 229-26 and India's shipping minister; Leader via the same minister; mine claims are Iranian navy and Guards statements via gCaptain and Al Jazeera; Riyadh via Al Jazeera citing Saudi Civil Defence; Pacific Archer via CENTCOM as carried by Al Jazeera.",
-      "title": "Projectile hits LNG carrier as attacks on Hormuz shipping resume",
-      "summary": "UKMTO confirmed a projectile struck a ship leaving Hormuz on 2 December, which India named as the LNG carrier Glasgow; India says the tanker Leader was hit by a drone on 1 December. Iran's forces claim more mine hits. US aircraft disabled the blockade runner Pacific Archer on 26 November.",
-      "body": "A maritime authority has again confirmed a hit on a merchant ship leaving the Strait of Hormuz. On 2 December the UK Maritime Trade Operations centre issued Warning 229-26, confirming that a vessel leaving the strait had been attacked; gCaptain described the weapon as an unidentified projectile. India's shipping minister named it as the Liberia-flagged LNG carrier Glasgow, a 174,000-cubic-metre ship that maritime databases list as managed by Abu Dhabi's ADNOC; the crew, including two Indians, is safe and the damage is not known. The minister also said the crude tanker Leader was hit by a drone while leaving the strait on 1 December, with all crew safe.\n\nNo one has named the attacker. The strikes came a day after Iran's chief negotiator Ghalibaf said on 1 December that if Iran cannot export oil from the Gulf nobody else can, but the board does not attribute the Glasgow or Leader strikes until a government or maritime authority does. Iran's own forces describe a different picture: its navy said on 2 December that a tanker caught fire after hitting a mine in the eastern strait, and the Revolutionary Guards navy claimed another mine strike on a route it calls unauthorised on 3 December. The Guards have claimed mine hits repeatedly since 25 November; no maritime authority has confirmed one.\n\nThe blockade itself continues. US aircraft disabled the Palau-flagged Pacific Archer in the Gulf of Oman on 26 November, the first such action since 7 November, and US Central Command said on 29 November that it destroyed a Guards sea drone trying to lay mines. Two US carrier groups remain in the region. No US strike on Iranian territory has been reported since 17 November, even after Trump said on 1 December that Washington no longer seeks a deal.\n\nThe second front is Saudi Arabia. A Houthi cruise missile intercepted over Riyadh on 3 December dropped debris on an office tower and injured four people; the Saudi-led coalition says it also shot down a ballistic missile aimed at Jazan and a cruise missile aimed at the west, and destroyed a launch platform in Hajjah.\n\nWhat would change the read: a government naming Iran for the Glasgow or Leader; a strike on a Gulf terminal or loading tanker; a hit on a US warship; or a US strike on Iranian territory in response."
+      "confidenceNote": "Sea-war intensity and US strikes on air defences rest on one NYT report citing unnamed US officials, relayed by the Times of Israel (read in browser); IMO figures via gCaptain and Guterres via Iran International; Syrian officers via the BBC (Syrian and Saudi statements, Reuters' Syrian sources); Glasgow via UKMTO and India's minister.",
+      "title": "US officials say Iran has struck 15 ships leaving Hormuz since mid-November",
+      "summary": "The New York Times, citing US officials, says Iran has struck at least 15 merchant ships leaving Hormuz under US protection since mid-November and downed eight US drones in a month, and US forces have hit Iranian air-defence sites. The IMO counts 151 incidents and 26 seafarers dead since February.",
+      "body": "The war at sea around Hormuz is now at its most intense since the summer, according to US officials who spoke to The New York Times; the Times of Israel relayed the report on 3 December. Since mid-November Iran has struck at least 15 merchant ships leaving the strait under US protection, the officials said. Iran shot down three US drones in one 72-hour period and eight in the past month. US forces intercept around a dozen Iranian drones a day and, over the past 10 days, have hit several Iranian air-defence installations. The report gives no locations, so it is not yet clear whether those strikes were on Iranian territory; the Pentagon has not announced them, and the officials said US losses are larger than it has admitted.\n\nThe independent counts point the same way. The International Maritime Organization's register, updated on 3 December, lists 151 vessel incidents since the war began on 28 February, 58 of them in October and November, and 26 seafarers confirmed dead. The Joint Maritime Information Center counted 17 tankers struck in the strait in November alone and rates the threat there as severe. Yet traffic is recovering: UKMTO logged 339 transits in the week to 25 November, about 48 a day and still roughly 65% below pre-war levels. The latest confirmed hit was on the LNG carrier Glasgow on 2 December; no one has named the attacker.\n\nTehran's line has hardened. Its armed forces chief, Ali Abdollahi, said on 3 December that if Iran's power plants, gas plants or refineries are attacked, it will hit energy infrastructure across the region, including oil terminals. That follows Ghalibaf's warning on 1 December that if Iran cannot export Gulf oil, nobody can. At the UN Security Council on 3 December, the US, Britain, Denmark and Bahrain condemned Iran's attacks on shipping.\n\nThe Saudi front is widening. Four Syrian officers, among them Syria's naval commander, were killed at a Saudi naval base on 3 December during a joint exercise. Syria's defence ministry called it an accidental error and a Saudi spokesman said a joint committee will determine the cause, but four Syrian officials told Reuters a Houthi strike killed them. The Houthis claimed attacks on Riyadh airport, an East-West pipeline pumping station and a power plant. Pakistan's defence minister said Pakistani forces arriving in the kingdom will respond to Houthi attacks.\n\nWhat would change the read: CENTCOM confirming strikes on Iranian territory; an Iranian hit on a Gulf terminal or a US warship; or a government naming the Glasgow's attacker."
     },
     {
       "lens": "EPIC FURY · DIPLOMATIC TRACK",
@@ -53,12 +53,12 @@
       "icon": "🤝",
       "color": "var(--c-iran)",
       "arc": "iran-hormuz",
-      "updated_at": "12/01/2026 · 05:30 EST",
+      "updated_at": "12/04/2026 · 05:30 EST",
       "confidence": "MODERATE",
-      "confidenceNote": "Trump's remarks via Times of Israel (Axios, Reuters) and Iran International; CENTCOM readiness is one Channel 12 report; Gaza and trial items already on the Feed.",
-      "title": "Trump says Israel must wait for new government before striking Iran",
-      "summary": "Trump said on 30 November that Israel should not strike Iran until a new government is formed and that he has given Netanyahu no green light. Channel 12 says CENTCOM was told to stay ready. Netanyahu's office denies pressing Eisenkot to back a strike; Eisenkot's deadline to form a government is 6 December.",
-      "body": "The Trump-Netanyahu relationship is now being tested on the question of a second round against Iran. Reports over the weekend said Netanyahu, caretaker prime minister since the coalition collapsed, wants another operation against the Islamic Republic and told Eisenkot during their 29 November meeting that he would step down only after he 'finishes the job' in Iran. Eisenkot reportedly replied that he would not support a strike not coordinated with the United States. Netanyahu's office called the reports of that conversation 'totally false'.\n\nOn 30 November Trump drew a line. He told Axios that Israel has to know who its government is before it strikes Iran, that he has given no green light for an operation, and that he does not see an Iranian chemical-weapons programme as an imminent threat. Eisenkot's Yashar party endorsed the remarks within hours. A senior White House source told Channel 12 that some officials believe Netanyahu is trying to manoeuvre Trump into approving a joint strike, or at least an Israeli one, and Channel 12 reported that CENTCOM has been told to remain at heightened readiness while Trump decides. Important decisions are expected as officials return from the Thanksgiving weekend.\n\nThree things follow. First, Washington, not Jerusalem, is setting the timetable for any renewed campaign: Trump has said the war is funded through the end of January, and he has now tied an Israeli strike to the outcome of coalition talks. Second, the Israeli succession and the Iran decision are now the same question. Eisenkot holds the mandate until 6 December and has made coordination with Washington his condition; a Netanyahu-led government would be more likely to press for action. Third, the US position is not a de-escalation in itself. CENTCOM's readiness, the naval blockade and the Guards' mine-laying attempts mean the US-Iran exchange at sea continues, and a US decision to resume strikes would not need Israel at all.\n\nIn Gaza, the ceasefire framework is moving forward on paper: Israel's cabinet approved a pilot deployment of the international stabilisation force for January, while strikes on Hamas officials continue. In Netanyahu's corruption trial, judges suggested on 25 November that prosecutors drop the bribery charges, and President Herzog has invited both sides to talks.\n\nThe alliance reading is that the United States is restraining its closest regional partner in public, an unusual step during a shared war. Whether that restraint holds depends less on Iran than on who governs Israel after 6 December."
+      "confidenceNote": "Netanyahu's strike lobbying and the scale of his proposals rest on the NYT's unnamed officials, relayed by the Times of Israel; Trump's 30 November remarks via Axios and Times of Israel; coalition steps via Al Jazeera and The New Arab.",
+      "title": "US officials say Netanyahu is pressing Trump to renew Iran strikes",
+      "summary": "Netanyahu is pressing Trump to renew US-Israeli strikes on Iran, US officials told The New York Times, with his most extreme proposals targeting Iran's energy infrastructure. Trump said on 30 November that Israel must wait for a new government. Eisenkot's partners agreed on 3 December to form one as soon as possible, ahead of a 6 December deadline.",
+      "body": "The Trump-Netanyahu relationship is being tested over a second round against Iran. According to US officials cited by The New York Times, and relayed by the Times of Israel on 3 December, caretaker Prime Minister Netanyahu has been lobbying Trump to resume joint US-Israeli strikes. His most extreme proposals would target Iran's energy infrastructure and could kill tens of thousands of Iranians, those officials said. Netanyahu's office has denied earlier reports that he told Eisenkot he would step down only after he 'finishes the job' in Iran.\n\nTrump drew a line on 30 November. He told Axios that Israel must know who its government is before it strikes Iran and that he has given no green light; Eisenkot's Yashar party endorsed the remarks. A day later Trump said the US no longer needs or seeks an agreement with Iran. Washington is fighting a sea war of its own: the same NYT report says US forces have hit several Iranian air-defence installations in the past 10 days, while Iran has struck at least 15 ships leaving Hormuz since mid-November.\n\nThe Israeli succession has moved. Bennett tried on 2 December to block a minority government relying on the Arab-led Joint List; by the next morning all six MPs elected with him had broken away to keep negotiating with Eisenkot. Late on 3 December Eisenkot's partners met without Bennett and agreed to form a government as soon as possible, but did not say he was ready to seek a Knesset vote before the deadline on Sunday, 6 December. The ultra-Orthodox UTJ's position on a draft-exemption deal remains the swing factor.\n\nThree things follow. First, Washington still sets the timetable: Trump has tied any Israeli strike to the coalition outcome, and the US exchange with Iran at sea does not need Israel. Second, the energy-infrastructure option matters because Iran's armed forces chief said on 3 December that an attack on Iran's power and gas plants would bring strikes on oil terminals across the region. Third, an Eisenkot government would be bound by his stated condition that any strike be coordinated with the US; a return of Netanyahu would not.\n\nWhat to watch: an Eisenkot announcement or a deadline extension; any US decision on renewed strikes; and Israeli statements on Iran's energy sector."
     },
     {
       "lens": "DUAL-PILLAR · STRATEGIC OUTLOOK",
@@ -89,33 +89,33 @@
     "kicker": "Epic Fury · Lead Development",
     "pillar": "iran",
     "salience": 1,
-    "updated_at": "12/03/2026 · 05:30 EST",
-    "title": "Projectile hits LNG carrier leaving Hormuz; second tanker struck in two days",
-    "summary": "UKMTO confirmed a projectile struck a ship leaving the Strait of Hormuz on 2 December; India named it as the Liberia-flagged LNG carrier Glasgow, listed as managed by Abu Dhabi's ADNOC, and said the crew is safe and the tanker Leader was hit by a drone on 1 December. Iran's forces claim more tankers hit mines.",
+    "updated_at": "12/04/2026 · 05:30 EST",
+    "title": "Syrian officers killed in Saudi Arabia; US officials describe fiercer Hormuz fighting",
+    "summary": "Four Syrian officers, including Syria's naval commander, were killed at a Saudi naval base on 3 December. Syria called it an accident and a joint inquiry is open, but Syrian officials told Reuters a Houthi strike killed them. US officials told The New York Times Iran has struck at least 15 ships leaving Hormuz since mid-November, and US forces have hit Iranian air defences.",
     "facts": [
-      "2 Dec: UKMTO confirms a projectile hit a ship leaving Hormuz; India names it as the LNG carrier Glasgow; crew safe.",
-      "1 Dec: India's shipping minister says the tanker Leader was hit by a drone leaving the strait.",
-      "2-3 Dec: Iran's navy and Guards claim more tankers hit mines; none named or confirmed.",
-      "3 Dec: Debris from a Houthi cruise missile downed over Riyadh injures four.",
-      "3 Dec: All six MPs in Bennett's faction leave him to keep talking to Eisenkot.",
-      "2 Dec: US Treasury moves against a Pakistani bank's UAE branches over Iranian payments."
+      "3 Dec: Four Syrian officers, including the naval commander, killed at a Saudi naval base; Syrian officials blame a Houthi strike; joint inquiry open.",
+      "3 Dec: NYT, citing US officials: at least 15 ships struck leaving Hormuz since mid-November; eight US drones lost in a month.",
+      "3 Dec: Iran's armed forces chief threatens regional oil terminals if Iran's energy sites are hit.",
+      "3 Dec: UN Security Council debates attacks on shipping; IMO counts at least 26 seafarers killed this year.",
+      "3 Dec: Pakistan's defence minister says Pakistani forces will respond to Houthi attacks on Saudi Arabia.",
+      "3 Dec: Eisenkot's partners agree to form a government 'as soon as possible'."
     ],
-    "changed": "UKMTO's warning confirms a ship leaving the strait was hit, which India identified as the Glasgow, unlike the Guards' mine claims, which no maritime authority has confirmed; it names no attacker. India said the tanker Leader was hit by a drone on 1 December. Iran's navy and Guards claim further mine hits but name no ship. Saudi Arabia intercepted a Houthi cruise missile over Riyadh; falling debris injured four. Treasury proposed cutting off a Pakistani bank's UAE branches over Iranian shadow-banking payments. No US strike on Iranian territory has been reported since 17 November.",
-    "watch": "Whether anyone names who fired at the Glasgow and the Leader, and whether attacks spread to Gulf ports or terminals; any US military response now that Washington says it is not seeking a deal; whether Eisenkot can still form a government by 6 December after Bennett's split; further Houthi fire at Riyadh and Saudi strikes in Yemen."
+    "changed": "Four Syrian officers died at a Saudi base: Syria's defence ministry called it an accident, a joint Saudi-Syrian committee is investigating, and Syrian officials told Reuters a Houthi strike was responsible. The Houthis claimed attacks on Riyadh airport, an East-West pipeline pumping station and a power plant. The NYT's account, relayed by the Times of Israel, describes the sea war as the most intense since summer, and says US forces hit several Iranian air-defence installations in the past 10 days; it gives no locations. Iran's army chief threatened regional oil terminals.",
+    "watch": "Whether Saudi Arabia or Syria names the cause of the officers' deaths; any CENTCOM confirmation of where it struck Iranian air defences; another confirmed ship strike in or near Hormuz; Pakistani or Syrian forces joining action against the Houthis; whether Eisenkot announces a government before Sunday's deadline."
   },
   "brics_lead": {
     "kicker": "US-BRICS Rivalry · Lead Development",
     "pillar": "brics",
     "salience": 3,
-    "updated_at": "12/03/2026 · 05:30 EST",
-    "title": "Kim ends China visit with no joint statement published",
-    "summary": "Kim Jong Un ended his state visit to China; Xi said the two sides reached 'important' agreements, but no joint statement or signed text was published, and neither side publicly mentioned denuclearisation. The Wall Street Journal reported Russian experts are helping Iran with ICBM engine technology.",
-    "changed": "Kim's visit, the first by a North Korean leader in 44 years, ended after a Tianjin stop with readouts of 'consensus' but no document. The WSJ report on Russian help for Iran's long-range missiles rests on one unnamed official; Moscow and Tehran did not respond. NATO split on Poland's interception proposal, and Rubio warned the war could spread. A leaked Pentagon Arctic draft accuses Canada of neglecting NORAD and asks the UK to share the burden in the North Atlantic.",
-    "watch": "Any text or follow-up deliveries after Kim's visit; US or Israeli comment on the Russia-Iran missile report; Huang's Senate testimony; publication of the Arctic strategy; China's response to the US tariff proposal; Turkey's own word on its S-400s.",
+    "updated_at": "12/04/2026 · 05:30 EST",
+    "title": "Denmark joins French nuclear-deterrence offer; Seoul says North Korean submarine nearly built",
+    "summary": "Denmark signed a declaration of intent with France on nuclear-deterrence cooperation on 3 December, joining about a dozen European allies. South Korea's military intelligence said North Korea's first nuclear-powered submarine is in the final stage of exterior construction. Kim Jong Un returned home from China with no joint statement published.",
+    "changed": "European allies keep moving toward France's deterrent: Frederiksen cited Russian sabotage, cyberattacks and assassinations in Europe as she signed in Paris. Seoul's assessment puts North Korea's first nuclear-powered submarine close to completion, days after Kim left China with no published agreement. A report that a Chinese-built satellite helped Iran's Guards image US bases adds to the export-control fight over Nvidia chips. Kosovo expelled a Russian official and two UN mission staff, and 16 regional defence ministers backed Moldova's call for Russian troops to leave Transnistria.",
+    "watch": "Any Russian response to Denmark joining the French deterrent; launch or sea trials of North Korea's submarine; any text from the Kim-Xi visit; US or Chinese action on the satellite report; China's response to the US tariff proposal; Turkey's word on its S-400s.",
     "lenses": [
       {
         "label": "Bilateral US-China",
-        "oneline": "A congressman says Nvidia's Huang floated hiring a suspected Chinese asset; Huang faces the Senate; Pentagon space-weapon claim stands without detail."
+        "oneline": "An FT and CNBC report says a Chinese-built satellite helped Iran target US bases; Beijing denies it."
       },
       {
         "label": "BRICS bloc",
@@ -123,38 +123,38 @@
       },
       {
         "label": "CRINK",
-        "oneline": "Kim left China with no published agreement; a WSJ report says Russian experts help Iran's ICBM engine work."
+        "oneline": "Seoul says North Korea's nuclear submarine is nearly built; Kim returned from China with no published agreement."
       },
       {
         "label": "Allies Cohesion",
-        "oneline": "NATO split on intercepting Russian missiles over Ukraine; a Pentagon Arctic draft presses Canada and the UK to spend more."
+        "oneline": "Denmark joined France's nuclear-deterrence offer; Russia targets Paris and London over a forged call transcript."
       }
     ],
     "facts": [
-      "3 Dec: Kim ends his China state visit; Xi cites 'important' agreements, but no joint statement or signed text is published.",
-      "2 Dec: WSJ, citing an unnamed Western official, says Russian experts help Iran with ICBM engine technology.",
-      "2 Dec: Draft Pentagon Arctic strategy would rename Alaskan Command and press allies to spend more.",
-      "2 Dec: NATO ministers reach no consensus on shooting down Russian missiles over Ukraine.",
-      "3 Dec: Rep. Meeks says Huang floated hiring a suspected Chinese asset; Nvidia did not respond.",
-      "1 Dec: Pentagon says China recently tested a space-based weapon system."
+      "3 Dec: Denmark signs a nuclear-deterrence declaration of intent with France; no weapons to be based in Denmark.",
+      "4 Dec: Seoul's Defence Intelligence Agency says North Korea's 8,700-ton nuclear submarine is in the final stage of exterior construction.",
+      "3 Dec: FT and CNBC report Iran's Guards used a Chinese-built satellite to image US bases; China denies.",
+      "3 Dec: Russia launches more Rassvet satellites a day after UK sanctions.",
+      "3 Dec: Kremlin warns of 'symmetrical actions' if Poland intercepts over Ukraine.",
+      "2 Dec: Kosovo expels a Russian office official and two UN mission staff."
     ]
   },
   "ukraine_lead": {
     "kicker": "Russia-Ukraine · Lead Development",
     "pillar": "ukraine",
     "salience": 2,
-    "updated_at": "12/03/2026 · 05:30 EST",
-    "title": "Russian drones kill 10 in Kyiv and damage German embassy",
-    "summary": "Russian jet-powered drones struck central Kyiv in daytime on 2 December, killing at least 10 people, damaging the German embassy and killing an orchestra member at the National Opera; officials say 25 died across Ukraine. A strike on a Kyiv shopping centre killed four on 3 December. NATO ministers split over intercepting Russian missiles over Ukraine.",
+    "updated_at": "12/04/2026 · 05:30 EST",
+    "title": "Kremlin warns Poland over missile interceptions as Paris row deepens",
+    "summary": "The Kremlin said Russia would take 'symmetrical actions' if Poland shoots down Russian missiles over Ukraine. Russia summoned the British and French ambassadors over a purported Macron-Burnham call transcript that both governments say is forged, and France summoned Russia's envoy in return. Germany summoned Russia's ambassador over the damage to its Kyiv embassy.",
     "facts": [
-      "2 Dec: Drones kill at least 10 in Kyiv; German embassy and National Opera damaged; 25 killed nationwide.",
-      "2 Dec: Kharkiv bus station strike kills six.",
-      "3 Dec: Strike on an Obolon shopping centre in Kyiv kills four after an 88-drone night.",
-      "2 Dec: NATO ministers reach no consensus on Poland's missile-interception proposal.",
-      "2 Dec: Russia summons Libyan and Albanian envoys over the Benghazi warship strike.",
-      "3 Dec: 60 Patriot interceptors for Ukraine still await US approval."
+      "3 Dec: Peskov says Russia would take 'symmetrical actions' if Poland intercepts its missiles over Ukraine.",
+      "3 Dec: Russia summons UK and French ambassadors over a transcript Paris and London call fake; France summons Russia's envoy on 4 Dec.",
+      "3 Dec: Germany summons Russia's ambassador over the drone strike that damaged its Kyiv embassy.",
+      "3 Dec: Five killed in an accident at Russia's Sarov nuclear-weapons centre; the centre reports no threat to people or the environment.",
+      "4 Dec: France and Britain convene about 40 countries in Paris on the Russian shadow fleet.",
+      "30 Nov: An intruder tries to break into an Estonian drone maker two weeks after an arson attempt there."
     ],
-    "changed": "The daytime drone raid on 2 December hit the government quarter of Kyiv; Germany said its embassy facade was damaged with no one hurt. Rutte said allies have no consensus on Poland's plan to shoot down Russian missiles over Ukraine; Rubio said states may act if they coordinate with Kyiv and warned the war could spread. Russia accused Albania of hosting the sea drones used at Benghazi. Sixty Patriot interceptors, 40 of them paid for by allies, still await Hegseth's sign-off. Politico counts 13 commercial ships struck in the Black Sea since October.",
-    "watch": "Whether Russia launches a large overnight missile salvo; Germany's response to the embassy damage; any ally moving on missile interception; US approval of the Patriot deliveries; Europeans joining talks with Russia; further shadow-fleet boardings."
+    "changed": "Russia answered Poland's interception proposal with an explicit warning, and turned a forged transcript of a Macron-Burnham call into a diplomatic row: Lavrov said he believed it genuine and used it to question talking to Europeans, while Russia's defence ministry claimed a Ukrainian plan to isolate Kaliningrad. Paris called the document a crude forgery and summoned Russia's envoy. Germany's defence minister called the embassy strike provocative. An accident at Sarov's non-nuclear production site killed five; the centre said fissile materials were not affected.",
+    "watch": "Whether Russia launches a large overnight missile salvo; any ally moving on interceptions despite the Kremlin warning; the cause of the Sarov accident; the outcome of the Paris shadow-fleet conference; US approval of the Patriot deliveries."
   }
 }

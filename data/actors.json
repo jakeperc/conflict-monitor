@@ -6,9 +6,9 @@
       "risk": 82,
       "level": "EXTREME",
       "alignment": "adversary",
-      "note": "Its navy chief vowed to break the US blockade after US aircraft disabled a ship leaving Bandar Abbas; it denies the Kuwait drone attack.",
-      "details": "Iran is contesting the blockade in words and, its rivals say, with drones. On 26 November US aircraft disabled the Palau-flagged Pacific Archer in the Gulf of Oman after it left Bandar Abbas, CENTCOM said; by Al Jazeera's count it is at least the 15th ship disabled since April. The next day navy commander Shahram Irani said on state television that Iran would break the blockade and drive US forces out of the region's waters, and the Guard claimed two tankers on an 'unauthorised' route hit a mine or turned back (Al Jazeera).\n\nOn 26 November a drone attack killed two Italian technicians at an air-defence site in Kuwait. Kuwait summoned Iran's ambassador on 27 November and Italy's foreign minister said the drone was Iranian-made; Iran denies launching it and offered a joint investigation (The New Arab, Al Jazeera). CENTCOM called an Iranian commander's claim of hitting USS Abraham Lincoln false (Arab News).\n\nOn 23 November the foreign ministry said Hormuz could reopen within two days if the US ends hostilities, the blockade and sanctions. No US strike on Iranian territory has been reported since 17 November.",
-      "as_of": "2026-11-28"
+      "note": "Its army chief threatened regional oil terminals on 3 December; US officials say it has struck at least 15 ships leaving Hormuz since mid-November.",
+      "details": "Iran is contesting the blockade in words and, its rivals say, with drones. On 26 November US aircraft disabled the Palau-flagged Pacific Archer in the Gulf of Oman after it left Bandar Abbas, CENTCOM said; by Al Jazeera's count it is at least the 15th ship disabled since April. The next day navy commander Shahram Irani said on state television that Iran would break the blockade and drive US forces out of the region's waters, and the Guard claimed two tankers on an 'unauthorised' route hit a mine or turned back (Al Jazeera).\n\nOn 26 November a drone attack killed two Italian technicians at an air-defence site in Kuwait. Kuwait summoned Iran's ambassador on 27 November and Italy's foreign minister said the drone was Iranian-made; Iran denies launching it and offered a joint investigation (The New Arab, Al Jazeera). CENTCOM called an Iranian commander's claim of hitting USS Abraham Lincoln false (Arab News).\n\nOn 23 November the foreign ministry said Hormuz could reopen within two days if the US ends hostilities, the blockade and sanctions. US officials told The New York Times (relayed 3 December) that US forces hit several Iranian air-defence installations in the past 10 days; locations were not given.",
+      "as_of": "2026-12-04"
     },
     {
       "name": "Israel",
@@ -66,9 +66,9 @@
       "risk": 78,
       "level": "SEVERE",
       "alignment": "adversary",
-      "note": "Ukrainian drones flew at Moscow and hit a Tula missile-fuel plant; a Russian convoy to Libya turned back after the Merkury sinking.",
+      "note": "Threatened 'symmetrical actions' if Poland intercepts its missiles over Ukraine; an accident at its Sarov nuclear-weapons centre killed five, officials said on 4 December.",
       "details": "The war is reaching deeper into Russia and its operations abroad. Moscow's mayor said 462 drones flew toward the capital region overnight into 28 November, suspending flights at Vnukovo and Domodedovo (Kyiv Post). Ukraine's General Staff says it hit the Yefremov synthetic rubber plant in Tula region, which it says makes Iskander missile fuel, and the Novoshakhtinsk refinery (Kyiv Independent). Russia extended its jet fuel export ban to March 2027 as refinery damage strains supply (The Moscow Times).\n\nAfter Ukrainian sea drones sank the corvette Merkury at Benghazi on 22 November, a convoy carrying military vehicles to Libya turned back near the Strait of Sicily, three sources told Reuters. Putin commissioned the nuclear submarine Perm on 27 November, which Moscow says is the first armed with Zircon hypersonic missiles (Al Jazeera).\n\nRussia's strikes on Ukraine continue: one killed seven people in Nizhyn on 27 November. Its foreign ministry accused Latvia, without evidence, of letting Ukrainian drones through its airspace, and earlier warned Estonia over its 1 December border closure.",
-      "as_of": "2026-11-28"
+      "as_of": "2026-12-04"
     },
     {
       "name": "Saudi Arabia",
@@ -76,9 +76,9 @@
       "risk": 70,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "Intercepted a Houthi cruise missile over Riyadh on 3 December; debris injured four. Signed a defence pact with Qatar on 1 December.",
+      "note": "Four Syrian officers died at a Saudi naval base on 3 December; a joint inquiry is open. Houthis claim strikes on Riyadh airport and a pipeline.",
       "details": "Saudi Arabia is fighting a renewed war with Yemen's Houthis alongside its role as a US partner in the Iran war. On 1 December it signed a defence cooperation agreement with Qatar in Riyadh, which Al Jazeera reports includes a collective-defence clause. The same day, three Yemeni military sources told AFP that a Houthi missile attack on Al-Thuwaylah, near the border in southern Saudi Arabia, killed at least 60 Yemeni government soldiers; Houthi media say Saudi strikes then hit Sanaa and Hodeidah, which the coalition has not confirmed (France 24).\n\nPakistan began deploying troops to the kingdom in late November to bolster its defences, saying they will not strike inside Yemen (Al Jazeera). A Houthi drone set a small fire at a civilian gas plant in Khamis Mushait on 30 November, and on 1 December the coalition said it destroyed two cruise missiles aimed at the Riyadh area. On 30 November the Houthis said they had sent a ceasefire proposal through Oman; Riyadh has not responded publicly.",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     {
       "name": "UAE",
@@ -129,9 +129,9 @@
       "risk": 25,
       "level": "ELEVATED",
       "alignment": "neutral",
-      "note": "Is deploying troops to Saudi Arabia after Houthi attacks, its military said on 29 November, while keeping its US-Iran mediator role.",
+      "note": "Its defence minister said on 3 December that Pakistani forces arriving in Saudi Arabia will respond to Houthi attacks with Saudi forces.",
       "details": "Pakistan has moved from pledges to forces. Its military's media wing said on 29 November, in a statement issued after a send-off ceremony, that troops are deploying to Saudi Arabia to carry out assigned duties on Saudi territory, after Houthi attacks on the kingdom; it gave no numbers or location, and Pakistan has ruled out attacking the Houthis inside Yemen (Arab News). It sent fighter jets in April, and on 27 November its ministers met Saudi and Turkish counterparts in Islamabad under the Mecca defence pact, which Turkey has now ratified.\n\nAt the same time Islamabad keeps its mediator role: at a 16 November regional meeting attended by Iran's foreign minister, Foreign Minister Dar said Pakistan will pursue US-Iran diplomacy (Associated Press). Fighting with the Taliban on its western border continues.",
-      "as_of": "2026-11-29"
+      "as_of": "2026-12-04"
     },
     {
       "name": "Vatican",
@@ -204,9 +204,9 @@
       "risk": 50,
       "level": "HIGH",
       "alignment": "neutral",
-      "note": "Kataib Hezbollah has left about 70% of its Jurf al-Sakhar area; Baghdad is moving Kurdish crossings and oil under federal control.",
+      "note": "Baghdad and Erbil agreed on 2 December to settle three of four disputes, a week after federal forces took two Kurdish-run crossings.",
       "details": "Baghdad is pressing state authority on two fronts with open US backing. In Jurf al-Sakhar, Kataib Hezbollah's stronghold 60 km south-west of the capital, a joint force entered on 20 November under a negotiated compromise; by 27 November the group had withdrawn from about 70% of the area it held, letting army and police advance under a new command reporting to the prime minister (The New Arab). Accounts differ on who brokered the deal.\n\nPrime Minister al-Zaidi also moved to put the Kurdish region's border crossings and several oil fields under federal control; the supreme court ruled federal forces may deploy on all borders, two Kurdish-region crossings were closed on 26 November and thousands of Kurds protested. On 27 November Trump said the US backs his drive to stop oil smuggling and bring all weapons under state control (Al Jazeera). Iraq has also shut more crossings with Iran under US pressure. A drone hit the Khor Mor gas field earlier in November.",
-      "as_of": "2026-11-28"
+      "as_of": "2026-12-04"
     },
     {
       "name": "Kuwait",
@@ -234,8 +234,8 @@
       "risk": 46,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "An Iranian attack set fire to a civilian industrial site on 21 November; air defences intercepted several other attacks.",
-      "details": "Bahrain hosts the US Navy's Fifth Fleet and has been attacked repeatedly since the war began in February. After a lull of several weeks, Iranian drones and missiles have targeted it again since 13 November. On 21 November its air defences intercepted several attacks, but the Interior Ministry said one caused a fire at a civilian industrial facility, which it did not name, with material damage. Iran's Guard said it targeted US Patriot radars at two bases. The Gulf Cooperation Council and Jordan condemned the attack.",
+      "note": "An Iranian attack on 21 November set fire to a civilian industrial site and injured two people, one critically, the Interior Ministry said.",
+      "details": "Bahrain hosts the US Navy's Fifth Fleet and has been attacked repeatedly since the war began in February. After a lull of several weeks, Iranian drones and missiles have targeted it again since 13 November. On 21 November its air defences intercepted several attacks, but one caused a fire at a civilian industrial facility, which the government did not name. The Interior Ministry first reported material damage only, then said on 22 November that two people were injured: a Bahraini citizen, in stable condition, and a Pakistani resident, in critical condition (Kurdistan24). Iran's Guard said it targeted US Patriot radars at two bases. The Gulf Cooperation Council and Jordan condemned the attack.",
       "as_of": "2026-11-22"
     },
     {
@@ -285,8 +285,8 @@
       "risk": 36,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-11-30",
-      "note": "Urged Ukraine to show restraint in the Baltic after its strikes on Russian ships, while approving €11.6 billion for Ukraine in its 2027 budget.",
+      "as_of": "2026-12-04",
+      "note": "Summoned Russia's ambassador on 3 December over the drone strike that damaged its Kyiv embassy; Pistorius called it provocative.",
       "details": "Germany is trying to keep Ukraine's war from spreading to the Baltic Sea. Der Spiegel reported on 29 November that Defence Minister Pistorius privately warned his Ukrainian counterpart on 23 November that strikes on Russian ships there risk escalation with NATO and could erode German support; publicly he affirmed Ukraine's right to hit military targets, and Chancellor Merz and Foreign Minister Wadephul urged caution (Kyiv Post). The Bundestag approved €11.6 billion for Ukraine in the 2027 budget on 27 November.\n\nOn Iran, a Germany-Qatar statement on 21 November urged Tehran to stop arming the Houthis and keep Hormuz open; Iran protested to Qatar. At home, prosecutors arrested a former BND chief on suspicion of espionage in October, and Germany joins Lithuania, Poland and Bulgaria in a planned joint investigation into arson attacks on Starlink sites."
     },
     {
@@ -305,10 +305,10 @@
       "risk": 40,
       "level": "HIGH",
       "alignment": "neutral",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-04",
       "stale_ok": false,
-      "note": "An ISIS-blamed suicide attack killed two security personnel in Hasakah on 25 November; Damascus weighs sending troops to defend Saudi Arabia.",
-      "details": "Syria is weighing a military role in the Gulf war while fighting an ISIS insurgency at home. On 10 November the New York Times reported, citing three officials, that Damascus is weighing sending thousands of troops to Saudi Arabia and Yemen against the Houthis, possibly under the Mecca defence pact; no decision has been reported. Reuters reported on 23 November that the US is weighing a first training mission with Syria's army.\n\nOn 25 November a suicide attack blamed on ISIS killed two security personnel at a checkpoint in Hasakah province; four attackers died (Al Jazeera). Syria said on 3 November it arrested a Hezbollah-linked cell planning to attack the Homs refinery. Relations with Jordan soured after Jordanian air strikes in southern Syria in October."
+      "note": "Four Syrian officers, including the naval commander, were killed at a Saudi base on 3 December; Syrian officials blame a Houthi strike, and a joint inquiry is open.",
+      "details": "Syria is taking a military role in the Gulf war while fighting an ISIS insurgency at home. On 10 November the New York Times reported, citing three officials, that Damascus is weighing sending thousands of troops to Saudi Arabia and Yemen against the Houthis, possibly under the Mecca defence pact; no decision on troops has been reported. Syrian military advisers deployed under an early-November defence agreement, and on 3 December four Syrian officers, including the naval commander, were killed at a Saudi naval base during a joint exercise; Syria's ministry called it an accidental error, a joint committee is investigating, and four Syrian officials told Reuters a Houthi strike killed them (BBC). Reuters reported on 23 November that the US is weighing a first training mission with Syria's army.\n\nOn 25 November a suicide attack blamed on ISIS killed two security personnel at a checkpoint in Hasakah province; four attackers died (Al Jazeera). Syria said on 3 November it arrested a Hezbollah-linked cell planning to attack the Homs refinery."
     },
     {
       "name": "Chad",
@@ -327,9 +327,9 @@
       "risk": 30,
       "level": "ELEVATED",
       "alignment": "neutral",
-      "note": "Plans to repeal the law barring sanctions backers from office, after renewing military ties with the US on 18 November.",
+      "note": "Opposition leader Edmundo Gonzalez returned from exile on 3 December and was met by crowds; no arrest was reported.",
       "details": "Venezuela has been governed since January by interim leader Delcy Rodríguez, Nicolás Maduro's former vice-president, with Washington's backing after US special forces captured Maduro and took him to New York for trial.\n\nOn 18 November US Defence Secretary Pete Hegseth made an unannounced stop in Caracas and announced renewed US-Venezuelan military cooperation against drug traffickers. On 26 November National Assembly speaker Jorge Rodríguez said the 2024 law that barred people who backed foreign sanctions from public office, and allowed their assets to be seized, will be repealed, with approval expected the following week (BBC, Al Jazeera). Opposition leader María Corina Machado has returned from exile and is organising neighbourhood assemblies, but hundreds of political prisoners remain held and no election date has been set.\n\nThe US interest is oil and a Caribbean security footprint; the risk is that the arrangement entrenches the old state apparatus.",
-      "as_of": "2026-11-28"
+      "as_of": "2026-12-04"
     },
     {
       "name": "Ukraine",
@@ -347,8 +347,8 @@
       "risk": 30,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-11-23",
-      "note": "Presented evidence on the Guard's supermarket cyberattacks to EU ministers on 16 November and expects sanctions at the 14 December Council.",
+      "as_of": "2026-12-04",
+      "note": "Summoned Russia's envoy on 4 December after Moscow protested a Macron-Burnham call transcript Paris calls a forgery; signed a nuclear-deterrence declaration with Denmark.",
       "details": "France made Europe's first government attribution of a large Iranian cyber-sabotage campaign: Foreign Minister Jean-Noel Barrot said the Revolutionary Guard was behind attacks in October that raised fridge temperatures at hundreds of French supermarkets, and the Paris prosecutor requested arrest warrants for two officials. On 16 November Barrot presented the evidence to EU foreign ministers, said a very large majority backed a response and said he hopes sanctions will be adopted at the 14 December Council; he also announced a 4 December Paris conference on Russia's shadow fleet (French foreign ministry statement).\n\nOn Ukraine, France is one of five European governments named to represent Europe at future talks. It held a first joint forward-deterrence exercise with Sweden on 16-18 November and has pledged forces and air defences to protect Saudi Arabia's Yanbu port."
     },
     {
@@ -367,8 +367,8 @@
       "risk": 42,
       "level": "HIGH",
       "alignment": "ally",
-      "as_of": "2026-12-01",
-      "note": "Warsaw says Trump reaffirmed Article 5 in a 29 November call; two unnamed Polish officials say Poland would defend the Baltics without waiting for NATO.",
+      "as_of": "2026-12-04",
+      "note": "The Kremlin warned on 3 December of 'symmetrical actions' if Poland shoots down Russian missiles over Ukraine; NATO allies remain split.",
       "details": "Poland is the front-line host of the allied effort for Ukraine and the NATO state most exposed to Russian spillover. Russian cruise missiles fell on Polish soil on 20 November, which Prime Minister Tusk called an intentional provocation timed to the Coalition of the Willing's KOALICJA 26.2 exercise, and a drone crossed the Lublin region on 23 November. Warsaw then announced a no-fly zone at least 10 km deep along its Ukraine border, and NATO assigned it an AWACS aircraft.\n\nAfter a 29 November call, President Nawrocki's aide said Trump reaffirmed Article 5 and that the United States will site Europe's first PAC-3 missile service centre in Poland; no US readout was published. On 30 November two senior Polish officials told Onet that Poland would send troops to defend the Baltic states without waiting for Article 5."
     },
     {
@@ -433,8 +433,8 @@
       "name": "Iran",
       "flag": "🇮🇷",
       "goal": "Convert control of the Strait into sanctions relief and compensation, with Washington moving first.",
-      "move": "Denies the drone attack that killed two Italians in Kuwait and vows to break the blockade as the US disables a ship leaving Bandar Abbas.",
-      "as_of": "2026-11-28",
+      "move": "Keeps hitting ships leaving Hormuz, US officials told the NYT, while its armed forces chief threatens regional oil terminals if Iran's own energy sites are hit.",
+      "as_of": "2026-12-04",
       "details": "Tehran's line is denial at home and defiance at sea. After the 26 November drone attack that killed two Italian technicians in Kuwait, its armed forces said no operation had been conducted and the foreign minister called the incident 'suspicious' and offered a joint investigation; Kuwait summoned its ambassador anyway, and Italy says the drone was Iranian-made. When US aircraft disabled the Pacific Archer after it left Bandar Abbas on 26 November, the navy commander promised to break the blockade, and Iranian commanders made claims about striking USS Abraham Lincoln that CENTCOM called fabricated. Iran offers to reopen Hormuz within two days only if the US ends hostilities, the blockade and sanctions first, and Qatari mediation has not produced formal talks.",
       "color": "var(--c-iran)"
     },
@@ -442,8 +442,8 @@
       "name": "Russia",
       "flag": "🇷🇺",
       "goal": "Absorb strikes on export infrastructure without acknowledging damage, while keeping the war's economic pressure pointed at Ukraine through winter.",
-      "move": "Commissioned a nuclear submarine it says carries Zircon missiles and wants oil included in Ukraine's proposed Black Sea ceasefire, while its Libya convoy turned back.",
-      "as_of": "2026-11-28",
+      "move": "Warns Poland against interceptions, uses a transcript Paris and London call forged to question European talks, and claims a Ukrainian plan to isolate Kaliningrad.",
+      "as_of": "2026-12-04",
       "details": "Moscow is answering pressure with display and conditions. On 27 November Putin attended the commissioning of the Yasen-M submarine Perm, which Moscow says is the first armed with Zircon missiles, and promised five more nuclear submarines by 2030. When Kyiv proposed a Black Sea ceasefire to protect grain exports, Russia's position was that oil shipments must be included and Ukraine should stop striking its oil sector; Kyiv says that belongs in an energy ceasefire. Its foreign ministry accused Latvia of obstructing grain transit and, without evidence, of helping Ukrainian drones. The cost side is visible: a convoy to Libya turned back after the Merkury sinking, drones keep reaching the Moscow region, and refinery damage has extended the jet fuel export ban to March 2027. The prisoner exchange agreed in Abu Dhabi has not taken place.",
       "color": "var(--c-ukraine-war)"
     },
@@ -565,9 +565,9 @@
       "flag": "🇧🇭",
       "color": "var(--c-amber)",
       "goal": "Keep the Fifth Fleet’s home port out of the exchange while the war is fought from its neighbours’ soil.",
-      "move": "An Iranian strike set a civilian industrial site in Sitra ablaze on 21 November; the Guard claimed hits on US radars.",
+      "move": "Joined Britain, the US and Denmark at the UN Security Council on 3 December in condemning Iranian attacks on shipping.",
       "details": "Bahrain hosts the US Fifth Fleet and spent most of this war as the quietest of the exposed Gulf states. That changed in November: US forces downed two Guard drones aimed at Bahrain on 13 November, its air defences intercepted more on 15 and 18 November, and on 21 November an Iranian strike set fire to a civilian industrial facility in Sitra. The Guard said it hit US Patriot radars at the al-Riffa and Awali bases (Al Jazeera).\n\nManama has condemned the attacks and holds Iran responsible, but its options remain interception, statements and reliance on the US response.",
-      "as_of": "2026-11-23"
+      "as_of": "2026-12-03"
     },
     {
       "name": "South Korea",

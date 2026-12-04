@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Russian strikes killed 25 across Ukraine on 2 December; UKMTO confirmed a projectile hit a ship leaving Hormuz; a Houthi missile was downed over Riyadh."
+      "currentLabel": "US officials say fire around Hormuz is the most intense since summer; four Syrian officers died at a Saudi base in a disputed incident; Russian raids on Kyiv continue."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "Washington no longer seeks an Iran deal; NATO split on shooting down Russian missiles over Ukraine; Kim left China with no joint statement published."
+      "currentLabel": "The Kremlin threatens Poland over interceptions; US officials say US forces hit Iranian air defences; Britain, the US, Denmark and Bahrain condemned Iranian attacks on shipping at the UN."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "A WSJ report says Russian experts help Iran with ICBM engine technology; the Pentagon says China tested a space weapon; no nuclear test or posture change."
+      "currentLabel": "Five died in an accident at Russia's Sarov weapons centre, which says there is no threat to people or the environment; Seoul says North Korea's nuclear submarine is nearly built."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "NATO ministers split over intercepting Russian missiles over Ukraine; a Pentagon Arctic draft presses Canada and the UK to spend more."
+      "currentLabel": "Denmark joined France's nuclear-deterrence offer; Russia targets Paris and London with a forged call; NATO remains split on intercepting over Ukraine."
     }
   ]
 }

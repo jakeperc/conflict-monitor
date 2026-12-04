@@ -443,6 +443,13 @@
       "t": "106 facilitated transits in four days",
       "s": "106 facilitated transits on 15-18 Nov, about 26.5 a day (independent monitoring cited by The Swedish Club, via gCaptain 24 Nov). A different basis from the Lloyd's List non-Iranian weekly counts, so not directly comparable",
       "k": "info"
+    },
+    {
+      "d": "2026-11-25",
+      "v": 48.4,
+      "t": "339 transits in a week (UKMTO)",
+      "s": "339 inbound and outbound transits in the seven days to 25 Nov, about 48 a day, up from 263 the week before and about 65% below pre-war (UKMTO weekly overview via gCaptain, 3 Dec). An all-transits count on a different basis from the Lloyd's List and facilitated-transit points, so not directly comparable",
+      "k": "info"
     }
   ]
 }

@@ -51307,6 +51307,37 @@
     "is_chapter_divider": false
   },
   {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "shipping",
+      "mediterranean",
+      "gray-zone",
+      "egypt"
+    ],
+    "event_date": "2026-11-11",
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "The sanctioned Russian ro-ro ship Baltic Leader is presumed sunk off Egypt after a distress call on 11 November, Reuters reported on 30 November; a European security source and a maritime source said it was likely attacked by small craft and drones. Its 15 crew were rescued. Nobody has claimed it.",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/russian-cargo-ship-feared-sunk-near-egypt-after-crew-rescued/",
+        "published_date": "2026-12-01"
+      }
+    ],
+    "id": "2026-11-11-the-sanctioned-russian-roro-ship-baltic"
+  },
+  {
     "id": "2026-11-12-russia-attacked-kyiv-overnight-with-ballistic",
     "event_date": "2026-11-12",
     "source_time": null,
@@ -60892,6 +60923,36 @@
     "id": "2026-11-30-the-bank-of-england-said-on"
   },
   {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "estonia",
+      "sabotage",
+      "gray-zone"
+    ],
+    "event_date": "2026-11-30",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "An intruder tried to break into Estonian drone maker Threod Systems on 30 November, two weeks after an arson attempt there that Estonia blamed on Russia's GRU; a guard stopped him. Estonia's prosecutor said investigators are working on the hypothesis that Russian intelligence ordered it.",
+    "sources": [
+      {
+        "name": "Euromaidan Press",
+        "url": "https://euromaidanpress.com/2026/12/03/estonian-drone-maker-for-ukraine-is-targeted-for-second-time-in-month-guard-stops-intruder-day-before-estonia-shuts-its-border-with-russia/",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-11-30-an-intruder-tried-to-break-into"
+  },
+  {
     "id": "2026-12-01-irans-revolutionary-guards-navy-said-on",
     "source_time": null,
     "body": "",
@@ -61917,6 +61978,35 @@
     "source_time": null,
     "body": "",
     "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "moldova",
+      "transnistria"
+    ],
+    "event_date": "2026-12-01",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Sixteen countries at the South-Eastern Europe Defence Ministerial in Slovenia signed a declaration including Moldova's demand for the unconditional withdrawal of Russian troops from Transnistria, Moldova's defence ministry said on 2 December.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/moldovas-call-for-russian-troop-withdrawal-from-transnistria-included-in-regional-defense-declaration/",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-01-sixteen-countries-at-the-south-eastern"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
     "timeline_visibility": true,
     "chapter_label": null,
     "chapter_kicker": null,
@@ -62426,6 +62516,162 @@
     "chapter_kicker": null,
     "is_chapter_divider": false,
     "tags": [
+      "kosovo",
+      "balkans",
+      "expulsion",
+      "gray-zone"
+    ],
+    "event_date": "2026-12-02",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "secondary-flashpoints"
+    ],
+    "headline": "Kosovo expelled an official of Russia's office in Pristina and two staff of the UN mission UNMIK on 2 December, giving them 48 hours to leave and barring their return, citing threats to its security; it gave no evidence.",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92000",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-02-kosovo-expelled-an-official-of-russias"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "russia",
+      "sanctions",
+      "arrest",
+      "gray-zone"
+    ],
+    "event_date": "2026-12-02",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "russia-ukraine-war"
+    ],
+    "headline": "US authorities arrested Mikhail Akinchenko, a Washington correspondent for Russian state TV's Channel One, on 2 December over alleged payments from a sanctioned entity without a Treasury licence, citing a Homeland Security statement, The Moscow Times reported; Russia's embassy protested.",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/03/u-s-arrests-russian-state-tv-reporter-accusing-him-of-sanctions-violations-a812438",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-02-us-authorities-arrested-mikhail-akinchenko-a"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "iraq",
+      "kurdistan"
+    ],
+    "event_date": "2026-12-02",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "headline": "Baghdad and Erbil agreed to settle three of four long-running disputes in talks brokered by Iraq's judicial council head, with US envoy Tom Barrack reportedly taking part, a week after federal forces took over two Kurdish-run border crossings.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues",
+        "published_date": "2026-12-02"
+      }
+    ],
+    "id": "2026-12-02-baghdad-and-erbil-agreed-to-settle"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "us-military",
+      "drones",
+      "shipping",
+      "blockade"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 3,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "The New York Times reported, citing unnamed US officials, that US-Iranian fire around Hormuz is at its most intense since the summer: Iran has struck at least 15 merchant ships leaving under US protection since mid-November and downed eight US drones in a month, and US forces have hit several Iranian air-defence installations in the past 10 days, the Times of Israel relayed. Locations were not given.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/us-iran-fighting-around-hormuz-said-to-reach-highest-intensity-since-summer/",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-the-new-york-times-reported-citing-unnamed"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "saudi-arabia",
+      "syria",
+      "houthis",
+      "missile"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping",
+      "iran-hormuz"
+    ],
+    "headline": "Four Syrian military officers, including Syria's naval commander, were killed at a naval base in Saudi Arabia on 3 December during a joint exercise, Syrian and Saudi authorities said; Syria's defence ministry called it an accidental error and a Saudi spokesman said a joint committee will determine the cause, while four Syrian officials told Reuters a Houthi strike killed them. The Houthis claimed missile attacks on Saudi bases.",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-four-syrian-military-officers-including-the"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
       "saudi-arabia",
       "houthis",
       "missile"
@@ -62669,6 +62915,543 @@
     "id": "2026-12-03-us-congressman-gregory-meeks-said-nvidia",
     "lenses": [
       "bilateral-us-china"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "threat",
+      "energy",
+      "oil-terminals"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "Iran's armed forces chief of staff Ali Abdollahi said on state TV on 3 December that if Iran's power plants, gas plants or refineries are attacked, Iran will hit energy infrastructure across the region, including oil terminals; Iran's foreign ministry called the US blockade an act of aggression.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/us-iran-fighting-around-hormuz-said-to-reach-highest-intensity-since-summer/",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-irans-armed-forces-chief-of-staff-ali"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "un",
+      "shipping",
+      "imo",
+      "seafarers"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "red-sea-shipping"
+    ],
+    "headline": "The UN Security Council held a high-level debate on protecting seafarers on 3 December; Guterres said the IMO has confirmed 150 attacks on commercial ships in the Middle East this year, with at least 26 seafarers dead. The US, Britain, Denmark and Bahrain condemned Iranian attacks on shipping.",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612040201",
+        "published_date": "2026-12-04"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/imo-confirms-more-than-150-ship-incidents-as-attacks-surge-around-strait-of-hormuz/",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-the-un-security-council-held-a"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "saudi-arabia",
+      "houthis",
+      "claim",
+      "oil"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping",
+      "markets-risk-transmission"
+    ],
+    "headline": "The Houthis claimed attacks on 3 December on Riyadh's King Khalid airport, a pumping station on the East-West crude pipeline, a power plant at al-Shuqaiq and two army camps in Jazan and Asir; Saudi authorities did not immediately respond.",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-the-houthis-claimed-attacks-on-riyadhs"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "pakistan",
+      "saudi-arabia",
+      "houthis",
+      "posture"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping",
+      "secondary-flashpoints"
+    ],
+    "headline": "Pakistan's defence minister Khawaja Asif said Pakistani forces will respond to Houthi attacks in cooperation with Saudi forces and take all possible measures to defend the kingdom, as Pakistani units arrive in Saudi Arabia under the two countries' defence pact.",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/pakistan-hints-imminent-military-action-against-houthis",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-pakistans-defence-minister-khawaja-asif-said"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "israel",
+      "coalition"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza",
+      "iran-hormuz"
+    ],
+    "headline": "Gadi Eisenkot's coalition partners met without Naftali Bennett late on 3 December and agreed to form a government 'as soon as possible', but stopped short of saying Eisenkot is ready to seek parliament's approval before Sunday's deadline.",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/eisenkot-closer-forming-israel-govt-after-bennett-blunder",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-eisenkots-bloc-met-without-bennett-and"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "china",
+      "satellite",
+      "export-controls"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "us-brics-rivalry"
+    ],
+    "headline": "The FT and CNBC reported that Iran's Revolutionary Guards used a Chinese-built satellite, with imagery analysed by an AI model trained on Nvidia chips, to image US bases before and after Iranian strikes in March, Iran International relayed; China's foreign ministry denied the report and Nvidia said the chips were sold within export rules.",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612030232",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-the-ft-and-cnbc-reported-that-irans",
+    "lenses": [
+      "crink",
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "russia",
+      "nuclear",
+      "accident",
+      "wmd"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "developing",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Five people were killed in an accident at a non-nuclear production site of Russia's Federal Nuclear Centre in Sarov, the country's key nuclear-weapons research town, regional emergency officials said; the centre said on 4 December that it happened in the evening during planned work and posed no threat to fissile materials, people or the environment. The cause is being established.",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+        "published_date": "2026-12-04"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-03-five-people-were-killed-in-an"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "poland",
+      "nato",
+      "threat",
+      "air-defence"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "headline": "Kremlin spokesman Dmitry Peskov said on 3 December that if Poland shoots down Russian missiles over Ukraine, Russia would be forced to take 'symmetrical actions', calling it a very confrontational step; he did not say what they would be.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/kremlin-threatens-symmetrical-actions-if-poland-shoots-down-russian-missiles-over-ukraine/",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-kremlin-spokesman-dmitry-peskov-said-on",
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "disinformation",
+      "france",
+      "uk",
+      "gray-zone",
+      "diplomatic"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "headline": "Russia summoned the British and French ambassadors on 3 December over a purported transcript of a Macron-Burnham call that Paris called a 'crude forgery' and London called fake; Lavrov said he believed it authentic without giving evidence. France summoned Russia's charge d'affaires on 4 December.",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
+        "published_date": "2026-12-03"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+        "published_date": "2026-12-04"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-russia-summoned-the-british-and-french",
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "germany",
+      "diplomatic",
+      "kyiv"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Germany summoned Russia's ambassador on 3 December over the drone strike that damaged its Kyiv embassy; Defence Minister Pistorius called it dangerous and provocative, while Foreign Minister Wadephul said it was unclear whether the damage was intentional. Russia denies responsibility.",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/03/germany-summons-russian-ambassador-after-provocative-attack-near-embassy-in-kyiv-a812442",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-germany-summoned-russias-ambassador-on-3"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "nuclear",
+      "deterrence",
+      "france",
+      "denmark"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "headline": "Denmark signed a declaration of intent with France on nuclear-deterrence cooperation in Paris on 3 December, joining about a dozen European allies under France's offer of joint exercises and possible short-term deployment of nuclear-capable assets; Copenhagen says no nuclear weapons will be based in Denmark.",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/france/20261203-denmark-to-sign-nuclear-deterrence-scheme-with-france",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-denmark-signed-a-declaration-of-intent",
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "space",
+      "satellites",
+      "sanctions"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "sanctions-financial-warfare"
+    ],
+    "headline": "Russia launched a new batch of Rassvet satellites for its Starlink rival on 3 December, the day after Britain sanctioned the operator, The Moscow Times reported; the company did not say how many.",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/03/russia-launches-new-satellites-for-starlink-rival-after-u-k-sanctions-a812439",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-russia-launched-a-new-batch-of"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "venezuela",
+      "opposition"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "headline": "Edmundo Gonzalez, whom the US recognised as winner of Venezuela's 2024 election, returned from two years of exile in Spain on 3 December and was met by crowds and Maria Corina Machado; no arrest was reported.",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+        "published_date": "2026-12-04"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-edmundo-gonzalez-whom-the-us-recognised"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "serbia",
+      "balkans",
+      "election"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "headline": "Serbia's ruling SNS said it will field no candidate in the 27 December presidential election, Politico reported on 4 December; Vucic accused the student-led list of 'revolutionary terror'.",
+    "sources": [
+      {
+        "name": "Politico",
+        "url": "https://www.politico.eu/article/serbia-aleksandar-vucic-party-boycott-president-election/",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-03-serbian-president-vucics-party-said-it"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "shadow-fleet",
+      "sanctions",
+      "france",
+      "uk"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "developing",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "russia-ukraine-war"
+    ],
+    "headline": "France and Britain were due to host about 40 countries in Paris on 4 December on Russia's shadow fleet; beforehand, Foreign Minister Barrot said they would advance plans for a 'reverse maritime services ban' sanctioning countries whose ships keep supplying Russia with petroleum products.",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-04-france-and-britain-hosted-about-40"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "north-korea",
+      "submarine",
+      "nuclear"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "headline": "South Korea's Defence Intelligence Agency said North Korea's first nuclear-powered submarine, an 8,700-ton boat, has reached the final stage of exterior construction, in a reply disclosed by a lawmaker on 4 December.",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/04/asia-pacific/north-korea-nuclear-submarine/",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-04-south-koreas-defence-intelligence-agency-said",
+    "lenses": [
+      "crink"
     ]
   }
 ]

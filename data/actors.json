@@ -6,9 +6,9 @@
       "risk": 82,
       "level": "EXTREME",
       "alignment": "adversary",
-      "note": "Its army chief threatened regional oil terminals on 3 December; US officials say it has struck at least 15 ships leaving Hormuz since mid-November.",
+      "note": "Mehr says Iran downed the US F-16 lost on 4 December, while its military command blames US friendly fire; Hormuz conditions called non-negotiable.",
       "details": "Iran is contesting the blockade in words and, its rivals say, with drones. On 26 November US aircraft disabled the Palau-flagged Pacific Archer in the Gulf of Oman after it left Bandar Abbas, CENTCOM said; by Al Jazeera's count it is at least the 15th ship disabled since April. The next day navy commander Shahram Irani said on state television that Iran would break the blockade and drive US forces out of the region's waters, and the Guard claimed two tankers on an 'unauthorised' route hit a mine or turned back (Al Jazeera).\n\nOn 26 November a drone attack killed two Italian technicians at an air-defence site in Kuwait. Kuwait summoned Iran's ambassador on 27 November and Italy's foreign minister said the drone was Iranian-made; Iran denies launching it and offered a joint investigation (The New Arab, Al Jazeera). CENTCOM called an Iranian commander's claim of hitting USS Abraham Lincoln false (Arab News).\n\nOn 23 November the foreign ministry said Hormuz could reopen within two days if the US ends hostilities, the blockade and sanctions. US officials told The New York Times (relayed 3 December) that US forces hit several Iranian air-defence installations in the past 10 days; locations were not given.",
-      "as_of": "2026-12-04"
+      "as_of": "2026-12-05"
     },
     {
       "name": "Israel",
@@ -16,9 +16,9 @@
       "risk": 80,
       "level": "EXTREME",
       "alignment": "ally",
-      "note": "All six of Bennett's MPs broke with him on 3 December to keep negotiating with Eisenkot, whose 48-seat bloc faces a 6 December deadline.",
+      "note": "Eisenkot said on 4 December he will present a government next week and rejected Netanyahu's unity offer; its army says it killed six gunmen.",
       "details": "President Herzog gave opposition leader Gadi Eisenkot the mandate to form a government on 7 November. Likud-Yashar unity talks collapsed on 22 November over who would lead. On 28 November Netanyahu publicly offered Eisenkot the first turn as prime minister in a rotating unity government, with himself as alternate. Eisenkot said he would test the offer's seriousness, talks began on 29 November with a security briefing, and he pledged to announce a government by 6 December without using the 14-day extension (Al Jazeera, Times of Israel). On 1 December Eisenkot said he had coalition agreements with his main partners for a 48-seat minority government and aims to tell the president he can govern; no Knesset vote has been held (New York Times).\n\nNetanyahu remains caretaker prime minister with authority over military decisions, including on Iran. Strikes continue in Gaza and southern Lebanon; an Israeli strike on a Doctors Without Borders clinic in Gaza killed two staff on 27 November.",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     {
       "name": "Lebanon",
@@ -26,9 +26,9 @@
       "risk": 76,
       "level": "EXTREME",
       "alignment": "neutral",
-      "note": "Hezbollah rejects folding the framework agreement with Israel into a new UN resolution, after President Aoun told it on 21 November to disarm.",
+      "note": "Hezbollah supporters protested for a fourth day over a weapons case sent to the Judicial Council; three soldiers were wounded by a grenade and gunfire.",
       "details": "President Aoun used his independence-eve speech on 21 November to call on Hezbollah to disarm, saying the era of weapons outside the state is over, to tell Iran to stop interfering and to demand Israel's withdrawal (Times of Israel). Disarmament talks have stalled over Hezbollah's refusal. With UNIFIL's current mandate running to the end of the year, Hezbollah leader Naim Qassem said on 29 November that any new international resolution must stay within resolution 1701 and the November 2024 ceasefire, and that a force outside that framework would be treated as an occupier; the Amal movement backs him (Arab News). Israel holds a self-declared zone about 10 km deep and continues strikes in the south.\n\nOCHA said on 30 October that more than 300,000 people displaced since March remained so; the board holds no newer figure.",
-      "as_of": "2026-11-29"
+      "as_of": "2026-12-04"
     },
     {
       "name": "USA",
@@ -36,9 +36,9 @@
       "risk": 64,
       "level": "HIGH",
       "alignment": "ally",
-      "note": "Disabled a blockade runner on 26 November and proposed tariffs on 14 economies including China; no US strike on Iranian territory since 17 November.",
-      "details": "On Iran, US jets struck a missile launch site on Qeshm on 17 November (BBC), and no strike on Iranian territory has been reported since. The blockade is enforced at sea: aircraft disabled the merchant ship Pacific Archer in the Gulf of Oman on 26 November (CENTCOM). The US told its citizens to leave Iran immediately on 25 November. Iran claims a US drone struck a fishing boat off Sirik on 29 November; the US has not commented. The Washington Post reports Iran used Starlink in attacks on US forces.\n\nOn trade, the US Trade Representative proposed tariffs of up to 20% on 14 economies on 25 November, including China, India, the EU, Japan and Taiwan, citing excess capacity (Al Jazeera). On 19 November Trump, Xi and Putin issued a Shenzhen declaration that nuclear war must never be fought, with no arms limits.",
-      "as_of": "2026-11-29"
+      "note": "Lost an F-16 near Hormuz on 4 December, cause under investigation; US officials say US forces have hit Iranian air defences.",
+      "details": "On Iran, US jets struck a missile launch site on Qeshm on 17 November (BBC). US officials told the New York Times (relayed 3 December) that US forces have since hit several Iranian air-defence installations, without giving locations, and an F-16 went down near Hormuz on 4 December; CENTCOM is investigating, and a US official told CBS a surface-to-air missile was the likely cause. The blockade is enforced at sea: aircraft disabled the merchant ship Pacific Archer in the Gulf of Oman on 26 November (CENTCOM). The US told its citizens to leave Iran immediately on 25 November. Iran claims a US drone struck a fishing boat off Sirik on 29 November; the US has not commented. The Washington Post reports Iran used Starlink in attacks on US forces.\n\nOn trade, the US Trade Representative proposed tariffs of up to 20% on 14 economies on 25 November, including China, India, the EU, Japan and Taiwan, citing excess capacity (Al Jazeera). On 19 November Trump, Xi and Putin issued a Shenzhen declaration that nuclear war must never be fought, with no arms limits.",
+      "as_of": "2026-12-04"
     },
     {
       "name": "China",
@@ -46,9 +46,9 @@
       "risk": 52,
       "level": "HIGH",
       "alignment": "adversary",
-      "note": "Says Taiwan's 28 November vote cannot change cross-strait trends and pledges to advance 'reunification'; reserves the right to answer the US tariff proposal.",
+      "note": "Reuters says it fired a satellite interceptor at a missile in late October; US officials told the NYT they suspect China-linked hackers in agency breaches.",
       "details": "In Taiwan's 28 November local elections the governing DPP won 10 of 22 races, its best result in a decade, while the opposition KMT held Taipei (Al Jazeera, BBC). China's Taiwan Affairs Office said the island's politics cannot change the direction of cross-strait exchanges and pledged to keep opposing independence and advance reunification (Al Jazeera). On trade, Beijing called the 25 November US tariff proposal unilateralism and said it reserves the right to respond; the truce measures run to 10 January 2027.\n\nOn China's periphery, the Philippine Coast Guard challenged a Chinese research ship off northern Luzon on 28 November (Japan Times), and Chinese state media showed a Chinese amphibious ship landing tanks at Cambodia's Ream base for a joint exercise. Xi hosted Trump and Putin in Shenzhen on 19 November.",
-      "as_of": "2026-11-29"
+      "as_of": "2026-12-04"
     },
     {
       "name": "Taiwan",
@@ -86,9 +86,9 @@
       "risk": 58,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "Withdrew from the four-country mediation group on Sudan on 2 December, saying its peace vision did not win consensus.",
-      "details": "The UAE sits on several of the board's tracks. On 2 December it withdrew from the four-country mediation group on Sudan it shared with the US, Saudi Arabia and Egypt, effective immediately, saying its vision for peace 'did not win consensus' (Al Jazeera). It hosted the US-mediated Russia-Ukraine talks in Abu Dhabi on 10-11 November, which agreed the war's largest prisoner exchange (The Guardian).\n\nIts shipping is exposed in the Strait: on 17 November the LPG tanker Tara Gas, managed by ADNOC Logistics & Services, was hit by a projectile north of Khasab; one crew member is missing and 11 were injured (Reuters, via gCaptain).\n\nOn 19 November Somalia ordered the UAE ambassador out and accused Abu Dhabi of an 'open invasion' of its sovereignty (Al Jazeera).",
-      "as_of": "2026-12-02",
+      "note": "UKMTO says unknown projectiles hit tankers 9 and 18 nautical miles off Fujairah on 4 and 5 December; some crew were injured.",
+      "details": "Tankers are now being hit off its east coast: UKMTO says an unknown projectile hit a tanker 9 nautical miles east of Fujairah on 4 December, injuring some crew, and another 18 miles east of Fujairah on 5 December; no attacker was named.\n\nThe UAE sits on several of the board's tracks. On 2 December it withdrew from the four-country mediation group on Sudan it shared with the US, Saudi Arabia and Egypt, effective immediately, saying its vision for peace 'did not win consensus' (Al Jazeera). It hosted the US-mediated Russia-Ukraine talks in Abu Dhabi on 10-11 November, which agreed the war's largest prisoner exchange (The Guardian).\n\nIts shipping is exposed in the Strait: on 17 November the LPG tanker Tara Gas, managed by ADNOC Logistics & Services, was hit by a projectile north of Khasab; one crew member is missing and 11 were injured (Reuters, via gCaptain).\n\nOn 19 November Somalia ordered the UAE ambassador out and accused Abu Dhabi of an 'open invasion' of its sovereignty (Al Jazeera).",
+      "as_of": "2026-12-05",
       "stale_ok": false
     },
     {
@@ -129,7 +129,7 @@
       "risk": 25,
       "level": "ELEVATED",
       "alignment": "neutral",
-      "note": "Its defence minister said on 3 December that Pakistani forces arriving in Saudi Arabia will respond to Houthi attacks with Saudi forces.",
+      "note": "Separatists took about 30 hostages, foreigners among them, at the Reko Diq mine on 4 December; Sharif offered in Tehran to revive the US-Iran truce.",
       "details": "Pakistan has moved from pledges to forces. Its military's media wing said on 29 November, in a statement issued after a send-off ceremony, that troops are deploying to Saudi Arabia to carry out assigned duties on Saudi territory, after Houthi attacks on the kingdom; it gave no numbers or location, and Pakistan has ruled out attacking the Houthis inside Yemen (Arab News). It sent fighter jets in April, and on 27 November its ministers met Saudi and Turkish counterparts in Islamabad under the Mecca defence pact, which Turkey has now ratified.\n\nAt the same time Islamabad keeps its mediator role: at a 16 November regional meeting attended by Iran's foreign minister, Foreign Minister Dar said Pakistan will pursue US-Iran diplomacy (Associated Press). Fighting with the Taliban on its western border continues.",
       "as_of": "2026-12-04"
     },
@@ -194,8 +194,8 @@
       "risk": 26,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-11-29",
-      "note": "Sanctioned the Houthis and four leaders over Red Sea and Saudi attacks, and says it is working at the UN to cut their arms supply.",
+      "as_of": "2026-12-04",
+      "note": "Its defence secretary backed Poland's push to intercept Russian missiles over Ukraine; with France it called Russia's forged-call claims 'a new low'.",
       "details": "Britain is engaged on both of the board's main fronts. It sanctioned the Houthi movement and four senior officials, including its interior minister and security chief, over attacks on Bab al-Mandeb shipping and Saudi civilian infrastructure, and RAF jets fly defensive missions over Saudi Arabia (Al Jazeera). On 29 November a government spokesperson said London is working through the UN Security Council to restrict weapons flows to the Houthis (Arab News).\n\nOn Iran, it joined the EU on 20 November in demanding an end to hybrid attacks in Europe and signed a pledge against Hormuz transit tolls. The Financial Times reported that US forces repelled about six drones over RAF Lakenheath on 13 November, with Iran suspected. A US Army member arrested near Gloucester on 10 November on suspicion of spying for Russia has not been reported charged."
     },
     {
@@ -244,8 +244,8 @@
       "risk": 32,
       "level": "ELEVATED",
       "alignment": "neutral",
-      "as_of": "2026-11-29",
-      "note": "Two Libyan naval officers died after Ukraine's 22 November drone attack on a Russian corvette at Benghazi; the east seeks a UN probe.",
+      "as_of": "2026-12-02",
+      "note": "Tripoli recalled its ambassador to Ukraine on 29 November over the Benghazi drone strike; Russia summoned Libya's ambassador on 2 December.",
       "details": "Libya has become a theatre of the Russia-Ukraine war. On 22 November the Russian navy corvette Merkury was struck at the Benghazi naval base, held by Khalifa Haftar's forces; satellite imagery showed it capsized. Zelensky confirmed on 23 November that Ukraine carried out the attack with naval drones. Two Libyan National Army naval officers died of their wounds on 24 November and ten were injured; the LNA vowed to retaliate (Al Jazeera).\n\nThe eastern administration filed a complaint with the UN General Assembly and Security Council seeking an international investigation, and the Tripoli government condemned the attack, demanded an explanation from Ukraine and rejected the use of Libyan waters for foreign operations. A Russian convoy bound for Libya turned back the same day, Reuters reported. On 29 November Zelensky said Ukraine respects Libya's sovereignty."
     },
     {
@@ -254,8 +254,8 @@
       "risk": 28,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-02",
-      "note": "Passed a law on 2 December subsidising crude imports by routes that avoid Hormuz; it protested Chinese coast-guard approaches near the Senkakus on 26 November.",
+      "as_of": "2026-12-04",
+      "note": "Scrambled jets on 4 December after a Russian frigate's helicopter flew near the Senkakus, the first such incident since 2016.",
       "details": "Japan is under pressure from both directions. On 2 December the Diet enacted a law to diversify crude-oil procurement routes and cut reliance on shipping through the Strait of Hormuz, subsidising the extra transport cost for buyers using other routes (Japan Times). On 26 November its coast guard said two Chinese vessels repeatedly approached a Japanese fishing boat near the Senkaku Islands, and Tokyo protested; the same day Chief Cabinet Secretary Kihara called a proposed 15% US tariff on Japan regrettable (Arab News, Japan Times).\n\nOn 17 November Japan scrambled jets after two suspected Russian aircraft violated its airspace near Okinoshima. Putin placed Japan Tobacco International's Russian operations under state control on 5 November."
     },
     {
@@ -377,8 +377,8 @@
       "risk": 34,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-11-30",
-      "note": "Its foreign minister asked the EU on 26 November to list Russia's GRU as a terrorist organisation, citing sabotage and cyberattacks.",
+      "as_of": "2026-12-03",
+      "note": "Suspended its extra troop deployment on the Kaliningrad border on 3 December after an intelligence assessment that 'nothing new' is expected from Russia.",
       "details": "Lithuania is a front-line target of Russian hybrid pressure and is pushing the EU to respond. Foreign Minister Budrys called on 26 November for the EU to designate Russia's GRU military intelligence a terrorist organisation, citing sabotage and cyberattacks (Kyiv Post). Lithuania, Poland, Germany and Bulgaria plan a joint investigation into arson attacks on Starlink sites, including a foiled attempt in Vilnius on 18 October; prosecutors are due to meet in early December (LRT).\n\nOn 21 November Kaliningrad's governor declared an air-raid alert over a 'suspicious object from the Lithuanian side'; Vilnius rejected Russian claims of an attack. Lithuania has handed Washington proposals for a permanent US military base; no US answer has been reported."
     },
     {
@@ -387,9 +387,9 @@
       "risk": 40,
       "level": "ELEVATED",
       "alignment": "ally",
-      "note": "Its road crossings with Russia close from 1 December for at least six months; Moscow calls it a new Iron Curtain.",
+      "note": "Its foreign minister said on 4 December the Baltic would close to Russian ships if Russia attacked a NATO or EU state.",
       "details": "Estonia's road and pedestrian crossings with Russia, Narva, Luhamaa, Koidula and Saatse, took their last traffic on 30 November before closing from 1 December for at least six months; rail freight continues (France 24, ERR News). The government ties the closure to a foiled arson attempt at a drone factory, which it attributes to Russia's GRU, and Prime Minister Michal says closing the Narva rail crossing remains a possible next step.\n\nRussia summoned Estonia's chargé d'affaires on 23 November, accused Tallinn of letting Ukraine use its airspace and warned of 'the brink of an open war'; Moscow now calls the closure a new Iron Curtain. Defence Minister Herem said more Ukrainian drones have entered Estonian airspace from Russia than the reverse.",
-      "as_of": "2026-11-30"
+      "as_of": "2026-12-04"
     }
   ],
   "chess_players": [
@@ -397,17 +397,17 @@
       "name": "United States",
       "flag": "🇺🇸",
       "goal": "Reopen the Strait on American terms while the economic campaign does the rest of the work.",
-      "move": "Enforces the Iran blockade at sea, disabling the Pacific Archer on 26 November, while proposing tariffs of up to 20% on China and allies alike.",
-      "as_of": "2026-11-29",
-      "details": "Washington is running pressure on several tracks. On Iran it keeps the naval blockade, disabling the blockade runner Pacific Archer on 26 November (CENTCOM), told citizens to leave Iran on 25 November, and has not struck Iranian territory since 17 November. On trade, it proposed tariffs of up to 20% on 14 economies on 25 November, signalling 40% for China if talks fail (Al Jazeera). On the great powers, Trump signed the Shenzhen declaration with Xi and Putin on 19 November, with no arms limits. Envoys Witkoff and Kushner mediate the Russia-Ukraine track.",
+      "move": "Fights an attritional sea war around Hormuz and lost an F-16 there on 4 December, cause under investigation, while Vance aligns Gulf channels to Tehran.",
+      "as_of": "2026-12-04",
+      "details": "Washington is running pressure on several tracks. On Iran it keeps the naval blockade, disabling the blockade runner Pacific Archer on 26 November (CENTCOM), and told citizens to leave Iran on 25 November. US officials say US forces have hit Iranian air-defence sites, at undisclosed locations, and an F-16 went down near Hormuz on 4 December with the cause under investigation. Vice President Vance met Emirati and Qatari officials on 3 December to align their channels to Tehran (Axios). On trade, it proposed tariffs of up to 20% on 14 economies on 25 November, signalling 40% for China if talks fail (Al Jazeera). On the great powers, Trump signed the Shenzhen declaration with Xi and Putin on 19 November, with no arms limits. Envoys Witkoff and Kushner mediate the Russia-Ukraine track.",
       "color": "var(--c-blue)"
     },
     {
       "name": "China",
       "flag": "🇨🇳",
       "goal": "Keep buying Iranian oil and refuse the enforcement architecture, while raising maritime pressure on Taiwan without committing to a campaign.",
-      "move": "Called the US tariff probe unilateralism and reserves the right to respond, while Taiwan counted about 33 Chinese aircraft sorties around its election.",
-      "as_of": "2026-11-28",
+      "move": "Hosted the opposition KMT on 30 November and repeated its 'reunification' call, while Reuters reports a late-October test of a satellite-fired interceptor.",
+      "as_of": "2026-12-04",
       "details": "A week after hosting Trump and Putin in Shenzhen, Beijing faces a US proposal of tariffs up to 20% on China, with 40% signalled if talks fail. Its commerce ministry called the probe 'a typical act of unilateralism', said it reserves the right to respond and urged a return to dialogue, but has announced no countermeasure; the trade truce runs to January and Trump and Xi are due to meet at the G20 in Miami next month (Al Jazeera). Around Taiwan's 28 November local elections its defence ministry counted about 33 Chinese military aircraft sorties over two days, and Taipei accuses Beijing of interference, which China rejects (France 24, Al Jazeera). Since 18 November China requires export licences for drone parts including engines used in Russia's Geran drones.",
       "color": "var(--c-brics)"
     },
@@ -424,8 +424,8 @@
       "name": "Israel",
       "flag": "🇮🇱",
       "goal": "Establish a permanent security posture in Lebanon, Syria and Gaza before any framework acquires enforcement, and absorb American objection without paying for it.",
-      "move": "Netanyahu, caretaker, reportedly wants a new strike on Iran; Trump said on 30 November it must wait for a new government and gave no green light.",
-      "as_of": "2026-12-01",
+      "move": "Eisenkot rejects Netanyahu's rotation offer and promises a government next week, while Netanyahu presses Washington to renew strikes on Iran, US officials say.",
+      "as_of": "2026-12-04",
       "details": "Herzog gave Eisenkot the mandate on 7 November; Likud-Yashar talks collapsed on 22 November. On 28 November Netanyahu offered Eisenkot the first turn as prime minister in a rotation, and talks resumed on 29 November; Eisenkot says he will announce a government by 6 December (Al Jazeera, Times of Israel). Netanyahu stays caretaker with authority over military operations, including on Iran. Herzog and Trump want the next government to advance the US Gaza plan.",
       "color": "var(--c-blue)"
     },
@@ -451,8 +451,8 @@
       "name": "Ukraine",
       "flag": "🇺🇦",
       "goal": "Convert deep strikes from claimed damage into measurable losses of Russian export revenue and launch capacity.",
-      "move": "Repeats its offer of a ceasefire on the current front line and a Black Sea truce while its drone campaign hits Russian industry nightly; the Abu Dhabi prisoner exchange is still pending.",
-      "as_of": "2026-11-29",
+      "move": "Joined US and European officials on 4 December to prepare multilateral talks with Russia, while Russian missiles keep hitting Kyiv and its drones hit Russian industry.",
+      "as_of": "2026-12-04",
       "details": "Kyiv pairs pressure with offers. Zelensky said on 29 November that Ukraine will accept a ceasefire on the current front line but not a deal that makes only Ukraine pay (Kyiv Post), after offering a Black Sea ceasefire on 27 November. Its deep strikes keep their pace: 40 Russian oil and defence sites in 50 days by the New York Times count, and Russia claimed 1,017 drones downed overnight into 29 November. Umerov led the Abu Dhabi delegation that agreed a large prisoner exchange, still not carried out.",
       "color": "#facc15"
     },
@@ -460,8 +460,8 @@
       "name": "Pakistan",
       "flag": "🇵🇰",
       "goal": "Keep channels to both Washington and Tehran while making the Mecca pact a credible deterrent for Saudi Arabia.",
-      "move": "Is deploying troops to Saudi Arabia after Houthi attacks, announced 29 November, while keeping its US-Iran mediator role and ruling out strikes inside Yemen.",
-      "as_of": "2026-11-29",
+      "move": "Offered in Tehran on 4 December to help revive the US-Iran truce while its troops deploy to Saudi Arabia and pledge to answer Houthi attacks.",
+      "as_of": "2026-12-04",
       "color": "var(--c-amber)",
       "details": "Islamabad's play is to be indispensable to Riyadh and Washington at once. On 29 November its military said troops are deploying to Saudi Arabia, without numbers, and it has ruled out attacking the Houthis inside Yemen (Arab News); its ministers met Saudi and Turkish counterparts under the Mecca pact on 27 November. At the 16 November ECO meeting, with Iran's foreign minister present, Foreign Minister Dar said Pakistan will pursue US-Iran diplomacy (Associated Press). The Taliban border and the October halt to Iran trade show the cost."
     },
@@ -478,8 +478,8 @@
       "name": "Saudi Arabia",
       "flag": "🇸🇦",
       "goal": "Impose costs on Iran's proxy network without owning the escalation rhetorically or opening a second front in Yemen.",
-      "move": "Intercepted Houthi missiles aimed at Riyadh and the Abqaiq oil area on 29 November as Pakistan begins deploying troops under the Mecca pact.",
-      "as_of": "2026-11-29",
+      "move": "Repeatedly intercepts Houthi fire at the Riyadh area; a Houthi missile hit the Farasan port pier on 5 December, and four Syrian officers died at a Saudi base.",
+      "as_of": "2026-12-05",
       "color": "var(--c-amber)",
       "details": "Saudi Arabia is absorbing a sustained Houthi campaign on its territory and drawing in its pact partners. On 29 November the coalition said it intercepted ballistic missiles aimed at Riyadh and the Al-Ahsa and Abqaiq areas, home to its main oil-processing plant, and destroyed a launch platform in Saada (Arab News). The same day Pakistan's military said it is deploying troops to the kingdom; Turkey has ratified the Mecca defence pact.\n\nA Houthi strike on a Jazan refinery killed a Nepali worker on 26 November, after earlier hits on Riyadh towers. The coalition keeps striking in Yemen, and Houthi media reported strikes on Sanaa on 29 November."
     },
@@ -517,8 +517,8 @@
       "name": "Hezbollah / Lebanon",
       "flag": "🇱🇧",
       "goal": "Survive the framework’s disarmament clause without a new war.",
-      "move": "Rejects folding the Lebanon-Israel framework into a new UN resolution, calling any outside force an occupier, while refusing President Aoun's demand to disarm.",
-      "as_of": "2026-11-29",
+      "move": "Brings supporters onto Beirut's streets for a fourth day against the referral of a weapons-smuggling case, as Prime Minister Salam says road blockades will not be tolerated.",
+      "as_of": "2026-12-04",
       "stale_ok": false,
       "color": "#e05050",
       "details": "Hezbollah is under pressure from its own state and from the approaching end of UNIFIL's current mandate. On 21 November President Aoun said armed groups outside the state are finished; disarmament talks have stalled over Hezbollah's refusal (Times of Israel). On 29 November Naim Qassem rejected internationalising the framework agreement with Israel, saying any resolution must stay within resolution 1701 and any force outside it would be treated as an occupier (Arab News). Israel keeps a zone about 10 km deep and continues strikes."
@@ -537,9 +537,9 @@
       "name": "United Kingdom",
       "flag": "🇬🇧",
       "color": "var(--c-blue)",
-      "as_of": "2026-11-29",
+      "as_of": "2026-12-04",
       "goal": "Lead a broad European and Commonwealth position on the West Bank without getting ahead of Washington on Israel policy.",
-      "move": "Sanctioned the Houthis and four of their leaders and is pressing the UN to curb their arms supply, while hosting US bases under Iran-linked drone threat.",
+      "move": "Co-hosted the Paris shadow-fleet conference where 20-plus countries agreed more boardings, and backs Poland's interception push while rejecting Russia's forged-call claims.",
       "details": "London has added the Houthi front to its Iran posture. It sanctioned the Houthi movement and four senior officials over shipping and Saudi attacks, RAF jets fly defensive missions over Saudi Arabia (Al Jazeera), and on 29 November a spokesperson said it is working through the UN Security Council to restrict arms to the group (Arab News). It joined EU demands on 20 November that Iran end hybrid attacks in Europe. US forces repelled a drone swarm at RAF Lakenheath on 13 November, the FT reports, with Iran suspected."
     },
     {
@@ -603,45 +603,45 @@
       "name": "Taiwan",
       "start": "2026-05-14",
       "threat": 56,
-      "status": "Taiwan's governing DPP won 10 of 22 local races on 28 November and the opposition KMT held Taipei; Beijing pledged to keep advancing 'reunification'.",
+      "status": "Beijing's Taiwan Affairs Office hosted a KMT delegation on 30 November and repeated its 'reunification' call, two days after the DPP's local-election gains.",
       "color": "#22d3ee",
-      "as_of": "2026-11-29"
+      "as_of": "2026-11-30"
     },
     {
       "flag": "🇮🇷",
       "name": "Iran",
       "start": "2026-02-28",
       "threat": 88,
-      "status": "Iran's Guards claim more tankers hit mines near Khasab after CENTCOM destroyed a mine-laying drone on 29 November; no US strike on Iranian territory since 17 November.",
+      "status": "A US F-16 went down near Hormuz on 4 December, cause under investigation; unknown projectiles hit tankers off Fujairah on 4 and 5 December; the blockade continues.",
       "color": "var(--c-iran)",
-      "as_of": "2026-12-01"
+      "as_of": "2026-12-05"
     },
     {
       "flag": "🇱🇧",
       "name": "Lebanon",
       "start": "2026-03-02",
       "threat": 70,
-      "status": "Hezbollah rejects a new UN force outside resolution 1701; France is preparing a resolution to keep UNIFIL tasks after 31 December.",
+      "status": "Hezbollah supporters protested for a fourth day over a weapons case; three soldiers were wounded; the prime minister says road blockades will not be tolerated.",
       "color": "#fb923c",
-      "as_of": "2026-11-30"
+      "as_of": "2026-12-04"
     },
     {
       "flag": "🇾🇪",
       "name": "Yemen",
       "start": "2026-02-28",
       "threat": 85,
-      "status": "The Houthis claim attacks on Jeddah port and Saudi gas sites; the coalition struck Ras Isa on 29 November, and Yemen's government vows to fight on.",
+      "status": "Houthi missiles repeatedly target the Riyadh area and hit the Farasan port pier on 5 December; four Syrian officers died at a Saudi base on 3 December.",
       "color": "#eab308",
-      "as_of": "2026-11-30"
+      "as_of": "2026-12-05"
     },
     {
       "flag": "🇺🇦",
       "name": "Ukraine",
       "start": "2022-02-24",
       "threat": 72,
-      "status": "Russia struck Kyiv with missiles and drones on 1 December; Merz and Meloni urged Kyiv not to widen the war; Estonia closed its border.",
+      "status": "Russian missiles and drones hit Kyiv almost daily, killing two overnight into 5 December; European, Ukrainian and US officials prepare multilateral talks.",
       "color": "#fb923c",
-      "as_of": "2026-12-01"
+      "as_of": "2026-12-05"
     },
     {
       "flag": "🇸🇩",

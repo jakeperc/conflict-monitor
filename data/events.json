@@ -59482,6 +59482,37 @@
     "id": "2026-11-28-russian-t-90s-tanks-have-arrived"
   },
   {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "shipping",
+      "tanker",
+      "projectile",
+      "oman"
+    ],
+    "event_date": "2026-11-28",
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "UKMTO's incident log records four attacks by unknown projectiles in the Strait of Hormuz from 25 to 28 November: outbound tankers struck 18 nm east of Khasab (25 Nov) and 6 nm north of Khasab (27 Nov), a tanker 13 nm north-east of Limah (28 Nov) and a tug 10 nm north-east of Dibba (28 Nov). No casualties were reported.",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "published_date": "2026-11-30"
+      }
+    ],
+    "id": "2026-11-28-ukmtos-incident-log-records-four-attacks"
+  },
+  {
     "id": "2026-11-29-pakistans-military-said-on-29-november",
     "source_time": null,
     "body": "",
@@ -63398,6 +63429,184 @@
     "chapter_kicker": null,
     "is_chapter_divider": false,
     "tags": [
+      "mines",
+      "drones",
+      "us-military",
+      "shipping"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "US forces destroyed a second Revolutionary Guard sea drone trying to lay mines in the Strait of Hormuz on 3 December, CENTCOM said, after it was launched from Iran's central coast; a US aircraft hit it. It follows the first such strike on 29 November.",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/",
+        "published_date": "2026-12-04"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-03-us-forces-destroyed-a-second-iranian"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "diplomacy",
+      "uae",
+      "qatar",
+      "mediation"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "Vice President Vance met senior Emirati and Qatari officials at the White House on 3 December to coordinate their separate channels to Tehran, Axios reported; the UAE has contacts with Revolutionary Guards commander Ahmad Vahidi and Qatar with Ghalibaf and Araghchi, Iran International relayed.",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612047974",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-03-vice-president-vance-met-senior-emirati"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "lithuania",
+      "kaliningrad",
+      "posture"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Lithuania suspended the extra troop deployment on its border with Russia's Kaliningrad exclave, Defence Minister Robertas Kaunas said on 3 December, citing an intelligence assessment that 'nothing new' is expected from Russia; the US ambassador to NATO called Russian claims of a plot to blockade Kaliningrad 'absolute nonsense'.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/lithuania-suspends-additional-troop-deployments-along-kaliningrad-border/",
+        "published_date": "2026-12-04"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92109",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-03-lithuania-suspended-the-extra-troop-deployment"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "shipping",
+      "toll",
+      "economic-coercion"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission",
+      "us-brics-rivalry"
+    ],
+    "headline": "Lloyd's List Intelligence said about 30% of monthly transits on Iran's northern Hormuz route are ships with no Iranian links, many Chinese-linked, a sign Tehran's toll scheme is gaining acceptance; security firm Ambrey said Iran's list of 'non-compliant' ships has grown from 126 to 239, including ADNOC and Kuwait Petroleum vessels.",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/people-are-willing-to-accept-the-iranian-traffic-system-lloyds-list-intelligence/",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-lloyds-list-intelligence-said-about-30",
+    "lenses": [
+      "brics-bloc"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "us-military",
+      "aircraft",
+      "air-defence",
+      "shootdown-claim"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 3,
+    "confidence": "medium",
+    "status": "disputed",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "A US Air Force F-16 went down near the Strait of Hormuz on 4 December; its pilot ejected near Oman's coast and was picked up by a US drone boat, and CENTCOM said the cause is under investigation. A US official told CBS a surface-to-air missile was the likely cause; Iran's Mehr agency said Iranian air defences shot it down, while Iran's military command blamed US friendly fire.",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+        "published_date": "2026-12-05"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
+        "published_date": "2026-12-05"
+      },
+      {
+        "name": "Military Times",
+        "url": "https://www.militarytimes.com/news/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-04-a-us-air-force-f16-went"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
       "shadow-fleet",
       "sanctions",
       "france",
@@ -63406,16 +63615,21 @@
     "event_date": "2026-12-04",
     "severity": 1,
     "confidence": "medium",
-    "status": "developing",
+    "status": "reported",
     "theaters": [
       "sanctions-financial-warfare",
       "russia-ukraine-war"
     ],
-    "headline": "France and Britain were due to host about 40 countries in Paris on 4 December on Russia's shadow fleet; beforehand, Foreign Minister Barrot said they would advance plans for a 'reverse maritime services ban' sanctioning countries whose ships keep supplying Russia with petroleum products.",
+    "headline": "France and Britain hosted about 40 countries in Paris on 4 December on Russia's shadow fleet; more than 20 agreed in a joint statement to step up coordinated boardings and inspections under the law of the sea, share intelligence, and target Russia's imports of petroleum products through curbs on maritime services.",
     "sources": [
       {
         "name": "France 24",
         "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+        "published_date": "2026-12-04"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/more-than-20-nations-agree-to-step-up-boardings-of-russias-shadow-fleet/",
         "published_date": "2026-12-04"
       }
     ],
@@ -63453,5 +63667,654 @@
     "lenses": [
       "crink"
     ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "shipping",
+      "tanker",
+      "uae",
+      "projectile"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "A tanker nine nautical miles east of Fujairah caught fire in its engine room on 4 December after being hit by an unknown projectile, UKMTO said, and some crew were injured; security firm Vanguard said the Panama-flagged ship was at anchor and three crew were evacuated. No attacker was named.",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "published_date": "2026-12-04"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-04-a-tanker-at-anchor-nine-nautical"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "diplomacy",
+      "pakistan",
+      "mediation"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "Pakistan's prime minister Shehbaz Sharif met Iran's president Pezeshkian in Tehran on 4 December at a regional summit and offered to help revive the US-Iran truce; Pezeshkian said Iran remains ready to talk within the framework of the Islamabad memorandum. Iran's top security official said its seven conditions for reopening Hormuz are non-negotiable, CBS reported.",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/pakistan-pushes-revive-us-iran-ceasefire-during-tehran-visit",
+        "published_date": "2026-12-04"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-04-pakistans-prime-minister-shehbaz-sharif-met"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "shipping",
+      "oman",
+      "tactics"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "Reuters reported that Iranian attack boats are hiding among smugglers' speedboats off Oman's Musandam peninsula to hit tankers on the US-protected route, with 21 attacks in the 50 days since 11 October against 16 in the war's first 224 days, Iran International relayed.",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612046925",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-04-reuters-reported-that-iranian-attack-boats"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "israel",
+      "coalition"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza",
+      "iran-hormuz"
+    ],
+    "headline": "Gadi Eisenkot said on 4 December he aims to present a government next week, with a majority or, failing that, an emergency government put to the Knesset, and rejected Netanyahu's offer of a rotating unity government; his mandate runs to 6 December but can be extended by the president.",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/eisenkot-promises-new-israel-gov-next-week-rejecting-netanyahu",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-04-gadi-eisenkot-said-he-aims-to"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "israel",
+      "syria",
+      "golan"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "headline": "Israel's army said it killed six heavily armed gunmen who entered its buffer zone in southern Syria on 4 December to prepare an attack in the Golan Heights, saying the cell may have been acting on Iranian orders; Syria's UN envoy blamed Israel's own measures for insecurity in the south.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-04-israels-army-said-it-killed-six"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "lebanon",
+      "hezbollah",
+      "unrest"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "headline": "Hezbollah supporters protested for a fourth day on 4 December against the referral of a weapons-smuggling case to Lebanon's Judicial Council; the army said three soldiers were wounded by a hand grenade and gunfire the night before, and Prime Minister Salam said road blockades will not be tolerated.",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612056578",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-04-hezbollah-supporters-protested-for-a-fourth"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "pakistan",
+      "balochistan",
+      "hostages",
+      "mining"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "developing",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "headline": "Separatists attacked the Reko Diq gold and copper mine in Pakistan's Balochistan on 4 December and took about 30 hostages, including at least two Australians, at the project run by Canada's Barrick; the Balochistan Liberation Front claimed it and security forces launched a rescue operation.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-04-separatists-attacked-the-reko-diq-mine"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "kyiv",
+      "missiles",
+      "drones",
+      "civilians"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Russia struck Kyiv with ballistic and cruise missiles and drones from late on 4 December into 5 December, killing two people and wounding at least 17, and partly destroying six houses in the Dniprovskyi district; Ukraine's air force said it downed 25 Kh-101 cruise missiles and 92 drones, and Poland scrambled jets twice.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/",
+        "published_date": "2026-12-05"
+      },
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-04-russia-struck-kyiv-with-ballistic-and"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "uk",
+      "poland",
+      "air-defence",
+      "nato"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "headline": "British Defence Secretary Wes Streeting backed Poland's push to intercept Russian missiles over Ukraine that threaten NATO territory, saying allies must look at what more they can do on air defence, and warned Putin against testing Article 5, in an interview published on 4 December.",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92125",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-04-british-defence-secretary-wes-streeting-backed",
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "diplomacy",
+      "peace-talks",
+      "europe"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "European, Ukrainian and US officials, including envoys Kushner and Witkoff, held a virtual meeting on 4 December to prepare multilateral peace talks with Russia, and the European Commission said they are 'fully aligned'; France and Britain jointly called the Kremlin's forged-call claims 'a new low' and urged Russia to stop 'blatant stalling tactics' and commit to the next round.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/",
+        "published_date": "2026-12-04"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/franco-british-joint-statement-lambasts-russia-for-blatant-stalling-tactics-on-peace-talks/",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-04-european-ukrainian-and-us-officials-including"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "estonia",
+      "baltic",
+      "deterrence"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "headline": "Estonia's foreign minister Margus Tsahkna said in an interview published on 4 December that if Russia attacks an EU or NATO member, the Gulf of Finland and the wider Baltic would be closed to Russian ships, while ruling out any peacetime blockade.",
+    "sources": [
+      {
+        "name": "ERR News",
+        "url": "https://news.err.ee/1610215852/minister-estonia-would-help-close-baltic-sea-if-russia-attacked-eu-nato",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-04-estonias-foreign-minister-margus-tsahkna-said",
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "finland",
+      "arctic",
+      "posture",
+      "russia"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "headline": "Satellite imagery reviewed for Reuters shows Russia building new troop housing, storage and training grounds at five military sites from the Leningrad region to the Arctic near Finland, analysts said, in line with the 2024 re-creation of the Leningrad Military District; images date to September.",
+    "sources": [
+      {
+        "name": "Defense News",
+        "url": "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-04-satellite-imagery-reviewed-by-reuters-shows",
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "cuba",
+      "airspace",
+      "gray-zone"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "headline": "A light aircraft dropped leaflets calling for free elections over Havana on 4 December; Flightradar24 said it appeared to be a Canadian-registered ultralight and a note on a leaflet said the flight was not linked to the CIA or Trump. Cuba called it a 'flagrant violation' of its airspace that 'cannot go unpunished'.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-04-a-light-aircraft-dropped-leaflets-calling-for"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "china",
+      "space",
+      "missile-defence",
+      "strategic"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "headline": "Reuters reported, citing three sources, that China fired an interceptor from its Shiyan-33 satellite at a missile launched from Earth in late October, the first publicly known demonstration of a space-based interceptor, Reuters said; a Pentagon spokesperson said it is aware of China's recent space weapon test, and China says it opposes weaponising space.",
+    "sources": [
+      {
+        "name": "Breaking Defense",
+        "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+        "published_date": "2026-12-04"
+      },
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/china-satellite-weapon-missile/",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-04-reuters-reported-citing-three-sources-that",
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "china",
+      "cyber",
+      "espionage",
+      "ai",
+      "gray-zone"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "cyber-infrastructure",
+      "us-brics-rivalry"
+    ],
+    "headline": "The New York Times reported on 4 December, citing US officials, that hackers tied to China are suspected of using an AI hacking tool called Artex to breach systems at several US agencies, including sensitive networks used by the CIA and the FBI; the Chinese embassy did not immediately comment, Reuters said.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/china-linked-hackers-reportedly-use-ai-to-breach-us-agencies-including-cia-and-fbi/",
+        "published_date": "2026-12-05"
+      },
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/ai-china-us-agencies-hacking/",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-04-the-new-york-times-reported-citing-us",
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "japan",
+      "russia",
+      "senkaku",
+      "gray-zone"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "headline": "Japan scrambled fighter jets on 4 December after a helicopter from the Russian frigate Aldar Tsydenzhapov flew in airspace near the Senkaku Islands while the ship was in the contiguous zone, the defence ministry said; Defence Minister Koizumi said it was the first such incident since 2016.",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-russia-helicopter-senkaku/",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-04-japan-scrambled-fighter-jets-after-a",
+    "lenses": [
+      "allies-cohesion",
+      "crink"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "shipping",
+      "tanker",
+      "uae",
+      "projectile"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "An unknown projectile struck a tanker 18 nautical miles east of Fujairah on 5 December, causing a fire that was put out; all crew were safe, UKMTO said. It was the second tanker hit off Fujairah in two days.",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "published_date": "2026-12-05"
+      },
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-05-an-unknown-projectile-struck-a-tanker"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "claim",
+      "drones",
+      "us-military"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "Iran's Revolutionary Guards navy said on 5 December it captured a US unmanned vessel overnight in an 'intelligence and military operation', Iranian state media reported; it gave no location or details. The US has not commented.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
+        "published_date": "2026-12-05"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-05-irans-revolutionary-guards-navy-said-it"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "saudi-arabia",
+      "houthis",
+      "missile",
+      "port"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "headline": "The Saudi-led coalition said a Houthi ballistic missile hit the marine pier at Farasan port on Saudi Arabia's Red Sea coast on 5 December, causing limited damage and no injuries, and that it would respond; Saudi air defences had intercepted a Houthi missile aimed at the Riyadh region overnight.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
+        "published_date": "2026-12-05"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/tanker-attacked-near-hormuz-irgc-says-captured-us-vessel",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-05-the-saudiled-coalition-said-a-houthi"
   }
 ]

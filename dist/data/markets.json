@@ -125,6 +125,7 @@
     66,
     66,
     66,
+    66,
     66
   ],
   "hormuz_history": [
@@ -234,7 +235,7 @@
   ],
   "brent_history_last_date": "2026-07-22",
   "gas_nat_history_last_date": "2026-05-14",
-  "ww3_history_last_date": "2026-12-05",
+  "ww3_history_last_date": "2026-12-06",
   "brent_daily": [
     {
       "d": "2026-07-22",

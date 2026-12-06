@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "A US F-16 went down near Hormuz, a US official citing a likely missile; tankers were hit off Fujairah; Russian missiles killed two in Kyiv."
+      "currentLabel": "UKMTO logged two more tanker attacks off the UAE; Israel killed Hamas's Gaza military chief; drones hit a Russian missile-fuel plant."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "A US F-16 went down near Hormuz amid US-Iran fire at sea, cause under investigation; Reuters says China fired a satellite interceptor at a missile in October."
+      "currentLabel": "China fired water cannon at a Philippine ship and Russia's Arctic strategy names Finland and Sweden; no major-power exchange."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "No nuclear posture change; Seoul says North Korea's nuclear submarine is nearly built, and Russia's Sarov centre reports no radiation threat after a fatal accident."
+      "currentLabel": "No nuclear posture change; the Zaporizhzhia plant runs on diesel as an IAEA repair truce begins, and Russia's Arctic strategy cites NATO nuclear drills."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Allies prepared peace talks and pledged more shadow-fleet boardings; Britain backed Poland's interception push, but no ally has committed forces over Ukraine."
+      "currentLabel": "The Baltic states and France signed a hybrid-threat declaration and Gulf and regional ministers urged de-escalation; no ally has committed forces over Ukraine."
     }
   ]
 }

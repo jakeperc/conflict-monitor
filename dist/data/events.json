@@ -59664,12 +59664,17 @@
     "lenses": [
       "allies-cohesion"
     ],
-    "headline": "A drone exploded on a tea plantation in Cayeli, in Turkey's Rize province, on 29 November, damaging four houses without injuries; CNN Turk reported that fragments recovered by Turkish authorities point to Ukrainian manufacture.",
+    "headline": "A drone exploded on a tea plantation in Cayeli, in Turkey's Rize province, early on 29 November, damaging four houses without injuries; the Rize governor's office said it was a Ukrainian-made FP-1 attack drone built by Fire Point, and CNN Turk reported fragments recovered by Turkish authorities point to Ukrainian manufacture.",
     "sources": [
       {
         "name": "Kyiv Independent",
         "url": "https://kyivindependent.com/apparent-ukrainian-drone-crashes-in-turkey-media-reports/",
         "published_date": "2026-11-29"
+      },
+      {
+        "name": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/02/turkey-identifies-drone-rize/",
+        "published_date": "2026-12-02"
       }
     ]
   },
@@ -62635,6 +62640,37 @@
     "source_time": null,
     "body": "",
     "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "black-sea",
+      "romania",
+      "bulgaria",
+      "shipping"
+    ],
+    "event_date": "2026-12-02",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Romania's president Dan hosted Bulgaria's president Yotova on 2 December for talks on Black Sea security after drone attacks on merchant ships off both countries, which AP says have left at least 40 sailors dead or missing; they discussed setting up the EU-funded Black Sea Maritime Security Hub at Constanta and Varna.",
+    "sources": [
+      {
+        "name": "Associated Press",
+        "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/02/romania-and-bulgaria-discuss-black-sea-security-following-a-series-of-deadly-drone-attacks",
+        "published_date": "2026-12-02"
+      }
+    ],
+    "id": "2026-12-02-romanias-president-dan-hosted-bulgarias-president"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
     "timeline_visibility": true,
     "chapter_label": null,
     "chapter_kicker": null,
@@ -63561,6 +63597,136 @@
     "source_time": null,
     "body": "",
     "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "philippines",
+      "supply-chains",
+      "alliance"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "headline": "The US and the Philippines signed a five-year economic agreement backed by an initial $126 million in US funds for infrastructure, supply chains and investment in the Luzon Economic Corridor, the US embassy in Manila announced on 3 December, part of a US push for supply chains not reliant on China.",
+    "sources": [
+      {
+        "name": "The Diplomat",
+        "url": "https://thediplomat.com/2026/12/us-philippines-sign-5-year-agreement-to-bolster-critical-infrastructure-supply-chains/",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-03-the-us-and-the-philippines-signed",
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "south-china-sea",
+      "indonesia",
+      "joint-development"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "headline": "Indonesia's president Prabowo said on 3 December that Indonesia has overlapping claims with China in the North Natuna waters and that the two had signed an agreement on joint development before the APEC summit in November, a possible shift in Jakarta's policy on the South China Sea.",
+    "sources": [
+      {
+        "name": "The Diplomat",
+        "url": "https://thediplomat.com/2026/12/prabowo-says-that-china-and-indonesia-have-overlapping-claims-in-south-china-sea/",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-03-indonesias-president-prabowo-said-indonesia-and",
+    "lenses": [
+      "brics-bloc"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "export-controls",
+      "chips",
+      "nvidia",
+      "espionage"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "headline": "Nvidia chief executive Jensen Huang told a Senate committee on 3 December he believes computers containing Nvidia chips have been smuggled into China, blaming customers rather than the company, and acknowledged an affair with a woman US officials say has links to Chinese intelligence.",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-nvidia-chief-executive-jensen-huang-told",
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "sudan",
+      "drones",
+      "humanitarian"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "headline": "A suspected drone strike hit a humanitarian guesthouse housing UN staff and aid workers in Nyala, the RSF-held capital of South Darfur, without injuring them, UN Secretary-General Guterres said on 3 December; the UN's Sudan coordinator Denise Brown was inside. No party was blamed.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-a-suspected-drone-strike-hit-a"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
     "timeline_visibility": true,
     "chapter_label": null,
     "chapter_kicker": null,
@@ -63578,7 +63744,7 @@
     "theaters": [
       "iran-hormuz"
     ],
-    "headline": "A US Air Force F-16 went down near the Strait of Hormuz on 4 December; its pilot ejected near Oman's coast and was picked up by a US drone boat, and CENTCOM said the cause is under investigation. A US official told CBS a surface-to-air missile was the likely cause; Iran's Mehr agency said Iranian air defences shot it down, while Iran's military command blamed US friendly fire.",
+    "headline": "A US Air Force F-16 went down near the Strait of Hormuz on 4 December; its pilot ejected near Oman's coast and, the WSJ reported, was picked up by a US drone boat; CENTCOM said the cause is under investigation. A US official told CBS a surface-to-air missile was the likely cause; Iran's Mehr agency said Iranian air defences shot it down, then retracted the claim, while Iran's military command blamed US friendly fire.",
     "sources": [
       {
         "name": "BBC",
@@ -63594,6 +63760,11 @@
         "name": "Military Times",
         "url": "https://www.militarytimes.com/news/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
         "published_date": "2026-12-04"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war",
+        "published_date": "2026-12-05"
       }
     ],
     "id": "2026-12-04-a-us-air-force-f16-went"
@@ -64219,6 +64390,219 @@
     "chapter_kicker": null,
     "is_chapter_divider": false,
     "tags": [
+      "starlink",
+      "irgc",
+      "communications"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "cyber-infrastructure"
+    ],
+    "headline": "France 24 said a photo posted on 4 December by accounts close to Iran's Revolutionary Guards shows a Starlink Mini terminal in a vehicle of a newly formed Quds Force brigade during exercises in south-west Iran, days after Starlink denied reports of Iranian military use of its service.",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20261204-iran-revolutionary-guards-irgc-starlink-military-use",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-04-france-24-said-a-photo-posted"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "export-controls",
+      "chips",
+      "nvidia"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "headline": "Nvidia said on 4 December it would miss the deadline for its quarterly report to the US securities regulator, citing its board's investigation into chief executive Jensen Huang and potential export-control violations.",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-delays-quarterly-filing/",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-04-nvidia-said-it-would-delay-its",
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "diplomacy",
+      "g20"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "headline": "Trump said on 4 December that Putin is not expected to attend the G20 summit he hosts at Doral in Miami on 14-15 December; Moscow said Foreign Minister Lavrov will lead Russia's delegation.",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/putin-skip-trump-g20-florida/",
+        "published_date": "2026-12-05"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92099",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-04-trump-said-putin-is-not-expected",
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "air-defence",
+      "eu",
+      "aid"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "The European Commission said on 4 December that Ukraine unlocked a further 1.79 billion euros in EU defence loans, to buy drones, ammunition and European air defence including the Franco-Italian SAMP/T NG anti-ballistic system and Piorun launchers.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/eu-announces-1-8-billion-euros-to-shield-ukraines-skies-with-samp-t-missiles/",
+        "published_date": "2026-12-04"
+      }
+    ],
+    "id": "2026-12-04-the-european-commission-said-ukraine-unlocked"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "hybrid",
+      "baltic",
+      "shadow-fleet"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "headline": "Estonia, Latvia, Lithuania and France adopted a joint declaration on 4 December to deepen cooperation against hybrid threats including sabotage, arson, cyberattacks and disinformation, naming Russia as a main source; on 5 December France's foreign minister Barrot said in Narva that Russian shadow-fleet traffic in the Gulf of Finland must be blocked.",
+    "sources": [
+      {
+        "name": "ERR News",
+        "url": "https://news.err.ee/1610216539/baltic-states-and-france-agree-to-boost-cooperation-against-hybrid-threats",
+        "published_date": "2026-12-05"
+      },
+      {
+        "name": "ERR News",
+        "url": "https://news.err.ee/1610216821/blocking-russia-s-shadow-fleet-stops-massacres-says-french-foreign-minister",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-04-estonia-latvia-lithuania-and-france-adopted",
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "arctic",
+      "doctrine",
+      "nordics"
+    ],
+    "event_date": "2026-12-04",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "russia-ukraine-war"
+    ],
+    "headline": "The Moscow Times reported on 4 December that Russia's new Arctic strategy to 2050, approved by Putin's decree, says NATO is expanding intelligence near Russia's northern borders with Finland's and Sweden's help, orders Arctic regions to keep 'mobilisation readiness' for wartime needs, and calls for more combat capability and military infrastructure in the Arctic.",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://ru.themoscowtimes.com/2026/12/04/putin-poruchil-gotovitsya-k-voyne-v-arktike-a813690",
+        "published_date": "2026-12-04"
+      },
+      {
+        "name": "Euromaidan Press",
+        "url": "https://euromaidanpress.com/2026/12/05/finland-and-sweden-help-nato-spy-on-russias-northern-borders-russias-new-arctic-strategy-claims-in-response-it-orders-arctic-regions-into-mobilization-readiness/",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-04-the-moscow-times-reported-that-russias",
+    "lenses": [
+      "crink",
+      "allies-cohesion"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
       "shipping",
       "tanker",
       "uae",
@@ -64316,5 +64700,595 @@
       }
     ],
     "id": "2026-12-05-the-saudiled-coalition-said-a-houthi"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "shipping",
+      "tanker",
+      "uae",
+      "projectile"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "UKMTO's log added two attacks on tankers at anchor off the UAE on 5 December: one struck by an unknown projectile 15 nautical miles east of Dibba at about 20:06 GMT on 4 December, reported late by military authorities, and one 10 nautical miles east of Fujairah at an unstated time, reclassified as an attack after military verification, with three crew taken to hospital. No attacker was named.",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "published_date": "2026-12-05"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-05-ukmto-logged-two-more-tanker-attacks"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "claim",
+      "shipping",
+      "tanker",
+      "blockade"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "Iran's Revolutionary Guards navy said on 5 December that five 'violating' oil tankers were struck by explosions and fires in the eastern Strait of Hormuz while using routes Tehran bans and transferring cargo with tracking switched off. It did not say what caused the blasts or name the ships; the AP could not verify the account.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+        "published_date": "2026-12-05"
+      },
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/iran-claims-5-oil-tankers-exploded-trying-to-cross-hormuz-as-araghchi-meets-saudi-fm/",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-05-irans-revolutionary-guards-navy-said-five"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "us-military",
+      "aircraft",
+      "friendly-fire"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "disputed",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "Air & Space Forces Magazine, citing people familiar with a preliminary review, reported that another US fighter likely hit the F-16 lost near Hormuz on 4 December; CBS had cited a US official saying a surface-to-air missile was believed responsible. Trump said the US does not know exactly what happened; CENTCOM says the cause is under investigation, and Iran's Mehr agency retracted its shootdown claim.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war",
+        "published_date": "2026-12-05"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-05-air-and-space-forces-magazine-reported"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "diplomacy",
+      "saudi-arabia",
+      "doha-forum"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "red-sea-shipping"
+    ],
+    "headline": "Iran's foreign minister Araghchi met Saudi foreign minister Prince Faisal bin Farhan at the Doha Forum on 5 December; Iran's foreign ministry said they stressed preventing escalation. Araghchi told Al Jazeera the US military build-up could lead to further hostilities and that only negotiations can end the conflict.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/iran-claims-5-oil-tankers-exploded-trying-to-cross-hormuz-as-araghchi-meets-saudi-fm/",
+        "published_date": "2026-12-06"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-05-irans-foreign-minister-araghchi-met-saudi"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "espionage",
+      "expulsion",
+      "europe"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "us-brics-rivalry"
+    ],
+    "headline": "Iran International reported on 5 December that Croatia expelled a Revolutionary Guards colonel serving as Iran's military attache in Zagreb over his role in organising sabotage and attack plots against Iranian dissidents, Israel-linked people and Jewish sites in Europe; Le Point had named him the week before. Bosnia expelled four Iranians, three of them diplomats, in late November.",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612053301",
+        "published_date": "2026-12-06"
+      },
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/croatia-said-to-expel-irgc-colonel-serving-as-military-attache-over-europe-plots/",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-05-iran-international-reported-that-croatia-expelled",
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "israel-politics",
+      "coalition"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "headline": "Gadi Eisenkot held talks with the ultra-Orthodox UTJ party on 5 December, a day before his mandate to form an Israeli government expires at the end of 6 December; he can ask President Herzog for a 14-day extension. Joint List leader Yousef Jabareen said all 11 of its lawmakers will back the effort to replace Netanyahu.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/eisenkot-reportedly-holding-intense-coalition-talks-as-mandate-to-form-govt-nears-expiry/",
+        "published_date": "2026-12-05"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-05-gadi-eisenkot-held-intense-coalition-talks"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "lebanon",
+      "hezbollah",
+      "protests"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "headline": "Hezbollah leader Naim Qassem vowed on 5 December to keep up protests against the government 'indefinitely' over the referral of a 13-person explosives-smuggling case to court; President Aoun called for an end to any action that could escalate tensions.",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+        "published_date": "2026-12-06"
+      },
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-05-hezbollah-leader-naim-qassem-vowed-protests"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "pakistan",
+      "balochistan",
+      "hostages",
+      "india"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "headline": "Pakistan's government said eight people, including an Australian and two South Africans, were killed in the separatist attack on the Reko Diq mine, and seven attackers and a soldier died in a rescue operation; Barrick suspended operations there. The Balochistan Liberation Front claimed the attack; Pakistan accused India of sponsoring it, which India called baseless.",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+        "published_date": "2026-12-06"
+      },
+      {
+        "name": "DW",
+        "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-05-pakistans-government-said-eight-people-were"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "venezuela",
+      "opposition",
+      "political-violence"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "headline": "Government supporters pelted Venezuelan opposition leader Maria Corina Machado's convoy with stones and sticks on 5 December as she travelled to the Coromoto basilica in Portuguesa state, the national press workers' union said; no injuries were reported and the convoy continued.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-05-government-supporters-pelted-maria-corina-machados"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "south-china-sea",
+      "philippines",
+      "coast-guard"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "headline": "China's coast guard fired water cannon on 5 December at the Philippine coast guard ship Teresa Magbanua, which had approached a Chinese research ship surveying east of the Pratas Islands; Manila called it 'dangerous and coercive' and said the research ship had been operating illegally in its waters for nine days. No crew were hurt.",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/world/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea-3015405",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-05-chinas-coast-guard-fired-water-cannon",
+    "lenses": [
+      "bilateral-us-china",
+      "allies-cohesion"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "intelligence",
+      "uk",
+      "casualties"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "cyber-infrastructure"
+    ],
+    "headline": "MI6 chief Blaise Metreweli said at the Doha Forum on 5 December that more than 600,000 Russian troops have been killed in Ukraine, within 1.6 million casualties, and that Russia answers its stalled offensive with sabotage, assassination attempts, espionage and cyberattacks in Europe; she warned AI risks are 'potentially catastrophic'.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/over-600000-russian-troops-killed-since-start-of-ukraine-invasion-uk-spy-chief/",
+        "published_date": "2026-12-05"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-05-mi6-chief-blaise-metreweli-said-more"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "nuclear-safety",
+      "zaporizhzhia",
+      "iaea"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "A local ceasefire took effect on 5 December to repair the Zaporizhzhia nuclear plant's power line, the IAEA said; the plant has been without outside power since its last 330-kilovolt line was cut on 25 November, reportedly by military activity, and runs on two diesel generators with fuel for more than 10 days. It is the ninth such IAEA-brokered truce.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/localized-ceasefire-in-effect-for-crucial-zaporizhzhia-nuclear-power-plant-repairs/",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-05-a-local-ceasefire-took-effect-to"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "taiwan",
+      "defence-budget"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "headline": "Taiwan's president Lai said on 5 December that raising the defence budget is a shared responsibility, not a provocation against China, after the opposition-controlled legislature's defence committee froze NT$21.5 billion (US$650 million) of the 2027 defence budget in a preliminary review on 3 December.",
+    "sources": [
+      {
+        "name": "Focus Taiwan",
+        "url": "https://focustaiwan.tw/politics/202612050009",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-05-taiwans-president-lai-said-raising-the",
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gaza",
+      "hamas",
+      "targeted-killing",
+      "ceasefire"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "headline": "Israel said it killed Nafez Sabih, head of Hamas's military wing in Gaza, in an overnight strike on an apartment building in Gaza City; sources close to Hamas confirmed his death to AFP. Shifa Hospital officials said three people were killed and nine wounded, the AP reported; Al Jazeera later put the toll at six. Netanyahu and Katz said no Hamas leader will be immune.",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+        "published_date": "2026-12-06"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+        "published_date": "2026-12-06"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-06-israel-said-it-killed-nafez-sabih"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "diplomacy",
+      "doha-forum",
+      "mediation"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "red-sea-shipping"
+    ],
+    "headline": "The foreign ministers of Saudi Arabia, Iran, Turkey, Qatar, Egypt and Pakistan met on the sidelines of the Doha Forum and called for intensified diplomatic efforts to de-escalate regional tensions, Saudi Arabia said on 6 December.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-06-the-foreign-ministers-of-saudi-arabia"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "houthis",
+      "saudi-arabia",
+      "riyadh",
+      "drones"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "headline": "The Saudi-led coalition said it destroyed three Houthi drones launched toward Riyadh and one toward the south on 6 December, after announcing a 'decisive military response' to Houthi attacks; it said it destroyed a ballistic-missile launch platform in Sanaa and told civilians to leave the Yemen oil company's Al-Sabaha station in Sanaa.",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/saudi-arabia/coalition-air-defenses-destroy-houthi-drones-targeting-riyadh-3015404",
+        "published_date": "2026-12-06"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-06-the-saudiled-coalition-said-it-destroyed"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "deep-strike",
+      "missile-industry",
+      "drones"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Drones struck the Redkino Experimental Plant in Russia's Tver region overnight into 6 December, starting a fire, the independent Russian channel Astra reported; the plant makes fuel components for Kh-55 and Kh-101 cruise missiles and catalysts for solid rocket fuel. Neither government commented.",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92181",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-06-drones-struck-the-redkino-plant-in"
   }
 ]

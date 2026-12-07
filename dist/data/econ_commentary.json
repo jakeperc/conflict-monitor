@@ -9,10 +9,10 @@
     },
     {
       "key": "oil",
-      "title": "Oil: OPEC+ Delays 2027 Quotas as Shipping Costs Bite",
+      "title": "Oil: Blockade Squeezes Iran as Fujairah Anchorage Attacks Go On",
       "color": "amber",
-      "body": "Brent is at {BRENT} and WTI at {WTI}. OPEC+ put off its 2027 quota decision on 29 November, with capacity talks to end by March and a decision by 6 June; Iran International, citing Reuters delegates, says first-quarter targets stay unchanged. Seven producers, including Saudi Arabia, Russia and Iraq, said shipping and insurance costs, raised by attacks on energy sites and sea routes, exceed a third of cargo value, and Russia's Novak said about 4 million barrels a day of Gulf oil and products still fail to reach markets. Reuters says oil is heading for its first monthly fall in five as Gulf exports recover. In Hormuz, the US says it destroyed an Iranian mine-laying drone on 29 November and says the main routes are clear.",
-      "updated_at": "2026-11-30"
+      "body": "Brent is at {BRENT} and WTI at {WTI}. CENTCOM says its blockade has kept more than $35 billion of Iranian crude off the market this year, and on 6 December a US aircraft disabled the tanker Fogas for trying to run it; CIA Director Ratcliffe said Iran will lose all its oil revenue by the end of December. Attacks on tankers anchored off Fujairah, the export route that bypasses Hormuz, went on: UKMTO logged another off Khor Fakkan on 6 December, and India said its supertanker Desh Viraat was hit on 5 December. OPEC+ put off its 2027 quota decision on 29 November.",
+      "updated_at": "2026-12-07"
     },
     {
       "key": "crypto",

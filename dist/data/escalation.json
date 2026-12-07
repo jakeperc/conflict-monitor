@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "UKMTO logged two more tanker attacks off the UAE; Israel killed Hamas's Gaza military chief; drones hit a Russian missile-fuel plant."
+      "currentLabel": "A tanker was hit at anchor off Khor Fakkan, a US aircraft disabled a blockade runner, and a Houthi drone hit a Riyadh tower."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "China fired water cannon at a Philippine ship and Russia's Arctic strategy names Finland and Sweden; no major-power exchange."
+      "currentLabel": "CENTCOM ties the F-16 loss to another US aircraft's targeting error; Russia's envoy demands NATO forces leave Eastern Europe, and a US admiral calls China's space weapon test brazen."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "No nuclear posture change; the Zaporizhzhia plant runs on diesel as an IAEA repair truce begins, and Russia's Arctic strategy cites NATO nuclear drills."
+      "currentLabel": "No nuclear posture change; Ukrainian intelligence claims Russia holds up to 10 Oreshnik missiles and about 450 Kalibr cruise missiles, an estimate not independently confirmed."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "The Baltic states and France signed a hybrid-threat declaration and Gulf and regional ministers urged de-escalation; no ally has committed forces over Ukraine."
+      "currentLabel": "Eisenkot says he has formed a government; Europeans outline a sanctions-snapback framework for talks with Russia, and no ally has committed forces over Ukraine."
     }
   ]
 }

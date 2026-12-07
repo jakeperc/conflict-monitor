@@ -63727,6 +63727,36 @@
     "source_time": null,
     "body": "",
     "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "ethiopia",
+      "politics",
+      "horn-of-africa"
+    ],
+    "event_date": "2026-12-03",
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "headline": "Ethiopia's lawmakers approved constitutional changes on 3 December replacing the parliamentary system with a presidential one; Prime Minister Abiy Ahmed is to be sworn in as president on 9 April 2027 for a six-year term.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "id": "2026-12-03-ethiopias-lawmakers-approved-constitutional-changes-on"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
     "timeline_visibility": true,
     "chapter_label": null,
     "chapter_kicker": null,
@@ -63740,11 +63770,11 @@
     "event_date": "2026-12-04",
     "severity": 3,
     "confidence": "medium",
-    "status": "disputed",
+    "status": "reported",
     "theaters": [
       "iran-hormuz"
     ],
-    "headline": "A US Air Force F-16 went down near the Strait of Hormuz on 4 December; its pilot ejected near Oman's coast and, the WSJ reported, was picked up by a US drone boat; CENTCOM said the cause is under investigation. A US official told CBS a surface-to-air missile was the likely cause; Iran's Mehr agency said Iranian air defences shot it down, then retracted the claim, while Iran's military command blamed US friendly fire.",
+    "headline": "A US Air Force F-16 went down near the Strait of Hormuz on 4 December; its pilot ejected near Oman's coast and, the WSJ reported, was picked up by a US drone boat. A US official had told CBS a surface-to-air missile was the likely cause, and Iran's Mehr agency claimed and then retracted a shootdown; on 6 December CENTCOM said its preliminary assessment is that another US aircraft's incorrect targeting caused the ejection.",
     "sources": [
       {
         "name": "BBC",
@@ -63765,6 +63795,11 @@
         "name": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war",
         "published_date": "2026-12-05"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+        "published_date": "2026-12-07"
       }
     ],
     "id": "2026-12-04-a-us-air-force-f16-went"
@@ -64047,16 +64082,21 @@
     "event_date": "2026-12-04",
     "severity": 2,
     "confidence": "medium",
-    "status": "developing",
+    "status": "reported",
     "theaters": [
       "secondary-flashpoints"
     ],
-    "headline": "Separatists attacked the Reko Diq gold and copper mine in Pakistan's Balochistan on 4 December and took about 30 hostages, including at least two Australians, at the project run by Canada's Barrick; the Balochistan Liberation Front claimed it and security forces launched a rescue operation.",
+    "headline": "Separatists attacked the Reko Diq gold and copper mine in Pakistan's Balochistan on 4 December and took about 30 hostages, including at least two Australians, at the project run by Canada's Barrick; the Balochistan Liberation Front claimed it and security forces launched a rescue operation. Pakistani officials later said about two dozen hostages were rescued (BBC).",
     "sources": [
       {
         "name": "Times of Israel",
         "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
         "published_date": "2026-12-05"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o",
+        "published_date": "2026-12-07"
       }
     ],
     "id": "2026-12-04-separatists-attacked-the-reko-diq-mine"
@@ -64789,7 +64829,7 @@
     "event_date": "2026-12-05",
     "severity": 2,
     "confidence": "medium",
-    "status": "disputed",
+    "status": "reported",
     "theaters": [
       "iran-hormuz"
     ],
@@ -64974,7 +65014,7 @@
     "theaters": [
       "secondary-flashpoints"
     ],
-    "headline": "Pakistan's government said eight people, including an Australian and two South Africans, were killed in the separatist attack on the Reko Diq mine, and seven attackers and a soldier died in a rescue operation; Barrick suspended operations there. The Balochistan Liberation Front claimed the attack; Pakistan accused India of sponsoring it, which India called baseless.",
+    "headline": "Pakistan's government said eight people, including an Australian and two South Africans, were killed in the separatist attack on the Reko Diq mine, and seven attackers and a soldier died in a rescue operation; Barrick suspended operations there. The Balochistan Liberation Front claimed the attack. On 6 December Interior Minister Mohsin Naqvi said Pakistan has evidence India's Research and Analysis Wing was behind it, without giving details; India called the claims baseless.",
     "sources": [
       {
         "name": "BBC",
@@ -64985,6 +65025,11 @@
         "name": "DW",
         "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501",
         "published_date": "2026-12-05"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o",
+        "published_date": "2026-12-07"
       }
     ],
     "id": "2026-12-05-pakistans-government-said-eight-people-were"
@@ -65040,12 +65085,17 @@
     "theaters": [
       "us-brics-rivalry"
     ],
-    "headline": "China's coast guard fired water cannon on 5 December at the Philippine coast guard ship Teresa Magbanua, which had approached a Chinese research ship surveying east of the Pratas Islands; Manila called it 'dangerous and coercive' and said the research ship had been operating illegally in its waters for nine days. No crew were hurt.",
+    "headline": "China's coast guard fired water cannon on 5 December at the Philippine coast guard ship Teresa Magbanua, which had approached a Chinese research ship in waters Manila places off northern Luzon and China calls east of the Pratas Islands; Manila called it 'dangerous and coercive' and said the research ship had been operating illegally in its waters for nine days. No crew were hurt.",
     "sources": [
       {
         "name": "Arab News",
         "url": "https://www.arabnews.com/world/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea-3015405",
         "published_date": "2026-12-05"
+      },
+      {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3377103/china-slams-baseless-us-defends-water-cannon-clash-philippine-coastguard",
+        "published_date": "2026-12-07"
       }
     ],
     "id": "2026-12-05-chinas-coast-guard-fired-water-cannon",
@@ -65152,6 +65202,140 @@
     "lenses": [
       "bilateral-us-china"
     ]
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "shipping",
+      "tanker",
+      "india",
+      "uae"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "India's shipping minister Sarbananda Sonowal said the Indian-flagged supertanker Desh Viraat was hit by an unknown projectile at the Fujairah anchorage on 5 December and all 33 Indian crew were safe. He named no attacker, and which of UKMTO's logged attacks it was is not stated.",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/india-supertanker-among-vessels-attacked-off-uae-over-the-weekend-3015501",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-05-indias-shipping-minister-sarbananda-sonowal-said"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "us",
+      "cia",
+      "blockade",
+      "oil"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "russia-ukraine-war"
+    ],
+    "headline": "CIA Director John Ratcliffe said at the Reagan National Defense Forum on 5 December that Iran will lose all its oil revenue by the end of December under the US blockade and that Washington does not need a deal; he said Putin may have to consider diplomacy if Russia fails to break Ukraine this winter.",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612067219",
+        "published_date": "2026-12-06"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/putin-could-turn-to-diplomacy-if-russias-winter-offensive-fails-cia-director-says/",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-05-cia-director-john-ratcliffe-said-at"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "space",
+      "strategic",
+      "china",
+      "us-military"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "bilateral-us-china"
+    ],
+    "headline": "Admiral Samuel Paparo, the top US commander in the Indo-Pacific, said at the Reagan National Defense Forum on 5 December that he was surprised by the 'brazenness' of China's reported late-October test of a weapon fired from a satellite, that China tried to obscure it, and that it is a challenge the US must answer.",
+    "sources": [
+      {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/news/china/military/article/3377024/chinas-brazen-satellite-weapon-test-poses-challenge-us-pacific-commander-paparo",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-05-admiral-samuel-paparo-the-top-us"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "lng",
+      "qatar",
+      "energy",
+      "shipping"
+    ],
+    "event_date": "2026-12-05",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "markets-risk-transmission",
+      "iran-hormuz"
+    ],
+    "headline": "Qatar's energy minister Saad al-Kaabi said on 5 December that the south and west phases of QatarEnergy's North Field LNG expansion will be delayed because large equipment cannot be shipped through the Strait of Hormuz; work on the east phase continues, with output expected in the first half of 2027.",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/hormuz-disruption-to-delay-qatars-north-field-expansion/",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "id": "2026-12-05-qatars-energy-minister-saad-al-kaabi-said"
   },
   {
     "source_time": null,
@@ -65290,5 +65474,620 @@
       }
     ],
     "id": "2026-12-06-drones-struck-the-redkino-plant-in"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "us-military",
+      "aircraft",
+      "friendly-fire",
+      "centcom"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 2,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "CENTCOM said on 6 December that its preliminary assessment is that the F-16 pilot lost near Hormuz on 4 December ejected 'due to incorrect targeting by another U.S. aircraft' in a highly dynamic environment that followed Iranian drone and missile threats; a full investigation continues. The Pentagon said it will now use 'incorrect targeting' in place of 'friendly fire'.",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+        "published_date": "2026-12-07"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/us-says-f-16-fighter-downed-near-strait-of-hormuz-due-to-friendly-fire/",
+        "published_date": "2026-12-06"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-06-centcom-said-on-6-december-that"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "blockade",
+      "shipping",
+      "tanker",
+      "us-military",
+      "centcom"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 2,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "A US aircraft disabled the Angola-flagged tanker Fogas with precision munitions in the Gulf of Oman on 6 December after its crew repeatedly ignored US directions while trying to run the blockade of Iran, CENTCOM said; no crew were injured. CENTCOM says it has redirected 166 ships and disabled seven since July; UKMTO logged an incident involving an LPG tanker and military forces.",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/commercial-tanker-in-gulf-of-oman-disabled-by-us-military-3015481",
+        "published_date": "2026-12-06"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+        "published_date": "2026-12-07"
+      },
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-06-a-us-aircraft-disabled-the-angola-flagged"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "shipping",
+      "tanker",
+      "uae",
+      "projectile"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "A tanker at anchor 13 nautical miles east of Khor Fakkan was struck by an unknown projectile on 6 December, UKMTO said; all crew were safe and no pollution was reported. It is the latest attack UKMTO has logged on ships anchored off the UAE's east coast since 4 December; no attacker was named.",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-06-a-tanker-at-anchor-13-nautical"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "houthi",
+      "saudi-arabia",
+      "riyadh",
+      "drone"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 2,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "headline": "A Houthi drone hit Riyadh's Faisaliah Tower on 6 December, a day after the Houthis warned people inside it to evacuate, causing minor damage and no injuries, Saudi civil defence and the coalition said; the Houthis said it answered Saudi threats against Sanaa. The New Arab, citing officials, said they also hit a power plant on Farasan Island. The GCC and Bahrain condemned the attack.",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+        "published_date": "2026-12-06"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+        "published_date": "2026-12-06"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/houthis-strike-saudi-skyscraper-red-sea-power-plant",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "id": "2026-12-06-a-houthi-drone-hit-riyadhs-faisaliah"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "israel",
+      "politics",
+      "eisenkot",
+      "netanyahu"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "headline": "Gadi Eisenkot said on 6 December, hours before his mandate expired, that he has formed an 'emergency government' to replace Netanyahu and will keep negotiating with ultra-Orthodox parties; he has until 13 December to win a Knesset confidence vote, which Kan reports will not come before 10 December. Netanyahu said he chose a minority government controlled by 'enemies of the state'.",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
+        "published_date": "2026-12-07"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-06-gadi-eisenkot-said-on-6-december"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "qatar",
+      "diplomacy",
+      "mediation"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "Qatar's prime minister Sheikh Mohammed bin Abdulrahman Al Thani said at the Doha Forum on 6 December that Qatar's cooperation with the US should be for defence only, not attacks on neighbours, and that Qatar has worked for nearly six months to restore a US-Iran agreement; he declined to detail a recent proposal.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-06-qatars-prime-minister-sheikh-mohammed-bin"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "russia",
+      "nato",
+      "arms-control",
+      "posture"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "Russia's envoy to the Vienna arms-control talks, Yulia Zhdanova, demanded that the US and other NATO members withdraw their forces from Central and Eastern Europe, citing the Soviet pullout of 1989-90, the Russian outlet Agentstvo reported, reviving Moscow's December 2021 demand in public.",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92208",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-06-russias-envoy-to-the-vienna-arms-control"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "ukraine",
+      "civilians",
+      "drones",
+      "zaporizhzhia"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Russian attacks killed 13 people and injured 62 across Ukraine over the past day, regional authorities said on 6 December, five of the dead in Zaporizhzhia region; a drone hit people gathered at a Christmas tree in Zaporizhzhia city on 5 December, injuring five including two small children. Russia launched 127 drones overnight; 117 were downed or jammed.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-06-russian-attacks-killed-13-people-and"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "diplomacy",
+      "sanctions",
+      "eu",
+      "peace-talks"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "sanctions-financial-warfare"
+    ],
+    "headline": "Ukraine's European allies have outlined a framework for peace talks with Russia that would lift sanctions gradually in return for compliance, with an EU 'snapback' to restore them, Politico reported on 6 December citing four European officials. EU foreign policy chief Kaja Kallas said US envoy Jared Kushner has 'taken in all the Russian narratives'.",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "id": "2026-12-06-ukraines-european-allies-have-outlined-a"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "ukraine",
+      "uk",
+      "air-defence",
+      "hybrid"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Zelensky, in the UK for a parliamentary summit on Crimea, discussed strengthening Ukraine's air defence with Defence Secretary Wes Streeting on 6 December and said he is ready to sign a drone deal by the end of the year; he told the Daily Telegraph Russia regards Britain as an enemy and will target its financial system with hybrid attacks.",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "id": "2026-12-06-zelensky-in-the-uk-for-a"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "cyber",
+      "south-korea",
+      "manufacturing",
+      "ransomware-suspected"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "cyber-infrastructure"
+    ],
+    "headline": "South Korean battery maker LG Energy Solution halted production at its plants worldwide after detecting a cyberattack on its network early on 6 December, and restarted seven of its 15 plants on 7 December, Yonhap reported; it reported the incident to the authorities and has not said who was behind it. An LG cloud affiliate also detected a suspected breach.",
+    "sources": [
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261207004053320",
+        "published_date": "2026-12-07"
+      },
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261207004054320",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "id": "2026-12-06-south-korean-battery-maker-lg-energy"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "north-korea",
+      "russia",
+      "crink"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "crink"
+    ],
+    "headline": "A North Korean delegation led by First Vice Premier Kim Tok-hun returned from Russia on 6 December, state media reported without details; it left on 2 December, a day after Kim Jong Un arrived in Beijing, and reportedly included the external economic relations minister.",
+    "sources": [
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261207006000315",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "id": "2026-12-06-a-north-korean-delegation-led-by"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "claim",
+      "shipping",
+      "tanker",
+      "mines"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "headline": "Iran's army and Revolutionary Guards said in statements on state TV on 6 December that two 'violating' oil tankers struck mines and caught fire, one in a restricted zone in the western Sea of Oman and one on what the Guards called an unauthorised route in the eastern strait. They named no ships; UKMTO logged a tanker hit off Khor Fakkan, on the Gulf of Oman, that day, but no match is established.",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz-3015451",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-06-irans-army-and-revolutionary-guards-said"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "espionage",
+      "iran",
+      "israel"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza",
+      "iran-hormuz"
+    ],
+    "headline": "Israeli prosecutors charged five Israelis in their twenties, including an IDF soldier, with contact with a foreign agent on 6 December; the indictment says that in October and November they photographed military bases, the Eilat navy base, Ashdod's marina and a security official's home for Iranian handlers in return for cryptocurrency, and were told to plant chlorine.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/5-israelis-among-them-a-soldier-accused-of-spying-for-iran-in-exchange-for-crypto/",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-06-israeli-prosecutors-charged-five-israelis-in"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "kaliningrad",
+      "france",
+      "disinformation"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "allies-cohesion"
+    ],
+    "headline": "France's foreign minister Jean-Noël Barrot said in Lithuania on 6 December that Europe has 'no intention' of blockading Russia's Kaliningrad exclave, calling Moscow's claims about a purported Macron-Burnham call, which Paris and London say is faked, Kremlin propaganda.",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261206-europe-has-no-intention-of-blockading-russia-kaliningrad-says-french-fm",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-06-frances-foreign-minister-jean-noel-barrot-said"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "south-china-sea",
+      "philippines",
+      "coast-guard"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "lenses": [
+      "bilateral-us-china",
+      "allies-cohesion"
+    ],
+    "headline": "The Philippines lodged a formal diplomatic protest on 6 December over China's coast guard firing water cannon at its coast guard ship on 5 December, and the US embassy condemned China's 'irresponsible and dangerous actions'; China's embassy called the US criticism baseless and its coast guard said the action was lawful and restrained.",
+    "sources": [
+      {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3377103/china-slams-baseless-us-defends-water-cannon-clash-philippine-coastguard",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "id": "2026-12-06-the-philippines-lodged-a-formal-diplomatic"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "claim",
+      "missiles",
+      "oreshnik",
+      "strategic"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "headline": "Ukraine's military intelligence told UNIAN that Russia held about 450 Kalibr cruise missiles and up to 10 Oreshnik ballistic missiles in early December and makes up to 30 Kalibrs a month, Kyiv Post reported; the estimate has not been independently confirmed.",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92204",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-06-ukraines-military-intelligence-told-unian-that"
+  },
+  {
+    "source_time": null,
+    "body": "",
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "tags": [
+      "gray-zone",
+      "cyber",
+      "iran",
+      "israel"
+    ],
+    "event_date": "2026-12-06",
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza",
+      "cyber-infrastructure"
+    ],
+    "headline": "The Iran-linked hacking group Handala published images it said were of Gadi Eisenkot's daughter's documents and threatened her on 6 December, and claimed to hold military plans he wrote, Haaretz reported via the Times of Israel; much of the material appeared to be publicly available.",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/iran-linked-hackers-threaten-eisenkots-daughter-publish-personal-photos/",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "id": "2026-12-06-the-iran-linked-hacking-group-handala-published"
   }
 ]

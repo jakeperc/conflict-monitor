@@ -1516,6 +1516,16 @@
       "expansion": "Article 5 of the North Atlantic Treaty",
       "category": "military",
       "definition": "NATO's collective-defence clause: an armed attack on one member is treated as an attack on all, and each responds as it deems necessary."
+    },
+    {
+      "term": "LNG",
+      "aliases": [
+        "LNG",
+        "liquefied natural gas"
+      ],
+      "expansion": "Liquefied natural gas",
+      "definition": "Natural gas cooled to a liquid so it can be shipped by tanker. Qatar is one of the largest exporters, and its LNG carriers leave the Gulf through the Strait of Hormuz.",
+      "category": "energy"
     }
   ]
 }

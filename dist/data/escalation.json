@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "A tanker was hit at anchor off Khor Fakkan, a US aircraft disabled a blockade runner, and a Houthi drone hit a Riyadh tower."
+      "currentLabel": "An LNG tanker was set ablaze off Khasab and another tanker hit inside the strait; a missile was intercepted over Riyadh and coalition jets hit Yemeni ports."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "CENTCOM ties the F-16 loss to another US aircraft's targeting error; Russia's envoy demands NATO forces leave Eastern Europe, and a US admiral calls China's space weapon test brazen."
+      "currentLabel": "Trump says the US need not deal with Iran and threatens to move troops from Europe in a shutdown; Rutte says Russia's pullback demand will not happen."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "No nuclear posture change; Ukrainian intelligence claims Russia holds up to 10 Oreshnik missiles and about 450 Kalibr cruise missiles, an estimate not independently confirmed."
+      "currentLabel": "No nuclear posture change; Iran's nuclear chief says the supreme leader has not allowed nuclear talks, and the Security Council discussed the resolution 2231 report."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Eisenkot says he has formed a government; Europeans outline a sanctions-snapback framework for talks with Russia, and no ally has committed forces over Ukraine."
+      "currentLabel": "Qatar, the main US-Iran mediator, accuses Iran of attacking its tanker; a draft Pentagon directive would halt Ukraine support in a shutdown, and Canada faces exclusion from exercises."
     }
   ]
 }

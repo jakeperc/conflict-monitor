@@ -63754,6 +63754,35 @@
     "id": "2026-12-03-ethiopias-lawmakers-approved-constitutional-changes-on"
   },
   {
+    "id": "2026-12-03-two-us-soldiers-died-in-a",
+    "event_date": "2026-12-03",
+    "source_time": null,
+    "headline": "Two US soldiers died in a single-vehicle accident in Jordan on 3 December, the US Army said, describing it as non-tactical and under investigation.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Stars and Stripes",
+        "url": "https://www.stripes.com/theaters/middle_east/2026-12-03/army-soldiers-jordan-vehicle-accident-23653992.html",
+        "published_date": "2026-12-03"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "us-military",
+      "non-combat"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "source_time": null,
     "body": "",
     "feed_visibility": true,
@@ -64633,6 +64662,68 @@
       "crink",
       "allies-cohesion"
     ]
+  },
+  {
+    "id": "2026-12-04-trump-said-on-4-december-well",
+    "event_date": "2026-12-04",
+    "source_time": null,
+    "headline": "Trump said on 4 December 'We'll make a decision' on the pending US$14 billion arms sale to Taiwan, giving no timeline, Focus Taiwan reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Focus Taiwan",
+        "url": "https://focustaiwan.tw/politics/202612050004",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "taiwan",
+      "arms-sales"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-04-a-drone-strike-on-the-evening",
+    "event_date": "2026-12-04",
+    "source_time": null,
+    "headline": "A drone strike on the evening of 4 December killed 23 people in a vehicle carrying civilians in Sudan's West Kordofan state, the Sudanese rights group Emergency Lawyers said.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/drone-strike-kills-23-sudans-west-kordofan-rights-group",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "sudan",
+      "drone",
+      "civilians"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
   },
   {
     "source_time": null,
@@ -65846,7 +65937,7 @@
     "theaters": [
       "cyber-infrastructure"
     ],
-    "headline": "South Korean battery maker LG Energy Solution halted production at its plants worldwide after detecting a cyberattack on its network early on 6 December, and restarted seven of its 15 plants on 7 December, Yonhap reported; it reported the incident to the authorities and has not said who was behind it. An LG cloud affiliate also detected a suspected breach.",
+    "headline": "South Korean battery maker LG Energy Solution halted production at its plants worldwide after detecting a cyberattack on its network early on 6 December, restarted seven of its 15 plants on 7 December and 13 by 8 December, Yonhap reported; it reported the incident to the authorities and has not said who was behind it. An LG cloud affiliate also detected a suspected breach.",
     "sources": [
       {
         "name": "Yonhap",
@@ -65857,6 +65948,11 @@
         "name": "Yonhap",
         "url": "https://en.yna.co.kr/view/AEN20261207004054320",
         "published_date": "2026-12-07"
+      },
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261208007000320",
+        "published_date": "2026-12-08"
       }
     ],
     "id": "2026-12-06-south-korean-battery-maker-lg-energy"
@@ -66089,5 +66185,932 @@
       }
     ],
     "id": "2026-12-06-the-iran-linked-hacking-group-handala-published"
+  },
+  {
+    "id": "2026-12-06-kyiv-post-citing-the-wall-street",
+    "event_date": "2026-12-06",
+    "source_time": null,
+    "headline": "Kyiv Post, citing the Wall Street Journal, reported that Russia sent children aged 12 to 17 from occupied Ukrainian territories to North Korea's Songdowon camp in Wonsan, where they were subjected to ideological indoctrination.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92210",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "deportation",
+      "north-korea",
+      "disclosure"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-07-a-tanker-was-struck-by-an",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "A tanker was struck by an unknown projectile inside the Strait of Hormuz at 09:15 UTC on 7 December, its company security officer told UKMTO; no damage or environmental impact was reported and the crew were safe.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "shipping",
+      "ukmto",
+      "tanker"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-07-an-outbound-lng-tanker-was-struck",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "An outbound LNG tanker was struck by an unknown projectile 9 nautical miles northeast of Khasab, Oman, on 7 December and caught fire, UKMTO said; the crew were safe and the fire was not yet contained. gCaptain counts seven tankers reported attacked since 4 December, and no party has been confirmed responsible.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "published_date": "2026-12-08"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "shipping",
+      "ukmto",
+      "lng"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-07-irans-nuclear-chief-mohammad-eslami-said",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "Iran's nuclear chief Mohammad Eslami said on state TV on 7 December that Supreme Leader Mojtaba Khamenei has not given permission for nuclear negotiations; the same day the UN Security Council discussed the Secretary-General's report on resolution 2231 and IAEA monitoring in Iran.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/iran-nuclear-chief-says-khamenei-has-not-allowed-nuclear-talks",
+        "published_date": "2026-12-07"
+      },
+      {
+        "name": "UN",
+        "url": "https://news.un.org/en/story/2026/12/1168949",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "nuclear",
+      "statement-of-record"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-07-ofac-removed-63-individuals-entities-and",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "OFAC removed 63 individuals, entities and vessels from its sanctions list on 7 December, including eight tankers, some previously linked to Iranian shipping and oil networks; gCaptain reported that Treasury called it an administrative review and that the removals do not loosen sanctions on Iran's oil and shipping sectors.",
+    "body": "",
+    "sources": [
+      {
+        "name": "OFAC",
+        "url": "https://ofac.treasury.gov/recent-actions",
+        "published_date": "2026-12-07"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/u-s-removes-eight-tankers-from-sanctions-list-in-latest-ofac-review/",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "sanctions-relief",
+      "ofac",
+      "delisting"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-07-the-saudiled-coalition-said-its-air",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "The Saudi-led coalition said its air defences intercepted a Houthi ballistic missile fired at Riyadh on the night of 7 December, minutes after a loud explosion was heard in the city; no casualties were reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/tankers-fire-hormuz-saudi-coalition-strikes-yemen",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "houthi",
+      "riyadh",
+      "missile"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-07-trump-said-on-7-december-that",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "Trump said on 7 December that if Democrats force a government shutdown the US would be forced to move troops from Asia, Europe (including Ukraine and NATO) and elsewhere, and could give no further foreign aid, including to Ukraine; funding runs out on 11 December, the BBC reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+        "published_date": "2026-12-08"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/hegseth-weighs-halting-ukraine-aid-intelligence-sharing-amid-us-shutdown-threat-wsj-reports/",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "us-policy",
+      "nato",
+      "ukraine-aid"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-07-the-wall-street-journal-reported-an",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "The Wall Street Journal reported an unsigned draft Pentagon directive that would suspend all US military support for Ukraine, including intelligence sharing, and begin redeploying some US troops from Europe if the government shuts down, the BBC and Kyiv Independent reported; the Pentagon did not comment.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+        "published_date": "2026-12-08"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/hegseth-weighs-halting-ukraine-aid-intelligence-sharing-amid-us-shutdown-threat-wsj-reports/",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "us-policy",
+      "pentagon",
+      "ukraine-aid"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-07-romanias-foreign-minister-dan-neculaescu-called",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "Romania's foreign minister Dan Neculaescu called Russia's demand that NATO forces leave Central and Eastern Europe 'unacceptable', and NATO Secretary General Mark Rutte said it 'will not happen' and will not be on the table in the Ukraine talks.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "nato",
+      "statement-of-record"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-07-uk-prime-minister-andy-burnham-announced",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "UK prime minister Andy Burnham announced a 'significant package of weapons' for Ukraine during Zelensky's London visit on 7 December; Kyiv Independent reported it includes new Storm Shadow missiles from January.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "military-aid",
+      "uk"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-07-kyiv-independent-reported-citing-anonymous-sources",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "Kyiv Independent reported, citing anonymous sources, that US envoys Witkoff and Kushner raised the forged Macron-Burnham call transcript at a 4 December meeting with European national security advisers and urged the Europeans to deny it publicly.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/exclusive-everyone-was-in-shock-trump-envoys-raised-fake-macron-burnham-call-in-ukraine-peace-talks/",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "gray-zone",
+      "disinformation",
+      "peace-talks"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-07-serbian-prosecutors-in-subotica-indicted-seven",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "Serbian prosecutors in Subotica indicted seven people on 7 December for allegedly smuggling high explosives and FPV drones from Russia through Serbia to EU countries between December 2025 and October 2026, Kyiv Post reported, citing N1.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92316",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "gray-zone",
+      "sabotage",
+      "smuggling"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-07-the-pentagon-has-drafted-plans-to",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "The Pentagon has drafted plans to remove Canadian forces from some US-led exercises, the New York Times reported on 7 December, citing a 3 December email saying 'select COCOMs will eliminate Canadian participation'; the Pentagon press office would not comment on leaked emails.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "us-policy",
+      "canada",
+      "exercises"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-07-israels-channel-12-reported-that-trump",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "Israel's Channel 12 reported that Trump declined to take a phone call from Netanyahu the previous week amid Netanyahu's reported push for a new Iran offensive; the White House denied the report, the Times of Israel said.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/trump-refused-to-accept-phone-call-from-netanyahu-last-week-report/",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "us-israel",
+      "disputed-report"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-qatars-foreign-ministry-condemned-irans-targeting",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Qatar's foreign ministry condemned Iran's targeting of the Qatari LNG tanker Umm Salal, owned by Nakilat, calling it a 'hostile act' and a 'serious escalation', and demanded Iran stop attacking its neighbours; the ship was damaged and no crew were hurt. Qatar did not say where it was hit, and no source has linked it to the LNG tanker UKMTO logged off Khasab; the GCC secretary-general also condemned the attack.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-qatari-lng-tanker-3015623",
+        "published_date": "2026-12-08"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "shipping",
+      "lng",
+      "qatar",
+      "attribution"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-irans-navy-said-a-tanker-that",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Iran's navy said a tanker that had switched off its tracking and not coordinated passage caught fire after hitting a sea mine in a 'restricted zone' east of the Strait of Hormuz early on 8 December, and that the strait will not open until Iran's demands are met; the ship was not named and no match to a UKMTO entry is established.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+        "published_date": "2026-12-08"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/iran-calls-diplomacy-trump-says-no-deal-needed",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iranian-claim",
+      "mines"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-iranian-mp-esmaeil-kowsari-of-parliaments",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Iranian MP Esmaeil Kowsari, of parliament's national security committee, said Tehran has assessed cutting the undersea fibre-optic cables in the Strait of Hormuz and could do so at short notice if the US does not lift the blockade, Al Jazeera reported, citing Iran International.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "cyber-infrastructure"
+    ],
+    "tags": [
+      "gray-zone",
+      "undersea-cables",
+      "threat"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-trump-said-iran-has-no-oil",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Trump said Iran has 'no oil' and that Washington doesn't 'need to deal with Iran anymore', Al Jazeera reported on 8 December; Vice President Vance said on 7 December that the F-16 loss reflected an acceleration of activity but the US is 'not in a stage of major combat'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+        "published_date": "2026-12-08"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/iran-calls-diplomacy-trump-says-no-deal-needed",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "us-policy",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-irans-foreign-minister-abbas-araghchi-visited",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Iran's foreign minister Abbas Araghchi visited Abu Dhabi on 8 December, his first visit since the war began, and is due in Baghdad on 9 December, Al Jazeera reported; he told the channel a negotiated solution is the only path but there is no trust.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "diplomacy",
+      "uae",
+      "iraq"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-houthiaffiliated-media-said-saudiled-air-raids",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Houthi-affiliated media said Saudi-led air raids hit a gas facility at Yemen's Ras Isa port and that 13 raids hit Mocha on 8 December; a day earlier Houthi media said Saudi strikes killed nine people, two of them at a Sanaa market. The coalition has given no details.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+        "published_date": "2026-12-08"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/tankers-fire-hormuz-saudi-coalition-strikes-yemen",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "coalition-strikes",
+      "yemen",
+      "houthi-claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-a-small-craft-carrying-six-people",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "A small craft carrying six people fired on a cargo ship 103 nautical miles southeast of Nishtun, Yemen, on 8 December and left after the ship's armed guards returned fire; the crew were safe and no damage was reported, UKMTO said.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "published_date": "2026-12-08"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/iran-calls-diplomacy-trump-says-no-deal-needed",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "shipping",
+      "ukmto",
+      "gulf-of-aden"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-trump-said-he-had-never-even",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Trump said he had 'never even thought' of inviting Zelensky to the G20 summit in Miami, adding that if Zelensky ends the war 'he'll be the first one that gets invited', Kyiv Independent reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/trump-says-he-never-even-thought-of-inviting-zelensky-to-g20-as-tensions-mount/",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "us-policy",
+      "g20"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-lithuanias-interior-minister-said-about-100",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Lithuania's interior minister said about 100 troops who had helped border guards on the Kaliningrad frontier since early October were withdrawn at the end of November, saying the threat level has not risen; they can be redeployed.",
+    "body": "",
+    "sources": [
+      {
+        "name": "LRT",
+        "url": "https://www.lrt.lt/en/news-in-english/19/3138131/lithuania-ends-military-assistance-to-border-guards-along-kaliningrad-frontier",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "gray-zone",
+      "kaliningrad",
+      "posture"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-08-the-uksanctioned-lng-tanker-melicertes-which",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "The UK-sanctioned LNG tanker Melicertes, which Kyiv Independent says is part of Russia's shadow fleet, docked at Belgium's Zeebrugge with Russian LNG on 8 December, days before an EU ban; EU governments aim to agree a 22nd sanctions package by 14 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/belgium-set-to-receive-lng-from-russian-shadow-fleet-days-ahead-of-eu-ban/",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "shadow-fleet",
+      "lng",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-australian-police-arrested-a-40yearold-sydney",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Australian police arrested a 40-year-old Sydney man on 8 December and expect to charge him with foreign interference, alleging he arranged contact with China's Ministry of State Security and had a private investigator gather information on a Hong Kong pro-democracy activist in Australia.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "gray-zone",
+      "espionage",
+      "transnational-repression"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china",
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-08-taiwans-army-added-drone-strikes-to",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Taiwan's army added drone strikes to its annual eastern defence drill for the first time in a live-fire exercise in Taitung County on 8 December, practising against an amphibious landing.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Focus Taiwan",
+        "url": "https://focustaiwan.tw/politics/202612080006",
+        "published_date": "2026-12-08"
+      },
+      {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/news/china/military/article/3377266/drones-debut-taiwan-live-fire-drill-pla-piles-pressure-its-eastern-side",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "taiwan",
+      "exercise",
+      "posture"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-08-eisenkots-knesset-confidence-vote-is-not",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Eisenkot's Knesset confidence vote is not expected before Thursday 10 December, the Times of Israel reported; Yashar MK Elyasaf Peretz reportedly plans to vote against the government rather than resign, and a deal with UTJ is not finalised.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/eisenkot-meets-yashar-mk-who-reportedly-plans-to-vote-against-government-rather-than-resign/",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "israel-politics",
+      "eisenkot"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-pakistani-jets-struck-an-intelligenceservice-building",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Pakistani jets struck an intelligence-service building in Afghanistan's Nimroz province early on 8 December, killing three Afghan soldiers and wounding four, an Afghan official told Al Jazeera; Pakistan made no immediate comment.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "pakistan",
+      "afghanistan",
+      "cross-border"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
   }
 ]

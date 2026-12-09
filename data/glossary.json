@@ -1526,6 +1526,35 @@
       "expansion": "Liquefied natural gas",
       "definition": "Natural gas cooled to a liquid so it can be shipped by tanker. Qatar is one of the largest exporters, and its LNG carriers leave the Gulf through the Strait of Hormuz.",
       "category": "energy"
+    },
+    {
+      "term": "UTJ",
+      "aliases": [
+        "UTJ",
+        "United Torah Judaism"
+      ],
+      "expansion": "United Torah Judaism",
+      "definition": "An alliance of Ashkenazi ultra-Orthodox parties in Israel's Knesset. Its seven seats can decide whether a government wins a confidence vote.",
+      "category": "politics"
+    },
+    {
+      "term": "GUGI",
+      "aliases": [
+        "GUGI"
+      ],
+      "expansion": "Main Directorate of Deep-Sea Research",
+      "definition": "A secretive Russian defence ministry unit that operates deep-diving submarines and seabed equipment. Western officials suspect it of mapping and threatening undersea cables and pipelines.",
+      "category": "military"
+    },
+    {
+      "term": "ISI",
+      "aliases": [
+        "ISI",
+        "Inter-Services Intelligence"
+      ],
+      "expansion": "Inter-Services Intelligence",
+      "definition": "Pakistan's main military intelligence agency. Afghanistan's Taliban government accuses it of backing attacks inside Afghanistan, and Kabul named ISI-linked sites as targets of its December strikes.",
+      "category": "military"
     }
   ]
 }

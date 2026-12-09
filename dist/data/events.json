@@ -66654,6 +66654,135 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-07-japan-will-tighten-coordination-among-its",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "Japan will tighten coordination among its intelligence agencies, Chief Cabinet Secretary Minoru Kihara said on 7 December, after reports that GRU officer Maksim Filchenkov, sanctioned by the UK for procuring parts for Russian missiles and drones, had been back in Tokyo since August; Kihara declined to comment on the case, Euromaidan Press reported, citing Bloomberg.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Euromaidan Press",
+        "url": "https://euromaidanpress.com/2026/12/07/japanese-parts-turn-up-in-about-90-of-russias-missiles-and-drones-kyiv-says-now-russian-spy-uk-sanctioned-for-buying-such-parts-is-back-living-in-tokyo/",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "gray-zone",
+      "espionage",
+      "japan",
+      "gru"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-07-germanys-foreign-intelligence-service-bnd-is",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "Germany's foreign intelligence service BND is preparing to give Ukraine coordinates of military targets inside Russia and to send staff to work alongside Ukrainian drone and cyber units, public broadcaster ARD reported on 7 December, under an intelligence reform law taking effect on 1 January 2027.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/german-intelligence-to-help-ukraine-target-sites-in-russia-public-broadcaster-says/",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "intelligence",
+      "germany",
+      "posture"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-07-military-and-medical-sources-say-up",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "Military and medical sources say up to 100 people have been killed since 6 December as fighters loyal to Abdiaziz Laftagareen, former head of Somalia's South West state, battled federal troops for control of Baidoa, Al Jazeera reported with AFP and AP; the toll could not be independently verified.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "somalia",
+      "casualties"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-07-human-rights-watch-said-the-uae",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "Human Rights Watch said the UAE trained and instructed Colombian contractors fighting with Sudan's RSF at bases in Ghiyathi and al-Wathba and at times instructed RSF fighters directly, citing former RSF officers and Colombian fighters; the UAE did not respond and has long denied arming either side, Al Jazeera reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know",
+        "published_date": "2026-12-07"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "sudan",
+      "uae",
+      "rsf",
+      "mercenaries"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-08-qatars-foreign-ministry-condemned-irans-targeting",
     "event_date": "2026-12-08",
     "source_time": null,
@@ -66682,6 +66811,38 @@
       "lng",
       "qatar",
       "attribution"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-a-houthi-attack-on-riyadh-late",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "A Houthi attack on Riyadh late on 8 December injured 13 people, seven Saudis and six foreign nationals, Saudi Civil Defense said; the coalition said air defences intercepted two ballistic missiles and a building was damaged, and Prince Alwaleed bin Talal said the Kingdom Tower was hit. The Houthis had issued evacuation warnings for the tower hours earlier.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "houthi",
+      "saudi-capital",
+      "riyadh",
+      "casualties"
     ],
     "feed_visibility": true,
     "timeline_visibility": true,
@@ -67112,5 +67273,782 @@
     "chapter_label": null,
     "chapter_kicker": null,
     "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-the-us-sanctioned-an-oilshipping-network",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "The US sanctioned an oil-shipping network led by former Ukrainian MP Viktor Baranskyi, now a Russian national, accused of moving Iranian oil past the US blockade, including two tankers, and an Iranian prison over rights abuses; Treasury Secretary Bessent said pressure will intensify over the next 100 days and forecast a 25% contraction in Iran's GDP in the year to March 2027.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
+        "published_date": "2026-12-09"
+      },
+      {
+        "name": "U.S. State Dept",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-the-baranskyi-iranian-oil-network-and-an-iranian-prison-responsible-for-human-rights-abuses/",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "sanctions",
+      "shadow-fleet",
+      "treasury"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-russias-foreign-ministry-lodged-a-formal",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Russia's foreign ministry lodged a formal protest with Japan over its plan to deploy Type-25 hypersonic glide missiles at Camp Kamifurano in Hokkaido, about 200 km from the disputed Southern Kurils, calling it 'absolutely unacceptable' and warning of unspecified countermeasures; Japan plans the deployment for 11 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/08/moscow-protests-japan-s-plan-to-deploy-hypersonic-missiles-near-disputed-islands-a812480",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "gray-zone",
+      "posture",
+      "japan",
+      "russia",
+      "hypersonic"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-08-federal-prosecutors-in-new-york-unsealed",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Federal prosecutors in New York unsealed an indictment charging Chinese electronics executive Shuwei 'Sam' Shao with illegally diverting Nvidia AI chips to China on behalf of Megaspeed, the first time prosecutors explicitly singled out the Singapore-based company.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+        "published_date": "2026-12-08"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "export-controls",
+      "semiconductors",
+      "charge"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-08-australian-police-charged-the-40yearold-sydney",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Australian police charged the 40-year-old Sydney accountant arrested on 8 December with intentional foreign interference and deliberately aiding a foreign intelligence service over alleged information-gathering for China's Ministry of State Security, DW reported; China said it opposes 'smearing'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "DW",
+        "url": "https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "gray-zone",
+      "espionage",
+      "australia",
+      "charge"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china",
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-08-a-senate-resolution-to-block-the",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "A Senate resolution to block the US-Saudi civil nuclear cooperation agreement failed 49-50 on 8 December, clearing the 30-year pact, which Al Jazeera says creates a pathway to Saudi uranium enrichment without the higher level of international oversight, to take effect.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "nuclear",
+      "saudi-arabia",
+      "us-congress",
+      "proliferation"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-swedish-prosecutors-charged-a-26yearold-iraqi",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Swedish prosecutors charged a 26-year-old Iraqi man with plotting attacks on synagogues in Cologne and Malmö for the group HAYI, which they link to Iran's government; he denies the charges, and trial is set for 15-22 December, AFP reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/iraqi-charged-with-plotting-synagogue-attacks-in-germany-sweden/",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "cyber-infrastructure"
+    ],
+    "tags": [
+      "gray-zone",
+      "terror-plot",
+      "sweden",
+      "germany",
+      "charge"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-house-appropriators-proposed-a-bipartisan-stopgap",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "House appropriators proposed a bipartisan stopgap bill on 8 December to fund the US government until 19 March, without money to recoup Iran war costs; House and Senate leaders had not agreed on a package before the 11 December deadline, Breaking Defense reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Breaking Defense",
+        "url": "https://breakingdefense.com/2026/12/house-appropriators-propose-funding-stopgap-with-2b-boost-for-dod-cyber-ai/",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "us-congress",
+      "funding",
+      "shutdown"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-lebanons-president-aoun-said-there-is",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Lebanon's President Aoun said there is 'no going back' on referring the case of Hezbollah's seized explosives to the Judicial Council as a Hezbollah media official circulated a call for a nationwide strike from 9 December; three soldiers were hurt when a car hit military vehicles on the airport road, and 32 detained protesters were brought before a judge, Al Jazeera reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "lebanon",
+      "hezbollah",
+      "protests"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-swedens-armed-forces-said-on-8",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Sweden's Armed Forces said on 8 December that Sweden has deployed a Patriot air-defence system to Rzeszow in eastern Poland to protect the Ukrainian aid logistics hub there, taking over from the Netherlands; it is Sweden's first international operation with Patriot.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/sweden-deploys-patriot-system-to-poland-to-protect-ukrainian-logistics-hub/",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "posture",
+      "nato",
+      "poland",
+      "air-defence"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-08-zelensky-said-in-a-telegraph-interview",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Zelensky said in a Telegraph interview that Ukraine has received no US anti-ballistic Patriot interceptors since September, Euromaidan Press reported on 8 December, as Reuters reported on a draft Hegseth memo that would suspend US support for Ukraine in a government shutdown.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Euromaidan Press",
+        "url": "https://euromaidanpress.com/2026/12/08/zelenskyy-says-no-us-anti-ballistic-patriots-since-september-as-hegseth-drafts-memo-to-halt-pentagon-support-for-ukraine-in-a-shutdown/",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "air-defence",
+      "us-policy",
+      "patriot"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-albania-asked-for-international-experts-to",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Albania asked for international experts to examine an unexploded sea drone that Libyan media say carries route data pointing to its coast, after Russia said the drones that sank the corvette Merkury at Benghazi were launched from Albania; Prime Minister Rama said Russia must produce evidence or withdraw the claim, Euromaidan Press reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Euromaidan Press",
+        "url": "https://euromaidanpress.com/2026/12/08/albania-calls-for-international-experts-to-examine-a-seized-drone-that-libyan-media-tie-to-its-coast/",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "gray-zone",
+      "albania",
+      "libya",
+      "disinformation"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-08-afghanistans-defence-ministry-said-it-struck",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Afghanistan's defence ministry said it struck an ISI-linked facility and military posts in Nushki district, Pakistan's Balochistan, late on 8 December in retaliation for a Pakistani strike, claiming 24 Pakistani intelligence and military personnel killed or wounded, a figure not independently confirmed, France 24 reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
+        "published_date": "2026-12-09"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/afghanistan-launches-strikes-pakistan-targeting-isi-site",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "afghanistan",
+      "pakistan",
+      "cross-border-strike"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-09-north-korea-fired-multiple-shortrange-ballistic",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "North Korea fired multiple short-range ballistic missiles from the Pyongyang area toward the East Sea at about 16:30 local time on 9 December, flying over 800 km, South Korea's Joint Chiefs of Staff said; a military official said it appeared to be a KN-23-type missile with extended range. The launch followed the allies' Nuclear Consultative Group talks in Washington on 7-8 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261209009252315",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "north-korea",
+      "missile-test",
+      "ballistic"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-09-gadi-eisenkot-signed-a-coalition-deal",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Gadi Eisenkot signed a coalition deal with the ultra-Orthodox United Torah Judaism party (7 seats) on 9 December, giving his bloc 54 of 120 seats against 46 for Netanyahu's camp, with the two Arab-led parties pledged to abstain; the Knesset confidence vote is set for 10 December, the BBC reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+        "published_date": "2026-12-09"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/israels-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-religious-party-3015799",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "israel-politics",
+      "eisenkot",
+      "netanyahu"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-09-putin-told-army-chief-valery-gerasimov",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Putin told army chief Valery Gerasimov in a televised meeting on 9 December that Russia will take all of Zaporizhzhia region and that the rest of Donetsk remains a priority; Gerasimov claimed Orikhiv had been captured and that troops are preparing to storm Zaporizhzhia city, claims DeepState and ISW dispute. Budanov said US, European and Ukrainian officials meet the same day without Russia.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+        "published_date": "2026-12-09"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92492",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "frontline",
+      "russian-claim",
+      "zaporizhzhia",
+      "talks"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-09-irans-government-declared-a-oneday-public",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Iran's government declared a one-day public holiday on 9 December, closing government offices and moving schools and universities online to conserve fuel and curb a flu surge, spokeswoman Fatemeh Mohajerani said; President Pezeshkian warned this winter would be worse because of attacks on Iran's gas infrastructure.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+        "published_date": "2026-12-09"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "energy-shortage",
+      "iran-domestic"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-09-uk-security-minister-dan-jarvis-said",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "UK security minister Dan Jarvis said on 9 December that Iranian state actors were 'highly likely' behind a July cyberattack that hit industrial devices worldwide and disrupted a UK company, which he did not name.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "cyber-infrastructure",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "gray-zone",
+      "cyber",
+      "attribution",
+      "uk"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-09-britishiranian-siavash-rastinifard-45-was-charged",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "British-Iranian Siavash Rastinifard, 45, was charged with assisting a foreign intelligence service over alleged surveillance of Foreign Office staff; London's Metropolitan Police said the charges relate to Iran, and Foreign Secretary Ed Miliband said he was 'appalled'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says",
+        "published_date": "2026-12-09"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/uk-police-charge-iranian-british-man-spying-iran",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "cyber-infrastructure"
+    ],
+    "tags": [
+      "gray-zone",
+      "espionage",
+      "uk",
+      "charge"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-09-iraqs-prime-minister-zaidi-and-rulingalliance",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Iraq's Prime Minister Zaidi and ruling-alliance leaders agreed not to use force to remove Kataib Hezbollah from Jurf al-Sakhar, where at least 2,000 of its fighters remain at four locations; redeployment talks continue and 'could take months', a Popular Mobilisation Forces commander said, Reuters reported. Iran's foreign minister Araghchi was in Baghdad on 9 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/iraqi-leader-zaidi-agrees-to-let-iran-backed-militia-sit-tight-for-now/",
+        "published_date": "2026-12-09"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/iraqi-pm-zaidi-agrees-leave-iran-backed-militia-alone-now",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iraq",
+      "militias",
+      "kataib-hezbollah"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-09-rostov-governor-yury-slyusar-said-a",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Rostov governor Yury Slyusar said a Ukrainian strike on Taganrog on 9 December killed and wounded an unspecified number of people and targeted 'production and warehouse facilities'; the exiled outlet Astra reported explosions near the Atlant Aero drone plant and Beriev aircraft works. Ukraine also said it hit Rosneft's Dinskaya oil depot in Krasnodar region, causing a large fire.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/09/multiple-people-killed-in-major-ukrainian-strike-on-taganrog-officials-say-a812486",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "deep-strike",
+      "taganrog",
+      "oil-depot"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-09-russian-attacks-killed-four-people-and",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Russian attacks killed four people and injured 41 across Ukraine over 8-9 December, local authorities said; overnight Russia fired Iskander-M and S-400 ballistic missiles, Zircon missiles and 76 jet-powered drones, the Air Force said, and strikes started fires in Chernivtsi region on the Romanian and Moldovan borders.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "air-war",
+      "civilian-casualties",
+      "chernivtsi"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-09-chinese-firm-shandong-future-robot-has",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Chinese firm Shandong Future Robot has supplied underwater robots, cable-laying machines and a seabed cutter to Russian navy contractor Marine Navigation Systems since 2020, Kyiv Post reported, citing a Bloomberg investigation; officials and experts quoted link the capability to Russia's deep-sea unit GUGI, without evidence any system was used.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92482",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "cyber-infrastructure"
+    ],
+    "tags": [
+      "gray-zone",
+      "undersea-cables",
+      "china-russia",
+      "dual-use"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-09-taiwans-foreign-minister-lin-chialung-said",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Taiwan's foreign minister Lin Chia-lung said Lithuania's president and prime minister have shifted toward renaming the Taiwanese Representative Office in Vilnius and that talks are under way; Taiwan has rejected a rename, LRT reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "LRT",
+        "url": "https://www.lrt.lt/en/news-in-english/19/3139139/taipei-says-lithuania-changed-position-on-taiwanese-office",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "taiwan",
+      "lithuania",
+      "china-coercion"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china",
+      "allies-cohesion"
+    ]
   }
 ]

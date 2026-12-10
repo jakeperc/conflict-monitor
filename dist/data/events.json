@@ -65429,6 +65429,36 @@
     "id": "2026-12-05-qatars-energy-minister-saad-al-kaabi-said"
   },
   {
+    "id": "2026-12-05-acting-us-navy-secretary-hung-cao",
+    "event_date": "2026-12-05",
+    "source_time": null,
+    "headline": "Acting US Navy Secretary Hung Cao said on 5 December that unmanned underwater vehicles are the only systems clearing mines in the Gulf, 'clearing the entire Strait right now', because minesweeping ships and helicopters are too exposed in a contested environment, Breaking Defense reported on 9 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Breaking Defense",
+        "url": "https://breakingdefense.com/2026/12/amid-iranian-threat-underwater-drones-only-thing-clearing-mines-navy-secretary/",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "mines",
+      "hormuz",
+      "us-navy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "source_time": null,
     "body": "",
     "feed_visibility": true,
@@ -66221,6 +66251,40 @@
     ]
   },
   {
+    "id": "2026-12-06-french-foreign-minister-jeannoel-barrot-said",
+    "event_date": "2026-12-06",
+    "source_time": null,
+    "headline": "French Foreign Minister Jean-Noel Barrot said in Narva, Estonia, that France will halve tourist visas for Russians in 2027 compared with 2025 and tighten checks on Russian diplomats' movement in the Schengen area, Al Jazeera and AFP reported on 6 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027",
+        "published_date": "2026-12-06"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "france",
+      "visas",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
     "id": "2026-12-07-a-tanker-was-struck-by-an",
     "event_date": "2026-12-07",
     "source_time": null,
@@ -66783,6 +66847,40 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-07-the-un-general-assembly-adopted-a",
+    "event_date": "2026-12-07",
+    "source_time": null,
+    "headline": "The UN General Assembly adopted a Russian-sponsored, non-binding resolution calling unilateral sanctions that breach international law a form of colonialism by 94 votes to 50, with 21 abstentions; China, Iran and North Korea co-sponsored it, and Saudi Arabia, the UAE, Qatar and India voted in favour.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92476",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "sanctions-financial-warfare"
+    ],
+    "tags": [
+      "un",
+      "sanctions",
+      "unga"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "brics-bloc"
+    ]
+  },
+  {
     "id": "2026-12-08-qatars-foreign-ministry-condemned-irans-targeting",
     "event_date": "2026-12-08",
     "source_time": null,
@@ -67248,12 +67346,17 @@
     "id": "2026-12-08-pakistani-jets-struck-an-intelligenceservice-building",
     "event_date": "2026-12-08",
     "source_time": null,
-    "headline": "Pakistani jets struck an intelligence-service building in Afghanistan's Nimroz province early on 8 December, killing three Afghan soldiers and wounding four, an Afghan official told Al Jazeera; Pakistan made no immediate comment.",
+    "headline": "Pakistani jets struck a site in Afghanistan's Nimroz province early on 8 December; an Afghan official said a security post was hit and three Afghan soldiers killed, while Pakistan's information minister Attaullah Tarar said the strike hit a 'terrorist planning and facilitation complex' and killed 'more than three dozen' people.",
     "body": "",
     "sources": [
       {
         "name": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+        "published_date": "2026-12-08"
+      },
+      {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say",
         "published_date": "2026-12-08"
       }
     ],
@@ -67679,6 +67782,233 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-08-israels-military-said-strikes-in-gaza",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Israel's military said strikes in Gaza City on 8 December killed two Hamas commanders, Muhammad Tabil of the group's intelligence arm and Abd al-Latif Abu Qamar, who it said developed drones; medics told Reuters an Israeli drone strike on a Jabalia tent camp on 9 December killed two people, including an eight-year-old girl.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/idf-says-two-hamas-commanders-killed-in-gaza-strikes-winter-storm-batters-enclave/",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "gaza",
+      "hamas",
+      "ceasefire"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-caretaker-prime-minister-netanyahu-urged-supporters",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Caretaker Prime Minister Netanyahu urged supporters to rally outside the Knesset on 9 December against Gadi Eisenkot's 'government of destruction' and called on lawmakers in Eisenkot's bloc to vote against it, the Times of Israel reported; the confidence vote was planned for 10 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/netanyahu-urges-supporters-to-protest-wednesday-against-government-of-destruction/",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "israel-politics",
+      "eisenkot",
+      "netanyahu"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-fbi-director-kash-patel-made-an",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "FBI Director Kash Patel made an unannounced visit to Moscow on 6-8 December and, Axios reported, met FSB chief Alexander Bortnikov; the FBI called it 'counterpart engagements', and a Ukrainian official told the Kyiv Independent the US asked Kyiv not to strike Moscow during the visit.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/us-asked-ukraine-not-to-strike-moscow-during-fbi-director-kash-patels-unannounced-visit-to-moscow/",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "us-russia",
+      "back-channel",
+      "fbi"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-08-congressional-negotiators-released-on-8-december",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Congressional negotiators released on 8 December a fiscal 2027 defence bill that would bar US troop levels in Europe from falling below 76,000 for more than 45 days unless conditions are met, renew $400 million a year in aid to Ukraine and extend intelligence support to 2028, but does not back a permanent US base in Poland, Kyiv Post reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92553",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "ndaa",
+      "congress",
+      "us-troops-europe",
+      "poland"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-08-us-envoy-jared-kushner-said-military",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "US envoy Jared Kushner said military representatives of the US, Ukraine, the UK, France, Germany, Italy, Poland, the EU and NATO will meet in Brussels to plan post-war security arrangements for Ukraine; NATO and European officials told Politico the talks are technical-level.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Politico",
+        "url": "https://www.politico.eu/article/nato-downplays-kushner-ukraine-security-guarantee-talks/",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "security-guarantees",
+      "diplomacy",
+      "nato"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-08-german-federal-prosecutors-charged-a-russian",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "German federal prosecutors charged a Russian and a German citizen with supporting foreign terrorist organisations by supplying drones, money and goods to Russian-backed militias in occupied Donetsk and Luhansk since 2016, Kyiv Post reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92425",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "germany",
+      "prosecution",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-08-estonias-internal-security-service-said-a",
+    "event_date": "2026-12-08",
+    "source_time": null,
+    "headline": "Estonia's Internal Security Service said a group called GCAW1984 that claims two failed arson attacks on drone maker Threod Systems is backed by Russian special services and is running an information operation to intimidate Estonians; it attributes the attacks to Russia's GRU.",
+    "body": "",
+    "sources": [
+      {
+        "name": "ERR News",
+        "url": "https://news.err.ee/1610219134/kapo-russia-wants-to-intimidate-estonian-society-with-threod-systems-info-op",
+        "published_date": "2026-12-08"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "estonia",
+      "sabotage",
+      "gray-zone",
+      "gru"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
     "id": "2026-12-09-north-korea-fired-multiple-shortrange-ballistic",
     "event_date": "2026-12-09",
     "source_time": null,
@@ -68050,5 +68380,524 @@
       "bilateral-us-china",
       "allies-cohesion"
     ]
+  },
+  {
+    "id": "2026-12-09-nvidia-said-in-a-us-securities",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Nvidia said in a US securities filing that it is reviewing Taiwan deliveries of export-controlled products and may face 'material' fines, the BBC reported; the company cut reinstated chief executive Jensen Huang's salary to $1 with no bonuses until 2028.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "export-controls",
+      "nvidia",
+      "chips",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-09-the-philippines-and-vietnam-were-due",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "The Philippines and Vietnam were due to sign a military logistics support agreement during Philippine Defence Secretary Gilberto Teodoro's visit to Hanoi on 9 December, Manila's first such deal with another Southeast Asian nation, SCMP reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/week-asia/politics/article/3377424/what-new-philippine-vietnam-military-pact-means-south-china-sea-disputes",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "south-china-sea",
+      "philippines",
+      "vietnam",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-09-frances-armed-forces-ministry-said-it",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "France's armed forces ministry said it has started a programme for a ground-launched conventional ballistic missile with a 2,500 km range, commissioning a study from ArianeGroup, with development from 2028 and an initial capability by 2035, Defense News reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Defense News",
+        "url": "https://www.defensenews.com/global/europe/2026/12/09/france-starts-work-on-ground-launched-deep-strike-ballistic-missile-for-2035/",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "long-range-fires",
+      "france",
+      "deterrence"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-09-centcom-said-about-4500-commercial-ships",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "CENTCOM said about 4,500 commercial ships have transited the Strait of Hormuz under US military protection in recent months, carrying over two billion barrels of crude, as it opened an industry forum in London; at a closed meeting there, US officials asked shipowners to send more tankers through the strait despite Iranian attacks, the Financial Times reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection/",
+        "published_date": "2026-12-09"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/202612103352",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "shipping",
+      "centcom",
+      "blockade"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-09-secretary-of-state-marco-rubio-said",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Secretary of State Marco Rubio said on 9 December that economic pressure on Iran will continue and intensify, but that changing Iran's government is not necessarily official US policy, Iran International reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/202612097481",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "us-policy",
+      "sanctions"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-09-yemens-government-said-on-9-december",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Yemen's government said on 9 December that 133 air strikes hit Houthi targets in Sanaa in 24 hours, including a site it said makes missile fuel and drones; Houthi military spokesman Yahya Saree said Saudi forces carried out 68 air and missile strikes across nine provinces in the same period.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "houthi",
+      "saudi-coalition",
+      "air-strikes",
+      "yemen"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-09-israels-knesset-voted-6544-on-9",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Israel's Knesset voted 65-44 on 9 December to repeal the outgoing government's law on judicial appointments, Eisenkot's bloc's first major legislative win, with both Arab-majority parties voting with it; lawmaker Elyasaf Peretz reportedly plans to oppose the new government in the confidence vote.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/in-first-major-win-eisenkots-bloc-repeals-law-that-overhauled-judicial-appointments/",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "israel-politics",
+      "eisenkot",
+      "knesset"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-09-russian-drones-struck-a-shopping-centre",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Russian drones struck a shopping centre in central Chernihiv on the evening of 9 December as people returned from work, killing one woman and injuring 35, including children, Ukrainian authorities said.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russia-attacks-central-chernihiv-injurs-17-including-4-year-old-child/",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "civilian-casualties",
+      "drones",
+      "chernihiv"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-09-greece-has-told-nato-it-will",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Greece has told NATO it will make no further contribution to PURL, the scheme through which allies buy US-made weapons for Ukraine, Greek outlet Kathimerini reported on 9 December; it said Foreign Minister Giorgos Gerapetritis confirmed the decision at a 2 December ministers' meeting.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/greece-to-halt-contribution-to-nato-initiative-buying-arms-for-ukraine/",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "purl",
+      "nato",
+      "greece",
+      "air-defence"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-09-sweden-released-the-suspected-russian-shadowfleet",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Sweden released the suspected Russian shadow-fleet tanker Jin Hui, detained off Trelleborg since 3 May, after it re-flagged to Cameroon; the ship remains under EU and UK sanctions, gCaptain reported, citing the Swedish Coast Guard.",
+    "body": "",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/sweden-releases-suspected-shadow-fleet-tanker-after-seven-month-detention/",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "sanctions-financial-warfare"
+    ],
+    "tags": [
+      "shadow-fleet",
+      "baltic",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-09-colombias-president-abelardo-de-la-espriella",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Colombia's President Abelardo de la Espriella said a drone attack near Pasto in Nariño targeted his helicopter on 9 December; he said the drone missed and hit a house, killing a woman and injuring another, and blamed the FARC dissident faction Jacobo Arenas. US Secretary of State Rubio said he was 'deeply concerned'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
+        "published_date": "2026-12-10"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him",
+        "published_date": "2026-12-09"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "colombia",
+      "drones",
+      "armed-groups"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-09-secretary-of-state-marco-rubio-called",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Secretary of State Marco Rubio called for an immediate 90-day ceasefire in Sudan at the State Department's year-end news conference, saying the parties walk away whenever a deal is close; it follows the UAE's exit from the four-country Sudan mediation group.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "sudan",
+      "ceasefire",
+      "us-diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-10-north-korea-fired-multiple-shortrange-ballistic",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "North Korea fired multiple short-range ballistic missiles from the Pyongyang area toward the East Sea at about 16:00 local time on 10 December, South Korea's Joint Chiefs of Staff said, a second launch in two days and the North's 20th round of missile launches this year.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261210009951315",
+        "published_date": "2026-12-10"
+      },
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/north-korea-missiles-seoul-military/",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "north-korea",
+      "missile-test",
+      "ballistic"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-10-iran-and-azerbaijan-have-each-recalled",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "Iran and Azerbaijan have each recalled the other's ambassador after Azerbaijani President Ilham Aliyev's remarks on Iran in the Oval Office, Al Jazeera reported; an Iranian MP called Azerbaijan a 'half country' and Iran's foreign ministry accused Washington of seeking endorsements for its pressure campaign.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "azerbaijan",
+      "caucasus",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-10-a-russian-drone-attack-on-ternopil",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "A Russian drone attack on Ternopil in western Ukraine, more than 600 km from the front, hit critical infrastructure overnight on 10 December and caused partial power and water outages, Mayor Serhii Nadal said; drones also damaged houses and cars in Kyiv.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russian-attack-against-western-ukraines-ternopil-damages-critical-infrastructure-causing-blackout/",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "energy-infrastructure",
+      "drones",
+      "ternopil"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-10-venezuelas-government-and-an-opposition-delegation",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "Venezuela's government and an opposition delegation were due to open a fifth round of US-backed talks on 10 December, again without opposition leaders Maria Corina Machado and Edmundo Gonzalez, Al Jazeera reported; no election date has been set.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "venezuela",
+      "talks"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
   }
 ]

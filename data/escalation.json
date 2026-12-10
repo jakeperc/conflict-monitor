@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "A Houthi attack injured 13 in Riyadh; Afghanistan and Pakistan traded strikes; Ukraine hit Taganrog. UKMTO logged no new ship attacks after 8 December."
+      "currentLabel": "Yemen says 133 air strikes hit Sanaa in a day; Russian drones killed one in Chernihiv. UKMTO logged no ship attacks after 8 December."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "North Korea fired ballistic missiles after US-South Korean nuclear talks; Russia threatened Japan over hypersonic missiles; Putin said Russia will take all of Zaporizhzhia region."
+      "currentLabel": "North Korea fired ballistic missiles on 9 and 10 December; Japan's hypersonic deployment, which Russia protested, is due 11 December; the FBI director visited Moscow."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "No nuclear posture change; North Korea tested a short-range missile, and the Senate let the US-Saudi civil nuclear deal, with an enrichment pathway, proceed."
+      "currentLabel": "No nuclear posture change; North Korea's two launches were short-range ballistic missiles, not nuclear or long-range tests."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Britain blamed Iran for a cyberattack and charged a spy suspect; Sweden took over Patriot cover in Poland; US support for Ukraine hangs on an 11 December deadline."
+      "currentLabel": "Greece stopped funding PURL arms for Ukraine; a US bill sets a 76,000-troop floor in Europe; US Ukraine support hangs on an 11 December deadline."
     }
   ]
 }

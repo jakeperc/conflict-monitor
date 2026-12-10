@@ -119,9 +119,9 @@
       "risk": 38,
       "level": "ELEVATED",
       "alignment": "adversary",
-      "note": "Fired multiple short-range ballistic missiles over 800 km toward the East Sea on 9 December, after US-South Korean nuclear deterrence talks.",
+      "note": "Fired short-range ballistic missiles on 9 and 10 December, its 20th round of launches this year, after US-South Korean nuclear talks.",
       "details": "North Korea tested its neighbours days after courting its patrons. On 9 December South Korea's Joint Chiefs of Staff said it fired multiple short-range ballistic missiles from the Pyongyang area at about 16:30, which flew over 800 km into the East Sea; a military official said it appeared to be a KN-23-type missile with extended range (Yonhap). The launch followed the seventh US-South Korea Nuclear Consultative Group meeting in Washington on 7-8 December.\n\nKim Jong Un's first state visit to China ended on 3 December with no joint statement or signed agreement published, and a North Korean economic delegation returned from Russia on 6 December. Trump says he will meet Kim 'pretty soon', with the G20 in Miami next week. A Ukrainian intelligence claim that Pyongyang paused arms deliveries to Russia still has no second source.",
-      "as_of": "2026-12-09"
+      "as_of": "2026-12-10"
     },
     {
       "name": "Pakistan",
@@ -274,9 +274,9 @@
       "risk": 38,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "stale_ok": false,
-      "note": "Its military tracked North Korean ballistic missiles that flew over 800 km on 9 December, after nuclear deterrence talks with the US in Washington.",
+      "note": "Its military tracked North Korean ballistic launches on 9 and 10 December; its foreign minister nominee says US-North Korea talks are the only way forward.",
       "details": "South Korea's exposure to the wars runs through the sea and through Pyongyang. Seoul is preparing to extend the area of its Cheonghae anti-piracy unit to the outer Gulf of Oman, a motion parliament is reviewing; Iran's foreign minister phoned his South Korean counterpart on 26 November to warn against a foreign military presence, and Iran's embassy said Seoul replied it would not join any war. On 24 November South Korea issued its first preliminary air alert and summoned Russia's attaché after about five Russian warplanes neared Ulleung Island.\n\nNorth of the border, South Korea's Defence Intelligence Agency said on 4 December that North Korea's first nuclear-powered submarine, an 8,700-ton boat, has reached the final stage of exterior construction. Kim Jong Un's first state visit to China, from 1 December, ended with no joint statement published, and a North Korean economic delegation returned from Russia on 6 December (Yonhap)."
     },
     {
@@ -327,9 +327,9 @@
       "risk": 30,
       "level": "ELEVATED",
       "alignment": "neutral",
-      "note": "Opposition leader Edmundo Gonzalez returned from exile on 3 December and was met by crowds; no arrest was reported.",
+      "note": "Its government and an opposition delegation were due to open a fifth round of US-backed talks on 10 December, without Machado or Gonzalez.",
       "details": "Venezuela has been governed since January by interim leader Delcy Rodríguez, Nicolás Maduro's former vice-president, with Washington's backing after US special forces captured Maduro and took him to New York for trial.\n\nOn 18 November US Defence Secretary Pete Hegseth made an unannounced stop in Caracas and announced renewed US-Venezuelan military cooperation against drug traffickers. On 26 November National Assembly speaker Jorge Rodríguez said the 2024 law that barred people who backed foreign sanctions from public office, and allowed their assets to be seized, will be repealed, with approval expected the following week (BBC, Al Jazeera). Opposition leader María Corina Machado has returned from exile and is organising neighbourhood assemblies, but hundreds of political prisoners remain held and no election date has been set.\n\nThe US interest is oil and a Caribbean security footprint; the risk is that the arrangement entrenches the old state apparatus.",
-      "as_of": "2026-12-04"
+      "as_of": "2026-12-10"
     },
     {
       "name": "Ukraine",
@@ -347,9 +347,9 @@
       "risk": 30,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-04",
-      "note": "Summoned Russia's envoy on 4 December after Moscow protested a Macron-Burnham call transcript Paris calls a forgery; signed a nuclear-deterrence declaration with Denmark.",
-      "details": "France made Europe's first government attribution of a large Iranian cyber-sabotage campaign: Foreign Minister Jean-Noel Barrot said the Revolutionary Guard was behind attacks in October that raised fridge temperatures at hundreds of French supermarkets, and the Paris prosecutor requested arrest warrants for two officials. On 16 November Barrot presented the evidence to EU foreign ministers, said a very large majority backed a response and said he hopes sanctions will be adopted at the 14 December Council; he also announced a 4 December Paris conference on Russia's shadow fleet (French foreign ministry statement).\n\nOn Ukraine, France is one of five European governments named to represent Europe at future talks. It held a first joint forward-deterrence exercise with Sweden on 16-18 November and has pledged forces and air defences to protect Saudi Arabia's Yanbu port."
+      "as_of": "2026-12-09",
+      "note": "Will halve tourist visas for Russians in 2027 and tighten checks on Russian diplomats; began a 2,500 km ground-launched missile programme.",
+      "details": "France has moved to the front of Europe's response to Russian and Iranian hybrid activity. Foreign Minister Jean-Noel Barrot said in Narva, Estonia, on 5-6 December that France will halve the tourist visas it issues to Russians in 2027 compared with 2025 and tighten checks on Russian diplomats' movement within the Schengen area (Al Jazeera/AFP). On 4 December Paris summoned Russia's envoy after Moscow protested a Macron-Burnham call transcript France calls a forgery, and it signed a nuclear-deterrence declaration with Denmark.\n\nOn 9 December the armed forces ministry said it has started a programme for a ground-launched conventional ballistic missile with a 2,500 km range, with ArianeGroup studying it, development from 2028 and an initial capability by 2035 (Defense News). France also made Europe's first government attribution of an Iranian cyber-sabotage campaign, blaming the Revolutionary Guard for October attacks on supermarket refrigeration.\n\nAt home, the government forced through part of its 2027 social-security budget without a vote on 8 December, triggering no-confidence motions (Al Jazeera)."
     },
     {
       "name": "Hungary",
@@ -387,9 +387,9 @@
       "risk": 40,
       "level": "ELEVATED",
       "alignment": "ally",
-      "note": "Its foreign minister said on 4 December the Baltic would close to Russian ships if Russia attacked a NATO or EU state.",
-      "details": "Estonia's road and pedestrian crossings with Russia, Narva, Luhamaa, Koidula and Saatse, took their last traffic on 30 November before closing from 1 December for at least six months; rail freight continues (France 24, ERR News). The government ties the closure to a foiled arson attempt at a drone factory, which it attributes to Russia's GRU, and Prime Minister Michal says closing the Narva rail crossing remains a possible next step.\n\nRussia summoned Estonia's chargé d'affaires on 23 November, accused Tallinn of letting Ukraine use its airspace and warned of 'the brink of an open war'; Moscow now calls the closure a new Iron Curtain. Defence Minister Herem said more Ukrainian drones have entered Estonian airspace from Russia than the reverse.",
-      "as_of": "2026-12-04"
+      "note": "Its security service says a group claiming two foiled arson attempts on drone maker Threod is backed by Russian services and running an influence operation.",
+      "details": "Estonia's road and pedestrian crossings with Russia at Narva, Luhamaa, Koidula and Saatse closed from 1 December for at least six months, with rail freight continuing (France 24, ERR News). Tallinn ties the closure to arson attempts on drone maker Threod Systems in Viimsi, which its Internal Security Service (KAPO) attributes to Russia's GRU; Latvian residents were arrested.\n\nOn 8 December KAPO said a group called Global Citizens Against War 1984 (GCAW1984), which has told Estonian media it was behind two foiled attempts in the past two months, is backed by Russian special services and is running an information operation to intimidate Estonian society (ERR News). On 4 December the foreign minister said the Baltic would close to Russian ships if Russia attacked a NATO or EU state, and Estonia signed a Baltic-French declaration against hybrid threats. France's foreign minister visited Narva on 5-6 December to show solidarity.",
+      "as_of": "2026-12-08"
     }
   ],
   "chess_players": [
@@ -527,8 +527,8 @@
       "name": "North Korea",
       "flag": "🇰🇵",
       "goal": "Sustain CRINK operational coordination via arms (artillery shells) and troops to Russia in exchange for tech, energy, and food; preserve ICBM/SLBM ladder as posture-signaling reserve; quiet stretch in May 2026 maintains optionality without provoking US/JK-PH posture firming",
-      "move": "Fired short-range ballistic missiles on 9 December, days after Kim's China visit and as Seoul and Washington met on nuclear deterrence.",
-      "as_of": "2026-12-09",
+      "move": "Fired ballistic missiles on two days running, 9 and 10 December, within a week of Kim's China visit; it had not reported the first by the next day.",
+      "as_of": "2026-12-10",
       "stale_ok": false,
       "details": "Pyongyang is tying itself to Beijing and Moscow at once while adding nuclear capacity. Kim Jong Un's first state visit to China, from 1 December, produced no published joint statement; while he was in Beijing, a delegation led by First Vice Premier Kim Tok-hun went to Russia and returned on 6 December (Yonhap). South Korea's defence intelligence says the North's nuclear-powered submarine is in the final stage of exterior construction. On 26 November state media reported Kim called for tactical nuclear weapons across multiple domains and more bomb-material output. The IAEA said on 18 November a new Yongbyon enrichment extension was externally complete. On 25 November North Korea closed Switzerland's Pyongyang office over Ukraine-linked sanctions. A Ukrainian intelligence claim that it paused arms deliveries to Russia remains unconfirmed.",
       "color": "var(--c-brics)"
@@ -572,10 +572,10 @@
     {
       "name": "South Korea",
       "flag": "🇰🇷",
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-10",
       "stale_ok": false,
       "goal": "Stay out of the Iran war without breaking with Washington, and keep a path open to US-North Korea dialogue.",
-      "move": "Tracks Pyongyang's ties to both patrons as Kim's China visit ends, while its defence intelligence says the North's nuclear submarine is nearly built.",
+      "move": "Tracks North Korea's back-to-back ballistic launches with Washington and Tokyo while its foreign minister nominee urges US-North Korea dialogue.",
       "details": "Seoul is widening its maritime role in the Gulf while watching Pyongyang's diplomacy. Its government has asked parliament to extend the Cheonghae unit's area to the outer Gulf of Oman; Iran's Araghchi warned against it in a 26 November call, and Iran says Seoul pledged not to join the war. Seoul also summoned Russia's attaché after Russian warplanes neared Ulleung Island on 24 November. Kim Jong Un's first state visit to China, from 1 December, ended with no joint statement published, and a North Korean delegation returned from Russia on 6 December; Seoul's defence intelligence said on 4 December the North's nuclear-powered submarine is in the final stage of exterior construction."
     },
     {
@@ -583,9 +583,9 @@
       "flag": "🇪🇪",
       "color": "#38bdf8",
       "goal": "Raise the cost of Russian sabotage on its soil without giving Moscow a pretext on the border.",
-      "move": "Closed its road crossings with Russia on 30 November-1 December for at least six months and signed a Baltic-French declaration against hybrid threats on 4 December.",
+      "move": "Keeps its Russian road crossings shut while its security service says a group claiming the Threod arson attempts is a Russian influence operation.",
       "details": "The road crossings at Narva, Luhamaa, Koidula and Saatse took their last traffic on 30 November; the closure runs from 1 December for at least six months, with rail freight continuing (France 24). Tallinn ties it to a foiled GRU arson plot at a drone factory. Russia summoned Estonia's chargé on 23 November, warned of 'the brink of an open war' and calls the closure a new Iron Curtain. On 4 December it adopted a joint declaration with Latvia, Lithuania and France against hybrid threats, naming Russia as a main source (ERR News).",
-      "as_of": "2026-12-04"
+      "as_of": "2026-12-08"
     }
   ],
   "theaters": [
@@ -630,9 +630,9 @@
       "name": "Yemen",
       "start": "2026-02-28",
       "threat": 85,
-      "status": "A Houthi attack on Riyadh injured 13 and damaged the Kingdom Tower on 8 December; the coalition said it intercepted two ballistic missiles.",
+      "status": "Yemen's government says 133 air strikes hit Houthi targets in Sanaa in a day after the Houthi strike on Riyadh's Kingdom Tower.",
       "color": "#eab308",
-      "as_of": "2026-12-08"
+      "as_of": "2026-12-09"
     },
     {
       "flag": "🇺🇦",
@@ -648,9 +648,9 @@
       "name": "Sudan",
       "start": "2023-04-15",
       "threat": 55,
-      "status": "Human Rights Watch says the UAE trained Colombian contractors fighting with the RSF, which the UAE denies; the UAE left the Sudan mediation group on 2 December.",
+      "status": "Rubio called for an immediate 90-day ceasefire on 9 December after the UAE left the four-country mediation group.",
       "color": "var(--text-mid)",
-      "as_of": "2026-12-07"
+      "as_of": "2026-12-09"
     }
   ],
   "country_keys": {

@@ -1555,6 +1555,26 @@
       "expansion": "Inter-Services Intelligence",
       "definition": "Pakistan's main military intelligence agency. Afghanistan's Taliban government accuses it of backing attacks inside Afghanistan, and Kabul named ISI-linked sites as targets of its December strikes.",
       "category": "military"
+    },
+    {
+      "term": "KAPO",
+      "aliases": [
+        "KAPO",
+        "Internal Security Service"
+      ],
+      "expansion": "Estonia's Internal Security Service",
+      "definition": "Estonia's domestic security and counter-intelligence agency. It investigates espionage and sabotage and has attributed arson attempts on an Estonian drone maker to Russia's GRU.",
+      "category": "military"
+    },
+    {
+      "term": "NDAA",
+      "aliases": [
+        "NDAA",
+        "National Defense Authorization Act"
+      ],
+      "expansion": "National Defense Authorization Act",
+      "definition": "The annual US law setting defence policy and spending authority. Congress can use it to limit troop cuts abroad or to fund aid such as Ukraine's security assistance.",
+      "category": "politics"
     }
   ]
 }

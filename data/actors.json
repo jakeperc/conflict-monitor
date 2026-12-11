@@ -6,9 +6,9 @@
       "risk": 82,
       "level": "EXTREME",
       "alignment": "adversary",
-      "note": "Shut government offices on 9 December over fuel shortages; Britain blamed it for a cyberattack, and the US added oil sanctions.",
+      "note": "Its Guards claim two tankers hit mines in Hormuz on 11 December, unverified; it will bar ships calling at Israeli ports from 1 January.",
       "details": "Iran is under pressure at home and abroad. On 9 December the government declared a one-day public holiday, closing offices and moving classes online to save fuel and curb a flu surge; President Pezeshkian warned that attacks on gas infrastructure will make the winter worse (BBC). On 8 December the US sanctioned an oil-shipping network led by former Ukrainian MP Viktor Baranskyi, including two tankers, and Treasury Secretary Bessent forecast a 25% fall in Iran's output.\n\nBritain said on 9 December that Iranian state actors were highly likely behind a July cyberattack that disrupted a UK company, and charged a British-Iranian man with spying on Foreign Office staff. Qatar accused Iran on 8 December of targeting its LNG tanker Umm Salal. Its navy says ships ignoring its rules hit mines; no such claim has matched a UKMTO entry. Araghchi visited Abu Dhabi and Baghdad on 8-9 December; Iran's seven demands, led by an end to the blockade, stand.",
-      "as_of": "2026-12-09"
+      "as_of": "2026-12-11"
     },
     {
       "name": "Israel",
@@ -16,9 +16,9 @@
       "risk": 80,
       "level": "EXTREME",
       "alignment": "ally",
-      "note": "Eisenkot's deal with the ultra-Orthodox UTJ gives his bloc 54 seats to 46 for Netanyahu's camp; the confidence vote is set for 10 December.",
-      "details": "Israel is a day from a change of government. On 9 December Gadi Eisenkot signed a coalition deal with United Torah Judaism (7 seats), giving his bloc 54 of 120 seats against 46 for Netanyahu's camp, with the two Arab-led parties pledged to abstain; the Knesset confidence vote is set for 10 December (BBC; Arab News). A simple majority is enough, and the BBC calls it a minority government.\n\nAt war, Israel killed Hamas's Gaza military chief Nafez Sabih on 6 December and keeps striking in Gaza and southern Lebanon. In the Iran war the US carries the blockade; Israel's Channel 12 reported that Trump declined a call from Netanyahu amid his reported push for a new offensive.",
-      "as_of": "2026-12-09"
+      "note": "The Knesset approved Gadi Eisenkot's minority government 58-50 on 10 December, ending Netanyahu's term; Netanyahu called protests against it.",
+      "details": "Israel has a new prime minister. On 10 December the Knesset approved Gadi Eisenkot's government by 58 votes to 50 and it was sworn in that night, with Avigdor Liberman as defence minister and Yair Lapid as foreign minister (Al Jazeera; Times of Israel). It is a minority government relying on informal support from Arab and ultra-Orthodox parties, and its first hard test is expected at the budget vote.\n\nTrump congratulated Eisenkot by phone, and Lapid said Israel and the UAE have agreed to meet. Netanyahu, now opposition leader, called a protest for 12 December and promised a daily struggle to bring the government down.\n\nThe war footing is unchanged so far: Israeli drone strikes killed three people in Gaza on 11 December, hours after the government took office. Eisenkot's coalition deal pledges to stop Iran obtaining a nuclear weapon and to repair Israel's international ties. Iran's Hormuz authority says ships calling at Israeli ports will be barred from the strait from 1 January.",
+      "as_of": "2026-12-11"
     },
     {
       "name": "Lebanon",
@@ -224,9 +224,9 @@
       "risk": 62,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "Two US soldiers died in a non-combat vehicle accident in Jordan on 3 December, the US Army said; parliament is weighing tougher anti-terrorism penalties.",
+      "note": "Its lower house passed tougher anti-terrorism penalties on 9 December, doubling some minimum terms; two US soldiers died in a non-combat accident on 3 December.",
       "details": "Jordan hosts US forces through the Iran war and has absorbed Iranian missile episodes without escalating. On 3 December two US soldiers died in a single-vehicle accident in Jordan, which the US Army called non-tactical and under investigation (Stars and Stripes); it is not a combat loss.\n\nIts most serious attack this autumn came from inside. Gunmen killed nine at a church funeral in Karak governorate on 23 October, an attack ISIS claimed; three men were sentenced to death on 15 November. On 25 November the lower house sent government amendments to the anti-terrorism law, raising minimum sentences to ten years, to its legal committee.",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-09"
     },
     {
       "name": "Bahrain",
@@ -254,9 +254,9 @@
       "risk": 28,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-08",
-      "note": "Russia protested its plan to deploy Type-25 hypersonic missiles in Hokkaido on 11 December, about 200 km from the disputed Kurils, threatening countermeasures.",
-      "details": "Japan is adding long-range firepower on its northern flank, and Moscow has noticed. On 8 December Russia's foreign ministry lodged a formal protest over Tokyo's plan to deploy Type-25 hypersonic glide missiles at Camp Kamifurano in Hokkaido, about 200 km from the disputed Southern Kurils, calling it 'absolutely unacceptable' and warning of unspecified countermeasures (The Moscow Times). Japan's defence ministry plans the deployment for 11 December, and launch hardware is already at the base.\n\nOn 7 December Chief Cabinet Secretary Minoru Kihara said Japan will tighten coordination among its intelligence agencies under the new National Intelligence Council, after reports that GRU officer Maksim Filchenkov, sanctioned by the UK for buying parts for Russian missiles and drones, was back in Tokyo (Euromaidan Press, citing Bloomberg). Tokyo also faces US pressure over defence spending and investment pledges."
+      "as_of": "2026-12-11",
+      "note": "Deployed Type-25 hypersonic glide missiles at Camp Kamifurano in Hokkaido on 11 December, its second counterstrike base, despite Russian threats of countermeasures.",
+      "details": "Japan is adding long-range firepower on its northern flank. On 11 December it deployed Type-25 hypersonic glide missiles at Camp Kamifurano in central Hokkaido with a new unit of 90 personnel, its second base with the weapon after Camp Fuji in March; a third is planned at Camp Ebino by March 2027 (USNI News; SCMP). Russia's foreign ministry had protested the plan on 8 December, calling it 'absolutely unacceptable' and warning of countermeasures (The Moscow Times). Tokyo says the missiles target no one; analysts expect more Russian drills near Japanese territory."
     },
     {
       "name": "Romania",
@@ -307,7 +307,7 @@
       "alignment": "neutral",
       "as_of": "2026-12-04",
       "stale_ok": false,
-      "note": "Four Syrian officers, including the naval commander, were killed at a Saudi base on 3 December; Syrian officials blame a Houthi strike, and a joint inquiry is open.",
+      "note": "Four Syrian officers died at a Saudi base on 3 December; both ministries called it an exercise accident, while unnamed officials blamed the Houthis.",
       "details": "Syria is taking a military role in the Gulf war while fighting an ISIS insurgency at home. On 10 November the New York Times reported, citing three officials, that Damascus is weighing sending thousands of troops to Saudi Arabia and Yemen against the Houthis, possibly under the Mecca defence pact; no decision on troops has been reported. Syrian military advisers deployed under an early-November defence agreement, and on 3 December four Syrian officers, including the naval commander, were killed at a Saudi naval base during a joint exercise; Syria's ministry called it an accidental error, a joint committee is investigating, and four Syrian officials told Reuters a Houthi strike killed them (BBC). Reuters reported on 23 November that the US is weighing a first training mission with Syria's army.\n\nOn 25 November a suicide attack blamed on ISIS killed two security personnel at a checkpoint in Hasakah province; four attackers died (Al Jazeera). Syria said on 3 November it arrested a Hezbollah-linked cell planning to attack the Homs refinery."
     },
     {
@@ -337,8 +337,8 @@
       "risk": 74,
       "level": "EXTREME",
       "alignment": "partner",
-      "as_of": "2026-12-09",
-      "note": "Russian attacks killed four and injured 41 over 8-9 December; Zelensky says no US anti-ballistic Patriots have arrived since September.",
+      "as_of": "2026-12-11",
+      "note": "A car bomb killed Brig Gen Serhiy Sirchenko in central Kyiv on 11 December, and Russian strikes killed 25 on two Zaporizhzhia buses.",
       "details": "Ukraine faces a Russian push on Zaporizhzhia and a US funding cliff. Putin said on 9 December Russia will take all of Zaporizhzhia region, and Gerasimov claimed Orikhiv, which DeepState and ISW dispute. Russian attacks killed four and injured 41 over 8-9 December; overnight Russia fired Iskander-M, S-400 and Zircon missiles and 76 jet drones, and strikes hit Chernivtsi region on the Romanian and Moldovan borders (Kyiv Independent). Ukraine struck Taganrog and the Dinskaya oil depot.\n\nZelensky says Ukraine has received no US anti-ballistic Patriots since September, and about 60 interceptors still await US approval; a draft Pentagon memo would suspend all US support if funding lapses after 11 December. Europe is filling gaps: Britain announced a weapons package on 7 December, Sweden deployed a Patriot system to Rzeszow, and Germany's BND is preparing to pass target coordinates. Budanov said US, European and Ukrainian officials meet without Russia on 9 December."
     },
     {
@@ -424,9 +424,9 @@
       "name": "Israel",
       "flag": "🇮🇱",
       "goal": "Establish a permanent security posture in Lebanon, Syria and Gaza before any framework acquires enforcement, and absorb American objection without paying for it.",
-      "move": "Heads for a confidence vote on 10 December that would replace Netanyahu with Eisenkot, after a deal with the ultra-Orthodox UTJ party.",
-      "as_of": "2026-12-09",
-      "details": "Herzog gave Eisenkot the mandate on 7 November; Likud-Yashar talks collapsed on 22 November, and Eisenkot rejected Netanyahu's offer of a rotating unity government. On 6 December, hours before the mandate expired, Eisenkot said he has formed an emergency government and will keep negotiating with ultra-Orthodox parties; he must win a Knesset confidence vote by 13 December (BBC). Netanyahu stays caretaker with authority over military operations, including on Iran, and called Eisenkot's plan a minority government controlled by 'enemies of the state'. Herzog and Trump want the next government to advance the US Gaza plan. The caretaker government killed Nafez Sabih, head of Hamas's military wing in Gaza, overnight into 6 December (BBC, France 24).",
+      "move": "Gadi Eisenkot took office as prime minister on 10 December after a 58-50 Knesset vote, promising to repair ties abroad while keeping pressure on Hamas and Iran.",
+      "as_of": "2026-12-11",
+      "details": "The Knesset approved Eisenkot's government 58-50 on 10 December, ending Netanyahu's term (Al Jazeera; Times of Israel). It depends on informal Arab and ultra-Orthodox support, which limits bold moves; Liberman holds defence and Lapid foreign affairs. Trump called to congratulate him, and Lapid says Israel and the UAE will meet. Strikes in Gaza continued on his first day, killing three. His coalition deal pledges to thwart a nuclear Iran; his predecessor's defence minister accused him of timing the government to derail a US-Israeli strike on Iran, which his party denied. Netanyahu is organising street protests against the government.",
       "color": "var(--c-blue)"
     },
     {
@@ -442,8 +442,8 @@
       "name": "Russia",
       "flag": "🇷🇺",
       "goal": "Absorb strikes on export infrastructure without acknowledging damage, while keeping the war's economic pressure pointed at Ukraine through winter.",
-      "move": "Putin says Russia will take all of Zaporizhzhia region as his army chief claims Orikhiv, while Moscow threatens Japan over hypersonic missiles.",
-      "as_of": "2026-12-09",
+      "move": "Putin said on 10 December Russia will deploy new military assets to Kaliningrad and boasted its tactical nuclear arsenal dwarfs NATO's, as missile strikes on Ukraine intensified.",
+      "as_of": "2026-12-10",
       "details": "Moscow is answering pressure with display and conditions. On 27 November Putin attended the commissioning of the Yasen-M submarine Perm, which Moscow says is the first armed with Zircon missiles, and promised five more nuclear submarines by 2030. When Kyiv proposed a Black Sea ceasefire to protect grain exports, Russia's position was that oil shipments must be included and Ukraine should stop striking its oil sector; Kyiv says that belongs in an energy ceasefire. Its foreign ministry accused Latvia of obstructing grain transit and, without evidence, of helping Ukrainian drones. The cost side is visible: a convoy to Libya turned back after the Merkury sinking, drones keep reaching the Moscow region, and refinery damage has extended the jet fuel export ban to March 2027. The prisoner exchange agreed in Abu Dhabi has not taken place.",
       "color": "var(--c-ukraine-war)"
     },
@@ -556,9 +556,9 @@
       "flag": "🇯🇴",
       "color": "var(--c-amber)",
       "goal": "Stay inside the American security umbrella without becoming a recurring target of Iranian retaliation.",
-      "move": "Hosts US forces, two of whose soldiers died in a non-combat accident on 3 December, while toughening its anti-terrorism law after the Karak attack.",
+      "move": "Hosts US forces through the Iran war while toughening its anti-terrorism law; the lower house passed the amendments on 9 December.",
       "details": "Jordan's play is to absorb shocks and publish facts. After gunmen killed nine at a church funeral in Karak on 23 October, an attack ISIS claimed, its air force struck sites in southern Syria, the State Security Court sentenced three men to death on 15 November, and parliament took up tougher anti-terrorism penalties on 25 November (Al Jazeera). It has handled Iranian missile episodes the same way, publishing counts without announcing measures against Iran.",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-09"
     },
     {
       "name": "Bahrain",
@@ -630,18 +630,18 @@
       "name": "Yemen",
       "start": "2026-02-28",
       "threat": 85,
-      "status": "Yemen's government says 133 air strikes hit Houthi targets in Sanaa in a day after the Houthi strike on Riyadh's Kingdom Tower.",
+      "status": "More than 100 were killed around besieged Taiz on 11 December, AFP reported, as the Houthis closed a checkpoint into the city and Saudi-backed raids continued.",
       "color": "#eab308",
-      "as_of": "2026-12-09"
+      "as_of": "2026-12-11"
     },
     {
       "flag": "🇺🇦",
       "name": "Ukraine",
       "start": "2022-02-24",
       "threat": 72,
-      "status": "Putin says Russia will take all of Zaporizhzhia region; Ukraine struck Taganrog, and Russian attacks killed four over 8-9 December.",
+      "status": "A Kyiv car bomb killed a general on 11 December as Russia fired 28 missiles and 150 drones overnight and bus strikes killed 25 in Zaporizhzhia.",
       "color": "#fb923c",
-      "as_of": "2026-12-09"
+      "as_of": "2026-12-11"
     },
     {
       "flag": "🇸🇩",

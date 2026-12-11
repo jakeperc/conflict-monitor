@@ -68184,7 +68184,7 @@
     "id": "2026-12-09-britishiranian-siavash-rastinifard-45-was-charged",
     "event_date": "2026-12-09",
     "source_time": null,
-    "headline": "British-Iranian Siavash Rastinifard, 45, was charged with assisting a foreign intelligence service over alleged surveillance of Foreign Office staff; London's Metropolitan Police said the charges relate to Iran, and Foreign Secretary Ed Miliband said he was 'appalled'.",
+    "headline": "British-Iranian Siavash Rastinifard, 45, was charged with assisting a foreign intelligence service over alleged surveillance of Foreign Office staff; London's Metropolitan Police said the charges relate to Iran. Foreign Secretary Ed Miliband said he was 'appalled' and ordered the Iranian ambassador summoned, saying such activity 'will not be tolerated'.",
     "body": "",
     "sources": [
       {
@@ -68195,6 +68195,11 @@
       {
         "name": "The New Arab",
         "url": "https://www.newarab.com/news/uk-police-charge-iranian-british-man-spying-iran",
+        "published_date": "2026-12-09"
+      },
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/uk-summons-iranian-envoy-after-british-iranian-man-charged-with-espionage/",
         "published_date": "2026-12-09"
       }
     ],
@@ -68256,13 +68261,18 @@
     "id": "2026-12-09-rostov-governor-yury-slyusar-said-a",
     "event_date": "2026-12-09",
     "source_time": null,
-    "headline": "Rostov governor Yury Slyusar said a Ukrainian strike on Taganrog on 9 December killed and wounded an unspecified number of people and targeted 'production and warehouse facilities'; the exiled outlet Astra reported explosions near the Atlant Aero drone plant and Beriev aircraft works. Ukraine also said it hit Rosneft's Dinskaya oil depot in Krasnodar region, causing a large fire.",
+    "headline": "A Ukrainian strike on Taganrog on 9 December killed 14 people, with nine unaccounted for and 69 in hospital, Rostov governor Yury Slyusar said; Ukraine's military said it targeted the Atlant Aero drone plant. Ukraine also said it hit Rosneft's Dinskaya oil depot in Krasnodar region.",
     "body": "",
     "sources": [
       {
         "name": "The Moscow Times",
         "url": "https://www.themoscowtimes.com/2026/12/09/multiple-people-killed-in-major-ukrainian-strike-on-taganrog-officials-say-a812486",
         "published_date": "2026-12-09"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
+        "published_date": "2026-12-10"
       }
     ],
     "severity": 2,
@@ -68772,6 +68782,98 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-09-the-iaea-said-on-10-december",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "The IAEA said on 10 December that the Zaporizhzhia nuclear plant lost its connection to external power for about two hours on 9 December when its Ferosplavna-1 line disconnected, four days after repairs; the agency counts it as the plant's 29th such loss of the war.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/zaporizhzhia-nuclear-power-plant-loses-external-power-again-four-days-after-repairs-completed/",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "znpp",
+      "nuclear-safety",
+      "iaea"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-09-us-air-force-secretary-troy-meink",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "US Air Force Secretary Troy Meink said on 9 December that the Space Force will test space-based missile interceptors in orbit next year, subject to funding, with intercept demonstrations no earlier than June 2029, Breaking Defense reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Breaking Defense",
+        "url": "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink/",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "space",
+      "missile-defence",
+      "golden-dome"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-09-jordans-house-of-representatives-passed-amendments",
+    "event_date": "2026-12-09",
+    "source_time": null,
+    "headline": "Jordan's House of Representatives passed amendments on 9 December doubling minimum prison terms for some terrorism offences and criminalising online support for terror groups; the Senate and royal assent are pending.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.pk/middle-east/jordans-parliament-approves-tougher-anti-terrorism-punishments-3009512",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "jordan",
+      "terrorism-law"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-10-north-korea-fired-multiple-shortrange-ballistic",
     "event_date": "2026-12-10",
     "source_time": null,
@@ -68809,6 +68911,82 @@
     "lenses": [
       "crink"
     ]
+  },
+  {
+    "id": "2026-12-10-putin-said-at-his-yearend-news",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "Putin said at his year-end news conference on 10 December that Russia will strengthen the military component of Kaliningrad's defence and deploy assets there, citing a phone transcript widely dismissed as fake, and said Russia's tactical nuclear arsenal is many times larger than NATO's combined, the New York Times reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+        "published_date": "2026-12-10"
+      },
+      {
+        "name": "Euromaidan Press",
+        "url": "https://euromaidanpress.com/2026/12/10/putin-says-russia-wont-attack-europe-yet-vows-new-weapons-for-its-baltic-exclave-kaliningrad/",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "kaliningrad",
+      "nuclear-signalling",
+      "putin",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-10-israels-knesset-approved-gadi-eisenkots-government",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "Israel's Knesset approved Gadi Eisenkot's government 58-50 on 10 December, ending Benjamin Netanyahu's term as prime minister; the government was sworn in that night and relies on informal support from Arab and ultra-Orthodox parties.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot",
+        "published_date": "2026-12-11"
+      },
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/netanyahu-pushes-save-our-country-protest-on-saturday-at-same-time-as-pro-eisenkot-rally/",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "israel-politics",
+      "eisenkot",
+      "netanyahu"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
   },
   {
     "id": "2026-12-10-iran-and-azerbaijan-have-each-recalled",
@@ -68893,6 +69071,992 @@
     "tags": [
       "venezuela",
       "talks"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-10-russia-fired-16-ballistic-missiles-at",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "Russia fired 16 ballistic missiles at Kyiv and Dnipro in under an hour on 10 December, hours after Putin's year-end news conference, Zelensky said; Kyiv's Southern Bridge was damaged and closed overnight and reopened to one-way traffic, and two people were killed in Kyiv region's Bucha district.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92645",
+        "published_date": "2026-12-11"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ballistic",
+      "kyiv",
+      "dnipro",
+      "infrastructure"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-10-glide-bombs-hit-the-kherson-combined",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "Glide bombs hit the Kherson combined heat and power plant on 10 December, causing a fire and significant damage; Kherson's governor said the plant cannot be relied on for the rest of the winter.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russian-glide-bomb-strikes-leave-kherson-power-plant-out-of-service-at-least-until-end-of-winter/",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "cyber-infrastructure"
+    ],
+    "tags": [
+      "energy-grid",
+      "kherson",
+      "glide-bomb"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-10-ukraines-general-staff-said-it-struck",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "Ukraine's General Staff said it struck the Bolkhov semiconductor plant in Russia's Oryol region on 10 December, which it says supplies at least 19 Russian arms makers, including producers of Iskander and Kinzhal missiles; Russia has not confirmed damage.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-strikes-russian-plant-supplying-iskander-kinzhal-missile-components-general-staff-says/",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "deep-strike",
+      "defence-industry"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-10-zelensky-said-on-10-december-citing",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "Zelensky said on 10 December, citing Ukrainian military intelligence, that Russia plans to form a new army of more than 40,000 troops in Kaliningrad, where he said about 3,000 Russian personnel are now based; Russia has not commented.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russia-plans-to-form-new-army-of-over-40-000-troops-in-kaliningrad-zelensky-says/",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "kaliningrad",
+      "posture",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-10-estonias-prime-minister-said-ukraine-has",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "Estonia's prime minister said Ukraine has a right to defend itself despite spillover from its drone strikes on Russian ships in the Baltic, while Finland's president and prime minister said the war should not spill into international or Finnish waters, Bloomberg reported via gCaptain; the Kremlin said the comments raise tensions.",
+    "body": "",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/nato-allies-at-odds-over-ukraine-drone-strikes-in-baltic-sea/",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "baltic",
+      "shadow-fleet",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-10-nato-secretary-general-mark-rutte-and",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "NATO Secretary General Mark Rutte and the ambassadors of all 32 allies visited France's ballistic-missile submarine base at Ile Longue on 10 December, the first visit there by a NATO secretary general, AFP reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92642",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "nuclear-deterrence",
+      "france",
+      "nato",
+      "posture"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-10-macron-and-zelensky-agreed-on-10",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "Macron and Zelensky agreed on 10 December that Paris will host a meeting of the European ballistic missile defence coalition on 16 December, the Kyiv Independent reported, citing Reuters.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/macron-to-convene-ballistic-missile-defense-coalition-in-paris/",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "air-defence",
+      "france",
+      "ballistic"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-10-eu-governments-agreed-military-mobility-rules",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "EU governments agreed military mobility rules on 10 December that treat Ukraine and Moldova like members for military transport procedures and make them observers in a new mobility group; the rules still need formal adoption.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/eu-agrees-on-inclusion-of-ukraine-and-moldova-in-military-mobility-plans/",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "eu",
+      "moldova",
+      "posture"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-10-trump-congratulated-israels-new-prime-minister",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "Trump congratulated Israel's new prime minister Gadi Eisenkot by phone, a White House official and Israel's embassy said; new Foreign Minister Yair Lapid said Israel and the UAE have agreed to meet.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "israel-politics",
+      "eisenkot",
+      "uae"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-10-us-officials-urged-shipowners-and-oil",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "US officials urged shipowners and oil traders in London to send more ships through Hormuz but offered no additional military support, four sources told Reuters via gCaptain; CENTCOM declined to comment on the talks.",
+    "body": "",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say/",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "escorts",
+      "shipping"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-10-trump-said-on-10-december-that",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "Trump said on 10 December that the US will extend its trade truce with China, due to lapse on 10 January, without giving a new end date, and that he plans to meet Xi at the G20 in Miami.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "sanctions-financial-warfare"
+    ],
+    "tags": [
+      "tariffs",
+      "trade-truce"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-10-south-koreas-national-security-adviser-said",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "South Korea's national security adviser said on 10 December that the US and South Korea will restart talks on uranium enrichment, spent-fuel reprocessing and nuclear-powered submarines, with no date set.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "south-korea",
+      "nuclear-submarine"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-10-canadian-prime-minister-mark-carney-said",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "Canadian Prime Minister Mark Carney said on 10 December that Canada will build its first foreign human-intelligence service inside CSIS, with legislation planned for early 2027.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "canada",
+      "intelligence",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-10-taiwans-representative-in-vilnius-said-taiwan",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "Taiwan's representative in Vilnius said Taiwan may close its office if relations turn 'extremely toxic', and Lithuania's prime minister called the remark an escalation as his government negotiates restored ties with Beijing, LRT reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "LRT",
+        "url": "https://www.lrt.lt/en/news-in-english/19/3140271/taiwan-may-close-vilnius-office-if-things-turn-toxic-representative-says",
+        "published_date": "2026-12-10"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "taiwan",
+      "lithuania",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-10-colombias-president-said-an-air-strike",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "Colombia's president said an air strike on a dissident FARC camp in Antioquia on 10 December killed 20 rebels; the toll has not been independently confirmed and the government did not link the camp to the 9 December drone attack.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "colombia",
+      "farc"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-a-car-bomb-in-central-kyiv",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "A car bomb in central Kyiv on 11 December killed Brig Gen Serhiy Sirchenko, deputy commander of Ukraine's North Operational Command, a lieutenant colonel, a major and a former National Guard member, military sources told the BBC; the SBU is investigating it as a terrorist act and called it part of Russia's destabilisation efforts.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+        "published_date": "2026-12-11"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "kyiv",
+      "car-bomb",
+      "sabotage",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-russian-strikes-on-a-municipal-bus",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Russian strikes on a municipal bus and a minibus in Zaporizhzhia on 11 December killed 25 people and injured 11, including a child, regional officials said.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "zaporizhzhia",
+      "civilian-casualties",
+      "drone-strike"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-irans-gulf-strait-authority-said-on",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Iran's Gulf Strait Authority said on 11 December that ships calling at Israeli ports will be barred from the Strait of Hormuz for up to 24 months from 1 January 2027, Al Jazeera reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "israel-lebanon-gaza",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "shipping",
+      "israel"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-more-than-100-people-were-killed",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "More than 100 people were killed in fighting on the outskirts of besieged Taiz, 31 government troops and 72 Houthi fighters, sources on both sides told AFP on 11 December; Yemen's government said the Houthis closed a checkpoint into the city, and Al Jazeera reported telecoms were cut.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/100-dead-clashes-besieged-yemens-taiz-military-sources",
+        "published_date": "2026-12-11"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "yemen",
+      "taiz",
+      "houthis"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-japan-deployed-type25-hypersonic-glide-missiles",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Japan deployed Type-25 hypersonic glide missiles at Camp Kamifurano in Hokkaido on 11 December, its second base with the counterstrike weapon, after Russia threatened countermeasures, USNI News and the South China Morning Post reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "USNI News",
+        "url": "https://news.usni.org/2026/12/10/japan-deploys-long-range-hyper-velocity-weapon-near-russian-islands",
+        "published_date": "2026-12-10"
+      },
+      {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/week-asia/politics/article/3377749/japan-puts-long-range-missiles-hokkaido-russia-threatens-countermeasures",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "japan",
+      "hypersonic",
+      "russia",
+      "posture"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion",
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-11-zelensky-said-russia-launched-28-missiles",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Zelensky said Russia launched 28 missiles and more than 150 attack drones at Kyiv and 12 regions overnight into 11 December; Ukrainian officials put the deaths from Russian attacks over 10-11 December at 16 or more before the Zaporizhzhia bus strike was reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92683",
+        "published_date": "2026-12-11"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "missile-strike",
+      "drones",
+      "civilian-casualties"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-germany-is-in-talks-to-deploy",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Germany is in talks to deploy at least four missile-tracking radars in Poland and Romania whose data would reach Ukraine through NATO networks, the Financial Times reported citing unnamed sources, Kyiv Post said; a deal could come as soon as December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92697",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "air-defence",
+      "poland",
+      "romania",
+      "posture"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-11-the-us-senate-was-racing-on",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "The US Senate was racing on 11 December to pass a House-approved bill funding most federal agencies until 19 March before funding expired at midnight, AFP reported via Kyiv Post; procedural steps could push final passage into the weekend.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92679",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "us-congress",
+      "shutdown",
+      "funding"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-israeli-drone-strikes-in-gaza-killed",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Israeli drone strikes in Gaza killed three people on 11 December, hours after the new government took office, civil defence and hospitals said; Israel's military said it targeted militants.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/israeli-strikes-kill-three-in-gaza-hours-after-new-government-takes-office-3016123",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "gaza",
+      "drone-strike"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-hezbollah-supporters-held-protests-after-friday",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Hezbollah supporters held protests after Friday prayers on 11 December over the referral of a seized explosives cache to a special court; Lebanon's prime minister Nawaf Salam said the authorities would not back down under pressure or threats.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/hezbollah-protests-held-in-lebanese-areas-far-from-groups-strongholds-3016125",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "lebanon",
+      "hezbollah",
+      "protests"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-irans-revolutionary-guards-navy-said-on",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Iran's Revolutionary Guards navy said on 11 December that two oil tankers hit mines in the Strait of Hormuz and caught fire, one north of Ghanam Island; Reuters could not verify the claim, no ships were named, and UKMTO had logged no matching incident.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/iran-says-two-oil-tankers-hit-naval-mines-in-strait-of-hormuz-3016101",
+        "published_date": "2026-12-11"
+      },
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "mines",
+      "irgc",
+      "tankers"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-ukmto-said-a-skiff-carrying-five",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "UKMTO said a skiff carrying five people fired on a tanker 60 nautical miles southwest of Aden on 11 December; the ship's armed guards returned fire, the skiff left, and the crew and vessel are safe.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "gulf-of-aden",
+      "ukmto",
+      "shipping"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-iaea-chief-rafael-grossi-told-the",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "IAEA chief Rafael Grossi told the New York Times that the war did not meaningfully set back Iran's nuclear programme and that nuclear diplomacy is suspended, Iran International reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612116150",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iaea",
+      "nuclear",
+      "iran"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-british-counterterrorism-police-dropped-their-investigation",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "British counter-terrorism police dropped their investigation of four men over a suspected Iran-linked plot at RAF Fairford, saying they had exhausted all lines of enquiry; two other men remain charged, Iran International reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612113231",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "cyber-infrastructure"
+    ],
+    "tags": [
+      "uk",
+      "iran",
+      "espionage",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-lukoil-agreed-to-sell-its-75",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Lukoil agreed to sell its 75% stake in Iraq's West Qurna-2 oil field to Chevron, The Moscow Times reported; Basra Oil Company keeps 25%, and US Treasury is still reviewing a separate sale of Lukoil's other foreign assets.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/11/lukoil-sells-stake-in-giant-iraqi-oil-field-to-chevron-a812506",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "lukoil",
+      "sanctions",
+      "iraq",
+      "oil"
     ],
     "feed_visibility": true,
     "timeline_visibility": false,

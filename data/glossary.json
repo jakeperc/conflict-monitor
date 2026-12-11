@@ -1575,6 +1575,27 @@
       "expansion": "National Defense Authorization Act",
       "definition": "The annual US law setting defence policy and spending authority. Congress can use it to limit troop cuts abroad or to fund aid such as Ukraine's security assistance.",
       "category": "politics"
+    },
+    {
+      "term": "SBU",
+      "aliases": [
+        "SBU",
+        "Security Service of Ukraine"
+      ],
+      "expansion": "Security Service of Ukraine",
+      "definition": "Ukraine's main security and counter-intelligence agency. It investigates sabotage, espionage and terrorist attacks inside Ukraine, including bombings it attributes to Russian services.",
+      "category": "military"
+    },
+    {
+      "term": "Type-25",
+      "aliases": [
+        "Type-25",
+        "Type 25",
+        "HVGP"
+      ],
+      "expansion": "Type 25 Hyper Velocity Gliding Projectile",
+      "definition": "A Japanese ground-launched missile whose warhead glides at hypersonic speed on an unpredictable path, with a range of several hundred kilometres. Japan treats it as part of its counterstrike capability.",
+      "category": "military"
     }
   ]
 }

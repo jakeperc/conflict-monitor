@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Yemen says 133 air strikes hit Sanaa in a day; Russian drones killed one in Chernihiv. UKMTO logged no ship attacks after 8 December."
+      "currentLabel": "Russian strikes killed 25 on Zaporizhzhia buses and a car bomb killed a general in Kyiv; over 100 died around Taiz. Iran's Hormuz mine claim is unverified."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "North Korea fired ballistic missiles on 9 and 10 December; Japan's hypersonic deployment, which Russia protested, is due 11 December; the FBI director visited Moscow."
+      "currentLabel": "Japan deployed hypersonic missiles in Hokkaido over Russian objections; Putin said Russia will reinforce Kaliningrad; Trump said he will extend the China trade truce."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "No nuclear posture change; North Korea's two launches were short-range ballistic missiles, not nuclear or long-range tests."
+      "currentLabel": "No posture change: Putin boasted that Russia's tactical nuclear arsenal dwarfs NATO's, and the IAEA chief says Iran's programme came through the war largely intact."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Greece stopped funding PURL arms for Ukraine; a US bill sets a 76,000-troop floor in Europe; US Ukraine support hangs on an 11 December deadline."
+      "currentLabel": "Estonia and Finland split over Ukraine's Baltic ship strikes; allies are coordinating radars and missile defence; Israel's new government seeks closer US and UAE ties."
     }
   ]
 }

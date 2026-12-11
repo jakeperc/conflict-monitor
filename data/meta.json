@@ -1,16 +1,16 @@
 {
   "dashboard_title": "Global Conflict Monitor",
   "war_start": "2026-02-28T00:00:00",
-  "now": "2026-12-10T05:30:00-05:00",
+  "now": "2026-12-11T11:00:00-05:00",
   "ww3_pct": 66,
-  "ww3_now_label": "Dec 10 · N. Korea fires again; Yemen air war intensifies",
-  "base_last_update": "12/10/2026 · 05:30 EST",
-  "last_built": "2026-12-10T09:33:50.708Z",
+  "ww3_now_label": "Dec 11 · Kyiv car bomb kills general; Eisenkot takes office",
+  "base_last_update": "12/11/2026 · 11:00 EST",
+  "last_built": "2026-12-11T14:55:17.766Z",
   "version": "2.0.0",
   "notes": "Generated from index.html via scripts/extract-data.js. Future automations edit data/ files only.",
   "hormuz_status": {
     "label": "CONTESTED",
-    "note": "UKMTO logged a tanker hit inside the strait and an LNG tanker set ablaze off Khasab on 7 December; Qatar says Iran targeted its LNG tanker Umm Salal.",
-    "as_of": "2026-12-08"
+    "note": "Iran's Guards say two tankers hit mines on 11 December, unverified; UKMTO's last Gulf entry was 7 December. Iran says it will bar ships that call at Israeli ports from 1 January.",
+    "as_of": "2026-12-11"
   }
 }

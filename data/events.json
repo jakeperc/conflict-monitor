@@ -63201,7 +63201,7 @@
     "theaters": [
       "russia-ukraine-war"
     ],
-    "headline": "Five people were killed in an accident at a non-nuclear production site of Russia's Federal Nuclear Centre in Sarov, the country's key nuclear-weapons research town, regional emergency officials said; the centre said on 4 December that it happened in the evening during planned work and posed no threat to fissile materials, people or the environment. The cause is being established.",
+    "headline": "An explosion at a non-nuclear production site of Russia's Federal Nuclear Centre in Sarov on 3 December killed six employees, Reuters reported on 10 December citing obituaries and records, including two scientists who had worked on experimental equipment for Russia's Defence Ministry since 2022; officials had reported five dead and said there was no threat to fissile materials, people or the environment.",
     "sources": [
       {
         "name": "BBC",
@@ -63212,6 +63212,11 @@
         "name": "France 24",
         "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
         "published_date": "2026-12-04"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/scientists-developing-experimental-military-technology-killed-in-russian-nuclear-plant-blast-reuters-reports/",
+        "published_date": "2026-12-10"
       }
     ],
     "id": "2026-12-03-five-people-were-killed-in-an"
@@ -69571,10 +69576,70 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-10-us-southern-command-said-a-strike",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "US Southern Command said a strike on a suspected drug boat in the eastern Pacific killed two people on 10 December, following a 6 December strike in the Caribbean; USNI News puts deaths in the campaign since September 2025 at 248, and SOUTHCOM did not say what drugs the boat carried.",
+    "body": "",
+    "sources": [
+      {
+        "name": "USNI News",
+        "url": "https://news.usni.org/2026/12/11/u-s-forces-kill-2-in-strike-on-suspected-narco-boat-in-eastern-pacific",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "eastern-pacific",
+      "drug-boats",
+      "southcom"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-10-eu-states-could-not-agree-on",
+    "event_date": "2026-12-10",
+    "source_time": null,
+    "headline": "EU states could not agree on 10 December to open the last two clusters of Ukraine's membership talks, with Hungary and Poland reportedly holding out, Euromaidan Press reported citing European Pravda's sources; an enlargement working group meets on 15 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Euromaidan Press",
+        "url": "https://euromaidanpress.com/2026/12/11/eu-still-cant-agree-to-open-last-two-blocks-of-ukraines-membership-talks-hungary-and-poland-reportedly-hold-out/",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "eu-accession",
+      "hungary",
+      "poland"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-11-a-car-bomb-in-central-kyiv",
     "event_date": "2026-12-11",
     "source_time": null,
-    "headline": "A car bomb in central Kyiv on 11 December killed Brig Gen Serhiy Sirchenko, deputy commander of Ukraine's North Operational Command, a lieutenant colonel, a major and a former National Guard member, military sources told the BBC; the SBU is investigating it as a terrorist act and called it part of Russia's destabilisation efforts.",
+    "headline": "A car bomb in central Kyiv on 11 December killed Brig Gen Serhiy Sirchenko, deputy commander of Ukraine's North Operational Command, and three others, military sources told the BBC; the SBU called it a terrorist act, and Zelensky said that evening the suspected organiser, a retired serviceman with ties to Russia, had been identified and left via Poland and Belarus.",
     "body": "",
     "sources": [
       {
@@ -69585,6 +69650,11 @@
       {
         "name": "Kyiv Independent",
         "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
+        "published_date": "2026-12-11"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92728",
         "published_date": "2026-12-11"
       }
     ],
@@ -69744,6 +69814,74 @@
     ]
   },
   {
+    "id": "2026-12-11-trump-said-on-11-december-that",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Trump said on 11 December that Putin had agreed to ceasefires over New Year (31 December-2 January) and Orthodox Christmas (6-8 January); Putin's aide Ushakov said Putin proposed them along the whole front, and Zelensky said Ukraine supports them and is discussing a third pause on 24-26 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+        "published_date": "2026-12-11"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ceasefire",
+      "diplomacy",
+      "trump",
+      "putin"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-ukmto-said-a-tanker-was-struck",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "UKMTO said a tanker was struck on its port side by an unknown projectile 15 nautical miles northeast of Khasab, Oman, at 15:35 UTC on 11 December while leaving the Strait of Hormuz; all crew are safe, and the report reached UKMTO late.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "ukmto",
+      "tankers",
+      "shipping"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-11-zelensky-said-russia-launched-28-missiles",
     "event_date": "2026-12-11",
     "source_time": null,
@@ -69817,12 +69955,17 @@
     "id": "2026-12-11-the-us-senate-was-racing-on",
     "event_date": "2026-12-11",
     "source_time": null,
-    "headline": "The US Senate was racing on 11 December to pass a House-approved bill funding most federal agencies until 19 March before funding expired at midnight, AFP reported via Kyiv Post; procedural steps could push final passage into the weekend.",
+    "headline": "The US Senate voted 82-14 late on 11 December to pass the House-approved bill funding most federal agencies until 19 March, averting a shutdown and sending it to Trump; a Democratic bid to bar Pentagon funds for strikes on Iran was not included.",
     "body": "",
     "sources": [
       {
         "name": "Kyiv Post",
         "url": "https://www.kyivpost.com/post/92679",
+        "published_date": "2026-12-11"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
         "published_date": "2026-12-11"
       }
     ],
@@ -69907,7 +70050,7 @@
     "id": "2026-12-11-irans-revolutionary-guards-navy-said-on",
     "event_date": "2026-12-11",
     "source_time": null,
-    "headline": "Iran's Revolutionary Guards navy said on 11 December that two oil tankers hit mines in the Strait of Hormuz and caught fire, one north of Ghanam Island; Reuters could not verify the claim, no ships were named, and UKMTO had logged no matching incident.",
+    "headline": "Iran's Revolutionary Guards navy said on 11 December that two oil tankers hit mines in the Strait of Hormuz and caught fire, one north of Ghanam Island; Reuters could not verify the claim and no ships were named. UKMTO later logged a tanker hit by an unknown projectile off Khasab at 15:35 UTC, hours after the claim was published; no source has linked the two.",
     "body": "",
     "sources": [
       {
@@ -70057,6 +70200,531 @@
       "sanctions",
       "iraq",
       "oil"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-trump-and-zelensky-said-on-11",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Trump and Zelensky said on 11 December that Russia and Ukraine had finalised the war's largest prisoner exchange, 1,702 prisoners from each side; Putin's aide Ushakov said it would take place next week, and Belarus's state security chief said it would be held in Belarus.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+        "published_date": "2026-12-11"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "prisoner-exchange",
+      "diplomacy",
+      "belarus"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-putin-said-on-11-december-that",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Putin said on 11 December that the US had released Mikhail Akinchenko, a Channel One correspondent detained by US immigration agents on 2 December, calling it goodwill after Russia freed the American Stephen Hubbard, the New York Times reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "us-russia",
+      "detainees"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-trump-raised-his-voice-during-a",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Trump raised his voice during a more than 50-minute call with Zelensky on 11 December and repeated Elon Musk's view that Zelensky does not want to end the war, Axios reported citing a source, Kyiv Post said; Zelensky invited Trump to visit Ukraine and raised its exclusion from the G20.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92775",
+        "published_date": "2026-12-12"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "us-ukraine",
+      "trump",
+      "zelensky"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-11-a-uk-official-told-reuters-on",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "A UK official told Reuters on 11 December that Prime Minister Andy Burnham will bar Putin from the 2027 G20 summit in Manchester while keeping a Russian delegation, Kyiv Post reported; Ukraine is not invited to the US-hosted summit in Miami on 14-15 December, where Lavrov will represent Russia.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92770",
+        "published_date": "2026-12-12"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92775",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "g20",
+      "uk",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-11-ukraines-general-staff-said-it-struck",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Ukraine's General Staff said it struck the Novatek refinery at the Baltic port of Ust-Luga in Leningrad region overnight into 11 December; Leningrad's governor said crews were fighting a fire in the port area and claimed 69 drones were shot down over the region.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "deep-strike",
+      "baltic",
+      "energy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-trump-told-axios-he-plans-no",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Trump told Axios he plans no major decisions on Iran before January, when Eisenkot is expected at the White House, and Israel's Channel 12 reported Netanyahu failed to convince Eisenkot that an immediate strike on Iran is needed, Iran International reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612112068",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "israel-politics",
+      "eisenkot",
+      "iran-strike"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-the-us-sent-a-draft-lebanon",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "The US sent a draft 'Lebanon Sovereignty Initiative' statement on 11 December to 15 invited countries, including Saudi Arabia, Egypt, France and Britain, to back Lebanon's army in restricting weapons to the state, Asharq reported via Arab News; a signing is expected within two weeks.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/washington-distributes-draft-of-lebanon-sovereignty-initiative-to-garner-support-for-limiting-weapons-3016179",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "lebanon",
+      "hezbollah",
+      "disarmament",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-houthi-military-spokesman-yahya-saree-on",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Houthi military spokesman Yahya Saree on 11 December told people to evacuate Riyadh's financial district and the port of Jeddah, calling Jeddah a legitimate target and telling shipping companies to stay away; Houthi authorities said Saudi strikes killed 40 people that day in Sanaa, Saada and Hodeida, which could not be confirmed.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/houthis-issue-evacuation-warnings-after-saudi-strikes-yemen",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "houthis",
+      "jeddah",
+      "riyadh",
+      "saudi-arabia",
+      "evacuation-warning",
+      "shipping"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-the-trump-administration-is-pressing-cubas",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "The Trump administration is pressing Cuba's top leaders to go into exile in Turkey and has signalled it could mount an operation like the one that captured Venezuela's Maduro this year, the New York Times reported on 11 December, citing people familiar; Cuban leaders have refused and doubt the threat while the US fights Iran.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "regime-change",
+      "us-policy",
+      "disclosure"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-norways-police-security-service-said-on",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Norway's Police Security Service said on 11 December it has set up a counter-sabotage unit, saying Russian intelligence is trying to recruit Norwegians for sabotage and gathering information on targets; no Russian sabotage operation has been reported in Norway so far, Kyiv Post said.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92767",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "norway",
+      "sabotage",
+      "counter-intelligence",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-11-russias-defence-ministry-said-it-launched",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Russia's defence ministry said it launched military satellites on an Angara-1.2 rocket from Plesetsk on 11 December without saying how many or what they do, The Moscow Times reported; the Kremlin calls Western reports that Russia plans to orbit a nuclear anti-satellite weapon propaganda.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/11/russia-launches-military-satellites-from-northern-spaceport-a812508",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "space",
+      "strategic",
+      "satellites",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-eu-ambassadors-agreed-the-22nd-package",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "EU ambassadors agreed the 22nd package of Russia sanctions on 11 December after Slovakia and Bulgaria dropped their objections, covering energy and cryptocurrency platforms, Russian athletes and an entry ban on former Russian fighters, and agreed to extend Russia sanctions for 36 months instead of annually; foreign ministers vote on 14 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/",
+        "published_date": "2026-12-11"
+      },
+      {
+        "name": "Politico",
+        "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "eu-sanctions",
+      "shadow-fleet",
+      "crypto"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-syrias-foreign-ministry-urged-israels-new",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "Syria's foreign ministry urged Israel's new government on 11 December to drop its predecessor's 'policy of escalation', condemned new Israeli incursions in southern Syria and called for withdrawal under the 1974 disengagement agreement, AFP reported via the Times of Israel.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/syria-calls-on-new-israeli-government-to-reverse-netanyahu-era-escalation-policy",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "syria",
+      "golan",
+      "eisenkot"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-12-a-blast-at-the-prva-iskra",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "A blast at the Prva Iskra defence plant in Baric near Belgrade early on 12 December killed several people, including a firefighter, and injured about 700, Serbia's emergency-services chief said; the first explosion was in a facility for drying explosives, and no cause was given.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents",
+        "published_date": "2026-12-12"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92780",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "serbia",
+      "defence-industry",
+      "explosion"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-12-ukrainian-drones-hit-russian-industrial-sites",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "Ukrainian drones hit Russian industrial sites overnight into 12 December, monitoring channels and local officials said, including the Azot chemical plant in Tula region and a microelectronics plant in Veliky Novgorod that Astra links to Iskander and Kinzhal parts; Ukraine had not commented.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "deep-strike",
+      "defence-industry"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-12-the-saudiled-coalition-said-air-defences",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "The Saudi-led coalition said air defences intercepted two Houthi ballistic missiles fired at Riyadh just after midnight on 12 December and two drones aimed at the Riyadh region and western Saudi Arabia; it gave no damage or casualty report.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/saudi-arabia/coalition-intercepts-houthi-drones-missiles-fired-toward-riyadh-and-western-saudi-arabia-3016175",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "houthis",
+      "riyadh",
+      "missiles",
+      "saudi-arabia"
     ],
     "feed_visibility": true,
     "timeline_visibility": false,

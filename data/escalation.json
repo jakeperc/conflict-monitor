@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Russian strikes killed 25 on Zaporizhzhia buses and a car bomb killed a general in Kyiv; over 100 died around Taiz. Iran's Hormuz mine claim is unverified."
+      "currentLabel": "UKMTO logged a tanker hit by a projectile leaving Hormuz and Houthi missiles were fired at Riyadh; attacks killed 29 in Ukraine on 11 December."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "Japan deployed hypersonic missiles in Hokkaido over Russian objections; Putin said Russia will reinforce Kaliningrad; Trump said he will extend the China trade truce."
+      "currentLabel": "Trump and Putin agreed holiday ceasefires and a prisoner exchange, and the US freed a Russian reporter; Lavrov will attend the G20 in Miami."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "No posture change: Putin boasted that Russia's tactical nuclear arsenal dwarfs NATO's, and the IAEA chief says Iran's programme came through the war largely intact."
+      "currentLabel": "No posture change: Russia launched undisclosed military satellites amid Western reports of a nuclear anti-satellite plan, which the Kremlin calls propaganda."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Estonia and Finland split over Ukraine's Baltic ship strikes; allies are coordinating radars and missile defence; Israel's new government seeks closer US and UAE ties."
+      "currentLabel": "Trump clashed with Zelensky by phone, Axios reported, and Ukraine is left out of the G20; EU states still agreed new Russia sanctions."
     }
   ]
 }

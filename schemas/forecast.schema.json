@@ -29,7 +29,7 @@
         }
       }
     },
-    "status":              { "enum": ["open", "resolved-yes", "resolved-no", "expired", "voided"] },
+    "status":              { "enum": ["open", "resolved-yes", "resolved-no", "expired", "unconfirmed", "voided"], "description": "unconfirmed = the deadline passed without the confirmation the resolution criteria require, and with no evidence the event did not happen. Not scored; requires resolution_date and a resolution_source naming what could not be confirmed." },
     "outcome":             { "type": ["string", "null"] },
     "resolution_date":     { "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
     "resolution_source":   { "type": ["string", "null"] },

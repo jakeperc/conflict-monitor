@@ -5694,6 +5694,11 @@ function TrackRecordScores({ cal, compact = false }) {
         <div>
           <M className="display" style={{ fontSize:big, fontWeight:600, color:TEXT_HI, letterSpacing:"-.025em", lineHeight:1 }}>{cal.total_resolved}</M>
           <div style={{ fontSize:11, color:TEXT_DIM, marginTop:5 }}>forecasts resolved</div>
+          {cal.unconfirmed_count > 0 && (
+            <div title="These closed without the confirmation their question required, and with no evidence they did not happen. They are not counted in any score." style={{ fontSize:11, color:TEXT_DIM, marginTop:3 }}>
+              + {cal.unconfirmed_count} could not be confirmed, not scored
+            </div>
+          )}
         </div>
         {hitPct != null && (
           <div>
@@ -5775,6 +5780,17 @@ function CalibrationPanel({ cal }) {
                       {r.initial_probability == null ? "first call —" : `first ${Math.round(r.initial_probability*100)}%`}
                       {r.final_probability != null && ` · final ${Math.round(r.final_probability*100)}%`}
                       {" · "}{r.occurred ? "happened" : "did not"}
+                    </M>
+                  </div>
+                </div>
+              ))}
+              {(cal.unconfirmed || []).map((r, i) => (
+                <div key={`u${i}`} style={{ display:"flex", gap:10, alignItems:"flex-start", fontSize:12.5, lineHeight:1.55 }}>
+                  <span title="Could not be confirmed either way: not scored" style={{ flexShrink:0, color:TEXT_DIM, fontWeight:700, width:13 }}>?</span>
+                  <div style={{ flex:1, minWidth:0, color:TEXT_BODY }}>
+                    {scrubCodes(r.question)}
+                    <M style={{ color:TEXT_DIM, marginLeft:6, fontSize:11, whiteSpace:"nowrap" }}>
+                      {r.final_probability != null ? `final ${Math.round(r.final_probability*100)}% · ` : ""}could not be confirmed
                     </M>
                   </div>
                 </div>

@@ -327,6 +327,22 @@ function buildOutlook() {
   // The band corrections the planner applies are applied to UPDATES, so they are
   // derived from the settled view (see `buckets` below). Both are published.
   const resolved = forecastsRaw.filter((f) => RESOLVED.has(f.status));
+  // `unconfirmed` (issue #32): the deadline passed without the confirmation the
+  // resolution criteria require, and with no evidence the event did not happen.
+  // Scoring it as "did not occur" taught the planner about source reachability,
+  // not about the world, so it is left out of every score. It is counted and
+  // published instead, so a growing share stays visible rather than hidden.
+  const unconfirmedRaw = forecastsRaw.filter((f) => f.status === 'unconfirmed');
+  const unconfirmedList = unconfirmedRaw
+    .map((f) => ({
+      question: scrubCodes(f.question || ''),
+      theater: prettyTheater(f.theater),
+      initial_probability: Number.isFinite(firstProb(f)) ? firstProb(f) : null,
+      final_probability: Number.isFinite(finalProb(f)) ? finalProb(f) : null,
+      resolution_date: f.resolution_date || null,
+      reason: scrubCodes(f.resolution_source || ''),
+    }))
+    .sort((a, b) => (b.resolution_date || '').localeCompare(a.resolution_date || ''));
   const BUCKET_DEFS = [[0, 0.2], [0.2, 0.4], [0.4, 0.6], [0.6, 0.8], [0.8, 1]];
   const buckets = BUCKET_DEFS.map(([lo, hi]) => ({ lo, hi, predicted: 0, occurred: 0 }));
   const bucketsOpening = BUCKET_DEFS.map(([lo, hi]) => ({ lo, hi, predicted: 0, occurred: 0 }));
@@ -433,6 +449,10 @@ function buildOutlook() {
       observed_rate: b.predicted ? r2(b.occurred / b.predicted) : null,
     })),
     resolved: resolvedList,
+    // Closed without confirmation either way; excluded from every score above.
+    unconfirmed_count: unconfirmedList.length,
+    unconfirmed_share: (n + unconfirmedList.length) ? r2(unconfirmedList.length / (n + unconfirmedList.length)) : null,
+    unconfirmed: unconfirmedList,
   };
 
   // Internal indicator types are maintained in the file but never shown on the
@@ -553,12 +573,18 @@ function writeCalibrationSnapshot(cal) {
     buckets_opening: cal.buckets_opening,
     buckets,
     by_theater,
+    unconfirmed_count: cal.unconfirmed_count,
+    unconfirmed_share: cal.unconfirmed_share,
+    unconfirmed_warning: cal.unconfirmed_share != null && cal.unconfirmed_share >= 0.15
+      ? `${Math.round(cal.unconfirmed_share * 100)}% of closed forecasts could not be confirmed either way. Too many questions depend on sources the pipeline cannot reach: write questions about the event, with the accepted sources fixed when the question is opened.`
+      : null,
     instructions_for_planner: [
       'Before updating any probability, check the bucket that the probability falls into in `buckets` (the SETTLED view). If that band is flagged OVERCONFIDENT/UNDERCONFIDENT (and predicted >= 3), correct in that direction. Do NOT take the correction from `buckets_opening` — that view scores initial priors and applying it to an update is a category error.',
       'If skill_score is ~0 or negative, anchor new forecasts to the relevant base_rate first, then adjust for case-specific evidence — do not start from a gut number.',
       'Compare skill_opening with skill_score. If skill_score is much the higher, the updating process is working and the priors are the weak half — put effort into better opening estimates, not into second-guessing updates.',
       'Prefer deadlines 7-30 days out so forecasts resolve fast and this feedback compounds; reserve 60-90d only for genuinely slow questions.',
       'Use by_theater to steer research: spend more on theaters where skill_score is low or negative.',
+      'Resolve a question `unconfirmed` (not `resolved-no`) only when its deadline passed without the confirmation its criteria require AND there is no evidence the event did not happen. If the event is credibly reported but the named source never confirmed it, that is `unconfirmed`; if a full window passed with nothing reported anywhere, that is `resolved-no`. `unconfirmed` is never scored, so it must not be used to escape a miss.',
     ],
   };
 

@@ -192,6 +192,8 @@ function renderOutlook(outlook) {
 
   const calHtml = cal
     ? `<p>Track record: ${escapeHtml(String(cal.total_resolved || 0))} forecasts resolved${
+        cal.unconfirmed_count > 0 ? ` (plus ${escapeHtml(String(cal.unconfirmed_count))} that could not be confirmed either way, not scored)` : ''
+      }${
         Number.isFinite(cal.brier) ? `; Brier score ${escapeHtml(cal.brier.toFixed(2))} on the opening call (lower is better; 0.25 = always guessing 50%)` : ''
       }.</p>`
     : '';

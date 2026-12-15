@@ -378,6 +378,29 @@ for (const [dataFile, schemaFile, arrayKey] of softChecks) {
 }
 
 // ---------------------------------------------------------------------------
+// Hard check: an `unconfirmed` forecast is left out of every score, so it must
+// say what could not be confirmed and when it closed. Without this the status
+// could quietly absorb misses (issue #32).
+// ---------------------------------------------------------------------------
+{
+  const fcPath = path.join(DATA, 'forecasts.json');
+  if (fs.existsSync(fcPath)) {
+    let fcData = null;
+    try { fcData = JSON.parse(fs.readFileSync(fcPath, 'utf8')); } catch (e) { /* reported above */ }
+    const list = fcData && Array.isArray(fcData.forecasts) ? fcData.forecasts : [];
+    for (const f of list) {
+      if (f.status !== 'unconfirmed') continue;
+      if (typeof f.resolution_source !== 'string' || f.resolution_source.trim().length < 20) {
+        err('forecasts.json', `${f.id}: status "unconfirmed" needs a resolution_source saying what could not be confirmed and why`);
+      }
+      if (typeof f.resolution_date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(f.resolution_date)) {
+        err('forecasts.json', `${f.id}: status "unconfirmed" needs a resolution_date`);
+      }
+    }
+  }
+}
+
+// ---------------------------------------------------------------------------
 // Soft lint: internal ID codes (FC-/IND-/GAP-/PAT-) must not leak into the
 // scannable summary layer. Depth fields (body/full/changed/facts) legitimately
 // carry these codes in source and are stripped at render time, so they are NOT

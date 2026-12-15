@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "UKMTO logged a tanker hit by a projectile leaving Hormuz and Houthi missiles were fired at Riyadh; attacks killed 29 in Ukraine on 11 December."
+      "currentLabel": "Iran's Guards claimed three more mine strikes in Hormuz, unlogged by UKMTO; a Saada prison strike killed 57, Houthis say, and they claimed hits on Jeddah."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "Trump and Putin agreed holiday ceasefires and a prisoner exchange, and the US freed a Russian reporter; Lavrov will attend the G20 in Miami."
+      "currentLabel": "Trump says Putin will join the Miami G20 by video and wants a deal; North Korea named Japan's Hokkaido missile sites 'major targets'."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "No posture change: Russia launched undisclosed military satellites amid Western reports of a nuclear anti-satellite plan, which the Kremlin calls propaganda."
+      "currentLabel": "No posture change: North Korea's targeting statement named no weapon, and Russia has not disclosed what its 11 December satellites carry."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Trump clashed with Zelensky by phone, Axios reported, and Ukraine is left out of the G20; EU states still agreed new Russia sanctions."
+      "currentLabel": "The FT says Trump told Zelensky to 'go to Moscow' and signalled no new Patriots; Belgium's government fell; EU ministers vote on sanctions 14 December."
     }
   ]
 }

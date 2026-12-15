@@ -86,9 +86,9 @@
       "risk": 58,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "UKMTO logged a tanker hit at anchor off Khor Fakkan on 6 December, after four attack entries off Fujairah and Dibba on 4-5 December.",
-      "details": "Tankers at anchor off its east coast are being hit: UKMTO logged attacks 9 and 10 nautical miles east of Fujairah and 15 miles east of Dibba on 4-5 December, 18 miles east of Fujairah on 5 December and 13 miles east of Khor Fakkan on 6 December (one of the 4-5 December entries may duplicate another), with crew injured in the earlier attacks; India said its supertanker Desh Viraat was hit at the Fujairah anchorage on 5 December. No attacker has been named. Iran's Guards said tankers breaking their route rules were struck in the strait.\n\nThe UAE sits on several of the board's tracks. On 2 December it withdrew from the four-country mediation group on Sudan it shared with the US, Saudi Arabia and Egypt, effective immediately, saying its vision for peace 'did not win consensus' (Al Jazeera). It hosted the US-mediated Russia-Ukraine talks in Abu Dhabi on 10-11 November, which agreed the war's largest prisoner exchange (The Guardian).\n\nIts shipping is exposed in the Strait: on 17 November the LPG tanker Tara Gas, managed by ADNOC Logistics & Services, was hit by a projectile north of Khasab; one crew member is missing and 11 were injured (Reuters, via gCaptain).",
-      "as_of": "2026-12-06",
+      "note": "Its foreign minister invited Israel's new foreign minister Lapid to visit on 10 December, as tankers at anchor off its east coast remain exposed.",
+      "details": "On 10 December, the night Israel's new government was sworn in, UAE Foreign Minister Abdullah bin Zayed phoned Israel's new foreign minister Yair Lapid to congratulate him and invited him to visit; Lapid said he would do so soon (Times of Israel). Abu Dhabi received Iran's foreign minister on 8 December.\n\nTankers at anchor off its east coast have been hit: UKMTO logged attacks off Fujairah and Dibba on 4-5 December and off Khor Fakkan on 6 December, and India said its supertanker Desh Viraat was hit at the Fujairah anchorage on 5 December. No attacker has been named. On 2 December the UAE withdrew from the four-country Sudan mediation group with the US, Saudi Arabia and Egypt. It hosted the US-mediated Russia-Ukraine talks that agreed the war's largest prisoner exchange.",
+      "as_of": "2026-12-13",
       "stale_ok": false
     },
     {
@@ -107,10 +107,10 @@
       "risk": 36,
       "level": "ELEVATED",
       "alignment": "partner",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-13",
       "stale_ok": false,
-      "note": "UKMTO says an LNG tanker was struck and set ablaze 9 nautical miles off its Khasab port on 7 December; Oman made no statement.",
-      "details": "Oman sits on the southern side of the Strait of Hormuz, and the waters off its Musandam peninsula and Khasab port are where the war at sea concentrates. On 7 December UKMTO logged an outbound LNG tanker struck by an unknown projectile 9 nautical miles northeast of Khasab; it caught fire and the fire was not contained when the notice was issued, with the crew safe. The same morning a tanker was struck inside the strait. Qatar said on 8 December that Iran targeted its LNG tanker Umm Salal, but no source has linked that ship to the Khasab entry.\n\nEarlier, Omani rescuers took 24 crew off the burning tanker Tara Gas on 17-18 November, UKMTO reported a tanker hit near Khasab on 21 November, and Iran's Revolutionary Guards claimed on 1 December that two tankers hit mines north of Khasab, naming no ship. No Omani government statement on the December attacks has been reported.",
+      "note": "UKMTO logged a tanker hit by a projectile off Khasab on 11 December, after an LNG tanker was set ablaze there on 7 December.",
+      "details": "Oman sits on the southern side of the Strait of Hormuz, and the waters off its Musandam peninsula and Khasab port are where the war at sea concentrates. On 11 December UKMTO logged a tanker struck on its port side by an unknown projectile 15 nautical miles northeast of Khasab while leaving the strait; the crew is safe and the ship has not been named. On 7 December an outbound LNG tanker was set ablaze 9 nautical miles northeast of Khasab.\n\nIran's Revolutionary Guards have repeatedly claimed tankers hit mines north of Ghannam Island, off Musandam, most recently on 11 and 13 December; none of those claims has matched a UKMTO entry. No Omani government statement on the December attacks has been reported.",
       "flag": "🇴🇲"
     },
     {
@@ -236,7 +236,8 @@
       "alignment": "partner",
       "note": "An Iranian attack on 21 November set fire to a civilian industrial site and injured two people, one critically, the Interior Ministry said.",
       "details": "Bahrain hosts the US Navy's Fifth Fleet and has been attacked repeatedly since the war began in February. After a lull of several weeks, Iranian drones and missiles have targeted it again since 13 November. On 21 November its air defences intercepted several attacks, but one caused a fire at a civilian industrial facility, which the government did not name. The Interior Ministry first reported material damage only, then said on 22 November that two people were injured: a Bahraini citizen, in stable condition, and a Pakistani resident, in critical condition (Kurdistan24). Iran's Guard said it targeted US Patriot radars at two bases. The Gulf Cooperation Council and Jordan condemned the attack.",
-      "as_of": "2026-11-22"
+      "as_of": "2026-11-22",
+      "stale_ok": true
     },
     {
       "name": "Libya",
@@ -244,9 +245,9 @@
       "risk": 32,
       "level": "ELEVATED",
       "alignment": "neutral",
-      "as_of": "2026-12-02",
-      "note": "Tripoli recalled its ambassador to Ukraine on 29 November over the Benghazi drone strike; Russia summoned Libya's ambassador on 2 December.",
-      "details": "Libya has become a theatre of the Russia-Ukraine war. On 22 November the Russian navy corvette Merkury was struck at the Benghazi naval base, held by Khalifa Haftar's forces; satellite imagery showed it capsized. Zelensky confirmed on 23 November that Ukraine carried out the attack with naval drones. Two Libyan National Army naval officers died of their wounds on 24 November and ten were injured; the LNA vowed to retaliate (Al Jazeera).\n\nThe eastern administration filed a complaint with the UN General Assembly and Security Council seeking an international investigation, and the Tripoli government condemned the attack, demanded an explanation from Ukraine and rejected the use of Libyan waters for foreign operations. A Russian convoy bound for Libya turned back the same day, Reuters reported. On 29 November Zelensky said Ukraine respects Libya's sovereignty."
+      "as_of": "2026-12-13",
+      "note": "Iran's foreign minister arrived in Tripoli on 12 December, the first such visit since 2011, after the Benghazi strike strained ties with Ukraine and Russia.",
+      "details": "Libya has become a crossroads for the board's wars. On 12 December Iran's foreign minister Abbas Araghchi arrived in Tripoli at the head of a political and economic delegation, the first visit by an Iranian foreign minister since 2011 (Iran International); his meetings and their results have not been reported.\n\nOn 22 November the Russian corvette Merkury was struck at the Benghazi naval base held by Khalifa Haftar's forces; Zelensky confirmed Ukraine carried out the attack with naval drones. Two Libyan National Army officers died of their wounds. The Tripoli government condemned the attack and recalled its ambassador to Ukraine on 29 November, and Russia summoned Libya's ambassador on 2 December. A Turkey-Africa summit due in Tripoli was postponed on 7 December."
     },
     {
       "name": "Japan",
@@ -264,9 +265,9 @@
       "risk": 36,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-07",
-      "note": "Called Russia's demand that NATO forces leave Central and Eastern Europe 'unacceptable' on 7 December, saying allied presence is its sovereign decision.",
-      "details": "Romania answered Moscow's posture demand directly. After Russia's envoy to the Vienna arms-control talks, Yulia Zhdanova, called on 6 December for US and NATO forces to leave Central and Eastern Europe, Foreign Minister Dan Neculaescu said on 7 December that 'Russia's demands are unacceptable', that hosting allied forces is a sovereign decision of Romania and of allied consensus, and that 'any attempt to introduce the logic of spheres of influence and grey areas must be rejected' (Al Jazeera). NATO Secretary General Rutte said the demand 'will not happen'.\n\nRomania's coast is where the Black Sea war kills sailors: on 23 October the cargo ship Khoryv sank after a drone strike about 13 nautical miles off Constanta, and President Nicusor Dan called it part of Russia's escalation. On 2 December Dan hosted Bulgaria's president for Black Sea security talks after drone strikes on ships off both coasts."
+      "as_of": "2026-12-13",
+      "note": "Is in talks to host German missile-tracking radars whose data would reach Ukraine via NATO, the FT reported on 11 December; Bucharest has not commented.",
+      "details": "Romania is being drawn further into air defence on NATO's eastern flank. The Financial Times reported on 11 December that Germany is negotiating with Poland and Romania to deploy missile-tracking radars operated by contractor staff, with data passed through NATO to Ukraine; Romania's defence ministry declined to comment (Kyiv Post).\n\nOn 7 December Foreign Minister Dan Neculaescu called Russia's demand that NATO forces leave Central and Eastern Europe 'unacceptable', saying hosting allied forces is a sovereign decision. Romania's coast is where the Black Sea war kills sailors: the cargo ship Khoryv sank after a drone strike about 13 nautical miles off Constanta on 23 October."
     },
     {
       "name": "South Korea",
@@ -285,9 +286,9 @@
       "risk": 36,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-07",
-      "note": "ARD reports its BND intelligence service is preparing to give Ukraine target coordinates inside Russia under a law taking effect in January.",
-      "details": "Germany is trying to keep Ukraine's war from spreading to the Baltic Sea. Der Spiegel reported on 29 November that Defence Minister Pistorius privately warned his Ukrainian counterpart on 23 November that strikes on Russian ships there risk escalation with NATO and could erode German support; publicly he affirmed Ukraine's right to hit military targets, and Chancellor Merz and Foreign Minister Wadephul urged caution (Kyiv Post). The Bundestag approved €11.6 billion for Ukraine in the 2027 budget on 27 November.\n\nOn Iran, a Germany-Qatar statement on 21 November urged Tehran to stop arming the Houthis and keep Hormuz open; Iran protested to Qatar. At home, prosecutors arrested a former BND chief on suspicion of espionage in October, and Germany joins Lithuania, Poland and Bulgaria in a planned joint investigation into arson attacks on Starlink sites."
+      "as_of": "2026-12-13",
+      "note": "Is in talks to deploy missile-tracking radars in Poland and Romania whose data would reach Ukraine through NATO, the Financial Times reported on 11 December.",
+      "details": "Germany is building new ways to help Ukraine without becoming a party to the war. The Financial Times reported on 11 December, citing unnamed sources, that Berlin is negotiating with Poland and Romania to deploy at least four missile-tracking radars operated by contractor staff, whose data would feed NATO systems and then reach Ukraine; a deal could come this month, and the three defence ministries declined to comment (Kyiv Post). ARD reported that the BND intelligence service is preparing to give Ukraine target coordinates inside Russia under a law taking effect in January.\n\nPrivately, Defence Minister Pistorius warned Kyiv in November that strikes on Russian ships in the Baltic risk escalation with NATO. The Bundestag approved €11.6 billion for Ukraine in the 2027 budget."
     },
     {
       "name": "Canada",
@@ -390,6 +391,16 @@
       "note": "Its security service says a group claiming two foiled arson attempts on drone maker Threod is backed by Russian services and running an influence operation.",
       "details": "Estonia's road and pedestrian crossings with Russia at Narva, Luhamaa, Koidula and Saatse closed from 1 December for at least six months, with rail freight continuing (France 24, ERR News). Tallinn ties the closure to arson attempts on drone maker Threod Systems in Viimsi, which its Internal Security Service (KAPO) attributes to Russia's GRU; Latvian residents were arrested.\n\nOn 8 December KAPO said a group called Global Citizens Against War 1984 (GCAW1984), which has told Estonian media it was behind two foiled attempts in the past two months, is backed by Russian special services and is running an information operation to intimidate Estonian society (ERR News). On 4 December the foreign minister said the Baltic would close to Russian ships if Russia attacked a NATO or EU state, and Estonia signed a Baltic-French declaration against hybrid threats. France's foreign minister visited Narva on 5-6 December to show solidarity.",
       "as_of": "2026-12-08"
+    },
+    {
+      "name": "Belgium",
+      "flag": "🇧🇪",
+      "risk": 28,
+      "level": "ELEVATED",
+      "alignment": "ally",
+      "as_of": "2026-12-13",
+      "note": "Prime Minister Bart De Wever resigned on 12 December after budget talks failed; his government stays on as caretaker.",
+      "details": "Belgium, which hosts NATO and the EU institutions, lost its government on 12 December. Prime Minister Bart De Wever, a Flemish conservative leading a five-party coalition, resigned after months of failed talks on an austerity budget to find about €10 billion in savings; King Philippe accepted the resignation and asked the government to handle day-to-day affairs as a caretaker (BBC, New York Times). The king had refused an earlier resignation in November.\n\nIt is unclear whether a new coalition can be formed or early elections are needed; Belgium once went 541 days without an elected government in 2010-11. De Wever stays in charge on temporary budgets until a successor is appointed."
     }
   ],
   "chess_players": [
@@ -567,7 +578,8 @@
       "goal": "Keep the Fifth Fleet’s home port out of the exchange while the war is fought from its neighbours’ soil.",
       "move": "Joined Britain, the US and Denmark at the UN Security Council on 3 December in condemning Iranian attacks on shipping.",
       "details": "Bahrain hosts the US Fifth Fleet and spent most of this war as the quietest of the exposed Gulf states. That changed in November: US forces downed two Guard drones aimed at Bahrain on 13 November, its air defences intercepted more on 15 and 18 November, and on 21 November an Iranian strike set fire to a civilian industrial facility in Sitra. The Guard said it hit US Patriot radars at the al-Riffa and Awali bases (Al Jazeera).\n\nManama has condemned the attacks and holds Iran responsible, but its options remain interception, statements and reliance on the US response.",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-03",
+      "stale_ok": true
     },
     {
       "name": "South Korea",
@@ -586,6 +598,15 @@
       "move": "Keeps its Russian road crossings shut while its security service says a group claiming the Threod arson attempts is a Russian influence operation.",
       "details": "The road crossings at Narva, Luhamaa, Koidula and Saatse took their last traffic on 30 November; the closure runs from 1 December for at least six months, with rail freight continuing (France 24). Tallinn ties it to a foiled GRU arson plot at a drone factory. Russia summoned Estonia's chargé on 23 November, warned of 'the brink of an open war' and calls the closure a new Iron Curtain. On 4 December it adopted a joint declaration with Latvia, Lithuania and France against hybrid threats, naming Russia as a main source (ERR News).",
       "as_of": "2026-12-08"
+    },
+    {
+      "name": "Belgium",
+      "flag": "🇧🇪",
+      "color": "var(--text-mid)",
+      "as_of": "2026-12-13",
+      "goal": "Pass an austerity budget and keep a stable government while hosting NATO and the EU institutions.",
+      "move": "De Wever resigned on 12 December after budget talks failed; the king asked his government to stay on as caretaker.",
+      "details": "Prime Minister Bart De Wever resigned on 12 December after one of his five coalition parties refused to back austerity cuts of about €10 billion; King Philippe accepted and asked the government to stay on in a caretaker capacity (BBC, New York Times). De Wever said the crisis 'comes at the worst possible moment'. A new coalition or early elections are both possible."
     }
   ],
   "theaters": [
@@ -978,6 +999,14 @@
         "Tallinn",
         "Narva",
         "Threod"
+      ]
+    },
+    "Belgium": {
+      "aliases": [
+        "Belgium",
+        "Belgian",
+        "Brussels",
+        "De Wever"
       ]
     }
   }

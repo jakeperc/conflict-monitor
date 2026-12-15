@@ -69955,7 +69955,7 @@
     "id": "2026-12-11-the-us-senate-was-racing-on",
     "event_date": "2026-12-11",
     "source_time": null,
-    "headline": "The US Senate voted 82-14 late on 11 December to pass the House-approved bill funding most federal agencies until 19 March, averting a shutdown and sending it to Trump; a Democratic bid to bar Pentagon funds for strikes on Iran was not included.",
+    "headline": "The US Senate voted 82-14 late on 11 December to pass the House-approved bill funding most federal agencies until 19 March, and Trump signed it on 12 December, averting a shutdown; a Democratic bid to bar Pentagon funds for strikes on Iran was not included.",
     "body": "",
     "sources": [
       {
@@ -69967,6 +69967,11 @@
         "name": "BBC",
         "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
         "published_date": "2026-12-11"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown",
+        "published_date": "2026-12-12"
       }
     ],
     "severity": 1,
@@ -70275,7 +70280,7 @@
     "id": "2026-12-11-trump-raised-his-voice-during-a",
     "event_date": "2026-12-11",
     "source_time": null,
-    "headline": "Trump raised his voice during a more than 50-minute call with Zelensky on 11 December and repeated Elon Musk's view that Zelensky does not want to end the war, Axios reported citing a source, Kyiv Post said; Zelensky invited Trump to visit Ukraine and raised its exclusion from the G20.",
+    "headline": "Trump raised his voice during a 50-minute call with Zelensky on 11 December, told him to 'go to Moscow' to negotiate with Putin and signalled that Ukraine should not count on new Patriot interceptors, the Financial Times reported, building on Axios; the FT said about 60 Patriot missiles paid for by allies await Pentagon authorisation.",
     "body": "",
     "sources": [
       {
@@ -70287,6 +70292,11 @@
         "name": "Kyiv Independent",
         "url": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/",
         "published_date": "2026-12-11"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92815",
+        "published_date": "2026-12-13"
       }
     ],
     "severity": 1,
@@ -70638,10 +70648,71 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-11-an-air-strike-on-a-prison",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "An air strike on a prison run by Houthi security services in Saada, northern Yemen, on 11 December killed 57 people, the Houthi health ministry said, blaming Saudi Arabia; the New York Times said the toll could not be independently verified and Saudi authorities did not respond.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "yemen",
+      "saudi-arabia",
+      "houthis",
+      "air-strike"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-11-the-international-energy-agencys-december-oil",
+    "event_date": "2026-12-11",
+    "source_time": null,
+    "headline": "The International Energy Agency's December oil market report, published 11 December, said attacks on energy infrastructure in the Middle East and Russia accelerated supply losses, put 2026 world oil demand 2.7 million barrels a day below 2025 and forecast a surplus in the fourth quarter and in 2027.",
+    "body": "",
+    "sources": [
+      {
+        "name": "International Energy Agency",
+        "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+        "published_date": "2026-12-11"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "oil",
+      "iea",
+      "macro"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-12-a-blast-at-the-prva-iskra",
     "event_date": "2026-12-12",
     "source_time": null,
-    "headline": "A blast at the Prva Iskra defence plant in Baric near Belgrade early on 12 December killed several people, including a firefighter, and injured about 700, Serbia's emergency-services chief said; the first explosion was in a facility for drying explosives, and no cause was given.",
+    "headline": "A series of blasts at the Prva Iskra explosives plant in Baric near Belgrade early on 12 December killed at least 11 people and injured 1,772, officials said; acting Defence Minister Bratislav Gasic said sabotage has not been ruled out, and Serbia declared three days of mourning from 13 December.",
     "body": "",
     "sources": [
       {
@@ -70653,11 +70724,16 @@
         "name": "Kyiv Post",
         "url": "https://www.kyivpost.com/post/92780",
         "published_date": "2026-12-12"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
+        "published_date": "2026-12-12"
       }
     ],
     "severity": 2,
     "confidence": "high",
-    "status": "reported",
+    "status": "confirmed",
     "theaters": [
       "secondary-flashpoints"
     ],
@@ -70725,6 +70801,542 @@
       "riyadh",
       "missiles",
       "saudi-arabia"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-12-irans-supreme-leader-mojtaba-khamenei-said",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "Iran's supreme leader Mojtaba Khamenei said in a written statement on state television on 12 December that he will not take on the role of marja, a top Shia religious authority, after clerics urged him to; he has not appeared in public since his appointment in March.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority",
+        "published_date": "2026-12-12"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612125188",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iran",
+      "supreme-leader",
+      "domestic"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-12-iran-held-its-second-nationwide-shutdown",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "Iran held its second nationwide shutdown in less than a week on 12 December and suspended in-person university classes to save gas for factories, a parliamentary energy committee spokesman said; students in Tehran protested orders to leave their dormitories.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612121794",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iran",
+      "energy-shortage",
+      "domestic"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-12-irans-foreign-minister-abbas-araghchi-arrived",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "Iran's foreign minister Abbas Araghchi arrived in Tripoli on 12 December at the head of a political and economic delegation, the first visit by an Iranian foreign minister to Libya since 2011, Iran International reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612137110",
+        "published_date": "2026-12-13"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "iran",
+      "libya",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-12-israels-prime-minister-gadi-eisenkot-named",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "Israel's prime minister Gadi Eisenkot named Ron Prosor, Israel's ambassador to Germany, as ambassador to the US on 12 December, replacing Netanyahu ally Yechiel Leiter, and called the alliance with Washington a 'central pillar' of Israel's security.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "israel",
+      "us-israel",
+      "eisenkot"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-12-three-houthi-drones-hit-the-coastguard",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "Three Houthi drones hit the coastguard headquarters in Aden on 12 December, killing four people, injuring three and leaving two missing, Aden's local authority said; it called the attack retaliation for the coastguard's interception two days earlier of a boat suspected of smuggling Iranian arms to the Houthis.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
+        "published_date": "2026-12-12"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "yemen",
+      "houthis",
+      "aden",
+      "drones"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-12-the-houthis-said-on-12-december",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "The Houthis said on 12 December they had struck Riyadh, the port of Jeddah and a Saudi pipeline, and their health ministry said coalition strikes killed 72 people in Yemen over 24 hours; France 24's report carried no Saudi confirmation of damage at Jeddah or on the pipeline.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "houthis",
+      "saudi-arabia",
+      "jeddah",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-12-trump-said-on-12-december-that",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "Trump said on 12 December that Putin will join the G20 summit in Miami by video, with Lavrov attending in person, and that Putin 'wants to make a deal more than Zelensky'; Moscow had not confirmed Putin's participation, and Zelensky told Sky News that Ukraine's exclusion means it is not at the centre of the world's agenda.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
+        "published_date": "2026-12-13"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/trump-claims-putin-wants-peace-deal-more-than-zelensky-despite-moscow-rejecting-ceasefire/",
+        "published_date": "2026-12-13"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "g20",
+      "trump",
+      "putin",
+      "zelensky"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion",
+      "brics-bloc"
+    ]
+  },
+  {
+    "id": "2026-12-12-zelensky-told-sky-news-on-12",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "Zelensky told Sky News on 12 December that Russian forces used the October humanitarian ceasefire for the evacuation of Oleshky to move weapons, and that Russian attacks on Kherson then rose by 25-30%.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russian-forces-increased-kherson-attacks-by-up-to-30-after-oleshky-humanitarian-ceasefire-zelensky-says/",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ceasefire",
+      "kherson",
+      "zelensky"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-12-a-leaked-ukrainian-audit-shows-serbias",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "A leaked Ukrainian audit shows Serbia's arms industry sold to Ukraine for years through intermediaries, and a former Ukrainian defence-company employee said he inspected the Prva Iskra plant in 2023 as a supplier to makers of Ukraine-bound weapons, the New York Times reported; it said no evidence of sabotage has emerged.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "serbia",
+      "defence-industry",
+      "disclosure"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-12-belgian-prime-minister-bart-de-wever",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "Belgian Prime Minister Bart De Wever resigned on 12 December after months of failed budget talks, and King Philippe accepted, asking the government to stay on as caretaker; it is unclear whether a new coalition can be formed or early elections are needed.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+        "published_date": "2026-12-12"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "belgium",
+      "government-collapse",
+      "eu",
+      "nato"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-12-north-korea-said-on-12-december",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "North Korea said on 12 December it will designate the Hokkaido sites where Japan has deployed long-range missiles as 'major targets', in a statement by senior party official Kim Jong-sik carried by KCNA, Yonhap reported; Russia and China had voiced concern earlier in the week.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261212002100320",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "north-korea",
+      "japan",
+      "missiles",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-12-iraqs-armed-forces-spokesman-said-on",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "Iraq's armed forces spokesman said on 12 December that reports of Iraq seeking to buy Russian S-400 air defences were 'entirely unfounded', after Trump said on 10 December that Iraq 'is looking at' the S-400s Turkey holds; Trump is due to meet Erdogan at the G20 on 14 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "iraq",
+      "turkey",
+      "s-400",
+      "arms-transfers"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion",
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-12-trump-told-reporters-on-12-december",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "Trump told reporters on 12 December that 'something will probably happen with Cuba over the not too distant future', pointing to its energy crisis under a US fuel embargo; Cuban President Miguel Diaz-Canel called a New York Times report of US exile offers to Cuban leaders 'clumsy and deceitful' and said defence preparations are a priority, AFP reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/world/trump-downplays-reports-of-cuba-attack-planning-as-havana-bolsters-defenses-3016287",
+        "published_date": "2026-12-13"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "us-policy",
+      "regime-change",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-12-thousands-answered-netanyahus-call-to-protest",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "Thousands answered Netanyahu's call to protest Israel's new government in Tel Aviv on 12 December, blocking a highway for hours as police used water cannon and arrested more than a dozen people, police said; Netanyahu wrote 'We've just started', the New York Times reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+        "published_date": "2026-12-13"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "israel",
+      "netanyahu",
+      "protest",
+      "domestic"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-12-the-uk-atomic-energy-authority-britains",
+    "event_date": "2026-12-12",
+    "source_time": null,
+    "headline": "The UK Atomic Energy Authority, Britain's nuclear fusion research body, said on 12 December that a cyber incident found earlier in the week was contained and that it had shut some Microsoft services as a precaution; the National Cyber Security Centre said it is helping, and no attacker was named.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident",
+        "published_date": "2026-12-12"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "cyber-infrastructure"
+    ],
+    "tags": [
+      "cyber",
+      "uk",
+      "nuclear-research"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-13-irans-revolutionary-guards-navy-said-on",
+    "event_date": "2026-12-13",
+    "source_time": null,
+    "headline": "Iran's Revolutionary Guards navy said on 13 December that three tankers had hit mines and caught fire in the Strait of Hormuz since the night of 12 December, one in the east of the strait and two north of Ghannam Island, and claimed the US lost another MQ-9 drone; no ship was named, and UKMTO's log, last updated at 04:13 on 13 December, showed no incident after 11 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/saudi-coalition-downs-houthi-drone-near-riyadh",
+        "published_date": "2026-12-13"
+      },
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-13"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "mines",
+      "irgc",
+      "claim",
+      "shipping"
     ],
     "feed_visibility": true,
     "timeline_visibility": false,

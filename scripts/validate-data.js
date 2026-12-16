@@ -160,6 +160,27 @@ for (const [dataFile, schemaFile, opts] of checks) {
   }
 }
 
+// themes.json holds the day's stories in one of two shapes: `stories[]` (current), or the
+// older `sections[]` + `key_developments[]` pair. One of them must be present, and the three
+// stories the Overview shows as cards (the lead and the two under it) need a paragraph.
+{
+  const themes = loadJson('themes.json');
+  if (themes !== null) {
+    const hasStories = Array.isArray(themes.stories) && themes.stories.length > 0;
+    const hasLegacy = Array.isArray(themes.sections) && Array.isArray(themes.key_developments);
+    if (!hasStories && !hasLegacy) {
+      err('themes.json', '$: needs either a non-empty stories[] or both sections[] and key_developments[]');
+    }
+    if (hasStories) {
+      themes.stories.slice(0, 3).forEach((s, i) => {
+        if (!s || typeof s.body !== 'string' || !s.body.trim()) {
+          err('themes.json', `$.stories[${i}].body: the first three stories are shown as cards and need a body`);
+        }
+      });
+    }
+  }
+}
+
 // Glossary is an optional file (drives the plain-language tooltips). Validate
 // it when present; its absence must not break the build.
 if (fs.existsSync(path.join(DATA, 'glossary.json'))) {

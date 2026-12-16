@@ -1,9 +1,23 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "Themes & Key Developments",
+  "title": "Themes: the day's stories",
+  "description": "The Overview front page. `stories` is the current shape: the day's stories once, ranked by importance (the first is the lead story, the next two are shown as cards, the rest as one-line briefs). `sections` and `key_developments` are the older shape, still accepted. scripts/validate-data.js checks that one of the two shapes is present.",
   "type": "object",
-  "required": ["sections", "key_developments"],
   "properties": {
+    "stories": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": ["headline"],
+        "properties": {
+          "headline": { "type": "string", "minLength": 1 },
+          "body":     { "type": "string" },
+          "arc":      { "type": "string", "enum": ["iran", "brics", "ukraine"] },
+          "status":   { "type": "string", "enum": ["confirmed", "reported", "claimed"] }
+        }
+      }
+    },
     "sections": {
       "type": "array",
       "items": {
@@ -18,6 +32,7 @@
     "key_developments": {
       "type": "array",
       "items": { "type": "string" }
-    }
+    },
+    "since_last_visit_brief": { "type": "string" }
   }
 }

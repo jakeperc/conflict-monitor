@@ -44,7 +44,7 @@ if (!m) {
     try {
       const json = code.replace(/^\s*window\.__DATA__\s*=\s*/, '').replace(/;\s*$/, '');
       const obj = JSON.parse(json);
-      const required = ['events','init_news','init_breaking','init_themes','key_devs','timeline','timeline_chapters','ai_cards','iran_lead','brics_lead','ukraine_lead','risk_countries','chess_players','country_keys','theaters','human_cost','econ_commentary','escalation_ladder','escalation_axes','ww3_history','hormuz_history','brent_history','gas_nat_history','gas_history','ww3_series','brent_series','gas_nat_series','hormuz_series','gas_daily','meta'];
+      const required = ['events','init_news','init_breaking','init_themes','key_devs','stories','timeline','timeline_chapters','ai_cards','iran_lead','brics_lead','ukraine_lead','risk_countries','chess_players','country_keys','theaters','human_cost','econ_commentary','escalation_ladder','escalation_axes','ww3_history','hormuz_history','brent_history','gas_nat_history','gas_history','ww3_series','brent_series','gas_nat_series','hormuz_series','gas_daily','meta'];
       for (const k of required) {
         if (!(k in obj)) err(`__DATA__ missing required key "${k}"`);
       }

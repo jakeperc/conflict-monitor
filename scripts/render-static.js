@@ -108,8 +108,30 @@ function renderTimeline(timeline, chapters) {
     </section>`;
 }
 
-function renderKeyDevelopments(keyDevs) {
-  if (!Array.isArray(keyDevs) || keyDevs.length === 0) return '';
+// The day's ranked stories: the same list the Overview front page shows.
+const STORY_ARC_LABEL = { iran: 'Iran / Epic Fury', brics: 'US-BRICS rivalry', ukraine: 'Russia-Ukraine' };
+const STORY_STATUS_LABEL = { confirmed: 'Confirmed', reported: 'Reported', claimed: 'Claimed' };
+function renderStories(stories) {
+  if (!Array.isArray(stories) || stories.length === 0) return '';
+  const items = stories.filter((s) => s && s.headline).map((s) => {
+    const tags = [STORY_ARC_LABEL[s.arc], STORY_STATUS_LABEL[s.status]].filter(Boolean).join(' · ');
+    const kicker = tags ? `<p class="kicker">${escapeHtml(tags)}</p>` : '';
+    const body = s.body ? `<p>${cleanText(s.body)}</p>` : '';
+    return `<article><h3>${cleanText(s.headline)}</h3>${kicker}${body}</article>`;
+  }).join('\n      ');
+  return `
+    <section id="today">
+      <h2>Today</h2>
+      ${items}
+    </section>`;
+}
+
+// Key developments that are not already a story headline (older themes.json files carry
+// a separate list; with the stories shape the two are the same and this renders nothing).
+function renderKeyDevelopments(keyDevs, stories) {
+  const seen = new Set((Array.isArray(stories) ? stories : []).map((s) => s && s.headline));
+  keyDevs = (Array.isArray(keyDevs) ? keyDevs : []).filter((d) => !seen.has(d));
+  if (keyDevs.length === 0) return '';
   const lis = keyDevs.map((d) => `<li>${cleanText(d)}</li>`).join('\n        ');
   return `
     <section id="key-developments">
@@ -287,7 +309,8 @@ function renderStaticContent(payload) {
     ${renderBreaking(payload.init_breaking)}
     ${renderLatestUpdates(payload.init_news, 20)}
     ${renderTimeline(payload.timeline, payload.timeline_chapters)}
-    ${renderKeyDevelopments(payload.key_devs)}
+    ${renderStories(payload.stories)}
+    ${renderKeyDevelopments(payload.key_devs, payload.stories)}
     ${pillars}
     ${renderEscalation(meta, payload.escalation_axes, payload.escalation_ladder)}
     ${renderOutlook(payload.outlook)}

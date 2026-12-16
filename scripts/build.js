@@ -801,6 +801,26 @@ meta.last_built = new Date().toISOString();
 fs.writeFileSync(path.join(DATA, 'meta.json'), JSON.stringify(meta, null, 2) + '\n');
 
 // ---------------------------------------------------------------------------
+// Stories: the Overview front page
+// ---------------------------------------------------------------------------
+// themes.json carries the day's stories once, ranked by importance: `stories[]` of
+// { headline, body?, arc?, status? }. Files written before that shape existed hold
+// `sections[]` (title + body) and `key_developments[]` instead; their sections become the
+// stories, with no arc or status, because those are editorial fields that are never inferred.
+// `init_themes` and `key_devs` stay in the payload for the Analysis briefing deck and the
+// no-JS page; with the new shape they are derived from the stories.
+const hasStories = Array.isArray(themes.stories) && themes.stories.length > 0;
+const stories = hasStories
+  ? themes.stories
+  : (themes.sections || []).map((s) => ({ headline: s.title, body: s.body }));
+const themeSections = Array.isArray(themes.sections)
+  ? themes.sections
+  : stories.filter((s) => s.body).map((s) => ({ title: s.headline, body: s.body }));
+const keyDevs = Array.isArray(themes.key_developments)
+  ? themes.key_developments
+  : stories.map((s) => s.headline);
+
+// ---------------------------------------------------------------------------
 // Assemble window.__DATA__ payload
 // ---------------------------------------------------------------------------
 const payload = {
@@ -809,8 +829,9 @@ const payload = {
   // Legacy-shape derivations the React app expects
   init_news,
   init_breaking: breaking,
-  init_themes: themes.sections,
-  key_devs: themes.key_developments,
+  init_themes: themeSections,
+  key_devs: keyDevs,
+  stories,
   timeline,
   timeline_chapters,
   ai_cards: ai_cards.cards,

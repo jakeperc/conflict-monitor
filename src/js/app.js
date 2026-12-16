@@ -93,9 +93,9 @@ const INIT_NEWS = window.__DATA__.init_news;
 const TIER3_STATE_OUTLETS = new Set(window.__DATA__.tier3_state_outlets || []);
 const isTier3State = (name) => TIER3_STATE_OUTLETS.has(String(name || "").toUpperCase().trim());
 
-const INIT_THEMES = window.__DATA__.init_themes;
-
 const KEY_DEVS = window.__DATA__.key_devs;
+// The day's ranked stories for the Overview front page (data/themes.json `stories`).
+const STORIES = Array.isArray(window.__DATA__.stories) ? window.__DATA__.stories : [];
 
 const ESCALATION_LADDER = window.__DATA__.escalation_ladder;
 
@@ -2849,11 +2849,213 @@ function GlobePreviewCard({ setTab }) {
   );
 }
 
-function OverviewTab({ mkt, gas, ww3, themes, openCountry, setTab, openFeed }) {
+// ── Overview front page ──────────────────────────────────────────────────────
+// One ranked list of the day's stories (data/themes.json `stories`) shown at three sizes:
+// the lead story as a hero, the next two as cards, the rest as one-line briefs. It replaced
+// three sections that each retold the same stories (Today · What Changed, Lead Developments,
+// Developing Themes). The three arc leads stay reachable underneath as briefings that open
+// on demand. `arc` and `status` are editorial fields set by the daily pipeline, never
+// inferred here: a story without them shows no arc colour and no verification tag.
+const STORY_ARCS = {
+  iran:    { accent: IRAN,        text: IRAN,        label: "Epic Fury" },
+  brics:   { accent: BRICS,       text: BRICS_TEXT,  label: "US-BRICS Rivalry" },
+  ukraine: { accent: UKRAINE_WAR, text: UKRAINE_WAR, label: "Russia-Ukraine" },
+};
+const STORY_STATUS = {
+  confirmed: [GREEN, "Confirmed", "Confirmed: on the record, or independently verified."],
+  reported:  [BLUE,  "Reported",  "Reported: carried by a credible outlet, not independently confirmed."],
+  claimed:   [AMBER, "Claimed",   "Claimed: one party's own account, not verified."],
+};
+
+function StoryStatus({ status }) {
+  const def = STORY_STATUS[status];
+  if (!def) return null;
+  const [color, label, tip] = def;
+  return (
+    <span title={tip} style={{ display:"inline-flex", alignItems:"center", gap:5, color, fontSize:FS.xs, fontWeight:600, letterSpacing:".04em", whiteSpace:"nowrap", flexShrink:0, cursor:"help" }}>
+      <span style={{ width:6, height:6, borderRadius:"50%", background:color, flexShrink:0 }} />
+      {label}
+    </span>
+  );
+}
+
+function StoryKicker({ arc, children }) {
+  return (
+    <div style={{ display:"flex", alignItems:"center", gap:10, flexWrap:"wrap", rowGap:6 }}>
+      {arc && <M style={{ fontSize:FS.xs, color:arc.text, letterSpacing:".18em", fontWeight:700, textTransform:"uppercase", whiteSpace:"nowrap" }}>{arc.label}</M>}
+      {children}
+    </div>
+  );
+}
+
+function FrontPage({ stories, leads, openCountry, setTab, openFeed }) {
+  const [openBrief, setOpenBrief] = useState({});
+  const [openArc, setOpenArc] = useState(null);
+  const [leadFull, setLeadFull] = useState({});
+  const list = (stories || []).filter(s => s && s.headline);
+  const hero = list[0];
+  // The two cards under the hero need a paragraph to stand on; a story without one is a brief.
+  const secondaries = list.slice(1, 3).filter(s => s.body);
+  const briefs = list.slice(1).filter(s => !secondaries.includes(s));
+  const arcOf = (s) => STORY_ARCS[s.arc] || null;
+  const heroArc = hero ? arcOf(hero) : null;
+  const heroAccent = heroArc ? heroArc.accent : AMBER;
+  const heroText = heroArc ? heroArc.text : AMBER;
+  const heroLead = hero && hero.arc ? (leads || []).find(l => l.id === hero.arc) : null;
+  const openIt = (leads || []).find(l => l.id === openArc) || null;
+  // "Epic Fury · Lead Development" → "Epic Fury": the arc's own name as the pipeline writes it.
+  const leadLabel = (it) => {
+    const k = String((it.lead && it.lead.kicker) || "");
+    const cut = k.indexOf("·");
+    return (cut > 0 ? k.slice(0, cut).trim() : k) || (STORY_ARCS[it.id] && STORY_ARCS[it.id].label) || it.id;
+  };
+  return (
+    <div style={{ display:"flex", flexDirection:"column", gap:18 }}>
+      {hero && (
+        <Card className="choreographed lead-card" style={{ animationDelay:"180ms", borderLeft:`3px solid ${heroAccent}`, padding:"24px 28px" }}>
+          <div style={{ display:"flex", alignItems:"center", gap:10, flexWrap:"wrap", rowGap:6, marginBottom:14 }}>
+            <span style={{ width:7, height:7, borderRadius:"50%", background:heroAccent, animation:"ping 1.6s ease infinite", boxShadow:`0 0 0 2px ${alpha(heroAccent, .13)}, 0 0 8px ${alpha(heroAccent, .53)}` }} />
+            <StoryKicker arc={heroArc}>
+              <span style={{ fontSize:FS.xs, fontWeight:700, letterSpacing:".1em", textTransform:"uppercase", color:heroText, background:alpha(heroAccent, .12), border:`1px solid ${alpha(heroAccent, .3)}`, padding:"2px 8px", borderRadius:999, lineHeight:1.2 }}>Today's lead</span>
+              <StoryStatus status={hero.status} />
+            </StoryKicker>
+          </div>
+          <div className="display" style={{ fontSize:28, fontWeight:600, color:TEXT_HI, lineHeight:1.16, letterSpacing:"-.02em", marginBottom: hero.body ? 14 : 0, maxWidth:"26ch", fontVariationSettings:"'opsz' 28" }}>
+            {hero.headline}
+          </div>
+          {hero.body && (
+            <div className="lead-card-summary" style={{ fontSize:15.5, color:TEXT_HI, lineHeight:1.6, fontWeight:450, maxWidth:"74ch" }}>
+              {linkifyText(hero.body, openCountry)}
+            </div>
+          )}
+          {heroLead && openFeed && (
+            <div style={{ marginTop:16 }}>
+              <button
+                onClick={() => openFeed({ arc: heroLead.arc, view: "timeline" })}
+                className="pressable"
+                style={{
+                  background:alpha(BLUE, .08), border:`1px solid ${alpha(BLUE, .28)}`,
+                  color:BLUE, fontSize:12, fontWeight:600, letterSpacing:".04em",
+                  padding:"7px 12px", borderRadius:999, cursor:"pointer",
+                  display:"inline-flex", alignItems:"center", gap:6,
+                }}
+              >Sourced events →</button>
+            </div>
+          )}
+        </Card>
+      )}
+
+      {secondaries.length > 0 && (
+        <div className="lead-cards-compact" style={{ display:"grid", gridTemplateColumns: secondaries.length > 1 ? "1fr 1fr" : "1fr", gap:14 }}>
+          {secondaries.map((s, i) => {
+            const arc = arcOf(s);
+            return (
+              <Card key={i} className="choreographed" style={{ animationDelay:`${240 + i * 60}ms`, borderLeft:`3px solid ${arc ? arc.accent : "var(--border-strong)"}`, padding:"18px 20px" }}>
+                <StoryKicker arc={arc}><StoryStatus status={s.status} /></StoryKicker>
+                <div className="display" style={{ fontSize:18, fontWeight:600, color:TEXT_HI, lineHeight:1.25, letterSpacing:"-.012em", margin: (arc || STORY_STATUS[s.status]) ? "10px 0 8px" : "0 0 8px", fontVariationSettings:"'opsz' 18" }}>
+                  {s.headline}
+                </div>
+                <div style={{ fontSize:13.5, color:TEXT_BODY, lineHeight:1.6 }}>{linkifyText(s.body, openCountry)}</div>
+              </Card>
+            );
+          })}
+        </div>
+      )}
+
+      {briefs.length > 0 && (
+        <RevealOnView delay={80}>
+        <Card style={{ padding:"18px 20px 8px" }}>
+          <Eyebrow mb={4} color={AMBER}>Also today</Eyebrow>
+          <div style={{ display:"flex", flexDirection:"column" }}>
+            {briefs.map((s, i) => {
+              const arc = arcOf(s);
+              const open = !!openBrief[i];
+              return (
+                <div key={i} style={{ borderTop: i ? `1px solid ${BORDER}` : "none", padding:"11px 0" }}>
+                  <div style={{ display:"flex", gap:12, alignItems:"center" }}>
+                    <span title={arc ? arc.label : undefined} style={{ flexShrink:0, width:7, height:7, borderRadius:"50%", background: arc ? arc.accent : TEXT_MID }} />
+                    <div style={{ flex:1, minWidth:0, fontSize:14.5, color:TEXT_HI, lineHeight:1.5, fontWeight: open ? 600 : 450 }}>{linkifyCountries(s.headline, openCountry)}</div>
+                    <StoryStatus status={s.status} />
+                    {s.body && (
+                      <button
+                        onClick={() => setOpenBrief(o => ({ ...o, [i]: !o[i] }))}
+                        aria-expanded={open}
+                        aria-label={open ? "Hide details" : "Show details"}
+                        className="pressable tap-ext"
+                        style={{
+                          width:24, height:24, borderRadius:6, padding:0, cursor:"pointer",
+                          display:"inline-flex", alignItems:"center", justifyContent:"center",
+                          background:RAISE_2, border:`1px solid ${BORDER}`,
+                          fontSize:14, color:TEXT_MID, lineHeight:1, flexShrink:0,
+                        }}
+                      >{open ? "−" : "+"}</button>
+                    )}
+                  </div>
+                  {open && s.body && (
+                    <div style={{ fontSize:14, color:TEXT_BODY, lineHeight:1.65, margin:"8px 0 4px 19px", maxWidth:"78ch" }}>{linkifyText(s.body, openCountry)}</div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        </Card>
+        </RevealOnView>
+      )}
+
+      {(leads || []).length > 0 && (
+        <div>
+          <Eyebrow mb={10} color={TEXT_MID} style={{ paddingLeft:2 }}>Arc briefings</Eyebrow>
+          <div style={{ display:"flex", flexWrap:"wrap", gap:8 }}>
+            {leads.map(it => {
+              const on = openArc === it.id;
+              const at = it.accentText || it.accent;
+              return (
+                <button
+                  key={it.id}
+                  onClick={() => setOpenArc(on ? null : it.id)}
+                  aria-expanded={on}
+                  className="pressable"
+                  style={{
+                    display:"inline-flex", alignItems:"center", gap:8, cursor:"pointer",
+                    fontSize:12, fontWeight:600, letterSpacing:".04em",
+                    color: on ? at : TEXT_BODY,
+                    background: on ? alpha(it.accent, .12) : RAISE_1,
+                    border:`1px solid ${on ? alpha(it.accent, .4) : BORDER}`,
+                    borderRadius:999, padding:"8px 14px",
+                  }}
+                >
+                  <span style={{ width:7, height:7, borderRadius:"50%", background:it.accent, flexShrink:0 }} />
+                  {leadLabel(it)}
+                  <span aria-hidden="true" style={{ color: on ? at : TEXT_MID }}>{on ? "−" : "+"}</span>
+                </button>
+              );
+            })}
+          </div>
+          {openIt && (
+            <div style={{ marginTop:14 }}>
+              <LeadCard
+                key={openIt.id}
+                lead={openIt.lead}
+                accent={openIt.accent}
+                accentText={openIt.accentText}
+                arc={openIt.arc}
+                delay={0}
+                openCountry={openCountry}
+                showFull={leadFull[openIt.id] !== false}
+                setShowFull={(v) => setLeadFull(o => ({ ...o, [openIt.id]: typeof v === "function" ? v(o[openIt.id] !== false) : v }))}
+                setTab={setTab}
+                openFeed={openFeed}
+              />
+            </div>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
+
+function OverviewTab({ mkt, gas, ww3, openCountry, setTab, openFeed }) {
   const conflictDay = Math.floor((NOW - WAR_START) / 86400000);
-  const [expanded, setExpanded] = useState({});
-  const [openLead, setOpenLead] = useState({});
-  const setLeadOpen = (id) => (v) => setOpenLead(o => ({ ...o, [id]: typeof v === "function" ? v(!!o[id]) : v }));
   const LEADS_RAW = [
     { id:"iran",    lead: IRAN_LEAD,    accent: IRAN,        arc:"iran-hormuz" },
     { id:"brics",   lead: BRICS_LEAD,   accent: BRICS, accentText: BRICS_TEXT, arc:"us-brics-rivalry" },
@@ -2863,8 +3065,6 @@ function OverviewTab({ mkt, gas, ww3, themes, openCountry, setTab, openFeed }) {
   const EDITORIAL_FALLBACK = { iran: 1, brics: 2, ukraine: 3 };
   const salienceOf = (it) => (it.lead && it.lead.salience != null ? it.lead.salience : EDITORIAL_FALLBACK[it.id]);
   const orderedLeads = [...LEADS_RAW].sort((a, b) => salienceOf(a) - salienceOf(b));
-  const dominantLead = orderedLeads[0];
-  const compactLeads = orderedLeads.slice(1);
   const isMobileOv = useIsMobile(640);
   const ww3Delta = WW3_DELTA != null ? WW3_DELTA : (ww3 - WW3_HISTORY[WW3_HISTORY.length - 2]);
   // Hormuz: last dated anchor (single source of truth); legacy array tail only
@@ -3194,61 +3394,12 @@ function OverviewTab({ mkt, gas, ww3, themes, openCountry, setTab, openFeed }) {
           checkable number sits beside the judgement one. */}
       <TrackRecordCard setTab={setTab} />
 
-      {/* Today · What Changed — the day's developments in plain language, leading the news block */}
-      <RevealOnView delay={80}>
-      <Card style={{ padding:"18px 20px" }}>
-        <Eyebrow mb={10} color={AMBER}>Today · What Changed</Eyebrow>
-        <div style={{ display:"flex", flexDirection:"column", gap:9 }}>
-          {KEY_DEVS.map((d, i) => (
-            <div key={i} style={{ display:"flex", gap:12, alignItems:"flex-start" }}>
-              <span style={{ flexShrink:0, marginTop:7, width:5, height:5, borderRadius:"50%", background:AMBER }} />
-              <div style={{ fontSize:14, color:TEXT_BODY, lineHeight:1.55 }}>{linkifyCountries(d, openCountry)}</div>
-            </div>
-          ))}
-        </div>
-      </Card>
-      </RevealOnView>
+      {/* Front page — the day's stories once, ranked: lead story, two secondaries, briefs,
+          then the three arc briefings on demand. Replaced Today · What Changed, Lead
+          Developments and Developing Themes, which retold the same stories three times. */}
+      <FrontPage stories={STORIES} leads={orderedLeads} openCountry={openCountry} setTab={setTab} openFeed={openFeed} />
 
-      {/* Lead Developments — salience-ordered: the day's lead arc full-width, quieter arcs compact below.
-          Wrapped so the sticky label scrolls away with the leads instead of riding over
-          the forecasts, casualty figures and themes further down. */}
-      <div style={{ display:"flex", flexDirection:"column", gap:18 }}>
-      <SectionHeader>
-        <Eyebrow mb={0} color={TEXT_MID}>Lead Developments</Eyebrow>
-      </SectionHeader>
-      <LeadCard
-        lead={dominantLead.lead}
-        accent={dominantLead.accent}
-        accentText={dominantLead.accentText}
-        arc={dominantLead.arc}
-        dominant
-        delay={180}
-        openCountry={openCountry}
-        showFull={!!openLead[dominantLead.id]}
-        setShowFull={setLeadOpen(dominantLead.id)}
-        setTab={setTab}
-        openFeed={openFeed}
-      />
-      <div className="lead-cards-compact" style={{ display:"grid", gridTemplateColumns:"1fr 1fr", gap:14 }}>
-        {compactLeads.map((it, i) => (
-          <LeadCard
-            key={it.id}
-            lead={it.lead}
-            accent={it.accent}
-            accentText={it.accentText}
-            arc={it.arc}
-            delay={240 + i * 60}
-            openCountry={openCountry}
-            showFull={!!openLead[it.id]}
-            setShowFull={setLeadOpen(it.id)}
-            setTab={setTab}
-            openFeed={openFeed}
-          />
-        ))}
-      </div>
-      </div>
-
-      {/* Next 7 Days — soonest-resolving open forecasts. Sits after the leads so
+      {/* Next 7 Days — soonest-resolving open forecasts. Sits after the front page so
           reported developments (fact) come before forecasts (inference). */}
       <Next7Strip setTab={setTab} />
 
@@ -3324,27 +3475,6 @@ function OverviewTab({ mkt, gas, ww3, themes, openCountry, setTab, openFeed }) {
       </div>
       </RevealOnView>
 
-      <RevealOnView delay={480}>
-      <div>
-        <div style={{ fontSize:11, color:TEXT_DIM, letterSpacing:".12em", fontWeight:600, textTransform:"uppercase", marginBottom:12, paddingLeft:2 }}>Developing Themes</div>
-        <div style={{ display:"flex", flexDirection:"column", gap:8 }}>
-          {themes.map((th, i) => (
-            <Card key={i} className="card-hover" style={{ cursor:"pointer", padding:"16px 20px" }} onClick={() => setExpanded(e => ({ ...e, [i]: !e[i] }))}>
-              <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", gap:14 }}>
-                <div style={{ fontSize:15, fontWeight:600, color:TEXT_HI, letterSpacing:"-.005em" }}>{th.title}</div>
-                <span style={{
-                  width:24, height:24, borderRadius:6,
-                  display:"inline-flex", alignItems:"center", justifyContent:"center",
-                  background:RAISE_2, border:`1px solid ${BORDER}`,
-                  fontSize:14, color:TEXT_MID, lineHeight:1, flexShrink:0
-                }}>{expanded[i] ? "−" : "+"}</span>
-              </div>
-              {expanded[i] && <div style={{ fontSize:14, color:TEXT_BODY, lineHeight:1.65, marginTop:12 }}>{linkifyCountries(th.body, openCountry)}</div>}
-            </Card>
-          ))}
-        </div>
-      </div>
-      </RevealOnView>
     </div>
   );
 }
@@ -6484,7 +6614,7 @@ function dedupeByTitle(articles) {
     return true;
   });
 }
-async function fetchUpdate(setMkt, setGas, setWw3, setThemes, setBreaking, setWires, setRefreshing, setRefreshCount, setRefreshErr, setLastUpdate, setSourceStatus) {
+async function fetchUpdate(setMkt, setGas, setWw3, setBreaking, setWires, setRefreshing, setRefreshCount, setRefreshErr, setLastUpdate, setSourceStatus) {
   setRefreshing(true);
   setRefreshErr(null);
   if (setSourceStatus) setSourceStatus(s => ({ ...s, crypto:"loading", markets:"loading", news:"loading" }));
@@ -7108,7 +7238,6 @@ function App() {
   });
   const [gasLive, setGasLive]           = useState(seedGasState);
   const [ww3Live, setWw3Live]           = useState(WW3_PCT);
-  const [themesLive, setThemesLive]     = useState(INIT_THEMES);
   const [breaking, setBreaking]         = useState(INIT_BREAKING);
   const [news]                         = useState(INIT_NEWS);
   const [wires, setWires]               = useState(null);
@@ -7211,7 +7340,7 @@ function App() {
 
   const doRefresh = useCallback(() => {
     setLastRefreshAt(new Date());
-    fetchUpdate(setMktLive,setGasLive,setWw3Live,setThemesLive,setBreaking,setWires,setRefreshing,setRefreshCount,setRefreshErr,setLastUpdate,setSourceStatus);
+    fetchUpdate(setMktLive,setGasLive,setWw3Live,setBreaking,setWires,setRefreshing,setRefreshCount,setRefreshErr,setLastUpdate,setSourceStatus);
   }, []);
 
   // Mobile UX hooks
@@ -7283,7 +7412,7 @@ function App() {
 
   const renderTab = () => {
     switch(tab) {
-      case "overview": return <OverviewTab mkt={mktLive} gas={gasLive} ww3={ww3Live} themes={themesLive} openCountry={openCountry} setTab={setTab} openFeed={openFeed} />;
+      case "overview": return <OverviewTab mkt={mktLive} gas={gasLive} ww3={ww3Live} openCountry={openCountry} setTab={setTab} openFeed={openFeed} />;
       case "feed":     return <FeedTab news={news} wires={wires} openCountry={openCountry} initialCountry={feedNav.country} initialView={feedNav.view} initialArc={feedNav.arc} onConsumeArc={() => setFeedNav(n => ({ ...n, arc:null }))} priorVisit={priorVisit} />;
       case "actors":   return <ActorsTab openCountry={openCountry} />;
       case "economy":  return <EconomyTab mkt={mktLive} gas={gasLive} openCountry={openCountry} />;

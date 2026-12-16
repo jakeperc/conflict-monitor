@@ -74,7 +74,7 @@ const DATA_NOTES = {
   'escalation.json': ['main', 'the ladder rungs with their trigger text, and the four axes with a score and a one-line reason each'],
   'events.json': ['main', 'every event on file: id, event_date, headline, body, sources, severity 1-5, confidence, status, theaters, tags'],
   'ai_cards.json': ['main', 'the analysis cards and the three arc leads (title, summary, facts, what changed, what to watch)'],
-  'themes.json': ['main', 'key developments and the since-your-last-visit brief'],
+  'themes.json': ['main', "the day's stories (headline, paragraph, arc, verification status) and the since-your-last-visit brief"],
   'actors.json': ['main', 'risk countries, the main actors and the theaters'],
   'markets.json': ['main', 'dated history for oil, fuel prices, Hormuz transits and the headline index'],
   'glossary.json': ['main', 'the glossary: term, expansion and definition'],

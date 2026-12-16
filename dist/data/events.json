@@ -70712,7 +70712,7 @@
     "id": "2026-12-12-a-blast-at-the-prva-iskra",
     "event_date": "2026-12-12",
     "source_time": null,
-    "headline": "A series of blasts at the Prva Iskra explosives plant in Baric near Belgrade early on 12 December killed at least 11 people and injured 1,772, officials said; acting Defence Minister Bratislav Gasic said sabotage has not been ruled out, and Serbia declared three days of mourning from 13 December.",
+    "headline": "A series of blasts at the Prva Iskra explosives plant in Baric near Belgrade early on 12 December killed 14 people and injured more than 1,700, officials said by 13 December; more than 6,000 residents were displaced, the cause is unclear, and the interim president increased security at defence plants. The acting defence minister said sabotage has not been ruled out.",
     "body": "",
     "sources": [
       {
@@ -70729,6 +70729,11 @@
         "name": "BBC",
         "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
         "published_date": "2026-12-12"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
+        "published_date": "2026-12-13"
       }
     ],
     "severity": 2,
@@ -71310,7 +71315,7 @@
     "id": "2026-12-13-irans-revolutionary-guards-navy-said-on",
     "event_date": "2026-12-13",
     "source_time": null,
-    "headline": "Iran's Revolutionary Guards navy said on 13 December that three tankers had hit mines and caught fire in the Strait of Hormuz since the night of 12 December, one in the east of the strait and two north of Ghannam Island, and claimed the US lost another MQ-9 drone; no ship was named, and UKMTO's log, last updated at 04:13 on 13 December, showed no incident after 11 December.",
+    "headline": "Iran's Revolutionary Guards navy said in two statements on 13 December that five tankers had hit mines and caught fire in the Strait of Hormuz since early that day, and claimed a US MQ-9 drone was lost; CENTCOM called the claim false, saying 'NO ships have ever hit sea mines' in the strait's traffic lanes, which US forces cleared earlier this year. No ship was named.",
     "body": "",
     "sources": [
       {
@@ -71321,6 +71326,11 @@
       {
         "name": "UKMTO",
         "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-13"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
         "published_date": "2026-12-13"
       }
     ],
@@ -71337,6 +71347,1530 @@
       "irgc",
       "claim",
       "shipping"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-13-a-dhow-was-involved-in-a",
+    "event_date": "2026-12-13",
+    "source_time": null,
+    "headline": "A dhow was involved in a security incident near Khasab in the Strait of Hormuz on 13 December, leaving three crew injured and two missing, UKMTO said in a time-late report.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "hormuz",
+      "shipping",
+      "ukmto",
+      "casualties"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-13-the-idf-said-on-15-december",
+    "event_date": "2026-12-13",
+    "source_time": null,
+    "headline": "The IDF said on 15 December that it killed Fadl Ismail Hamdan, a bodyguard to the late Hamas leader Yahya Sinwar, in a strike in Khan Younis on 13 December, and named other Hamas operatives killed; Israeli Army Radio reported Prime Minister Eisenkot let targeted killings in Gaza continue.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/bodyguard-to-hamas-chief-sinwar-killed-in-israeli-airstrike-in-gaza-says-idf/",
+        "published_date": "2026-12-15"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/eisenkot-orders-continuation-gaza-assassination-campaign",
+        "published_date": "2026-12-13"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "gaza",
+      "hamas",
+      "idf",
+      "targeted-killing"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-13-putin-said-on-13-december-that",
+    "event_date": "2026-12-13",
+    "source_time": null,
+    "headline": "Putin said on 13 December that Russia's Sarmat intercontinental ballistic missile, designed to carry nuclear warheads, was placed on combat duty a couple of months ago, the state news agency TASS reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/13/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service-tass-a812514",
+        "published_date": "2026-12-13"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "nuclear",
+      "strategic",
+      "sarmat",
+      "icbm"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-13-sudanese-army-drone-strikes-over-the",
+    "event_date": "2026-12-13",
+    "source_time": null,
+    "headline": "Sudanese army drone strikes over the weekend on a Rapid Support Forces training camp outside Nyala, Darfur, killed at least 160 fighters and wounded about 200, Sudanese officials said on 15 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/sudanese-military-drone-strikes-rsf-camp-kills-least-160",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "sudan",
+      "rsf",
+      "drone-strike"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-ukmto-logged-a-tanker-leaving-the",
+    "event_date": "2026-12-14",
+    "source_time": "00:05",
+    "headline": "UKMTO logged a tanker leaving the Strait of Hormuz struck on its starboard side by an unknown projectile 11 nautical miles northeast of Limah, Oman, at 00:05 UTC on 14 December, causing a fire; no casualties were reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "shipping",
+      "ukmto"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-qatars-nakilat-said-its-lng-carrier",
+    "event_date": "2026-12-14",
+    "source_time": "17:00",
+    "headline": "Qatar's Nakilat said its LNG carrier Al Kharsaah was struck by an unidentified object in the Strait of Hormuz on 14 December, with no crew hurt; UKMTO logged an outbound LNG tanker hit by an unknown projectile 11 nautical miles west of Khasab at 17:00 UTC that day, with an engine-room fire, without naming it. It is the second Qatari LNG carrier hit this month.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz",
+        "published_date": "2026-12-15"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
+        "published_date": "2026-12-15"
+      },
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "lng",
+      "qatar",
+      "shipping"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-ukmto-logged-three-more-ships-hit",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "UKMTO logged three more ships hit in the Strait of Hormuz on 14 December: an inbound tanker in a security incident, a tanker struck by an unknown projectile that kept sailing with no significant damage, and an outbound bulk carrier hit 17 nautical miles northeast of Khasab whose crew's status is unconfirmed.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "shipping",
+      "ukmto"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-kuwaits-military-said-its-air-defences",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "Kuwait's military said its air defences responded to a drone attack early on 14 December, and its foreign ministry called continued attacks a 'dangerous escalation'; Iran's Revolutionary Guards, via IRNA, said they targeted a US drone command centre at Ali Al Salem air base after a reported US strike late on 13 December on a telecommunications tower on Hengam Island. No casualties were reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/after-iran-hits-kuwait-trump-warns-will-finish-war",
+        "published_date": "2026-12-14"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "kuwait",
+      "drone",
+      "us-base",
+      "irgc"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-mohsen-rezaei-secretary-of-irans-supreme",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, told state television on 14 December that the armed forces had been given 'the first order to break the blockade' and would target US warships that came closer than a set distance; CENTCOM said 170 vessels had been redirected since the blockade resumed on 14 July. Trump told the G20 that 'sometimes to end a war you have to enter a war, for example with Iran'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "blockade",
+      "iran",
+      "threat",
+      "centcom"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-us-intelligence-monitored-an-alleged-iranlinked",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "US intelligence monitored an alleged Iran-linked plot against RAF Fairford, a UK base used by US bombers, for weeks before arrests in late September, the Wall Street Journal reported, according to the Times of Israel on 14 December; two men are charged, and Tehran denies involvement.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/us-intelligence-had-monitored-alleged-iran-attack-plot-on-uk-base-for-weeks-report/",
+        "published_date": "2026-12-14"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "gray-zone",
+      "plot",
+      "uk",
+      "disclosure"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-the-eu-sanctioned-iranian-revolutionary-guards",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "The EU sanctioned Iranian Revolutionary Guards cyber and electronic-warfare units and their officers on 14 December over cyberattacks on EU territory, including October attacks that disrupted refrigeration at about 700 French supermarkets, in a statement signed by foreign policy chief Kaja Kallas.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/eu-sanctions-iran-guards-cyber-unit-over-october-cyberattacks-on-supermarkets/",
+        "published_date": "2026-12-14"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "cyber-infrastructure",
+      "sanctions-financial-warfare",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "eu",
+      "sanctions",
+      "iran",
+      "cyber",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-britain-said-on-14-december-that",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "Britain said on 14 December that Russia's FSB was almost certainly behind a June cyberattack on the UK energy sector, Prime Minister Andy Burnham said, and added the FSB's Center 16 to its cyber sanctions; the impact was described as limited, and the Kremlin called the allegations groundless.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/uk-sanctions-russian-fsb-linked-cyber-unit-over-attacks-on-its-energy-sector/",
+        "published_date": "2026-12-14"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "cyber-infrastructure",
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "uk",
+      "fsb",
+      "cyber",
+      "attribution",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-14-the-eu-sanctioned-eight-people-and",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "The EU sanctioned eight people and three entities on 14 December over Russian disinformation and hybrid operations, including Sergei Kiriyenko, Putin's first deputy chief of staff, whom it links to election interference abroad.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/eu-sanctions-putins-deputy-chief-of-staff-in-latest-russian-hybrid-operations-crackdown/",
+        "published_date": "2026-12-14"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "eu",
+      "sanctions",
+      "hybrid",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-eu-foreign-ministers-politically-endorsed-the",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "EU foreign ministers politically endorsed the 22nd package of Russia sanctions on 14 December, with formal adoption by written procedure due by 17 December; Denmark said it was disappointed that a ban on Russian tourists was dropped.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/",
+        "published_date": "2026-12-14"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "eu",
+      "sanctions",
+      "22nd-package"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-the-us-treasury-extended-its-licence",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "The US Treasury extended its licence for certain services to Russia's Sakhalin-2 oil and gas project until 18 June 2027 and reissued its civil nuclear energy licence on 14 December, the day the EU and Britain added Russia sanctions.",
+    "body": "",
+    "sources": [
+      {
+        "name": "OFAC",
+        "url": "https://ofac.treasury.gov/faqs/1216",
+        "published_date": "2026-12-14"
+      },
+      {
+        "name": "OFAC",
+        "url": "https://ofac.treasury.gov/recent-actions/20261214",
+        "published_date": "2026-12-14"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "ofac",
+      "sanctions-relief",
+      "russia",
+      "general-licence"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-14-israels-air-force-struck-underground-hezbollah",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "Israel's air force struck underground Hezbollah weapons sites in Lebanon's Bekaa valley on 14 December, including what the IDF called a missile production site near Janta; Al Jazeera called it the first Israeli strike in Lebanon under Eisenkot's government, and no casualties were reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/idf-says-air-force-bombed-hezbollah-sites-in-east-lebanon-including-missile-factory/",
+        "published_date": "2026-12-15"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "israel",
+      "lebanon",
+      "hezbollah",
+      "airstrike"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-morocco-appointed-zineb-bentahila-as-its",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "Morocco appointed Zineb Bentahila as its first ambassador to Israel on 14 December, upgrading its liaison office to an embassy after King Mohammed VI welcomed Gadi Eisenkot becoming prime minister.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o",
+        "published_date": "2026-12-14"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "morocco",
+      "israel",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-france-is-seeking-a-un-security",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "France is seeking a UN Security Council vote this week on letting UNIFIL peacekeepers keep a limited role in southern Lebanon during their withdrawal, after watering down proposals to meet US objections, three diplomats told Reuters on 14 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/after-iran-hits-kuwait-trump-warns-will-finish-war",
+        "published_date": "2026-12-14"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "unifil",
+      "un",
+      "lebanon",
+      "france"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-russias-defence-ministry-said-on-14",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "Russia's defence ministry said on 14 December its forces will halt strikes from 00:01 Moscow time on 24 December to 00:01 on 26 December, from 31 December to 2 January and from 6 to 8 January, warning of an 'adequate response' to violations; Ukraine and the US list the first window as 24-26 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/",
+        "published_date": "2026-12-14"
+      },
+      {
+        "name": "Euromaidan Press",
+        "url": "https://euromaidanpress.com/2026/12/15/ukraine-and-the-us-agree-on-three-holiday-ceasefires-but-russias-version-is-three-days-shorter/",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ceasefire",
+      "holiday-truce"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-putin-addressed-the-g20-summit-in",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "Putin addressed the G20 summit in Miami by video from Valdai on 14 December and said the war in Ukraine was not an 'invasion'; Foreign Minister Lavrov attended in person, and Germany's Chancellor Merz asked him how many more Russian soldiers Moscow was willing to sacrifice.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion",
+        "published_date": "2026-12-15"
+      },
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/video/2026/12/15/how-many-more-soldiers-merz-confronts-lavrov-over-ukraine-war-at-g20-summit",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "g20",
+      "putin",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "brics-bloc",
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-14-putin-told-the-g20-on-14",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "Putin told the G20 on 14 December that a peace treaty or a referendum is impossible until Ukraine confirms the legitimacy of its leadership and of its Constitutional Court, a new condition for a deal, as Moscow continues to reject a ceasefire.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/explainer-why-is-putin-even-talking-about-ukraines-constitutional-court/",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "peace-talks",
+      "putin",
+      "conditions"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-ukrainian-forces-struck-the-nikolskoye-oil",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "Ukrainian forces struck the Nikolskoye oil pumping station in Russia's Tambov region on 14 December, causing a fire, Ukraine's General Staff said; the regional governor said 26 drones were shot down and one woman was injured.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-strikes-oil-facility-in-russias-tambov-oblast-other-military-targets-general-staff-says/",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "deep-strike",
+      "oil",
+      "drones"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-lithuanias-interior-minister-proposed-on-14",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "Lithuania's interior minister proposed on 14 December limiting Russian transit travellers to Kaliningrad to two crossings and 24 hours in the country, with higher fines; no start date was set.",
+    "body": "",
+    "sources": [
+      {
+        "name": "LRT",
+        "url": "https://www.lrt.lt/en/news-in-english/19/3144250/lithuania-considers-restricting-kaliningrad-transit-to-two-routes-and-24-hours",
+        "published_date": "2026-12-14"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "lithuania",
+      "kaliningrad",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-14-colombian-president-abelardo-de-la-espriella",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "Colombian President Abelardo de la Espriella severed diplomatic ties with Cuba and Nicaragua on 14 December and gave their diplomats 24 hours to leave, citing human rights abuses.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "colombia",
+      "cuba",
+      "nicaragua",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-venezuelas-interim-president-delcy-rodrguez-pardoned",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "Venezuela's interim president Delcy Rodríguez pardoned about 1,000 people charged over political protests on 14 December, more than 300 of them in prison; US Secretary of State Rubio welcomed it.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "venezuela",
+      "prisoners",
+      "us"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-14-gunmen-killed-at-least-13-people",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "Gunmen killed at least 13 people and wounded seven at a meeting in Yarumales, in Colombia's Cauca department, on 14 December, President de la Espriella said, a day after drone attacks killed six soldiers in northern Colombia; no group claimed either attack.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do",
+        "published_date": "2026-12-14"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "colombia",
+      "attack",
+      "cauca",
+      "armed-groups"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-15-ukraine-brought-home-500-soldiers-on",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "Ukraine brought home 500 soldiers on 15 December in the first stage of a planned 1,702-for-1,702 prisoner exchange, and Russia's defence ministry said it received 500, with the UAE and US mediating; US envoys Steve Witkoff and Jared Kushner travelled to support the swap.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93060",
+        "published_date": "2026-12-15"
+      },
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/15/russia-and-ukraine-to-hold-major-pow-exchange-in-belarus-this-week-a812524",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "prisoner-exchange",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-15-four-unauthorised-people-boarded-a-westbound",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "Four unauthorised people boarded a westbound bulk carrier about 98 nautical miles south of Nishtun, Yemen, on 15 December while the crew sheltered in the citadel; UKMTO said the master later regained control and the bridge was badly damaged. No attacker was identified.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/bulk-carrier-boarded-off-yemen-as-crew-shelters-in-citadel/",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "gulf-of-aden",
+      "boarding",
+      "ukmto"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-15-hezbollah-supporters-held-a-sitin-at",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "Hezbollah supporters held a sit-in at Beirut's main courthouse on 15 December, a day after blocking roads near the central bank on the 14th day of protests over the referral of a weapons case; Lebanon's information minister said 150 army and security personnel had been wounded in two weeks.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/15/hezbollah-protesters-stage-sit-in-at-beirut-courthouse",
+        "published_date": "2026-12-15"
+      },
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/hezbollah-threatens-to-escalate-protests-as-it-blocks-beirut-roads-for-hours/",
+        "published_date": "2026-12-14"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "lebanon",
+      "hezbollah",
+      "protests"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-15-a-russian-ballistic-missile-attack-on",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "A Russian ballistic missile attack on Kyiv killed at least seven people and wounded at least 12, including four children, on the evening of 15 December, Mayor Vitali Klitschko said, hours after the first prisoner exchange; a separate strike killed a woman in Dnipro.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93060",
+        "published_date": "2026-12-15"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93097",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "kyiv",
+      "missile",
+      "civilian-casualties"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-15-zelensky-said-on-15-december-the",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "Zelensky said on 15 December the defence ministry has been tasked with scaling up production of deep-strike weapons, after a report by Defence Minister Yevhen Khmara; he has submitted an urgent bill to create a Long-Range Strike Forces Command.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93027",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "deep-strike",
+      "defence-industry"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-15-washington-has-delayed-ukraines-nasams-interceptors",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "Washington has delayed Ukraine's NASAMS interceptors to January, citing a software glitch that Zelensky rejects, Euromaidan Press reported on 15 December; about 60 allied-paid Patriot missiles still await sign-off, according to the Financial Times.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Euromaidan Press",
+        "url": "https://euromaidanpress.com/2026/12/15/nasams-block/",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "air-defence",
+      "us-aid",
+      "purl"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-15-ukraine-ordered-the-mandatory-evacuation-of",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "Ukraine ordered the mandatory evacuation of 11 settlements in the Komyshuvakha community of Zaporizhzhia region on 15 December as security worsened; a Russian strike there on 2 November killed 72 people.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-orders-mandatory-evacuation-of-11-settlements-in-zaporizhzhia-oblast/",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "zaporizhzhia",
+      "evacuation",
+      "front-line"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-15-north-korea-said-on-15-december",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "North Korea said on 15 December it will 'reset' its nuclear posture over growing military cooperation between the US, South Korea and Japan, with measures to bolster its nuclear force on the agenda of a year-end party plenary; state media said Kim Jong Un visited a nuclear weapons base on 14 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "north-korea",
+      "nuclear",
+      "posture"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-15-trump-and-xi-jinping-met-in",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "Trump and Xi Jinping met in Florida during the G20 summit, and Chinese state media said they exchanged views on Japan and the Korean peninsula, among other things, Euronews reported on 16 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/16/north-korea-fires-at-least-one-unidentified-projectile-into-sea-seouls-military-says",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "g20",
+      "china",
+      "trump-xi",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-15-after-meeting-erdogan-at-the-g20",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "After meeting Erdogan at the G20, Trump said on 15 December that 'Erdogan took care of that problem', meaning Turkey's Russian S-400 air defences, and that Turkey qualifies for F-35 fighters; Turkey's presidency did not mention the S-400s in its readout.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "turkey",
+      "s-400",
+      "f-35",
+      "g20"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion",
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-15-estonia-unveiled-a-tenyear-defence-plan",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "Estonia unveiled a ten-year defence plan on 15 December worth about €27 billion, adding an air-defence brigade and light fighters; Breaking Defense said ballistic-missile development is postponed, while ERR said the plan lays groundwork for long-range strike.",
+    "body": "",
+    "sources": [
+      {
+        "name": "ERR News",
+        "url": "https://news.err.ee/1610224606/estonia-s-new-national-defense-plan-emphasizes-air-defense-and-deep-strikes",
+        "published_date": "2026-12-15"
+      },
+      {
+        "name": "Breaking Defense",
+        "url": "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future/",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "estonia",
+      "defence-plan",
+      "nato"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-15-cuba-pardoned-709-convicted-people-state",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "Cuba pardoned 709 convicted people, state media said on 15 December, citing Christmas and an agreement with the Vatican, as US pressure on its oil supplies deepens its economic crisis.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "prisoners"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-15-an-attack-on-a-village-festival",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "An attack on a village festival in Ines, in Colombia's Cauca department, injured at least 60 people on 15 December, the governor said; the health secretary said most had gunshot wounds, while other outlets reported an explosion. The president blamed 'narco-terrorists', and no group was named.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/world/drone-attack-in-southwestern-colombia-injures-at-least-60-3016622",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "colombia",
+      "attack",
+      "cauca"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-15-egypt-saudi-arabia-qatar-turkey-kuwait",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "Egypt, Saudi Arabia, Qatar, Turkey, Kuwait, Oman, Pakistan and Somalia voiced concern on 15 December over escalating fighting in Sudan's Blue Nile state and military build-ups on its eastern border.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "sudan",
+      "diplomacy",
+      "ethiopia"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-15-separatists-opened-fire-on-vehicles-on",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "Separatists opened fire on vehicles on Pakistan's coastal highway near Pasni, Balochistan, on 15 December, killing 10 civilians and a soldier, the military said; the Balochistan Liberation Front said it attacked navy and coastguard headquarters in Pasni.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "pakistan",
+      "balochistan",
+      "attack"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-15-three-salvadoran-soldiers-were-killed-in",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "Three Salvadoran soldiers were killed in clashes with gangs in Haiti on 15 December, El Salvador's military said; President Bukele deployed more than 2,500 troops there in late October.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "haiti",
+      "el-salvador",
+      "gangs"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-15-satellite-imagery-shows-two-chinesemade-wing",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "Satellite imagery shows two Chinese-made Wing Loong III combat drones at an Ethiopian air base, Defense News reported on 15 December, making Ethiopia the first known foreign operator of the type; Ethiopia did not comment.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Defense News",
+        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "ethiopia",
+      "china",
+      "drones",
+      "arms-transfer"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-the-saudiled-coalition-said-its-air",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "The Saudi-led coalition said its air defences destroyed a Houthi cruise missile aimed at the Riyadh region on 16 December, a day after destroying a ballistic missile and three drones aimed at Riyadh and three drones aimed at western Saudi Arabia; no damage was reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/coalition-air-defenses-intercept-houthi-cruise-missile-headed-towards-riyadh-3016666",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "houthi",
+      "saudi",
+      "riyadh",
+      "interception"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-north-korea-fired-multiple-projectiles-including",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "North Korea fired multiple projectiles, including ballistic missiles, on 16 December, South Korea's Joint Chiefs of Staff said, a day after announcing its nuclear-posture reset; it was the third launch day this month.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/16/north-korea-fires-at-least-one-unidentified-projectile-into-sea-seouls-military-says",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "north-korea",
+      "missile-test"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-16-iraqi-prime-minister-alzaidi-ordered-three",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Iraqi Prime Minister al-Zaidi ordered three Kataib Hezbollah-linked brigades of the Popular Mobilisation Forces to disband and move to camps within 72 hours, his military spokesman said on 16 December, after the group refused to leave Jurf al-Sakhar by a 15 December deadline.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612155729",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iraq",
+      "kataib-hezbollah",
+      "pmf"
     ],
     "feed_visibility": true,
     "timeline_visibility": false,

@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Iran's Guards claimed three more mine strikes in Hormuz, unlogged by UKMTO; a Saada prison strike killed 57, Houthis say, and they claimed hits on Jeddah."
+      "currentLabel": "UKMTO logged five ships hit in Hormuz on 13-14 December; Iran ordered forces to break the US blockade and says it targeted a US base in Kuwait."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "Trump says Putin will join the Miami G20 by video and wants a deal; North Korea named Japan's Hokkaido missile sites 'major targets'."
+      "currentLabel": "Putin addressed the Miami G20 by video and Lavrov attended; Trump met Xi privately and says Turkey settled its S-400 problem."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "No posture change: North Korea's targeting statement named no weapon, and Russia has not disclosed what its 11 December satellites carry."
+      "currentLabel": "Putin says the Sarmat ICBM is on combat duty; North Korea announced a nuclear-posture reset and fired missiles, naming no use condition."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "The FT says Trump told Zelensky to 'go to Moscow' and signalled no new Patriots; Belgium's government fell; EU ministers vote on sanctions 14 December."
+      "currentLabel": "The EU and Britain sanctioned Russian hybrid actors as the US extended a Sakhalin-2 licence; NASAMS for Ukraine slipped to January."
     }
   ]
 }

@@ -808,17 +808,21 @@ fs.writeFileSync(path.join(DATA, 'meta.json'), JSON.stringify(meta, null, 2) + '
 // `sections[]` (title + body) and `key_developments[]` instead; their sections become the
 // stories, with no arc or status, because those are editorial fields that are never inferred.
 // `init_themes` and `key_devs` stay in the payload for the Analysis briefing deck and the
-// no-JS page; with the new shape they are derived from the stories.
+// no-JS page; with the new shape they are derived from the stories alone, and any old
+// `sections` or `key_developments` left in the file are ignored so they cannot show stale text.
 const hasStories = Array.isArray(themes.stories) && themes.stories.length > 0;
 const stories = hasStories
   ? themes.stories
   : (themes.sections || []).map((s) => ({ headline: s.title, body: s.body }));
-const themeSections = Array.isArray(themes.sections)
+const themeSections = !hasStories && Array.isArray(themes.sections)
   ? themes.sections
   : stories.filter((s) => s.body).map((s) => ({ title: s.headline, body: s.body }));
-const keyDevs = Array.isArray(themes.key_developments)
+const keyDevs = !hasStories && Array.isArray(themes.key_developments)
   ? themes.key_developments
   : stories.map((s) => s.headline);
+if (hasStories && (themes.sections || themes.key_developments)) {
+  console.warn('  themes.json has stories[] plus old sections/key_developments; the old keys are ignored.');
+}
 
 // ---------------------------------------------------------------------------
 // Assemble window.__DATA__ payload

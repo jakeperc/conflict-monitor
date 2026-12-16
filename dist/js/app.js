@@ -94,8 +94,8 @@
   var INIT_NEWS = window.__DATA__.init_news;
   var TIER3_STATE_OUTLETS = new Set(window.__DATA__.tier3_state_outlets || []);
   var isTier3State = (name) => TIER3_STATE_OUTLETS.has(String(name || "").toUpperCase().trim());
-  var INIT_THEMES = window.__DATA__.init_themes;
   var KEY_DEVS = window.__DATA__.key_devs;
+  var STORIES = Array.isArray(window.__DATA__.stories) ? window.__DATA__.stories : [];
   var ESCALATION_LADDER = window.__DATA__.escalation_ladder;
   var ESCALATION_AXES = window.__DATA__.escalation_axes;
   var GAS_HISTORY = window.__DATA__.gas_history;
@@ -594,21 +594,6 @@
       };
     }, [enabled, tab, setTab, tabs, swiping, offsetX]);
     return { offsetX: swiping ? offsetX : 0, swiping };
-  }
-  function SectionHeader({ children, style }) {
-    const ref = useRef(null);
-    const [stuck, setStuck] = useState(false);
-    useEffect(() => {
-      if (!ref.current) return;
-      const el = ref.current;
-      const io = new IntersectionObserver(
-        ([entry]) => setStuck(!entry.isIntersecting),
-        { threshold: 1, rootMargin: "-61px 0px 0px 0px" }
-      );
-      io.observe(el);
-      return () => io.disconnect();
-    }, []);
-    return /* @__PURE__ */ React.createElement("div", { ref, className: `section-sticky-header${stuck ? " stuck" : ""}`, style }, children);
   }
   function GlanceMode({ active, onClose, ww3, mkt, gas, conflictDay, latestHeadline }) {
     if (!active) return null;
@@ -2435,11 +2420,145 @@
       /* @__PURE__ */ React.createElement("div", { style: { padding: "18px 20px", display: "flex", flexDirection: "column", gap: 10, justifyContent: "center", minWidth: 0 } }, /* @__PURE__ */ React.createElement(Eyebrow, { mb: 0, color: BLUE }, "Theater Globe"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 14, color: TEXT_BODY, lineHeight: 1.5 } }, "The board in 3D, with a day-by-day replay of the escalation index since Feb 28."), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 12, color: TEXT_DIM, fontVariantNumeric: "tabular-nums", lineHeight: 1.5 } }, hotspots.length, " hotspots \xB7 ", arcs.length, " active arcs", asOf ? ` \xB7 as of ${asOf}` : ""), /* @__PURE__ */ React.createElement("span", { style: { color: BLUE, fontSize: 13, fontWeight: 600, letterSpacing: ".02em" } }, "Open Theater Globe \u2192"))
     );
   }
-  function OverviewTab({ mkt, gas, ww3, themes, openCountry, setTab, openFeed }) {
+  var STORY_ARCS = {
+    iran: { accent: IRAN, text: IRAN, label: "Epic Fury" },
+    brics: { accent: BRICS, text: BRICS_TEXT, label: "US-BRICS Rivalry" },
+    ukraine: { accent: UKRAINE_WAR, text: UKRAINE_WAR, label: "Russia-Ukraine" }
+  };
+  var STORY_STATUS = {
+    confirmed: [GREEN, "Confirmed", "Confirmed: on the record, or independently verified."],
+    reported: [BLUE, "Reported", "Reported: carried by a credible outlet, not independently confirmed."],
+    claimed: [AMBER, "Claimed", "Claimed: one party's own account, not verified."]
+  };
+  function StoryStatus({ status }) {
+    const def = STORY_STATUS[status];
+    if (!def) return null;
+    const [color, label, tip] = def;
+    return /* @__PURE__ */ React.createElement("span", { title: tip, style: { display: "inline-flex", alignItems: "center", gap: 5, color, fontSize: FS.xs, fontWeight: 600, letterSpacing: ".04em", whiteSpace: "nowrap", flexShrink: 0, cursor: "help" } }, /* @__PURE__ */ React.createElement("span", { style: { width: 6, height: 6, borderRadius: "50%", background: color, flexShrink: 0 } }), label);
+  }
+  function StoryKicker({ arc, children }) {
+    return /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap", rowGap: 6 } }, arc && /* @__PURE__ */ React.createElement(M, { style: { fontSize: FS.xs, color: arc.text, letterSpacing: ".18em", fontWeight: 700, textTransform: "uppercase", whiteSpace: "nowrap" } }, arc.label), children);
+  }
+  function FrontPage({ stories, leads, openCountry, setTab, openFeed }) {
+    const [openBrief, setOpenBrief] = useState({});
+    const [openArc, setOpenArc] = useState(null);
+    const [leadFull, setLeadFull] = useState({});
+    const list = (stories || []).filter((s) => s && s.headline);
+    const hero = list[0];
+    const secondaries = list.slice(1, 3).filter((s) => s.body);
+    const briefs = list.slice(1).filter((s) => !secondaries.includes(s));
+    const arcOf = (s) => STORY_ARCS[s.arc] || null;
+    const heroArc = hero ? arcOf(hero) : null;
+    const heroAccent = heroArc ? heroArc.accent : AMBER;
+    const heroText = heroArc ? heroArc.text : AMBER;
+    const heroLead = hero && hero.arc ? (leads || []).find((l) => l.id === hero.arc) : null;
+    const openIt = (leads || []).find((l) => l.id === openArc) || null;
+    const leadLabel = (it) => {
+      const k = String(it.lead && it.lead.kicker || "");
+      const cut = k.indexOf("\xB7");
+      return (cut > 0 ? k.slice(0, cut).trim() : k) || STORY_ARCS[it.id] && STORY_ARCS[it.id].label || it.id;
+    };
+    return /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 18 } }, hero && /* @__PURE__ */ React.createElement(Card, { className: "choreographed lead-card", style: { animationDelay: "180ms", borderLeft: `3px solid ${heroAccent}`, padding: "24px 28px" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap", rowGap: 6, marginBottom: 14 } }, /* @__PURE__ */ React.createElement("span", { style: { width: 7, height: 7, borderRadius: "50%", background: heroAccent, animation: "ping 1.6s ease infinite", boxShadow: `0 0 0 2px ${alpha(heroAccent, 0.13)}, 0 0 8px ${alpha(heroAccent, 0.53)}` } }), /* @__PURE__ */ React.createElement(StoryKicker, { arc: heroArc }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: FS.xs, fontWeight: 700, letterSpacing: ".1em", textTransform: "uppercase", color: heroText, background: alpha(heroAccent, 0.12), border: `1px solid ${alpha(heroAccent, 0.3)}`, padding: "2px 8px", borderRadius: 999, lineHeight: 1.2 } }, "Today's lead"), /* @__PURE__ */ React.createElement(StoryStatus, { status: hero.status }))), /* @__PURE__ */ React.createElement("div", { className: "display", style: { fontSize: 28, fontWeight: 600, color: TEXT_HI, lineHeight: 1.16, letterSpacing: "-.02em", marginBottom: hero.body ? 14 : 0, maxWidth: "26ch", fontVariationSettings: "'opsz' 28" } }, hero.headline), hero.body && /* @__PURE__ */ React.createElement("div", { className: "lead-card-summary", style: { fontSize: 15.5, color: TEXT_HI, lineHeight: 1.6, fontWeight: 450, maxWidth: "74ch" } }, linkifyText(hero.body, openCountry)), heroLead && openFeed && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 16 } }, /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        onClick: () => openFeed({ arc: heroLead.arc, view: "timeline" }),
+        className: "pressable",
+        style: {
+          background: alpha(BLUE, 0.08),
+          border: `1px solid ${alpha(BLUE, 0.28)}`,
+          color: BLUE,
+          fontSize: 12,
+          fontWeight: 600,
+          letterSpacing: ".04em",
+          padding: "7px 12px",
+          borderRadius: 999,
+          cursor: "pointer",
+          display: "inline-flex",
+          alignItems: "center",
+          gap: 6
+        }
+      },
+      "Sourced events \u2192"
+    ))), secondaries.length > 0 && /* @__PURE__ */ React.createElement("div", { className: "lead-cards-compact", style: { display: "grid", gridTemplateColumns: secondaries.length > 1 ? "1fr 1fr" : "1fr", gap: 14 } }, secondaries.map((s, i) => {
+      const arc = arcOf(s);
+      return /* @__PURE__ */ React.createElement(Card, { key: i, className: "choreographed", style: { animationDelay: `${240 + i * 60}ms`, borderLeft: `3px solid ${arc ? arc.accent : "var(--border-strong)"}`, padding: "18px 20px" } }, /* @__PURE__ */ React.createElement(StoryKicker, { arc }, /* @__PURE__ */ React.createElement(StoryStatus, { status: s.status })), /* @__PURE__ */ React.createElement("div", { className: "display", style: { fontSize: 18, fontWeight: 600, color: TEXT_HI, lineHeight: 1.25, letterSpacing: "-.012em", margin: arc || STORY_STATUS[s.status] ? "10px 0 8px" : "0 0 8px", fontVariationSettings: "'opsz' 18" } }, s.headline), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 13.5, color: TEXT_BODY, lineHeight: 1.6 } }, linkifyText(s.body, openCountry)));
+    })), briefs.length > 0 && /* @__PURE__ */ React.createElement(RevealOnView, { delay: 80 }, /* @__PURE__ */ React.createElement(Card, { style: { padding: "18px 20px 8px" } }, /* @__PURE__ */ React.createElement(Eyebrow, { mb: 4, color: AMBER }, "Also today"), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column" } }, briefs.map((s, i) => {
+      const arc = arcOf(s);
+      const open = !!openBrief[i];
+      return /* @__PURE__ */ React.createElement("div", { key: i, style: { borderTop: i ? `1px solid ${BORDER}` : "none", padding: "11px 0" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 12, alignItems: "center" } }, /* @__PURE__ */ React.createElement("span", { title: arc ? arc.label : void 0, style: { flexShrink: 0, width: 7, height: 7, borderRadius: "50%", background: arc ? arc.accent : TEXT_MID } }), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, minWidth: 0, fontSize: 14.5, color: TEXT_HI, lineHeight: 1.5, fontWeight: open ? 600 : 450 } }, linkifyCountries(s.headline, openCountry)), /* @__PURE__ */ React.createElement(StoryStatus, { status: s.status }), s.body && /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          onClick: () => setOpenBrief((o) => ({ ...o, [i]: !o[i] })),
+          "aria-expanded": open,
+          "aria-label": open ? "Hide details" : "Show details",
+          className: "pressable tap-ext",
+          style: {
+            width: 24,
+            height: 24,
+            borderRadius: 6,
+            padding: 0,
+            cursor: "pointer",
+            display: "inline-flex",
+            alignItems: "center",
+            justifyContent: "center",
+            background: RAISE_2,
+            border: `1px solid ${BORDER}`,
+            fontSize: 14,
+            color: TEXT_MID,
+            lineHeight: 1,
+            flexShrink: 0
+          }
+        },
+        open ? "\u2212" : "+"
+      )), open && s.body && /* @__PURE__ */ React.createElement("div", { style: { fontSize: 14, color: TEXT_BODY, lineHeight: 1.65, margin: "8px 0 4px 19px", maxWidth: "78ch" } }, linkifyText(s.body, openCountry)));
+    })))), (leads || []).length > 0 && /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement(Eyebrow, { mb: 10, color: TEXT_MID, style: { paddingLeft: 2 } }, "Arc briefings"), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 8 } }, leads.map((it) => {
+      const on = openArc === it.id;
+      const at = it.accentText || it.accent;
+      return /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          key: it.id,
+          onClick: () => setOpenArc(on ? null : it.id),
+          "aria-expanded": on,
+          className: "pressable",
+          style: {
+            display: "inline-flex",
+            alignItems: "center",
+            gap: 8,
+            cursor: "pointer",
+            fontSize: 12,
+            fontWeight: 600,
+            letterSpacing: ".04em",
+            color: on ? at : TEXT_BODY,
+            background: on ? alpha(it.accent, 0.12) : RAISE_1,
+            border: `1px solid ${on ? alpha(it.accent, 0.4) : BORDER}`,
+            borderRadius: 999,
+            padding: "8px 14px"
+          }
+        },
+        /* @__PURE__ */ React.createElement("span", { style: { width: 7, height: 7, borderRadius: "50%", background: it.accent, flexShrink: 0 } }),
+        leadLabel(it),
+        /* @__PURE__ */ React.createElement("span", { "aria-hidden": "true", style: { color: on ? at : TEXT_MID } }, on ? "\u2212" : "+")
+      );
+    })), openIt && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 14 } }, /* @__PURE__ */ React.createElement(
+      LeadCard,
+      {
+        key: openIt.id,
+        lead: openIt.lead,
+        accent: openIt.accent,
+        accentText: openIt.accentText,
+        arc: openIt.arc,
+        delay: 0,
+        openCountry,
+        showFull: leadFull[openIt.id] !== false,
+        setShowFull: (v) => setLeadFull((o) => ({ ...o, [openIt.id]: typeof v === "function" ? v(o[openIt.id] !== false) : v })),
+        setTab,
+        openFeed
+      }
+    ))));
+  }
+  function OverviewTab({ mkt, gas, ww3, openCountry, setTab, openFeed }) {
     const conflictDay = Math.floor((NOW - WAR_START) / 864e5);
-    const [expanded, setExpanded] = useState({});
-    const [openLead, setOpenLead] = useState({});
-    const setLeadOpen = (id) => (v) => setOpenLead((o) => ({ ...o, [id]: typeof v === "function" ? v(!!o[id]) : v }));
     const LEADS_RAW = [
       { id: "iran", lead: IRAN_LEAD, accent: IRAN, arc: "iran-hormuz" },
       { id: "brics", lead: BRICS_LEAD, accent: BRICS, accentText: BRICS_TEXT, arc: "us-brics-rivalry" },
@@ -2448,8 +2567,6 @@
     const EDITORIAL_FALLBACK = { iran: 1, brics: 2, ukraine: 3 };
     const salienceOf = (it) => it.lead && it.lead.salience != null ? it.lead.salience : EDITORIAL_FALLBACK[it.id];
     const orderedLeads = [...LEADS_RAW].sort((a, b) => salienceOf(a) - salienceOf(b));
-    const dominantLead = orderedLeads[0];
-    const compactLeads = orderedLeads.slice(1);
     const isMobileOv = useIsMobile(640);
     const ww3Delta = WW3_DELTA != null ? WW3_DELTA : ww3 - WW3_HISTORY[WW3_HISTORY.length - 2];
     const hormuzCurrent = HORMUZ_NOW ? HORMUZ_NOW.v : HORMUZ_HISTORY[HORMUZ_HISTORY.length - 1];
@@ -2755,37 +2872,7 @@
         /* @__PURE__ */ React.createElement("span", { className: "ladder-trigger", style: { fontSize: 13, color: passed ? TEXT_DIM : current ? TEXT_BODY : TEXT_DIM, lineHeight: 1.4 } }, rung.trigger),
         current && /* @__PURE__ */ React.createElement("span", { style: { marginLeft: "auto", flexShrink: 0, fontSize: FS.xs, fontWeight: 600, color: AMBER, letterSpacing: ".1em", padding: "3px 9px", borderRadius: 999, background: alpha(AMBER, 0.18), border: `1px solid ${alpha(AMBER, 0.45)}`, boxShadow: `0 0 12px ${alpha(AMBER, 0.35)}` } }, "CURRENT")
       );
-    }))))), /* @__PURE__ */ React.createElement(TrackRecordCard, { setTab }), /* @__PURE__ */ React.createElement(RevealOnView, { delay: 80 }, /* @__PURE__ */ React.createElement(Card, { style: { padding: "18px 20px" } }, /* @__PURE__ */ React.createElement(Eyebrow, { mb: 10, color: AMBER }, "Today \xB7 What Changed"), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 9 } }, KEY_DEVS.map((d, i) => /* @__PURE__ */ React.createElement("div", { key: i, style: { display: "flex", gap: 12, alignItems: "flex-start" } }, /* @__PURE__ */ React.createElement("span", { style: { flexShrink: 0, marginTop: 7, width: 5, height: 5, borderRadius: "50%", background: AMBER } }), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 14, color: TEXT_BODY, lineHeight: 1.55 } }, linkifyCountries(d, openCountry))))))), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 18 } }, /* @__PURE__ */ React.createElement(SectionHeader, null, /* @__PURE__ */ React.createElement(Eyebrow, { mb: 0, color: TEXT_MID }, "Lead Developments")), /* @__PURE__ */ React.createElement(
-      LeadCard,
-      {
-        lead: dominantLead.lead,
-        accent: dominantLead.accent,
-        accentText: dominantLead.accentText,
-        arc: dominantLead.arc,
-        dominant: true,
-        delay: 180,
-        openCountry,
-        showFull: !!openLead[dominantLead.id],
-        setShowFull: setLeadOpen(dominantLead.id),
-        setTab,
-        openFeed
-      }
-    ), /* @__PURE__ */ React.createElement("div", { className: "lead-cards-compact", style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 14 } }, compactLeads.map((it, i) => /* @__PURE__ */ React.createElement(
-      LeadCard,
-      {
-        key: it.id,
-        lead: it.lead,
-        accent: it.accent,
-        accentText: it.accentText,
-        arc: it.arc,
-        delay: 240 + i * 60,
-        openCountry,
-        showFull: !!openLead[it.id],
-        setShowFull: setLeadOpen(it.id),
-        setTab,
-        openFeed
-      }
-    )))), /* @__PURE__ */ React.createElement(Next7Strip, { setTab }), /* @__PURE__ */ React.createElement(RevealOnView, { delay: 320 }, /* @__PURE__ */ React.createElement(GlobePreviewCard, { setTab })), /* @__PURE__ */ React.createElement(RevealOnView, { delay: 400 }, /* @__PURE__ */ React.createElement("div", null, HUMAN_COST && /* @__PURE__ */ React.createElement(Card, { style: { padding: 20 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, marginBottom: 18, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement(Eyebrow, { mb: 0 }, HUMAN_COST.title), /* @__PURE__ */ React.createElement(SourceBadge, { kind: "scenario" }), (() => {
+    }))))), /* @__PURE__ */ React.createElement(TrackRecordCard, { setTab }), /* @__PURE__ */ React.createElement(FrontPage, { stories: STORIES, leads: orderedLeads, openCountry, setTab, openFeed }), /* @__PURE__ */ React.createElement(Next7Strip, { setTab }), /* @__PURE__ */ React.createElement(RevealOnView, { delay: 320 }, /* @__PURE__ */ React.createElement(GlobePreviewCard, { setTab })), /* @__PURE__ */ React.createElement(RevealOnView, { delay: 400 }, /* @__PURE__ */ React.createElement("div", null, HUMAN_COST && /* @__PURE__ */ React.createElement(Card, { style: { padding: 20 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, marginBottom: 18, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement(Eyebrow, { mb: 0 }, HUMAN_COST.title), /* @__PURE__ */ React.createElement(SourceBadge, { kind: "scenario" }), (() => {
       const tip = "Disaggregation per ACLED / AOAV / Airwars convention. Combatant = uniformed military, IRGC, Hezbollah fighters, etc. Civilian = non-combatants per IHL. Fog-of-war figures are contested; ranges shown where attribution is in dispute.";
       return /* @__PURE__ */ React.createElement(
         ByWidth,
@@ -2805,20 +2892,7 @@
       background: RAISE_1,
       border: `1px solid ${BORDER}`,
       cursor: row.note ? "help" : "default"
-    } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: FS.xs, color: TEXT_DIM, letterSpacing: ".1em", textTransform: "uppercase", fontWeight: 600, lineHeight: 1.35 } }, /* @__PURE__ */ React.createElement("span", { style: { color: TEXT_BODY } }, g.label), " \xB7 ", row.k), /* @__PURE__ */ React.createElement("div", { className: "display", style: { fontSize: 26, fontWeight: 600, color: DANGER, letterSpacing: "-.02em", fontVariantNumeric: "tabular-nums", lineHeight: 1, marginTop: 10, fontVariationSettings: "'opsz' 26" } }, row.value), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 12, color: TEXT_MID, marginTop: row.secondary ? 8 : 0, lineHeight: 1.45 } }, row.secondary), /* @__PURE__ */ React.createElement("div", { style: { alignSelf: "end", paddingTop: 12, display: "flex", alignItems: "center", justifyContent: "space-between", gap: "4px 8px", flexWrap: "wrap", fontSize: FS.xs, color: TEXT_DIM, lineHeight: 1.3 } }, /* @__PURE__ */ React.createElement(BasisTag, { basis: row.basis }), row.as_of && /* @__PURE__ */ React.createElement("span", { style: { fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" } }, fmtHcDate(row.as_of))))))))), HUMAN_COST.footnote && /* @__PURE__ */ React.createElement(ByWidth, { wide: /* @__PURE__ */ React.createElement("div", { style: { fontSize: FS.xs, color: TEXT_DIM, marginTop: 18, paddingTop: 14, borderTop: `1px solid ${BORDER}`, lineHeight: 1.55, letterSpacing: ".01em" } }, HUMAN_COST.footnote) })))), /* @__PURE__ */ React.createElement(RevealOnView, { delay: 480 }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { style: { fontSize: 11, color: TEXT_DIM, letterSpacing: ".12em", fontWeight: 600, textTransform: "uppercase", marginBottom: 12, paddingLeft: 2 } }, "Developing Themes"), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 8 } }, themes.map((th, i) => /* @__PURE__ */ React.createElement(Card, { key: i, className: "card-hover", style: { cursor: "pointer", padding: "16px 20px" }, onClick: () => setExpanded((e) => ({ ...e, [i]: !e[i] })) }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: 15, fontWeight: 600, color: TEXT_HI, letterSpacing: "-.005em" } }, th.title), /* @__PURE__ */ React.createElement("span", { style: {
-      width: 24,
-      height: 24,
-      borderRadius: 6,
-      display: "inline-flex",
-      alignItems: "center",
-      justifyContent: "center",
-      background: RAISE_2,
-      border: `1px solid ${BORDER}`,
-      fontSize: 14,
-      color: TEXT_MID,
-      lineHeight: 1,
-      flexShrink: 0
-    } }, expanded[i] ? "\u2212" : "+")), expanded[i] && /* @__PURE__ */ React.createElement("div", { style: { fontSize: 14, color: TEXT_BODY, lineHeight: 1.65, marginTop: 12 } }, linkifyCountries(th.body, openCountry))))))));
+    } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: FS.xs, color: TEXT_DIM, letterSpacing: ".1em", textTransform: "uppercase", fontWeight: 600, lineHeight: 1.35 } }, /* @__PURE__ */ React.createElement("span", { style: { color: TEXT_BODY } }, g.label), " \xB7 ", row.k), /* @__PURE__ */ React.createElement("div", { className: "display", style: { fontSize: 26, fontWeight: 600, color: DANGER, letterSpacing: "-.02em", fontVariantNumeric: "tabular-nums", lineHeight: 1, marginTop: 10, fontVariationSettings: "'opsz' 26" } }, row.value), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 12, color: TEXT_MID, marginTop: row.secondary ? 8 : 0, lineHeight: 1.45 } }, row.secondary), /* @__PURE__ */ React.createElement("div", { style: { alignSelf: "end", paddingTop: 12, display: "flex", alignItems: "center", justifyContent: "space-between", gap: "4px 8px", flexWrap: "wrap", fontSize: FS.xs, color: TEXT_DIM, lineHeight: 1.3 } }, /* @__PURE__ */ React.createElement(BasisTag, { basis: row.basis }), row.as_of && /* @__PURE__ */ React.createElement("span", { style: { fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" } }, fmtHcDate(row.as_of))))))))), HUMAN_COST.footnote && /* @__PURE__ */ React.createElement(ByWidth, { wide: /* @__PURE__ */ React.createElement("div", { style: { fontSize: FS.xs, color: TEXT_DIM, marginTop: 18, paddingTop: 14, borderTop: `1px solid ${BORDER}`, lineHeight: 1.55, letterSpacing: ".01em" } }, HUMAN_COST.footnote) })))));
   }
   function buildSparsePath(points, fieldKey, xOf, yOf) {
     let d = "";
@@ -4865,7 +4939,7 @@
       return true;
     });
   }
-  async function fetchUpdate(setMkt, setGas, setWw3, setThemes, setBreaking, setWires, setRefreshing, setRefreshCount, setRefreshErr, setLastUpdate, setSourceStatus) {
+  async function fetchUpdate(setMkt, setGas, setWw3, setBreaking, setWires, setRefreshing, setRefreshCount, setRefreshErr, setLastUpdate, setSourceStatus) {
     setRefreshing(true);
     setRefreshErr(null);
     if (setSourceStatus) setSourceStatus((s) => ({ ...s, crypto: "loading", markets: "loading", news: "loading" }));
@@ -5284,7 +5358,6 @@
     });
     const [gasLive, setGasLive] = useState(seedGasState);
     const [ww3Live, setWw3Live] = useState(WW3_PCT);
-    const [themesLive, setThemesLive] = useState(INIT_THEMES);
     const [breaking, setBreaking] = useState(INIT_BREAKING);
     const [news] = useState(INIT_NEWS);
     const [wires, setWires] = useState(null);
@@ -5360,7 +5433,7 @@
     }, [setTab]);
     const doRefresh = useCallback(() => {
       setLastRefreshAt(/* @__PURE__ */ new Date());
-      fetchUpdate(setMktLive, setGasLive, setWw3Live, setThemesLive, setBreaking, setWires, setRefreshing, setRefreshCount, setRefreshErr, setLastUpdate, setSourceStatus);
+      fetchUpdate(setMktLive, setGasLive, setWw3Live, setBreaking, setWires, setRefreshing, setRefreshCount, setRefreshErr, setLastUpdate, setSourceStatus);
     }, []);
     const isMobile = useIsMobile(900);
     const isPhone = useIsMobile(640);
@@ -5418,7 +5491,7 @@
     const renderTab = () => {
       switch (tab) {
         case "overview":
-          return /* @__PURE__ */ React.createElement(OverviewTab, { mkt: mktLive, gas: gasLive, ww3: ww3Live, themes: themesLive, openCountry, setTab, openFeed });
+          return /* @__PURE__ */ React.createElement(OverviewTab, { mkt: mktLive, gas: gasLive, ww3: ww3Live, openCountry, setTab, openFeed });
         case "feed":
           return /* @__PURE__ */ React.createElement(FeedTab, { news, wires, openCountry, initialCountry: feedNav.country, initialView: feedNav.view, initialArc: feedNav.arc, onConsumeArc: () => setFeedNav((n) => ({ ...n, arc: null })), priorVisit });
         case "actors":

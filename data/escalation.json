@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "UKMTO logged five ships hit in Hormuz on 13-14 December; Iran ordered forces to break the US blockade and says it targeted a US base in Kuwait."
+      "currentLabel": "A tanker was hit east of Ras Al Khafji on 16 December after five Hormuz strikes; an Iranian general warned of preemptive attacks on US ships."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "Putin addressed the Miami G20 by video and Lavrov attended; Trump met Xi privately and says Turkey settled its S-400 problem."
+      "currentLabel": "US envoys joined border talks during a 1,002-each prisoner swap; Trump said Putin wants a deal and Zelensky does not, and Macron rebuked him."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "Putin says the Sarmat ICBM is on combat duty; North Korea announced a nuclear-posture reset and fired missiles, naming no use condition."
+      "currentLabel": "North Korea fired a close-range ballistic missile after its posture reset; Russia's state pollster is asking about nuclear use. No use condition was named."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "The EU and Britain sanctioned Russian hybrid actors as the US extended a Sakhalin-2 licence; NASAMS for Ukraine slipped to January."
+      "currentLabel": "Macron rebuked Trump over who wants peace as Europe pushed a Patriot alternative; Erdogan says Turkey is talking to Indonesia about its S-400s."
     }
   ]
 }

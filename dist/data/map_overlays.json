@@ -16,7 +16,7 @@
       "colorLit": "#8a9a5b",
       "kind": "war",
       "delay": 0,
-      "note": "A Russian ballistic missile attack on Kyiv killed at least seven, 15 Dec, hours after a 500-for-500 prisoner exchange."
+      "note": "Russia and Ukraine swapped 1,002 prisoners each, 15-16 Dec; a Russian strike killed three in Kropyvnytskyi, 16 Dec."
     },
     {
       "id": "ukraine-deepstrike",
@@ -33,7 +33,7 @@
       "kind": "strike",
       "delay": 1.1,
       "endLabel": "TATARSTAN",
-      "note": "Ukraine says its drones hit the Nikolskoye oil pumping station in Russia's Tambov region, 14 Dec."
+      "note": "Ukraine says it hit the Perm gunpowder plant, about 1,500 km from its border, 16 Dec."
     },
     {
       "id": "houthi-yanbu",
@@ -66,7 +66,7 @@
       "colorLit": "#c1554d",
       "kind": "strike",
       "delay": 3.3,
-      "note": "UKMTO logged five ships hit by projectiles in Hormuz, 13-14 Dec; Iran's Guards said they targeted a US drone centre at Kuwait's Ali Al Salem, 14 Dec."
+      "note": "UKMTO logged five ships hit in Hormuz, 13-14 Dec, and a tanker 96nm east of Ras Al Khafji, 16 Dec; an Iranian general warns of preemptive attacks on US ships."
     },
     {
       "id": "israel-lebanon",

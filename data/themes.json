@@ -1,37 +1,47 @@
 {
-  "sections": [
+  "stories": [
     {
-      "title": "Iran orders forces to break the US blockade",
-      "body": "Iran's security chief Mohsen Rezaei said on 14 December the armed forces have the first order to break the US naval blockade and will target US warships that come too close. UKMTO logged five ships struck in Hormuz on 13-14 December, including a Qatari LNG carrier, and Iran's Guards said they targeted a US drone centre at Kuwait's Ali Al Salem base."
+      "headline": "Iranian general warns of preemptive attacks on US ships enforcing blockade",
+      "arc": "iran",
+      "status": "reported",
+      "body": "Brig. Gen. Ahmadreza Pourdastan, head of the Iranian army's strategic studies centre, said on 16 December that 'preemptive operations against American vessels may be carried out in the near future' if the blockade continues. Security chief Mohsen Rezaei says steps to break it are 'already underway'. UKMTO logged a tanker hit by a projectile east of Saudi Arabia's Ras Al Khafji the same day; it named no ship and no attacker."
     },
     {
-      "title": "Russia and Ukraine swap prisoners as missiles hit Kyiv",
-      "body": "Ukraine brought home 500 soldiers on 15 December in the first stage of a planned 1,702-for-1,702 exchange; hours later a Russian ballistic missile attack on Kyiv killed at least seven. Russia's defence ministry set truces from 24 December, 31 December and 6 January, though Kyiv and Washington count the first as 24-26 December."
+      "headline": "Russia and Ukraine swap 1,002 prisoners each over two days",
+      "arc": "ukraine",
+      "status": "confirmed",
+      "body": "Russia and Ukraine exchanged 502 prisoners each in Belarus on 16 December after 500 each the day before, the largest exchange of the war, Zelensky and Russia's defence ministry said. US envoys Witkoff and Kushner attended and joined four-way talks at the border. Ukrainian negotiator David Arakhamia said another exchange of about 700 was agreed in principle for the end of 2026."
     },
     {
-      "title": "North Korea resets its nuclear posture and fires missiles",
-      "body": "North Korea said on 15 December it will reset its nuclear posture against the US, South Korea and Japan, with measures due at its year-end plenary, and fired ballistic missiles on 16 December. Putin said Russia's Sarmat ICBM is on combat duty."
+      "headline": "Trump says Putin wants a deal; Macron says Ukraine wants peace",
+      "arc": "ukraine",
+      "status": "reported",
+      "body": "Closing the G20 on 15 December, Trump said 'I believe that Putin wants to make a deal' but did not believe Zelensky did. Zelensky told Reuters he would step aside and not run again if Russia agreed to stop the war. In Paris on 16 December Macron said 'If there is one country that wants peace, it is Ukraine' as 11 countries met on Freyja, a European alternative to Patriot interceptors."
     },
     {
-      "title": "Putin joins the Miami G20 by video",
-      "body": "Putin told the G20 by video from Valdai on 14 December that the war in Ukraine is not an invasion; Lavrov attended, and Germany's Merz confronted him. Trump says Turkey settled its S-400 problem and qualifies for F-35s, which Ankara has not confirmed. Trump and Xi met privately."
+      "headline": "UKMTO logs a tanker hit by a projectile 96 nautical miles east of Saudi Arabia's Ras Al Khafji, with an engine-room fire",
+      "arc": "iran",
+      "status": "reported"
     },
     {
-      "title": "Europe sanctions Iranian and Russian cyber actors",
-      "body": "The EU sanctioned Revolutionary Guards cyber units on 14 December over attacks on European supermarkets, and Britain blamed Russia's FSB for a June cyberattack on its energy sector. The same day the US extended a licence for services to Russia's Sakhalin-2 project to June 2027."
+      "headline": "Israel's military says one of its shells inadvertently hit a UN facility in southern Syria; Hebrew media report two killed",
+      "status": "reported"
     },
     {
-      "title": "Israel strikes the Bekaa as Morocco names an ambassador",
-      "body": "Israel struck Hezbollah weapons sites in Lebanon's Bekaa valley on 14 December, the first strike in Lebanon under Eisenkot's government, Al Jazeera said. Morocco named its first ambassador to Israel. Hezbollah protests in Beirut entered a third week."
+      "headline": "Ukraine's General Staff says it hit the Perm gunpowder plant, about 1,500 km from the border; the governor reports one dead",
+      "arc": "ukraine",
+      "status": "reported"
+    },
+    {
+      "headline": "Erdogan says Turkey has held talks with Indonesia on selling its Russian S-400 air defences",
+      "arc": "brics",
+      "status": "reported"
+    },
+    {
+      "headline": "North Korea fires at least one close-range ballistic missile toward the Yellow Sea, a day after its nuclear-posture reset",
+      "arc": "brics",
+      "status": "reported"
     }
   ],
-  "key_developments": [
-    "UKMTO logs five ships struck in Hormuz on 13-14 December and a dhow incident with two crew missing.",
-    "Kuwait says it met a drone attack; Iran's Guards say they targeted Ali Al Salem air base.",
-    "Russia sets truces from 24 December to 00:01 on 26 December, 31 December-2 January and 6-8 January.",
-    "North Korea fires ballistic missiles a day after announcing a nuclear-posture reset.",
-    "The EU sanctions Iranian cyber units; Britain blames the FSB for a June energy-sector attack.",
-    "Iraq orders three Kataib Hezbollah-linked brigades to disband after a missed deadline."
-  ],
-  "since_last_visit_brief": "Iran says it has ordered forces to break the US blockade as UKMTO logs five ships hit in Hormuz in two days."
+  "since_last_visit_brief": "Russia and Ukraine have now swapped 1,002 prisoners each, and an Iranian general warned of preemptive strikes on US ships enforcing the blockade."
 }

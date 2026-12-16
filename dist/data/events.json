@@ -72779,6 +72779,104 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-15-qatars-prime-minister-and-foreign-minister",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "Qatar's prime minister and foreign minister, Sheikh Mohammed bin Abdulrahman Al Thani, discussed efforts to de-escalate regional tensions with Trump on the sidelines of the G20 in Miami on 15 December, Qatar's foreign ministry said; Doha says its US-Iran mediation is continuing.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/iran-orders-military-break-us-blockade-qatar-pushes-talks",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "qatar",
+      "mediation",
+      "g20"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-15-closing-the-g20-in-miami-on",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "Closing the G20 in Miami on 15 December, Trump said 'I believe that Putin wants to make a deal' and 'I don't believe that Zelensky wants to make a deal'; asked about a leaked memo by Britain's ambassador that reportedly said his 'friendship' with Putin was blocking progress, he called it 'a positive'. Macron said he regretted that the summit declaration omitted Ukraine.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/world/macron-backs-zelensky-in-rebuke-to-trump-touts-anti-ballistic-missile-progress-3016709",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "g20",
+      "trump",
+      "negotiations"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-15-zelensky-told-reuters-on-15-december",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "Zelensky told Reuters on 15 December that he was ready to step aside and not contest future elections if Russia agreed to stop its war, rejecting Putin's claim that Ukraine's government is illegitimate; he said Trump had asked him the previous week to go to Moscow, which he ruled out in favour of a neutral venue.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "zelensky",
+      "negotiations"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-16-the-saudiled-coalition-said-its-air",
     "event_date": "2026-12-16",
     "source_time": null,
@@ -72813,12 +72911,17 @@
     "id": "2026-12-16-north-korea-fired-multiple-projectiles-including",
     "event_date": "2026-12-16",
     "source_time": null,
-    "headline": "North Korea fired multiple projectiles, including ballistic missiles, on 16 December, South Korea's Joint Chiefs of Staff said, a day after announcing its nuclear-posture reset; it was the third launch day this month.",
+    "headline": "North Korea fired multiple projectiles toward the Yellow Sea on 16 December, including at least one close-range ballistic missile, South Korea's Joint Chiefs of Staff said, a day after announcing its nuclear-posture reset; it was the third launch day this month.",
     "body": "",
     "sources": [
       {
         "name": "Euronews",
         "url": "https://www.euronews.com/2026/12/16/north-korea-fires-at-least-one-unidentified-projectile-into-sea-seouls-military-says",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/north-korea-missiles-g20-south-korea/",
         "published_date": "2026-12-16"
       }
     ],
@@ -72871,6 +72974,598 @@
       "iraq",
       "kataib-hezbollah",
       "pmf"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-ukmto-logged-a-tanker-struck-on",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "UKMTO logged a tanker struck on its port quarter by an unknown projectile 96 nautical miles east of Ras Al Khafji, Saudi Arabia, in the northern Gulf on 16 December, starting a fire in its engine room; it named no ship.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "gulf",
+      "shipping",
+      "ukmto",
+      "tanker"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-brig-gen-ahmadreza-pourdastan-head-of",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Brig. Gen. Ahmadreza Pourdastan, head of the Iranian army's strategic studies centre, said on 16 December that if the US naval blockade continues, 'preemptive operations against American vessels may be carried out in the near future'; Iran's security chief Mohsen Rezaei wrote late on 15 December that steps to break the blockade were 'already underway'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/iranian-army-official-warns-of-attacks-on-us-ships-enforcing-blockade-3016708",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/iran-orders-military-break-us-blockade-qatar-pushes-talks",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "blockade",
+      "threat",
+      "iran"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-classrooms-from-primary-schools-to-universities",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Classrooms from primary schools to universities have been shuttered across Iran, factories are forced to close temporarily each week and a two-day national shutdown was imposed last week to conserve fuel and fight a flu outbreak, as a gas shortage follows Israeli wartime strikes on the South Pars and Asaluyeh fields, The New York Times reported on 16 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iran",
+      "energy",
+      "blockade-effects"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-israels-military-said-an-artillery-shell",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Israel's military said an artillery shell 'that deviated from its path' hit a UN facility in the Israeli-held buffer zone in southern Syria on 16 December and that it 'regrets the unintended hit'; Hebrew media reported two people killed and 15 injured.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/israeli-military-says-it-inadvertently-struck-un-facility-in-southern-syria-3016715",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog-december-16-2026/",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "syria",
+      "un",
+      "peacekeepers",
+      "idf"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-the-uaes-ambassador-mohamed-al-khaja",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "The UAE's ambassador, Mohamed Al Khaja, met Israel's new prime minister Gadi Eisenkot on 16 December and said they discussed ways to 'deepen strategic cooperation'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog-december-16-2026/",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "uae",
+      "israel",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-satellite-images-analysed-by-al-jazeera",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Satellite images analysed by Al Jazeera, published on 16 December, show the Houthis cutting new tracks and trench lines near the Bab al-Mandeb strait since late September; analysts say the pattern suggests a strategy to entrench Houthi control over the strait.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "houthi",
+      "bab-al-mandeb",
+      "osint"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-fighting-in-yemen-has-displaced-more",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Fighting in Yemen has displaced more than 400,000 people, the UN's migration agency says, France 24 reported on 16 December, as the Houthis advance on the ground and the Saudi-led coalition reports missiles aimed at Riyadh.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/video/20261216-hundreds-of-thousands-flee-as-fighting-between-houthis-and-s-arabia-intensifies",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "yemen",
+      "displacement",
+      "iom"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-russia-and-ukraine-exchanged-502-prisoners",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Russia and Ukraine exchanged 502 prisoners each in Belarus on 16 December, bringing the two-day total to 1,002 per side, Zelensky and Russia's defence ministry said; US envoys Witkoff and Kushner attended and joined four-way talks with Belarus at the Novaya Guta crossing, where Arakhamia said another exchange of about 700 was agreed in principle by year-end.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93103",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "prisoner-exchange",
+      "negotiations",
+      "belarus"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-hosting-zelensky-in-paris-on-16",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Hosting Zelensky in Paris on 16 December, Macron said 'If there is one country that wants peace, it is Ukraine', which Reuters called an apparent rebuke to Trump; an 11-country coalition met on Freyja, a European interceptor meant as a cheaper alternative to Patriot, whose first test Macron put in early 2027 and an Elysee official in mid-2027.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/world/macron-backs-zelensky-in-rebuke-to-trump-touts-anti-ballistic-missile-progress-3016709",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93143",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "air-defence",
+      "france",
+      "freyja"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-16-russia-launched-140-drones-75-of",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Russia launched 140 drones, 75 of them jet-powered, and Iskander-M/S-400 ballistic missiles at Ukraine overnight on 16 December, Ukraine's air force said, downing 116 drones and none of the missiles; a strike killed three members of a family, including a child, in Kropyvnytskyi.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russian-attacks-kill-15-injure-58-across-ukraine-over-past-day-as-entire-family-killed-in-kirovohrad-oblast-strike/",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "drones",
+      "missiles",
+      "civilian-casualties",
+      "energy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-ukraines-general-staff-said-it-hit",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Ukraine's General Staff said it hit the Perm gunpowder plant on 16 December, calling it a supplier of components for Iskander, Kinzhal and Zircon missiles about 1,500 km from Ukraine's border; Perm's governor said an attack on an industrial site killed one person and injured seven.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93108",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "deep-strike",
+      "perm",
+      "defence-industry"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-lithuanias-foreign-minister-kstutis-budrys-said",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Lithuania's foreign minister Kęstutis Budrys said on 16 December that Russian intelligence services had attempted to organise false-flag operations from Kaliningrad against neighbouring countries to blame Ukraine, and that allies had been informed; he said troop numbers in Kaliningrad had fallen significantly since early 2022.",
+    "body": "",
+    "sources": [
+      {
+        "name": "LRT",
+        "url": "https://www.lrt.lt/en/news-in-english/19/3146362/lithuanian-fm-says-russia-planned-false-flag-provocations-from-kaliningrad-to-blame-kyiv",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "gray-zone",
+      "kaliningrad",
+      "lithuania"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-16-russias-state-pollster-vtsiom-has-begun",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Russia's state pollster VTsIOM has begun asking a closed survey panel whether it is permissible for Russia to use nuclear weapons to achieve victory in Ukraine, The Moscow Times reported on 16 December from questionnaire screenshots that three experts said appeared authentic.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/16/exclusive-state-run-pollster-starts-asking-russians-about-using-nuclear-weapons-a812539",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "nuclear",
+      "russia",
+      "information"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-ukrainian-police-said-on-16-december",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Ukrainian police said on 16 December they foiled a $50,000 contract-killing plot against a lieutenant general who heads a state Ukroboronprom defence enterprise, arresting a 56-year-old alleged organiser and a 50-year-old alleged killer; they are investigating possible links to Russian intelligence.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93128",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "gray-zone",
+      "plot",
+      "defence-industry"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-a-car-exploded-near-a-residential",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "A car exploded near a residential building in Odesa on 16 December, injuring its driver; the SBU said law enforcement classifies it and the 11 December Kyiv car bombing that killed a brigadier general and three others as terror attacks.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/car-bombing-in-odesa-injures-1-sbu-says/",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "car-bomb",
+      "odesa",
+      "sbu"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-erdogan-said-turkey-has-held-talks",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Erdogan said Turkey has held talks with Indonesia on selling its Russian-made S-400 air defences and is in close consultation with Moscow, according to a transcript of remarks on his flight back from the G20 released on 16 December; he said political will for Turkey's return to the F-35 programme has strengthened.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "turkey",
+      "s-400",
+      "f-35",
+      "indonesia"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion",
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-16-taiwans-national-security-bureau-chief-tsai",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Taiwan's National Security Bureau chief Tsai Ming-yen told legislators on 16 December that GEODNET positioning stations could threaten national security, citing the company's links to China and about 70 military bases within 20 km of its 47 installed units; GEODNET denies any military affiliation.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Focus Taiwan",
+        "url": "https://focustaiwan.tw/politics/202612160012",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "cyber-infrastructure"
+    ],
+    "tags": [
+      "gray-zone",
+      "taiwan",
+      "gnss"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-16-certeu-which-defends-eu-institutions-from",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "CERT-EU, which defends EU institutions from cyberattacks, warned on 16 December that AI-driven attacks against them will 'highly likely continue to increase in the coming weeks', with the year-end break offering attackers favourable conditions, Politico reported; the alert named no state actor.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Politico",
+        "url": "https://www.politico.eu/article/eu-institutions-may-get-slammed-by-ai-cyberattacks-over-holidays-cyber-unit-warns/",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "cyber-infrastructure"
+    ],
+    "tags": [
+      "cyber",
+      "eu",
+      "ai"
     ],
     "feed_visibility": true,
     "timeline_visibility": false,

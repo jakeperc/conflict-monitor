@@ -1,16 +1,16 @@
 {
   "dashboard_title": "Global Conflict Monitor",
   "war_start": "2026-02-28T00:00:00",
-  "now": "2026-12-16T04:49:00-05:00",
+  "now": "2026-12-16T10:31:00-05:00",
   "ww3_pct": 66,
-  "ww3_now_label": "Dec 16 · Iran orders blockade break; Hormuz attacks surge",
-  "base_last_update": "12/16/2026 · 04:49 EST",
-  "last_built": "2026-12-16T09:53:28.203Z",
+  "ww3_now_label": "Dec 16 · Iran threatens US ships; swap reaches 1,002 each",
+  "base_last_update": "12/16/2026 · 10:31 EST",
+  "last_built": "2026-12-16T15:34:53.445Z",
   "version": "2.0.0",
   "notes": "Generated from index.html via scripts/extract-data.js. Future automations edit data/ files only.",
   "hormuz_status": {
     "label": "CONTESTED",
-    "note": "UKMTO logged five ships hit by projectiles on 13-14 December, including an LNG carrier. Iran says it ordered forces to break the US blockade; CENTCOM denies any mine strikes.",
+    "note": "UKMTO logged five ships hit in Hormuz on 13-14 December and a tanker east of Ras Al Khafji on 16 December. An Iranian general warns of preemptive attacks on US ships.",
     "as_of": "2026-12-16"
   }
 }

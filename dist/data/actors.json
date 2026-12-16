@@ -46,9 +46,9 @@
       "risk": 52,
       "level": "HIGH",
       "alignment": "adversary",
-      "note": "US prosecutors charged a Megaspeed executive over Nvidia chips; Australia charged a man over its spy ministry; Bloomberg reports seabed robots sold to Russia.",
+      "note": "Xi met Trump at the Miami G20 on 15 December; Chinese state media say they discussed Japan and the Korean peninsula.",
       "details": "In Taiwan's 28 November local elections the governing DPP won 10 of 22 races, its best result in a decade, while the opposition KMT held Taipei (Al Jazeera, BBC). China's Taiwan Affairs Office said the island's politics cannot change the direction of cross-strait exchanges and pledged to keep opposing independence and advance reunification (Al Jazeera). On trade, Beijing called the 25 November US tariff proposal unilateralism and said it reserves the right to respond; the truce measures run to 10 January 2027.\n\nOn China's periphery, the Philippine Coast Guard challenged a Chinese research ship off northern Luzon on 28 November (Japan Times), and Chinese state media showed a Chinese amphibious ship landing tanks at Cambodia's Ream base for a joint exercise. Xi hosted Trump and Putin in Shenzhen on 19 November.",
-      "as_of": "2026-12-09"
+      "as_of": "2026-12-15"
     },
     {
       "name": "Taiwan",
@@ -56,9 +56,9 @@
       "risk": 57,
       "level": "CRITICAL",
       "alignment": "ally",
-      "note": "Its army added drones to its eastern live-fire drill on 8 December; Trump says he will decide on a US$14 billion arms sale.",
+      "note": "Its security bureau said on 16 December that 47 GEODNET receivers sit within 20 km of about 70 military bases; GEODNET denies military links.",
       "details": "Taiwan is adapting its defences to pressure from the east. On 8 December its army used drone strikes for the first time in its annual eastern defence drill, a live-fire exercise in Taitung County against a simulated amphibious landing (Focus Taiwan; SCMP), after Chinese coast guard 'law enforcement patrols' began east of the island on 30 November. On 4 December Trump said 'We'll make a decision' on the pending US$14 billion arms sale, with no timeline (Focus Taiwan).\n\nAt home, the governing DPP won 10 of 22 local races on 28 November while the KMT kept Taipei, and the opposition-controlled legislature's committee froze NT$21.5 billion of the defence budget on 3 December; President Lai said raising defence spending is a shared responsibility, not a provocation. Beijing hosted a KMT delegation on 30 November and repeated its 'reunification' line.",
-      "as_of": "2026-12-08"
+      "as_of": "2026-12-16"
     },
     {
       "name": "Russia",
@@ -150,9 +150,9 @@
       "risk": 24,
       "level": "MODERATE",
       "alignment": "partner",
-      "note": "Trump said after meeting Erdogan on 15 December that Turkey had settled its Russian S-400 problem and qualifies for F-35s; Ankara did not confirm.",
-      "details": "Turkey is bargaining its Russian air defences for US fighters. After meeting Erdogan at the G20 in Florida, Trump said on 15 December that 'Erdogan took care of that problem', meaning the S-400s, and that Turkey 'fully qualifies' for F-35s. Turkey's presidency welcomed the positive course of the dialogue but did not mention the S-400s, and no price, number or timeline was given (Al Jazeera); US law still requires certification before a sale.\n\nTurkey also courts both Libyan camps, though a Turkey-Africa summit due in Tripoli was postponed on 7 December. Rize officials said a drone that exploded in the province on 29 November was Ukrainian-made; Ankara has not formally attributed it.",
-      "as_of": "2026-12-15",
+      "note": "Erdogan says Turkey has held talks with Indonesia on selling its Russian S-400s and consults Moscow, after Trump said Turkey qualifies for F-35s.",
+      "details": "Turkey is bargaining its Russian air defences for US fighters. After meeting Erdogan at the G20 in Florida, Trump said on 15 December that 'Erdogan took care of that problem', meaning the S-400s, and that Turkey 'fully qualifies' for F-35s. Erdogan said in remarks released on 16 December that Ankara has held talks with Indonesia on selling the S-400s and is in close consultation with Moscow on a transfer, and that political will for Turkey's return to the F-35 programme has strengthened (Al Jazeera). No agreement has been announced; US law still requires certification before a sale.\n\nTurkey also courts both Libyan camps, though a Turkey-Africa summit due in Tripoli was postponed on 7 December. Rize officials said a drone that exploded in the province on 29 November was Ukrainian-made; Ankara has not formally attributed it.",
+      "as_of": "2026-12-16",
       "stale_ok": false
     },
     {
@@ -275,9 +275,9 @@
       "risk": 38,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-16",
       "stale_ok": false,
-      "note": "Its military tracked North Korean ballistic launches on 9 and 10 December; its foreign minister nominee says US-North Korea talks are the only way forward.",
+      "note": "Its military said North Korea fired multiple projectiles toward the Yellow Sea on 16 December, including at least one close-range ballistic missile.",
       "details": "South Korea's exposure to the wars runs through the sea and through Pyongyang. Seoul is preparing to extend the area of its Cheonghae anti-piracy unit to the outer Gulf of Oman, a motion parliament is reviewing; Iran's foreign minister phoned his South Korean counterpart on 26 November to warn against a foreign military presence, and Iran's embassy said Seoul replied it would not join any war. On 24 November South Korea issued its first preliminary air alert and summoned Russia's attaché after about five Russian warplanes neared Ulleung Island.\n\nNorth of the border, South Korea's Defence Intelligence Agency said on 4 December that North Korea's first nuclear-powered submarine, an 8,700-ton boat, has reached the final stage of exterior construction. Kim Jong Un's first state visit to China, from 1 December, ended with no joint statement published, and a North Korean economic delegation returned from Russia on 6 December (Yonhap)."
     },
     {
@@ -348,9 +348,9 @@
       "risk": 30,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-09",
-      "note": "Will halve tourist visas for Russians in 2027 and tighten checks on Russian diplomats; began a 2,500 km ground-launched missile programme.",
-      "details": "France has moved to the front of Europe's response to Russian and Iranian hybrid activity. Foreign Minister Jean-Noel Barrot said in Narva, Estonia, on 5-6 December that France will halve the tourist visas it issues to Russians in 2027 compared with 2025 and tighten checks on Russian diplomats' movement within the Schengen area (Al Jazeera/AFP). On 4 December Paris summoned Russia's envoy after Moscow protested a Macron-Burnham call transcript France calls a forgery, and it signed a nuclear-deterrence declaration with Denmark.\n\nOn 9 December the armed forces ministry said it has started a programme for a ground-launched conventional ballistic missile with a 2,500 km range, with ArianeGroup studying it, development from 2028 and an initial capability by 2035 (Defense News). France also made Europe's first government attribution of an Iranian cyber-sabotage campaign, blaming the Revolutionary Guard for October attacks on supermarket refrigeration.\n\nAt home, the government forced through part of its 2027 social-security budget without a vote on 8 December, triggering no-confidence motions (Al Jazeera)."
+      "as_of": "2026-12-16",
+      "note": "Macron said on 16 December that Ukraine is the country that wants peace, and hosted an 11-country meeting on the Freyja missile interceptor.",
+      "details": "France is positioning itself against Washington's reading of the war. Hosting Zelensky in Paris on 16 December, Macron said 'If there is one country that wants peace, it is Ukraine' and that Russia is 'entirely bogged down', which Reuters called an apparent rebuke to Trump, who had said Putin wants a deal and Zelensky does not. An 11-country coalition met the same day on Freyja, a European anti-ballistic interceptor meant as a cheaper alternative to Patriot; Macron put its first test in early 2027 (Reuters via Arab News; Kyiv Post).\n\nParis has also moved against Russian hybrid activity. Foreign Minister Jean-Noel Barrot said on 5-6 December that France will halve the tourist visas it issues to Russians in 2027 and tighten checks on Russian diplomats (Al Jazeera/AFP). On 9 December the armed forces ministry said it has started a programme for a 2,500 km ground-launched ballistic missile, with initial capability by 2035 (Defense News). France made Europe's first government attribution of an Iranian cyber-sabotage campaign, blaming the Revolutionary Guard for October attacks on supermarket refrigeration."
     },
     {
       "name": "Hungary",
@@ -378,9 +378,9 @@
       "risk": 34,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-09",
-      "note": "Ended troop support for Kaliningrad border guards in late November; Taiwan says Vilnius's leaders have shifted toward renaming Taiwan's office.",
-      "details": "Lithuania is easing several postures at once. Its interior minister said on 8 December that about 100 troops who had helped border guards on the Kaliningrad frontier since early October were withdrawn at the end of November, a preventive deployment officials say could return; the defence minister paused an extra mission on 3 December. Defence Minister Kaunas said US troop-withdrawal threats are aimed at a domestic audience and allies 'will remain with us' (LRT).\n\nOn 9 December Taiwan's foreign minister Lin Chia-lung said President Nauseda and Prime Minister Sinkevicius have shifted toward renaming the Taiwanese Representative Office in Vilnius, which China punished Lithuania for in 2021; talks are under way and Taiwan rejects a rename (LRT). Vilnius is also talking to Minsk about jailed Lithuanians."
+      "as_of": "2026-12-16",
+      "note": "Its foreign minister said on 16 December Russian intelligence tried to organise false-flag operations from Kaliningrad to blame Ukraine; allies were informed.",
+      "details": "Lithuania is warning about Kaliningrad while easing some border measures. Foreign Minister Kęstutis Budrys said on 16 December, at a news conference in Ukraine, that Russian intelligence services had attempted to organise false-flag operations from Kaliningrad against neighbouring countries to blame Ukraine, that allies had been informed and that Vilnius was prepared to respond; he said troop numbers in the exclave had fallen significantly since early 2022 (LRT). Its interior minister proposed on 14 December limiting Russian transit travellers to Kaliningrad to two crossings and 24 hours in the country (LRT).\n\nIts interior minister said on 8 December that about 100 troops who had helped border guards on the Kaliningrad frontier were withdrawn at the end of November, a deployment officials say could return. On 9 December Taiwan's foreign minister said Lithuania's leaders have shifted toward renaming the Taiwanese Representative Office in Vilnius, which China punished Lithuania for in 2021; talks are under way and Taiwan rejects a rename (LRT)."
     },
     {
       "name": "Estonia",
@@ -417,8 +417,8 @@
       "name": "China",
       "flag": "🇨🇳",
       "goal": "Keep buying Iranian oil and refuse the enforcement architecture, while raising maritime pressure on Taiwan without committing to a campaign.",
-      "move": "Faces US charges over diverted Nvidia chips and Australian spy charges, while a Bloomberg report says a Chinese firm sold seabed robots to Russia's navy supplier.",
-      "as_of": "2026-12-09",
+      "move": "Xi met Trump during the Miami G20 on 15 December; Chinese state media say they discussed Japan and the Korean peninsula, as US chip cases continue.",
+      "as_of": "2026-12-15",
       "details": "A week after hosting Trump and Putin in Shenzhen, Beijing faces a US proposal of tariffs up to 20% on China, with 40% signalled if talks fail. Its commerce ministry called the probe 'a typical act of unilateralism', said it reserves the right to respond and urged a return to dialogue, but has announced no countermeasure; the trade truce runs to January and Trump and Xi are due to meet at the G20 in Miami next month (Al Jazeera). Around Taiwan's 28 November local elections its defence ministry counted about 33 Chinese military aircraft sorties over two days, and Taipei accuses Beijing of interference, which China rejects (France 24, Al Jazeera). Since 18 November China requires export licences for drone parts including engines used in Russia's Geran drones.",
       "color": "var(--c-brics)"
     },
@@ -426,8 +426,8 @@
       "name": "Taiwan",
       "flag": "🇹🇼",
       "goal": "Hold operational readiness through Balikatan 2026 and post-summit PLA posture window; deepen alignment with Japan and the Philippines",
-      "move": "Added drones to its annual eastern live-fire drill on 8 December while awaiting Trump's decision on a US$14 billion arms sale.",
-      "as_of": "2026-12-08",
+      "move": "Flagged 47 GEODNET positioning receivers near about 70 military bases on 16 December while awaiting Trump's decision on a US$14 billion arms sale.",
+      "as_of": "2026-12-16",
       "details": "Taipei's strategy is to harden the island and keep Washington committed. Its army used drone strikes for the first time in the annual eastern defence drill in Taitung on 8 December, practising against an amphibious landing on a coast off which Chinese coast guard patrols began on 30 November (Focus Taiwan; SCMP). Trump said on 4 December he will decide on the pending US$14 billion arms sale but gave no timeline, with Xi expected at the G20 in Florida in mid-December (Focus Taiwan).\n\nThe budget is the domestic constraint: the opposition-led legislature's committee froze NT$21.5 billion of defence spending on 3 December, and President Lai called a bigger budget a duty, not a provocation. The DPP's gains in the 28 November local elections strengthened his hand, while Beijing courts the opposition KMT.",
       "color": "#22d3ee"
     },
@@ -498,11 +498,11 @@
       "name": "UAE",
       "flag": "🇦🇪",
       "goal": "Keep the Strait open and stay out of the war, while holding the US relationship without joining an American campaign against Iran.",
-      "move": "Received Iran's foreign minister in Abu Dhabi on 8 December, his first visit since the war began, as tankers at anchor off its east coast keep being hit.",
-      "as_of": "2026-12-08",
+      "move": "Its ambassador met Israel's new prime minister Eisenkot on 16 December to discuss strategic cooperation, as tankers off its east coast remain exposed.",
+      "as_of": "2026-12-16",
       "stale_ok": false,
       "color": "var(--text-mid)",
-      "details": "Abu Dhabi's strategy through this war has been to absorb rather than escalate and to stay useful to Washington, but it is now parting ways with its partners on Sudan. On 2 December it withdrew from the four-country Sudan mediation group with the US, Saudi Arabia and Egypt, saying its peace vision 'did not win consensus' (Al Jazeera). It hosted the US-mediated Russia-Ukraine talks on 10-11 November, which agreed the war's largest prisoner exchange (The Guardian).\n\nThe costs of the Gulf war are rising: the ADNOC-managed LPG tanker Tara Gas was hit north of Khasab on 17 November (Reuters, via gCaptain), and on 19 November Somalia expelled the UAE ambassador, accusing it of an 'open invasion' (Al Jazeera)."
+      "details": "Abu Dhabi's strategy through this war has been to absorb rather than escalate, stay useful to Washington and keep channels open to both Tehran and Jerusalem. It received Iran's foreign minister on 8 December, his first visit since the war began, and on 16 December its ambassador Mohamed Al Khaja met Israel's new prime minister Gadi Eisenkot to discuss ways to 'deepen strategic cooperation' (Times of Israel). On 2 December it withdrew from the four-country Sudan mediation group with the US, Saudi Arabia and Egypt, saying its peace vision 'did not win consensus' (Al Jazeera). It hosted the US-mediated Russia-Ukraine talks on 10-11 November.\n\nThe costs of the Gulf war are rising: the ADNOC-managed LPG tanker Tara Gas was hit north of Khasab on 17 November (Reuters, via gCaptain), and on 19 November Somalia expelled the UAE ambassador, accusing it of an 'open invasion' (Al Jazeera)."
     },
     {
       "name": "Qatar",
@@ -518,11 +518,11 @@
       "name": "Turkey",
       "flag": "🇹🇷",
       "goal": "Regain access to US F-35s while keeping room to deal with Russia and both Libyan camps.",
-      "move": "Erdogan met Trump at the G20; Trump says Turkey settled its S-400 problem and qualifies for F-35s, which Ankara has not confirmed.",
-      "as_of": "2026-12-15",
+      "move": "Erdogan says Turkey has held talks with Indonesia on selling its S-400s, consulting Moscow, after Trump said Turkey qualifies for F-35s.",
+      "as_of": "2026-12-16",
       "stale_ok": false,
       "color": "#f59e0b",
-      "details": "Trump said on 15 December, after meeting Erdogan at the G20, that 'Erdogan took care of that problem', meaning the Russian S-400s, and that Turkey qualifies for F-35s. Turkey's presidency readout praised the dialogue and did not mention the S-400s (Al Jazeera). Turkey also courts both Libyan governments; a Turkey-Africa summit in Tripoli was postponed on 7 December."
+      "details": "Trump said on 15 December, after meeting Erdogan at the G20, that 'Erdogan took care of that problem', meaning the Russian S-400s, and that Turkey qualifies for F-35s. Erdogan said in remarks released on 16 December that Turkey has held talks with Indonesia on selling the S-400s and is consulting Moscow; no agreement has been announced (Al Jazeera). Turkey also courts both Libyan governments; a Turkey-Africa summit in Tripoli was postponed on 7 December."
     },
     {
       "name": "Hezbollah / Lebanon",
@@ -584,10 +584,10 @@
     {
       "name": "South Korea",
       "flag": "🇰🇷",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-16",
       "stale_ok": false,
       "goal": "Stay out of the Iran war without breaking with Washington, and keep a path open to US-North Korea dialogue.",
-      "move": "Tracks North Korea's back-to-back ballistic launches with Washington and Tokyo while its foreign minister nominee urges US-North Korea dialogue.",
+      "move": "Tracked North Korea's 16 December launch toward the Yellow Sea, its third launch day this month, while its foreign minister nominee urges US-North Korea dialogue.",
       "details": "Seoul is widening its maritime role in the Gulf while watching Pyongyang's diplomacy. Its government has asked parliament to extend the Cheonghae unit's area to the outer Gulf of Oman; Iran's Araghchi warned against it in a 26 November call, and Iran says Seoul pledged not to join the war. Seoul also summoned Russia's attaché after Russian warplanes neared Ulleung Island on 24 November. Kim Jong Un's first state visit to China, from 1 December, ended with no joint statement published, and a North Korean delegation returned from Russia on 6 December; Seoul's defence intelligence said on 4 December the North's nuclear-powered submarine is in the final stage of exterior construction."
     },
     {
@@ -615,27 +615,27 @@
       "name": "China",
       "start": "2026-05-14",
       "threat": 62,
-      "status": "Its coast guard fired water cannon at a Philippine ship on 5 December; Australian police allege a Sydney man arranged contact with its Ministry of State Security.",
+      "status": "Xi met Trump at the G20 on 15 December, Chinese state media said; its coast guard fired water cannon at a Philippine ship on 5 December.",
       "color": "#c97a1a",
-      "as_of": "2026-12-08"
+      "as_of": "2026-12-15"
     },
     {
       "flag": "🇹🇼",
       "name": "Taiwan",
       "start": "2026-05-14",
       "threat": 56,
-      "status": "Lithuania is weighing a rename of Taiwan's Vilnius office, Taiwan's envoy said on 10 December; the legislature froze NT$21.5 billion of defence spending on 3 December.",
+      "status": "Taiwan's security bureau said on 16 December that GEODNET receivers near military bases could threaten security; a US$14 billion arms sale awaits Trump's decision.",
       "color": "#22d3ee",
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-16"
     },
     {
       "flag": "🇮🇷",
       "name": "Iran",
       "start": "2026-02-28",
       "threat": 88,
-      "status": "UKMTO logged five ships struck in Hormuz on 13-14 December; Iran ordered forces to break the US blockade and the Guards targeted a base in Kuwait.",
+      "status": "UKMTO logged a tanker hit east of Ras Al Khafji on 16 December after five Hormuz strikes; an Iranian general warned of preemptive attacks on US ships.",
       "color": "var(--c-iran)",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     {
       "flag": "🇱🇧",
@@ -660,9 +660,9 @@
       "name": "Ukraine",
       "start": "2022-02-24",
       "threat": 72,
-      "status": "A first 500-for-500 prisoner exchange took place on 15 December; a Russian missile attack on Kyiv killed at least seven that evening.",
+      "status": "Russia and Ukraine swapped 1,002 prisoners each on 15-16 December; a Russian strike killed three in Kropyvnytskyi, and Ukraine says it hit a Perm gunpowder plant.",
       "color": "#fb923c",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     {
       "flag": "🇸🇩",

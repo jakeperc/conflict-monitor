@@ -29,12 +29,12 @@
       "icon": "🎯",
       "color": "var(--c-iran)",
       "arc": "iran-hormuz",
-      "updated_at": "12/16/2026 · 04:49 EST",
+      "updated_at": "12/17/2026 · 04:41 EST",
       "confidence": "MODERATE",
-      "confidenceNote": "UKMTO log read directly (warnings 241-247, page updated 16 Dec 04:14); Nakilat via Al Jazeera and gCaptain (read); CENTCOM via gCaptain's Reuters copy (read); Kuwait via The New Arab (read in browser).",
-      "title": "UKMTO logs five ships hit in Hormuz as Iran attacks Kuwait base",
-      "summary": "UKMTO logged five ships struck by projectiles in the Strait of Hormuz on 13-14 December, including an LNG carrier with an engine-room fire, and a dhow incident leaving two crew missing. Kuwait said it met a drone attack; Iran's Guards said they targeted a US drone centre at Ali Al Salem.",
-      "body": "UKMTO's public log now records the attacks at sea in detail. After weeks in which the Revolutionary Guards announced mine strikes that UKMTO did not record, UKMTO's own warnings 241 to 247 now show five merchant ships struck in the Strait of Hormuz on 14 December, plus a dhow incident near Khasab on 13 December that left three crew injured and two missing. A tanker leaving the strait was hit on its starboard side 11 nautical miles northeast of Limah and caught fire; an inbound tanker reported a security incident; a transiting tanker was hit but sailed on; an outbound LNG tanker was struck 11 nautical miles west of Khasab at 17:00 UTC with an engine-room fire; and an outbound bulk carrier was hit 17 nautical miles northeast of Khasab, its crew's status unconfirmed. Every entry says 'unknown projectile' or 'security incident'. None says mine.\n\nQatar's Nakilat named its carrier Al Kharsaah as struck by an unidentified object on 14 December, its second LNG carrier hit this month after Umm Salal; UKMTO did not name the ship it logged, so the link is gCaptain's reading. CENTCOM, answering the Guards' claim that five tankers hit mines on 13 December, said no ship has ever hit a sea mine in the traffic lanes, which US forces cleared earlier this year.\n\nThe war also reached a host state again. Kuwait's military said its air defences responded to a drone attack early on 14 December and its foreign ministry called it a dangerous escalation. Iran's Guards said they targeted a US drone command centre at Ali Al Salem air base, in reply to a reported US strike late on 13 December on a telecommunications tower on Hengam Island. No casualties were reported, and the US has not described a Hengam strike in the pages read.\n\nThe Guards frame each attack as enforcing Iran's own routes; their 13 December statement said the ships used 'unauthorised' lanes despite US air escort. With Tehran now saying it has ordered forces to break the blockade, the question is whether fire turns from merchant ships to the escorts. What to watch: new UKMTO entries; the names of the ships hit; any CENTCOM account of Hengam; the missing dhow crew."
+      "confidenceNote": "UKMTO log read directly (warnings 249-253, page updated 17 Dec 04:12); Djibouti sinking from UKMTO, Al Jazeera (AFP/Reuters) and gCaptain (read); Basra and Fujairah from Reuters via Arab News (read in browser); Guards' claim from Reuters via Arab News; Jurf al-Sakhar from The New Arab (agent read).",
+      "title": "Tanker sunk off Djibouti as attacks hit Basra, Fujairah and Hormuz",
+      "summary": "UKMTO logged five new incidents on 16-17 December: a tanker sunk off Djibouti with four crew missing, two tankers hit near Basra, one hit leaving Hormuz and debris on ships at Fujairah. Iraq said drones hit tankers in its waters; Reuters reported three tankers struck near Fujairah.",
+      "body": "The attacks on shipping widened from one strait to three seas in two days. UKMTO's public log added warnings 249 to 253 on 16-17 December, after #248 east of Ras Al Khafji on the morning of 16 December.\n\nThe gravest is in the Gulf of Aden. UKMTO said a tanker sank after an unknown projectile struck it 33 nautical miles northeast of Djibouti at 13:37 UTC on 16 December, with multiple casualties. AFP reported that a passing yacht rescued 19 of its 23 crew and four are missing. Analysts said the ship was likely the Dominica-flagged tanker Lilac, owned by a Saudi family group, and that the attack fits the Houthi target profile; UKMTO named no attacker. In its 10 December assessment the Joint Maritime Information Center had recorded no corroborated attack on commercial shipping in the Red Sea since the Amzan off Yanbu on 24 August (gCaptain).\n\nIraq is now inside the target area. Drones hit two tankers loading petroleum products near Basra's port on 16 December, setting one ablaze, and a third tanker carrying Iraqi crude was targeted more than 185 km from Basra's ports; a drone had struck the Pure Point near Basra the day before. Baghdad called the attacks by unidentified drones a serious violation of its sovereignty and an attempt to disrupt oil exports (Reuters via Arab News). UKMTO logged time-late reports of a tanker struck near Basra (issued 16 December) and another south of Basra (issued 17 December).\n\nAt the Strait's exits the pattern continues. Reuters reported drones struck three tankers near Fujairah on 16 December, damaging the Ocean Loyalty and injuring a crew member; UKMTO classed the Fujairah reports as suspicious activity, with debris from unknown projectiles falling on decks. On 17 December UKMTO logged a tanker hit by a projectile while leaving the Strait of Hormuz, its crew safe. The same day as the Fujairah strikes, Iran's Guards Navy claimed four tankers on fire in the strait and declared a 'new phase of management' of the waterway; Reuters could not verify it, and Iran has repeatedly described similar incidents as ships hitting naval mines.\n\nThe operational read: projectile and drone strikes, not mines, are the confirmed threat, and they now reach the northern Gulf, the UAE's east coast and the Bab al-Mandeb approaches at once. No government has attributed the Basra or Djibouti attacks. Iraq is also squeezing Kataib Hezbollah: its army has surrounded the group's Jurf al-Sakhar base ahead of a Friday deadline, The New Arab reported.\n\nWhat to watch: who sank the Lilac and whether the missing crew are found; the source of the drones at Basra; any Houthi claim in the Gulf of Aden; whether Iranian forces move against US escorts, as an army general warned on 16 December."
     },
     {
       "lens": "EPIC FURY · DIPLOMATIC TRACK",
@@ -65,12 +65,12 @@
       "icon": "🎯",
       "color": "var(--c-green)",
       "arc": "cross-cutting",
-      "updated_at": "12/16/2026 · 04:49 EST",
+      "updated_at": "12/17/2026 · 04:41 EST",
       "confidence": "MODERATE",
-      "confidenceNote": "Scored on read primaries: UKMTO, Euronews, The New Arab, gCaptain, Al Jazeera, Kyiv Post, France 24, The Moscow Times, OFAC, Kyiv Independent, Times of Israel, BBC; sub-axes per RISK_METHODOLOGY v3.",
-      "title": "Iran's blockade-break order and Hormuz attacks push risk trend up at 66",
-      "summary": "Risk stays at 66 (Serious) and the trend turns Rising. UKMTO logged five ships hit in Hormuz in two days, Iran said it ordered forces to break the US blockade, and its Guards targeted a US base in Kuwait. No sub-axis crossed a band edge.",
-      "body": "The headline holds at 66: kinetic 75, great-power 70, WMD 60, alliance 60. The trend moves from Stable to Rising, because the window added a declared intent to fight the blockade and a jump in confirmed attacks, not just claims.\n\nKinetic holds at 75, the band for sustained state-on-state operations with a formal blockade in effect. UKMTO logged five merchant ships struck by projectiles in Hormuz on 13-14 December and a dhow incident with two missing. Iran's security chief said the armed forces have the first order to break the US blockade and will target US warships that come too close, and the Guards said they hit a US drone centre at Kuwait's Ali Al Salem base. A Russian missile attack on Kyiv killed at least seven, and Sudan's army says its drones killed 160 RSF fighters. The 80-plus band needs direct fire between major powers; Iranian fire on a US warship would be the first test of whether this conflict reaches it.\n\nGreat-power holds at 70. Putin addressed the US-hosted G20 by video and Lavrov attended; Trump and Xi met privately; Trump says Turkey settled its S-400 problem. This is signalling inside functioning channels, the middle of the band.\n\nWMD holds at 60, with pressure on the upper side. Putin says the Sarmat ICBM is on combat duty, and North Korea announced a nuclear-posture reset and then fired ballistic missiles. Neither named a use condition or a new deployment, which the 60-79 band's upper triggers require.\n\nAlliance holds at 60, the bottom of the fragmentation band. The EU and Britain sanctioned Russian hybrid actors and Iranian cyber units while the US extended a Sakhalin-2 licence the same day; NASAMS for Ukraine slipped to January and allied-paid Patriots remain held. Merz confronted Lavrov at the US-hosted summit. No ally broke with Washington on an operational commitment.\n\nWhat would move the score: Iranian fire on a US warship or escort (kinetic and great-power up); a confirmed Iranian strike with casualties in a Gulf host state; a North Korean long-range test or plenary doctrine naming use conditions (WMD up); the Russia-Ukraine holiday truces holding (kinetic down)."
+      "confidenceNote": "Scored on read primaries: UKMTO, Al Jazeera, gCaptain, Arab News (Reuters), BBC, France 24, Kyiv Independent, Kyiv Post, Politico; sub-axes per RISK_METHODOLOGY v3.",
+      "title": "Tanker sunk off Djibouti and Basra strikes keep risk at 66, rising",
+      "summary": "Risk stays at 66 (Serious) with a Rising trend. A tanker sank after a strike off Djibouti, drones hit tankers near Iraq's Basra port and Fujairah, and Israeli fire killed four UN peacekeepers in Syria. No sub-axis crossed a band edge.",
+      "body": "The headline holds at 66: kinetic 75, great-power 70, WMD 60, alliance 60. The trend stays Rising because the attacks on shipping spread to new waters in one day, while the Russia-Ukraine channel produced the largest prisoner exchange of the war and EU backing for Kyiv's accession.\n\nKinetic holds at 75, the band for sustained state-on-state operations with a formal blockade in effect. UKMTO logged a tanker sunk off Djibouti with four crew missing, tankers struck near Basra and leaving Hormuz, and debris on ships at Fujairah; Reuters reported three tankers hit near Fujairah. Iraq called the Basra drone attacks a violation of its sovereignty. Israeli artillery killed four Nepalese UN peacekeepers in southern Syria, which Israel called inadvertent. Russia launched 152 drones at Ukraine overnight and a Kharkiv attack killed at least three. The 80-plus band needs direct fire between major powers; none was reported.\n\nGreat-power holds at 70. The US-brokered exchange returned 2,004 prisoners and Trump expects 1,400 more by year-end, while the Kremlin rejected Zelensky's offer of online talks. The SCMP reports Trump signalled more chip exports to China at a dinner with Xi. These are signals inside working channels, the middle of the band.\n\nWMD holds at 60. Ukraine told the OSCE it found uranium in Russian missile debris, pending laboratory tests; no nuclear-armed state changed its posture or named a use condition.\n\nAlliance holds at 60, the bottom of the fragmentation band. EU leaders backed opening Ukraine's last accession clusters and Belgium and Canada joined Europe's Freyja interceptor project, a hedge against Patriot shortages. No ally broke with Washington on an operational commitment.\n\nWhat would move the score: Iranian fire on a US warship or escort, or a named state behind the Djibouti or Basra attacks (kinetic and great-power up); a confirmed Iranian strike with casualties in a Gulf host state; the holiday truces holding (kinetic down)."
     },
     {
       "lens": "EASTERN FRONT · WAR & CHANNELS",
@@ -89,72 +89,72 @@
     "kicker": "Epic Fury · Lead Development",
     "pillar": "iran",
     "salience": 1,
-    "updated_at": "12/16/2026 · 10:31 EST",
-    "title": "Iranian general warns of preemptive attacks on US ships enforcing blockade",
-    "summary": "An Iranian army general said on 16 December that preemptive operations against US vessels enforcing the blockade may come 'in the near future', and security chief Mohsen Rezaei said steps to break it are underway. UKMTO logged a tanker hit by a projectile in the northern Gulf, east of Saudi Arabia's Ras Al Khafji.",
+    "updated_at": "12/17/2026 · 04:41 EST",
+    "title": "Tanker sinks off Djibouti as drones hit tankers at Iraq's Basra port",
+    "summary": "A tanker sank after a projectile strike off Djibouti on 16 December with four crew missing, UKMTO and AFP reported. Drones hit two tankers loading near Basra and three near Fujairah, and UKMTO logged another tanker hit leaving Hormuz on 17 December. Iran's Guards claimed four tankers ablaze and declared a 'new phase' of control.",
     "facts": [
-      "16 Dec: An Iranian army general says preemptive operations against US vessels may come soon.",
-      "16 Dec: UKMTO logs a tanker hit by a projectile east of Ras Al Khafji.",
-      "15 Dec: Qatar's prime minister discusses de-escalation with Trump at the G20.",
-      "14 Dec: Rezaei says the armed forces have the first order to break the US blockade.",
-      "13-14 Dec: UKMTO logs five ships struck in the Strait of Hormuz.",
-      "14 Dec: Kuwait meets a drone attack; Iran's Guards say they targeted Ali Al Salem air base."
+      "16 Dec: A tanker sinks after a projectile strike off Djibouti; four crew missing.",
+      "16 Dec: Drones hit two tankers loading near Iraq's Basra port; Baghdad calls it a sovereignty violation.",
+      "16 Dec: Drones strike three tankers near Fujairah, damaging the Ocean Loyalty.",
+      "16 Dec: Iran's Guards Navy claims four tankers on fire and declares a 'new phase of management' of Hormuz.",
+      "17 Dec: UKMTO logs a tanker struck leaving the Strait of Hormuz.",
+      "16 Dec: Canada's intelligence chief says Toronto attacks bear the hallmarks of Iranian tradecraft."
     ],
-    "changed": "Brig. Gen. Ahmadreza Pourdastan, who heads the army's strategic studies centre, said 'the blockade must be broken, and we have taken the initial steps'. Rezaei wrote late on 15 December that steps were 'already underway'; on 14 December he said forces would target US warships that come too close. UKMTO's 16 December entry gave no ship name or attacker. Qatar's prime minister discussed de-escalation with Trump at the G20, and Doha says its mediation continues. Inside Iran, schools and factories are closing under a winter gas shortage, the New York Times reports.",
-    "watch": "Whether Iranian forces act against US warships or escorted ships; the name and flag of the tanker hit east of Ras Al Khafji and any Saudi or Kuwaiti statement; new UKMTO entries in Hormuz and the Gulf; a US response to the 14 December Kuwait attack; whether Qatar's mediation produces talks; Iran's 1 January ban on ships calling at Israeli ports."
+    "changed": "The attacks spread across three seas in a day. Baghdad called the drone strikes on tankers in its waters a serious violation of its sovereignty; the attackers are unidentified. Analysts said the sunk tanker was likely the Lilac and that the strike fits the Houthi target profile; no attacker has been named. Reuters could not verify the Guards' claim of four tankers on fire. Canada's intelligence chief said Toronto shootings at synagogues and the US consulate bear the hallmarks of Iranian tradecraft.",
+    "watch": "Who sank the tanker off Djibouti and the fate of the missing crew; who is flying drones at tankers off Basra; new UKMTO entries in Hormuz, the Gulf and the Gulf of Aden; whether Iranian forces act against US warships, as an Iranian general warned; Iraq's Friday deadline for Kataib Hezbollah at Jurf al-Sakhar."
   },
   "brics_lead": {
     "kicker": "US-BRICS Rivalry · Lead Development",
     "pillar": "brics",
     "salience": 3,
-    "updated_at": "12/16/2026 · 10:31 EST",
-    "title": "Erdogan says Turkey is in talks to sell its S-400s to Indonesia",
-    "summary": "Erdogan said Turkey has held talks with Indonesia on selling its Russian-made S-400s and is consulting Moscow, after Trump said Turkey qualifies for F-35s. North Korea fired at least one close-range ballistic missile toward the Yellow Sea on 16 December, a day after announcing a nuclear-posture reset.",
-    "changed": "Macron rebuked Trump's view that Putin, not Zelensky, wants a deal, and Europe's Freyja interceptor project aims to cut reliance on US Patriots. Lithuania's foreign minister said Russian intelligence tried to organise false-flag operations from Kaliningrad. Taiwan's security bureau flagged 47 GEODNET receivers near military bases. Russia's state pollster is asking a closed panel whether nuclear use to win in Ukraine is permissible, The Moscow Times reported. The EU's cyber agency warned of rising AI-driven attacks over the holidays.",
-    "watch": "Whether Ankara confirms an S-400 transfer agreement; North Korea's year-end plenary on its nuclear posture; a US readout of the Trump-Xi meeting; the EU's 22nd sanctions package; any Kaliningrad deployment Russia announces.",
+    "updated_at": "12/17/2026 · 04:41 EST",
+    "title": "Trump signalled openness to more chip exports to China, SCMP reports",
+    "summary": "Trump signalled at a private dinner with Xi during the G20 that Washington was open to expanding chip exports to China, the South China Morning Post reported. China expelled a US-indicted bombing suspect to the FBI, and a former US Marine accused of training Chinese pilots was extradited from Australia.",
+    "changed": "Lee Jae-myung meets Trump at Mar-a-Lago on 18 December; Seoul wants faster security talks, including on nuclear-powered submarines. The US and India said talks on an interim trade deal reached 'substantial conclusion'. Belgium and Canada joined Europe's Freyja interceptor project. A Latvian court jailed a security guard for spying for Russia, and a Dutch paper reported a secret European network hacking Russian systems for Ukraine.",
+    "watch": "Any US statement on chip exports after the Xi dinner; the Lee-Trump summit on 18 December; North Korea's year-end plenary; the date of the next US-China tariff truce talks; Hungary and Slovakia on Ukraine's accession clusters.",
     "lenses": [
       {
         "label": "Bilateral US-China",
-        "oneline": "Trump and Xi met in Florida during the G20; Taiwan's security bureau flagged GEODNET receivers near about 70 military bases."
+        "oneline": "SCMP: Trump signalled openness to more chip exports at a dinner with Xi; China expelled a MacDill bombing suspect to the FBI."
       },
       {
         "label": "BRICS bloc",
-        "oneline": "Putin told the G20 by video the war is not an invasion; closing the summit, Trump said he believes Putin wants a deal."
+        "oneline": "The US and India say interim trade talks reached 'substantial conclusion', with India reportedly pledging about $500 billion of US purchases."
       },
       {
         "label": "CRINK",
-        "oneline": "North Korea fired at least one close-range ballistic missile toward the Yellow Sea on 16 December after its posture 'reset'."
+        "oneline": "No new operational step in the window; North Korea's 16 December close-range launch followed its nuclear-posture reset."
       },
       {
         "label": "Allies Cohesion",
-        "oneline": "Erdogan says Turkey is talking to Indonesia about its S-400s; Macron rebuked Trump over which side wants peace."
+        "oneline": "Belgium and Canada joined the Freyja interceptor project; EU leaders backed Ukraine's last accession clusters; Lee meets Trump on 18 December."
       }
     ],
     "facts": [
-      "16 Dec: Erdogan says Turkey held talks with Indonesia on selling its S-400s.",
-      "16 Dec: North Korea fires at least one close-range ballistic missile toward the Yellow Sea.",
-      "16 Dec: Macron says Ukraine is the country that wants peace.",
-      "16 Dec: Lithuania says Russian intelligence tried to organise false-flag operations from Kaliningrad.",
-      "16 Dec: Taiwan's security bureau flags GEODNET receivers near military bases.",
-      "15 Dec: North Korea announces a reset of its nuclear posture."
+      "15 Dec: SCMP reports Trump signalled openness to expanding chip exports at a dinner with Xi.",
+      "16 Dec: The Justice Department says China expelled a MacDill bombing suspect to the FBI.",
+      "17 Dec: A former US Marine accused of training Chinese pilots is extradited from Australia.",
+      "14 Dec: The US and India say interim trade talks reached substantial conclusion.",
+      "16 Dec: Belgium and Canada join the Freyja interceptor project.",
+      "16 Dec: A Latvian court jails a security guard for spying for Russia."
     ]
   },
   "ukraine_lead": {
     "kicker": "Russia-Ukraine · Lead Development",
     "pillar": "ukraine",
     "salience": 2,
-    "updated_at": "12/16/2026 · 10:31 EST",
-    "title": "Prisoner swap reaches 1,002 each; Trump doubts Zelensky wants a deal",
-    "summary": "Russia and Ukraine exchanged 502 more prisoners each on 16 December, bringing the swap in Belarus to 1,002 per side, with US envoys present. Closing the G20, Trump said he believes Putin wants a deal and Zelensky does not; Zelensky told Reuters he would step aside if Russia stopped the war.",
+    "updated_at": "12/17/2026 · 04:41 EST",
+    "title": "EU leaders back opening Ukraine's last accession clusters by year-end",
+    "summary": "EU leaders said on 16 December they support opening the remaining clusters of Ukraine's and Moldova's membership talks by the end of the year; Hungary and Slovakia are the last holdouts. Trump said 1,400 more prisoners should be freed before year-end, while Russia launched 152 drones overnight and strikes killed people in Kharkiv and Zaporizhzhia.",
     "facts": [
-      "16 Dec: Russia and Ukraine exchange 502 prisoners each, 1,002 per side over two days.",
-      "15 Dec: Trump says he believes Putin wants a deal and Zelensky does not.",
-      "15 Dec: Zelensky tells Reuters he would step aside if Russia stopped the war.",
-      "16 Dec: Macron hosts an 11-country meeting on the Freyja missile interceptor.",
-      "16 Dec: Ukraine's General Staff says it hit the Perm gunpowder plant.",
-      "15 Dec: A Russian ballistic missile attack on Kyiv kills at least seven."
+      "16 Dec: EU leaders back opening Ukraine's remaining accession clusters by year-end.",
+      "17 Dec: Trump says 1,400 more prisoners are expected to be released before year-end.",
+      "16 Dec: Peskov questions Zelensky's offer of online talks; Zelensky calls Trump's claim 'nonsense'.",
+      "16 Dec: Belgium and Canada join the Freyja interceptor project.",
+      "17 Dec: Russia launches 152 drones overnight; one killed in Zaporizhzhia.",
+      "16 Dec: Ukraine tells the OSCE it found uranium in Russian missile debris."
     ],
-    "changed": "Witkoff and Kushner joined four-way talks with Belarus at the Novaya Guta crossing; Arakhamia said another exchange of about 700 was agreed in principle by year-end. In Paris Macron said 'If there is one country that wants peace, it is Ukraine' as an 11-country coalition met on Freyja, a European alternative to Patriot interceptors. Russia fired 140 drones and ballistic missiles overnight; a strike killed three in Kropyvnytskyi. Ukraine's General Staff says it hit the Perm gunpowder plant, 1,500 km from the border.",
-    "watch": "The next stage of the exchange and whether the 24-25 December truce holds; Zelensky in Brussels on 17 December and the EU summit; the EU's written vote on the 22nd sanctions package; any Russian answer to Zelensky's offer to step aside; Lithuania's warning of Russian false-flag plans from Kaliningrad."
+    "changed": "Costa said the bloc is 'now on track' to open all clusters this year. Zelensky called Trump's claim that Putin wants peace and he does not 'nonsense'; Peskov questioned his offer of online talks and repeated the invitation to Moscow. Belgium and Canada joined the Freyja interceptor project. A Kharkiv attack killed at least three, by the governor's count. Ryazan's governor reported five injured in a drone attack. Ukraine told the OSCE it found uranium in Russian missile debris, pending lab tests.",
+    "watch": "Hungary and Slovakia's decision on the clusters; the date of the next prisoner exchange; whether the 24-25 December truce window holds; the EU's 22nd sanctions package, due by written procedure; laboratory results on the uranium Ukraine reported."
   }
 }

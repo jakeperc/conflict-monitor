@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "A tanker was hit east of Ras Al Khafji on 16 December after five Hormuz strikes; an Iranian general warned of preemptive attacks on US ships."
+      "currentLabel": "A tanker sank after a strike off Djibouti, drones hit tankers near Basra and Fujairah, and Israeli fire killed four UN peacekeepers in Syria."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "US envoys joined border talks during a 1,002-each prisoner swap; Trump said Putin wants a deal and Zelensky does not, and Macron rebuked him."
+      "currentLabel": "The US-brokered exchange returned 2,004 prisoners and Trump expects 1,400 more; the Kremlin rejected Zelensky's offer of online talks."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "North Korea fired a close-range ballistic missile after its posture reset; Russia's state pollster is asking about nuclear use. No use condition was named."
+      "currentLabel": "Ukraine says it found uranium in Russian missile debris, pending lab tests; no nuclear-armed state changed its posture or named a use condition."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Macron rebuked Trump over who wants peace as Europe pushed a Patriot alternative; Erdogan says Turkey is talking to Indonesia about its S-400s."
+      "currentLabel": "EU leaders backed Ukraine's last accession clusters and Belgium and Canada joined Europe's Freyja interceptor project; no ally broke with Washington."
     }
   ]
 }

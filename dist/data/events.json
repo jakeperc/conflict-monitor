@@ -72226,6 +72226,44 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-14-the-us-and-india-said-on",
+    "event_date": "2026-12-14",
+    "source_time": null,
+    "headline": "The US and India said on 14 December, on the sidelines of the Miami G20, that they had 'reached substantial conclusion' in talks on an interim trade agreement; India reportedly pledged to buy about $500 billion of US goods, including energy, and the deal still needs signing and domestic approval.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Foreign Policy",
+        "url": "https://foreignpolicy.com/2026/12/16/us-india-trade-deal-modi-trump-g20-summit/",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here",
+        "published_date": "2026-12-15"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "india",
+      "trade",
+      "g20"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
     "id": "2026-12-15-ukraine-brought-home-500-soldiers-on",
     "event_date": "2026-12-15",
     "source_time": null,
@@ -72494,12 +72532,17 @@
     "id": "2026-12-15-trump-and-xi-jinping-met-in",
     "event_date": "2026-12-15",
     "source_time": null,
-    "headline": "Trump and Xi Jinping met in Florida during the G20 summit, and Chinese state media said they exchanged views on Japan and the Korean peninsula, among other things, Euronews reported on 16 December.",
+    "headline": "Trump and Xi Jinping met in Florida during the G20 summit, and Chinese state media said they exchanged views on Japan and the Korean peninsula, among other things, Euronews reported on 16 December; the South China Morning Post reported that during a private dinner of more than two and a half hours Trump signalled Washington was open to expanding chip exports to China.",
     "body": "",
     "sources": [
       {
         "name": "Euronews",
         "url": "https://www.euronews.com/2026/12/16/north-korea-fires-at-least-one-unidentified-projectile-into-sea-seouls-military-says",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3378238/ai-table-trump-and-xi-sit-down-private-dinner-g20-ends",
         "published_date": "2026-12-16"
       }
     ],
@@ -72877,6 +72920,80 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-15-dutch-military-intelligence-and-cyber-command",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "Dutch military intelligence and cyber command hackers disrupt Russian systems at Ukraine's request as part of a secret European intelligence network codenamed Legoland, the Dutch daily de Volkskrant reported on 15 December; the countries involved will not comment, and the Dutch defence ministry went to court to block parts of the story before settling, Euromaidan Press reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Euromaidan Press",
+        "url": "https://euromaidanpress.com/2026/12/16/legoland-secret-european-spy-network-goes-after-russias-war-machine-dutch-paper-reports/",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "cyber-infrastructure",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "gray-zone",
+      "cyber",
+      "netherlands"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-a-tanker-sank-after-an-unknown",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "A tanker sank after an unknown projectile struck it 33 nautical miles northeast of Djibouti in the Gulf of Aden on 16 December, causing multiple casualties, UKMTO said; AFP reported 19 of its 23 crew rescued and four missing. Analysts said the ship was likely the Dominica-flagged tanker Lilac and that the attack fits the Houthi target profile; UKMTO named no attacker.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-17"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "red-sea-shipping",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "gulf-of-aden",
+      "shipping",
+      "ukmto",
+      "tanker",
+      "houthi"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-16-the-saudiled-coalition-said-its-air",
     "event_date": "2026-12-16",
     "source_time": null,
@@ -73082,7 +73199,7 @@
     "id": "2026-12-16-israels-military-said-an-artillery-shell",
     "event_date": "2026-12-16",
     "source_time": null,
-    "headline": "Israel's military said an artillery shell 'that deviated from its path' hit a UN facility in the Israeli-held buffer zone in southern Syria on 16 December and that it 'regrets the unintended hit'; Hebrew media reported two people killed and 15 injured.",
+    "headline": "Israeli artillery fire hit a UN Disengagement Observer Force position in the Mount Hermon area of southern Syria on 16 December, killing four Nepalese peacekeepers, the UN said; the UN secretary-general earlier said 12 were wounded. Israel's military said it 'inadvertently struck a UN facility' and announced an investigation, and Prime Minister Eisenkot's office expressed 'deep regret'.",
     "body": "",
     "sources": [
       {
@@ -73094,11 +73211,21 @@
         "name": "Times of Israel",
         "url": "https://www.timesofisrael.com/liveblog-december-16-2026/",
         "published_date": "2026-12-16"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage",
+        "published_date": "2026-12-17"
       }
     ],
-    "severity": 2,
-    "confidence": "medium",
-    "status": "reported",
+    "severity": 3,
+    "confidence": "high",
+    "status": "confirmed",
     "theaters": [
       "israel-lebanon-gaza"
     ],
@@ -73572,5 +73699,763 @@
     "chapter_label": null,
     "chapter_kicker": null,
     "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-drones-hit-two-oil-tankers-loading",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Drones hit two oil tankers loading near Iraq's Basra port on 16 December, setting one ablaze, and a third tanker carrying Iraqi crude was targeted more than 185 km from Basra's ports, Iraqi officials told Reuters; Baghdad called the attacks by unidentified drones a serious violation of its sovereignty. A drone had struck the tanker Pure Point near Basra on 15 December, causing minor damage.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-3016714",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/energy/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns-3016796",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "iraq",
+      "basra",
+      "tanker",
+      "shipping"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-drones-struck-three-tankers-near-fujairah",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Drones struck three tankers near Fujairah, one of two key ship-to-ship transfer sites for Gulf oil exports, on 16 December, damaging the Marshall Islands-flagged Ocean Loyalty and injuring one of its crew, Reuters reported; UKMTO logged vessels at the Fujairah anchorage reporting debris from unknown projectiles falling on their decks and causing minor damage.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/energy/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns-3016796",
+        "published_date": "2026-12-17"
+      },
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "uae",
+      "fujairah",
+      "tanker",
+      "shipping"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-irans-revolutionary-guards-navy-said-on",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Iran's Revolutionary Guards Navy said on 16 December that four oil tankers were on fire in the Strait of Hormuz and declared a 'new phase of management' of the waterway; Reuters could not independently verify the report, and Iran has repeatedly announced similar incidents, saying ships had hit naval mines.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/energy/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns-3016796",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "hormuz",
+      "irgc",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-canadas-intelligence-chief-dan-rogers-said",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Canada's intelligence chief Dan Rogers said on 16 December that drive-by shootings targeting synagogues, Jewish businesses and the US consulate in Toronto 'bear the hallmarks of Iranian tradecraft', and that an individual working for Iran's intelligence ministry was stopped from alleged plans for lethal attacks; Prime Minister Carney said Canada would 'hold Iran, the Islamic Regime to account'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "canada",
+      "iran",
+      "gray-zone",
+      "transnational-repression"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-hezbollah-said-on-16-december-that",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Hezbollah said on 16 December that any military force deployed to Lebanon outside UN Security Council Resolution 1701 would be 'an occupation force rejected by our people', and rejected 'in full and in detail' a US-proposed Lebanon Sovereignty Initiative that seeks international backing for disarming non-state groups.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/hezbollah-rejects-us-led-lebanon-initiative-warns-it-would-be-considered-an-occupation-3016757",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "hezbollah",
+      "lebanon",
+      "us"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-eu-leaders-at-the-european-council",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "EU leaders at the European Council on 16 December 'expressed their support for opening the remaining clusters for Ukraine and Moldova by the end of the year', and Council President Antonio Costa said the bloc is 'now on track' to open them; Hungary and Slovakia are the last holdouts, the Kyiv Independent reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/",
+        "published_date": "2026-12-17"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/polish-pm-tusk-pledges-to-get-slovakia-hungary-to-drop-eu-membership-veto-for-ukraine-moldova/",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "eu",
+      "accession",
+      "hungary",
+      "slovakia"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-16-kremlin-spokesman-dmitry-peskov-questioned-zelenskys",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Kremlin spokesman Dmitry Peskov questioned Zelensky's offer of online peace talks on 16 December and repeated Moscow's invitation for him to come to the Russian capital; Zelensky said Trump's claim that Putin wants the war to end while he does not is 'nonsense', and told BFMTV that Russia, Ukraine and Belarus could not host a meeting with Putin but neutral states could.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93171",
+        "published_date": "2026-12-16"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/",
+        "published_date": "2026-12-17"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93184",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "diplomacy",
+      "kremlin",
+      "zelensky"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-russian-attacks-on-kharkiv-on-16",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Russian attacks on Kharkiv on 16 December killed three people and injured nine, Kyiv Post reported citing emergency services and Governor Oleh Syniehubov; a man was pulled alive from a destroyed production and warehouse facility after more than 21 hours. The Kyiv Independent reported at least four killed and more than 20 injured.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93212",
+        "published_date": "2026-12-17"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "kharkiv",
+      "strike",
+      "civilians"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-ukraines-envoy-yurii-vitrenko-told-the",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Ukraine's envoy Yurii Vitrenko told the OSCE Forum for Security Co-operation on 16 December that preliminary examinations found uranium-238 and uranium-235 in fragments of a Russian drone and an R-60 air-to-air missile recovered near Taranske, Sumy region, on 20 November; laboratory analysis of soil samples is still under way.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93187",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "uranium",
+      "osce",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-belgium-and-canada-joined-project-freyja",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Belgium and Canada joined Project Freyja, the anti-ballistic missile coalition building a European alternative to Patriot, Macron and Zelensky announced in Paris on 16 December; Denmark will host the operational centre, and a first trial is scheduled for early 2027.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Politico",
+        "url": "https://www.politico.eu/article/belgium-canada-join-multinational-missile-shield-project/",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "freyja",
+      "air-defence",
+      "nato"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-16-a-riga-court-jailed-security-guard",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "A Riga court jailed security guard Igors Andrejevs for eight years and ten months on 16 December for spying for Russia; prosecutors said he gathered information on Latvia's border infrastructure, armed forces and foreign military personnel training there and passed it to the FSB and a pro-Kremlin Telegram channel. He denied knowingly passing information to Russia.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "gray-zone",
+      "espionage",
+      "latvia",
+      "fsb"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-16-the-pentagon-declined-on-16-december",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "The Pentagon declined on 16 December to deny reports, first by NBC News citing US officials, that it plans to move hundreds of troops to the Guantanamo Bay naval base for training over the next few weeks; at the G20 Trump said 'something's going to happen with Cuba over the next two years'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "guantanamo",
+      "us-military"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-china-expelled-alen-zheng-a-florida",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "China expelled Alen Zheng, a Florida man indicted over a failed bomb attack at MacDill Air Force Base in March who had fled to China, and the FBI arrested him on 11 December, the Justice Department announced on 16 December; FBI Director Patel thanked 'our partners'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Military Times",
+        "url": "https://www.militarytimes.com/news/your-military/2026/12/16/fbi-arrests-florida-man-for-attempted-macdill-bombing-after-he-fled-to-china/",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "fbi",
+      "china",
+      "law-enforcement"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-17-ukmto-logged-three-more-tankers-struck",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "UKMTO logged three more tankers struck by unknown projectiles: a time-late report of one near the port of Basra (issued 16 December), one hit while transiting outbound through the Strait of Hormuz on 17 December with all crew safe, and a time-late report of one south of Basra (issued 17 December), crew safe and the ship's status unconfirmed.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "iraq",
+      "ukmto",
+      "tanker"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-iraqs-army-has-surrounded-kataib-hezbollahs",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "Iraq's army has surrounded Kataib Hezbollah's base at Jurf al-Sakhar and could launch an operation if the group misses a Friday deadline, The New Arab reported on 17 December; an Iraqi military official said some fighters had left individually for government camps while hundreds remain inside.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/iraqi-forces-encircle-kataib-hezbollah-base-deadline-nears",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iraq",
+      "kataib-hezbollah",
+      "pmf"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-powerful-explosions-shook-sanaa-and-intense",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "Powerful explosions shook Sanaa and intense air raids hit Houthi-held areas of Yemen, including Taiz province, the Red Sea port of Mocha, Ibb and areas towards Saada, Al Jazeera's correspondent in Taiz reported on 17 December; local sources reported several casualties from a strike in al-Sayyani district, and fighting continued on the Marib, al-Jawf, Lahij and Taiz fronts.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "yemen",
+      "houthi",
+      "air-strikes",
+      "taiz"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-the-us-house-of-representatives-rejected",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "The US House of Representatives rejected the $1.15 trillion National Defense Authorization Act for a third time, by 205 votes to 216, amid calls for transparency over the war on Iran, Al Jazeera reported on 17 December; it said the row over Iran war funding could block the bill's passage for the first time in 65 years.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "us-congress",
+      "ndaa",
+      "war-funding"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-global-coal-use-is-set-to",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "Global coal use is set to reach a record 8.9 billion tonnes in 2026, driven by the US-Iran war as soaring gas prices pushed countries back to coal, the International Energy Agency said on 17 December; 'Without the conflict in the Middle East, global coal demand would have decreased slightly in 2026,' said Shinichi Kihara, its director of energy markets and security.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "markets-risk-transmission",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iea",
+      "coal",
+      "energy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-trump-said-on-17-december-that",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "Trump said on 17 December that 2,004 Ukrainian and Russian prisoners had returned home over two days and that another 1,400 were expected to be released before the end of the year, thanking Putin and Zelensky for cooperating on the exchange.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93201",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "prisoner-exchange",
+      "us"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-russia-launched-152-strike-drones-including",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "Russia launched 152 strike drones, including decoys, at Ukraine overnight into 17 December, and 105 were intercepted or suppressed, Ukraine's air force said in a preliminary count; strikes on Zaporizhzhia killed one person and injured at least 23, including two children, regional officials said.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93192",
+        "published_date": "2026-12-17"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93212",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "drones",
+      "zaporizhzhia",
+      "strike"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-ryazans-governor-pavel-malkov-said-a",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "Ryazan's governor Pavel Malkov said a massive drone attack early on 17 December injured five people and set a residential building and an industrial facility on fire; the Russian outlet Astra, citing open-source analysis, said the strike appeared to hit a power substation feeding a rail line.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/fires-burn-in-ryazan-after-ukrainian-forces-launch-drone-strikes/",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ryazan",
+      "deep-strike",
+      "drones"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-former-us-marine-pilot-daniel-duggan",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "Former US Marine pilot Daniel Duggan, accused of training Chinese military pilots to land on aircraft carriers while working for a South African flight school, was extradited from Australia to the United States after dropping a final appeal, his wife said on 17 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "gray-zone",
+      "extradition",
+      "pla"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-17-south-koreas-new-foreign-minister-lim",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "South Korea's new foreign minister Lim Woong-soon said on 17 December he expects President Lee's summit with Trump at Mar-a-Lago, due on 18 December, to speed up security talks, including on South Korea's push for nuclear-powered submarines.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261217002652315",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "south-korea",
+      "summit",
+      "nuclear-submarines"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
   }
 ]

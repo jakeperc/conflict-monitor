@@ -204,9 +204,9 @@
       "risk": 50,
       "level": "HIGH",
       "alignment": "neutral",
-      "note": "Drones hit tankers loading near Basra on 15-16 December, which Baghdad called a sovereignty violation; its army has surrounded Kataib Hezbollah's Jurf al-Sakhar base.",
-      "details": "Iraq is under attack at sea while it moves against Kataib Hezbollah at home. Drones hit two oil tankers loading near Basra's port on 16 December, setting one ablaze, and a third tanker carrying Iraqi crude was targeted more than 185 km from Basra's ports; a drone struck the tanker Pure Point near Basra on 15 December. The government called the attacks by unidentified drones a serious violation of Iraq's sovereignty and an attempt to disrupt oil exports (Reuters via Arab News). UKMTO logged time-late reports of tankers struck near and south of Basra.\n\nOn 16 December Prime Minister al-Zaidi ordered three Kataib Hezbollah-linked PMF brigades to disband and move to camps within 72 hours after the group refused to leave Jurf al-Sakhar (Al Jazeera). By 17 December the army had surrounded the base ahead of a Friday deadline; an Iraqi military official said some fighters had left individually while hundreds remain (The New Arab). On 12 December Iraq denied seeking Russian S-400 air defences.",
-      "as_of": "2026-12-17"
+      "note": "Its forces took Kataib Hezbollah's Jurf al-Sakhar stronghold without a fight on 17-18 December; drones hit tankers off Basra on 15-16 December.",
+      "details": "Iraq has reasserted state control over Kataib Hezbollah's main base while its oil exports come under attack at sea. After Prime Minister al-Zaidi ordered three Kataib Hezbollah-linked PMF brigades to disband, the army surrounded Jurf al-Sakhar; the group's fighters began withdrawing on 17 December without confrontation, leaving weapons behind, and counter-terrorism forces seized 181 of its drones in raids near Baghdad (The New Arab). On 18 December al-Zaidi visited the town, held by the group for 12 years, and said there is 'no place for armed groups' in Iraq (Al Jazeera).\n\nAt sea, drones hit two tankers loading near Basra's port on 16 December, setting one ablaze, and a third tanker carrying Iraqi crude was targeted more than 185 km from Basra's ports; the tanker Pure Point was struck near Basra on 15 December. Baghdad called the attacks by unidentified drones a serious violation of its sovereignty (Reuters via Arab News). On 12 December Iraq denied seeking Russian S-400 air defences.",
+      "as_of": "2026-12-18"
     },
     {
       "name": "Kuwait",
@@ -255,9 +255,9 @@
       "risk": 28,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-11",
-      "note": "Deployed Type-25 hypersonic glide missiles at Camp Kamifurano in Hokkaido on 11 December, its second counterstrike base, despite Russian threats of countermeasures.",
-      "details": "Japan is adding long-range firepower on its northern flank. On 11 December it deployed Type-25 hypersonic glide missiles at Camp Kamifurano in central Hokkaido with a new unit of 90 personnel, its second base with the weapon after Camp Fuji in March; a third is planned at Camp Ebino by March 2027 (USNI News; SCMP). Russia's foreign ministry had protested the plan on 8 December, calling it 'absolutely unacceptable' and warning of countermeasures (The Moscow Times). Tokyo says the missiles target no one; analysts expect more Russian drills near Japanese territory."
+      "as_of": "2026-12-18",
+      "note": "Its cabinet approved an overhaul of its three security documents a year early on 18 December; China told Tokyo to 'stop crossing the line'.",
+      "details": "Japan is adding long-range firepower on its northern flank. On 11 December it deployed Type-25 hypersonic glide missiles at Camp Kamifurano in central Hokkaido with a new unit of 90 personnel, its second base with the weapon after Camp Fuji in March; a third is planned at Camp Ebino by March 2027 (USNI News; SCMP). Russia's foreign ministry had protested the plan on 8 December, calling it 'absolutely unacceptable' and warning of countermeasures (The Moscow Times). Tokyo says the missiles target no one; analysts expect more Russian drills near Japanese territory.\n\nOn 18 December Japan's cabinet approved a sweeping overhaul of its three key security documents a year ahead of schedule; Prime Minister Sanae Takaichi said Japan will 'substantially boost' its overall national power (The Japan Times). The same day China told Japan to 'stop crossing the line' after Tokyo signed an economic framework agreement with Taiwan (DW), and the Bank of Japan raised its policy rate to 1.5%, saying the situation in the Middle East had weighed on the economy."
     },
     {
       "name": "Romania",
@@ -265,9 +265,9 @@
       "risk": 36,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-13",
-      "note": "Is in talks to host German missile-tracking radars whose data would reach Ukraine via NATO, the FT reported on 11 December; Bucharest has not commented.",
-      "details": "Romania is being drawn further into air defence on NATO's eastern flank. The Financial Times reported on 11 December that Germany is negotiating with Poland and Romania to deploy missile-tracking radars operated by contractor staff, with data passed through NATO to Ukraine; Romania's defence ministry declined to comment (Kyiv Post).\n\nOn 7 December Foreign Minister Dan Neculaescu called Russia's demand that NATO forces leave Central and Eastern Europe 'unacceptable', saying hosting allied forces is a sovereign decision. Romania's coast is where the Black Sea war kills sailors: the cargo ship Khoryv sank after a drone strike about 13 nautical miles off Constanta on 23 October."
+      "as_of": "2026-12-17",
+      "note": "Its defence ministry said on 17 December it foiled multiple Russian-coordinated sabotage attempts since late November, including against the Mihail Kogalniceanu air base.",
+      "details": "Romania is now a declared target of Russian sabotage on NATO's eastern flank. Its defence ministry said on 17 December that it had foiled multiple sabotage attempts coordinated by Russia since late November, aimed at the Mihail Kogalniceanu air base, drone and explosives makers and energy sites in Bucharest and three counties; the plotters recruited foreigners on Telegram and paid them in cryptocurrency, and the ministry said the risk remains high. No arrests were announced, and Russia denies waging hybrid warfare (Al Jazeera).\n\nThe Financial Times reported on 11 December that Germany is negotiating with Poland and Romania to deploy missile-tracking radars whose data would pass through NATO to Ukraine. On 7 December Foreign Minister Dan Neculaescu called Russia's demand that NATO forces leave Central and Eastern Europe 'unacceptable'. Romania's coast is where the Black Sea war kills sailors: the cargo ship Khoryv sank after a drone strike about 13 nautical miles off Constanta on 23 October."
     },
     {
       "name": "South Korea",
@@ -453,8 +453,8 @@
       "name": "Russia",
       "flag": "🇷🇺",
       "goal": "Absorb strikes on export infrastructure without acknowledging damage, while keeping the war's economic pressure pointed at Ukraine through winter.",
-      "move": "Putin addressed the G20 by video as Russia swapped 500 prisoners, set holiday truce dates and struck Kyiv with ballistic missiles.",
-      "as_of": "2026-12-15",
+      "move": "Putin ordered infrastructure for more troops near NATO's newest members on 17 December; the Kremlin said its holiday ceasefires will cover the Black Sea.",
+      "as_of": "2026-12-17",
       "details": "Putin told the G20 on 14 December the war is not an 'invasion' (Al Jazeera). Russia's defence ministry set truces from 24 December (to 00:01 on 26 December), 31 December-2 January and 6-8 January. The first 500-for-500 stage of a 1,702-each exchange took place on 15 December, and a Russian missile attack on Kyiv killed at least seven that evening (Kyiv Post). Putin says the Sarmat ICBM is on combat duty.",
       "color": "var(--c-ukraine-war)"
     },
@@ -633,9 +633,9 @@
       "name": "Iran",
       "start": "2026-02-28",
       "threat": 88,
-      "status": "UKMTO logged a tanker hit leaving Hormuz on 17 December and tankers struck near Basra; Iran's Guards declared a 'new phase of management' of the strait.",
+      "status": "UKMTO logged another tanker struck in Hormuz on 17 December; Iran's Guards claim mine strikes near Khasab and warn ship-to-ship transfer vessels.",
       "color": "var(--c-iran)",
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18"
     },
     {
       "flag": "🇱🇧",
@@ -651,18 +651,18 @@
       "name": "Yemen",
       "start": "2026-02-28",
       "threat": 85,
-      "status": "Fighting continues around besieged Taiz; a tanker sank after a strike off nearby Djibouti on 16 December, which analysts say fits the Houthi target profile.",
+      "status": "Fighting continues southeast of besieged Taiz. A tanker struck off nearby Djibouti on 16 December did not sink, UKMTO says; no one has claimed it.",
       "color": "#eab308",
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18"
     },
     {
       "flag": "🇺🇦",
       "name": "Ukraine",
       "start": "2022-02-24",
       "threat": 72,
-      "status": "Russia and Ukraine swapped 1,002 prisoners each on 15-16 December; a Russian strike killed three in Kropyvnytskyi, and Ukraine says it hit a Perm gunpowder plant.",
+      "status": "Russia says Ukraine attacked the Crimean Bridge overnight into 18 December; the EU opened Ukraine's last accession clusters the same day.",
       "color": "#fb923c",
-      "as_of": "2026-12-16"
+      "as_of": "2026-12-18"
     },
     {
       "flag": "🇸🇩",

@@ -72954,7 +72954,7 @@
     "id": "2026-12-16-a-tanker-sank-after-an-unknown",
     "event_date": "2026-12-16",
     "source_time": null,
-    "headline": "A tanker sank after an unknown projectile struck it 33 nautical miles northeast of Djibouti in the Gulf of Aden on 16 December, causing multiple casualties, UKMTO said; AFP reported 19 of its 23 crew rescued and four missing. Analysts said the ship was likely the Dominica-flagged tanker Lilac and that the attack fits the Houthi target profile; UKMTO named no attacker.",
+    "headline": "An unknown projectile struck a tanker 33 nautical miles northeast of Djibouti on 16 December, UKMTO said; Djibouti's government identifies it as the Dominica-flagged Lilac. UKMTO first reported a sinking, then said on 17 December the tanker had not sunk and was still on fire, with four crew missing. Djibouti says seven of 26 aboard are missing and the fire's cause is unknown; India says it was attacked. No one has claimed it.",
     "body": "",
     "sources": [
       {
@@ -72971,11 +72971,26 @@
         "name": "gCaptain",
         "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
         "published_date": "2026-12-16"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o",
+        "published_date": "2026-12-17"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti/",
+        "published_date": "2026-12-17"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/eight-tankers-hit-hormuz-houthis-target-saudi-energy-sites",
+        "published_date": "2026-12-18"
       }
     ],
-    "severity": 3,
-    "confidence": "high",
-    "status": "confirmed",
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
     "theaters": [
       "red-sea-shipping",
       "markets-risk-transmission"
@@ -73741,7 +73756,7 @@
     "id": "2026-12-16-drones-struck-three-tankers-near-fujairah",
     "event_date": "2026-12-16",
     "source_time": null,
-    "headline": "Drones struck three tankers near Fujairah, one of two key ship-to-ship transfer sites for Gulf oil exports, on 16 December, damaging the Marshall Islands-flagged Ocean Loyalty and injuring one of its crew, Reuters reported; UKMTO logged vessels at the Fujairah anchorage reporting debris from unknown projectiles falling on their decks and causing minor damage.",
+    "headline": "Drones struck three tankers near Fujairah, one of two key ship-to-ship transfer sites for Gulf oil exports, on 16 December, damaging the Marshall Islands-flagged Ocean Loyalty and injuring one of its crew, Reuters reported. UKMTO logged vessels at the Fujairah anchorage reporting debris from unknown projectiles falling on their decks and causing minor damage, and on 17 December reclassified the incident as an attack.",
     "body": "",
     "sources": [
       {
@@ -74448,6 +74463,922 @@
       "south-korea",
       "summit",
       "nuclear-submarines"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-17-ukmto-said-the-master-of-a",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "UKMTO said the master of a tanker in the Strait of Hormuz reported on 17 December that the ship was struck by an unknown projectile on its starboard side, with no environmental impact reported. It is the second tanker UKMTO logged as struck in the strait that day; its log counts 47 alerts in the past 30 days, 36 of them attacks.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "ukmto",
+      "tanker",
+      "shipping"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-irans-revolutionary-guards-said-on-17",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "Iran's Revolutionary Guards said on 17 December that four tankers had 'exploded' that day while trying to transit the Strait of Hormuz through 'unauthorised channels', two of them north of Khasab 'after striking naval mines', the state agency IRNA reported. The Guards warned that ships doing unauthorised ship-to-ship oil transfers face 'more precise and rigorous' monitoring. No ship was named, and the claims are unverified.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/eight-tankers-hit-hormuz-houthis-target-saudi-energy-sites",
+        "published_date": "2026-12-18"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "irgc",
+      "claim",
+      "mines",
+      "ship-to-ship"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-irans-foreign-minister-abbas-araghchi-told",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "Iran's foreign minister Abbas Araghchi told state television on 17 December that messages have been exchanged with the United States but there is no serious negotiation process, and that Iran could adopt stricter conditions if pressure on Tehran grows.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/eight-tankers-hit-hormuz-houthis-target-saudi-energy-sites",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iran",
+      "diplomacy",
+      "us"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-a-london-court-jailed-mostafa-sepahvand",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "A London court jailed Mostafa Sepahvand for nine years and Farhad Manesh for four on 17 December for surveillance of Iran International journalists; police said Sepahvand was directed by Iran's Revolutionary Guards or 'middlemen' for Iranian intelligence. Iran's embassy rejected the claim of state involvement.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/eight-tankers-hit-hormuz-houthis-target-saudi-energy-sites",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "uk",
+      "iran",
+      "gray-zone",
+      "transnational-repression"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-israeli-police-arrested-11-people-as",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "Israeli police arrested 11 people as right-wing protests against Eisenkot's government turned violent in Jerusalem on 17 December, Al Jazeera reported; the public broadcaster Kan said two journalists were assaulted.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "israel",
+      "protests",
+      "domestic"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-the-kremlin-said-on-17-december",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "The Kremlin said on 17 December that Russia's holiday ceasefires would extend to the Black Sea, 'provided, of course, that Ukraine doesn't carry out any strikes there', after spokesman Dmitry Peskov first said the defence ministry's statement did not mention the Black Sea, The Moscow Times reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ceasefire",
+      "black-sea",
+      "kremlin"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-the-eus-22nd-package-of-russia",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "The EU's 22nd package of Russia sanctions took effect on 17 December. It adds 74 shadow-fleet vessels, for 735 in all, bans services to Russian-insured tankers, bars Kyrgyz crypto platforms and the KuCoin exchange, and moves the renewal of economic sanctions from 12 to 36 months.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551",
+        "published_date": "2026-12-17"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/eu-passes-new-russia-sanctions-package-but-the-system-is-showing-signs-of-fatigue/",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "eu",
+      "sanctions",
+      "shadow-fleet",
+      "crypto"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-17-putin-ordered-the-defence-ministry-on",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "Putin ordered the defence ministry on 17 December to prepare infrastructure for more troops near the borders of NATO's newest members, saying 'New NATO members have appeared, and we are forced to respond somehow'; he called strategic nuclear forces 'a guarantee of Russia's sovereignty and security', and Defence Minister Belousov said NATO's plans envisage readiness for a military confrontation with Russia 'by around 2030'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/17/putin-orders-military-infrastructure-expansion-near-nato-borders-a812558",
+        "published_date": "2026-12-17"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93348",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "russia",
+      "nato",
+      "finland",
+      "nuclear"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-17-romanias-defence-ministry-said-on-17",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "Romania's defence ministry said on 17 December it had foiled multiple sabotage attempts coordinated by Russia since late November, aimed at the Mihail Kogalniceanu air base, drone and explosives makers and energy sites in Bucharest and three counties, using foreigners recruited on Telegram and paid in cryptocurrency; it mentioned no arrests. Russia denies waging hybrid warfare.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "romania",
+      "gray-zone",
+      "sabotage",
+      "nato"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-17-ukraines-general-staff-said-on-17",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "Ukraine's General Staff said on 17 December that its 1 December strike on Russia's Morozov plant disrupted a defence order for 250 Iskander missiles and all planned Yars missiles, halting work for about four months. Russia has not commented, and the claim is unverified.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukrainian-strike-disrupts-russian-defense-order-for-250-iskander-missiles-all-yars-missiles-general-staff-says/",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "deep-strike",
+      "iskander",
+      "yars",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-the-european-central-bank-raised-its",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "The European Central Bank raised its key rate by a quarter point to 2.75% on 17 December, its third increase of 2026, saying 'the energy shock that started in March has proven more persistent'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "DW",
+        "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "ecb",
+      "interest-rates",
+      "energy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-gen-roberto-legra-sotolongo-cubas-first",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "Gen. Roberto Legra Sotolongo, Cuba's first deputy armed forces minister, told the National Assembly on 17 December that Cuba had 'revised its emergency plans in anticipation of possible US air strikes' and held more than 1,700 local defence exercises; parliament pledged to respond 'with all our forces' to any US intervention.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "us-military",
+      "defence"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-members-of-cubas-government-have-approached",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "Members of Cuba's government have approached Washington for help securing safe passage out of the country, a US official said on 17 December, France 24 reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "us"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-us-southern-command-said-it-struck",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "US Southern Command said it struck a vessel in the Caribbean on 17 December, killing three people.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "southcom",
+      "caribbean",
+      "us-military"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-the-international-criminal-court-unsealed-arrest",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "The International Criminal Court unsealed arrest warrants on 17 December for Iván Rafael Hernández Dala, former head of Venezuela's military counterintelligence agency (DGCIM), and Alexander Enrique Granko Arteaga, who led its arrests unit, for crimes against humanity, its first public charges in its Venezuela investigation.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "venezuela",
+      "icc"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-the-philippine-senate-sitting-as-an",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "The Philippine Senate, sitting as an impeachment court, convicted Vice-President Sara Duterte on 17 December, removing her from office and barring her from politics.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "philippines",
+      "duterte",
+      "domestic"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-18-iraqi-forces-took-control-of-jurf",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Iraqi forces took control of Jurf al-Sakhar, Kataib Hezbollah's stronghold for 12 years, and Prime Minister Ali al-Zaidi visited the town on 18 December, declaring there is 'no place for armed groups' in Iraq, Al Jazeera reported. The group's fighters began withdrawing on 17 December without confrontation, leaving weapons behind, and counter-terrorism forces seized 181 of its drones near Baghdad, The New Arab reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar",
+        "published_date": "2026-12-18"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/iraq-seizes-kataib-hezbollah-drones-fighters-withdraw",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iraq",
+      "kataib-hezbollah",
+      "pmf"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-russian-officials-said-ukraine-attacked-the",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Russian officials said Ukraine attacked the Crimean Bridge overnight into 18 December, halting rail traffic for several hours; Deputy Prime Minister Marat Khusnullin said 'no critical damage was caused', and trains resumed around midday. Road traffic over the bridge has been suspended since November. Ukraine did not comment.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+        "published_date": "2026-12-18"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "crimea",
+      "crimean-bridge",
+      "deep-strike"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-the-eu-opened-the-last-two",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "The EU opened the last two clusters of accession talks with Ukraine and Moldova at an intergovernmental conference in Brussels on 18 December, so both have now opened all six. Enlargement Commissioner Marta Kos said 'Today we remove the last roadblocks from the Orban era', and Ukraine's deputy prime minister Vsevolod Chentsov called it 'a shared success for Ukraine and the European Union'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-unlocks-all-six-eu-membership-clusters-as-focus-shifts-to-rule-of-law-reforms/",
+        "published_date": "2026-12-18"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "eu",
+      "accession",
+      "moldova"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-18-british-foreign-secretary-ed-miliband-travelled",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "British Foreign Secretary Ed Miliband travelled to Berlin on 18 December for talks on the Iran war with his French, German and Italian counterparts and the foreign ministers of Saudi Arabia, Pakistan, Egypt and Turkey, aimed at a diplomatic resolution and preventing further escalation.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/eight-tankers-hit-hormuz-houthis-target-saudi-energy-sites",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "uk",
+      "diplomacy",
+      "europe"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-18-australias-royal-commission-on-antisemitism-and",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Australia's Royal Commission on Antisemitism and Social Cohesion found that Iran's late supreme leader Ali Khamenei 'bore ultimate responsibility' for two Iranian-directed arson attacks in Australia in 2024, in a 1,025-page report handed over on 18 December, Iran International reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612183009",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "australia",
+      "iran",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-the-houthis-said-on-18-december",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "The Houthis said on 18 December they attacked a refinery and power stations in Riyadh, an oil refinery in Jizan and a gas facility in Saudi Arabia's Eastern Province, spokesman Yahya Saree said on Telegram. There was no immediate Saudi confirmation.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/eight-tankers-hit-hormuz-houthis-target-saudi-energy-sites",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "houthi",
+      "saudi-arabia",
+      "claim",
+      "energy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-israels-prime-minister-gadi-eisenkot-said",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Israel's prime minister Gadi Eisenkot said on 18 December that troops would stay in Gaza for 'a very long time' and that he does not see the deployment ending in the foreseeable future, because the war aim set in its first week has not been achieved.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/eight-tankers-hit-hormuz-houthis-target-saudi-energy-sites",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "israel",
+      "gaza",
+      "eisenkot"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-zelensky-said-on-18-december-that",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Zelensky said on 18 December that Ukraine has proposed extending the holiday ceasefires with Russia beyond 8 January to keep the war from resuming, and that he raised the idea with Trump on 11 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ceasefire",
+      "zelensky",
+      "us"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-the-bank-of-japan-raised-its",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "The Bank of Japan raised its policy rate to 1.5% from 1.25% on 18 December, the highest since 1995, in a 7-2 vote; its statement said the situation in the Middle East had weighed on Japan's economy.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995",
+        "published_date": "2026-12-18"
+      },
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "boj",
+      "japan",
+      "interest-rates"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-the-us-state-department-said-chinas",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "The US State Department said China's foreign ministry inaccurately quoted Trump as saying the US 'does not support the views and actions of the leader of the Taiwan region' after his dinner with Xi, and that US policy toward Taiwan has not changed, The Japan Times reported on 18 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "taiwan",
+      "china",
+      "us"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-18-china-told-japan-on-18-december",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "China told Japan on 18 December to 'stop crossing the line' on Taiwan after Tokyo signed an economic framework agreement with Taipei this week, DW reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "DW",
+        "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "china",
+      "japan",
+      "taiwan"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-18-japans-cabinet-approved-an-overhaul-of",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Japan's cabinet approved an overhaul of the country's three key security documents on 18 December, a year ahead of schedule; Prime Minister Sanae Takaichi said Japan will 'substantially boost' its overall national power.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "japan",
+      "defence-policy"
     ],
     "feed_visibility": true,
     "timeline_visibility": false,

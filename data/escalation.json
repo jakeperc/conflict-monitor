@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "A tanker sank after a strike off Djibouti, drones hit tankers near Basra and Fujairah, and Israeli fire killed four UN peacekeepers in Syria."
+      "currentLabel": "UKMTO logged another tanker struck in Hormuz and says the Djibouti tanker did not sink; Russia says Ukraine hit the Crimean Bridge; Iraq took Jurf al-Sakhar without a fight."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "The US-brokered exchange returned 2,004 prisoners and Trump expects 1,400 more; the Kremlin rejected Zelensky's offer of online talks."
+      "currentLabel": "Putin ordered bases for more troops near NATO's newest members; Washington says Beijing misquoted Trump on Taiwan; the Kremlin says its holiday truce covers the Black Sea."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "Ukraine says it found uranium in Russian missile debris, pending lab tests; no nuclear-armed state changed its posture or named a use condition."
+      "currentLabel": "Putin called strategic nuclear forces 'a guarantee of Russia's sovereignty'; no nuclear-armed state changed its posture or named a use condition."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "EU leaders backed Ukraine's last accession clusters and Belgium and Canada joined Europe's Freyja interceptor project; no ally broke with Washington."
+      "currentLabel": "The EU opened Ukraine's last accession clusters and its 22nd sanctions package took effect; Romania says it foiled Russian-coordinated sabotage; Japan overhauled its security strategy."
     }
   ]
 }

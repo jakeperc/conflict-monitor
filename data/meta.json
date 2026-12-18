@@ -1,16 +1,16 @@
 {
   "dashboard_title": "Global Conflict Monitor",
   "war_start": "2026-02-28T00:00:00",
-  "now": "2026-12-17T04:41:00-05:00",
+  "now": "2026-12-18T11:13:00-05:00",
   "ww3_pct": 66,
-  "ww3_now_label": "Dec 17 · Tanker sunk off Djibouti; drones hit Basra tankers",
-  "base_last_update": "12/17/2026 · 04:41 EST",
-  "last_built": "2026-12-17T09:46:33.629Z",
+  "ww3_now_label": "Dec 18 · Djibouti tanker did not sink; Iraq takes Jurf al-Sakhar",
+  "base_last_update": "12/18/2026 · 11:13 EST",
+  "last_built": "2026-12-18T16:16:47.722Z",
   "version": "2.0.0",
   "notes": "Generated from index.html via scripts/extract-data.js. Future automations edit data/ files only.",
   "hormuz_status": {
     "label": "CONTESTED",
-    "note": "UKMTO logged a tanker hit leaving Hormuz on 17 December and tankers struck near Basra. Iran's Guards declared a 'new phase of management' of the strait.",
-    "as_of": "2026-12-17"
+    "note": "UKMTO logged another tanker struck in the strait on 17 December. Iran's Guards claim tankers hit mines near Khasab and warn ships doing unauthorised ship-to-ship transfers.",
+    "as_of": "2026-12-18"
   }
 }

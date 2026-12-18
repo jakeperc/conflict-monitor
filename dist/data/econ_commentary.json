@@ -2,24 +2,24 @@
   "cards": [
     {
       "key": "equities",
-      "title": "Equities: Tariff Proposal Lands on a War Market",
+      "title": "Equities: Central Banks Raise Rates on the War's Energy Shock",
       "color": "blue",
-      "body": "The S&P 500 stands at {SPX} and the Nasdaq at {NDX}. On 25 November the US Trade Representative proposed tariffs of up to 20% on 14 economies, including China, the EU, Japan and South Korea, after a probe into excess capacity; US stocks fell on the news, Reuters reported via Al Jazeera. The rates go to public comment, with action possible in January, and China says it reserves the right to respond. Oil risk has not gone away: Brent trades at {BRENT} after Houthi claims on Saudi ports and a refinery.",
-      "updated_at": "2026-11-26"
+      "body": "The S&P 500 stands at {SPX} and the Nasdaq at {NDX}. Two major central banks tightened this week because of the war's energy shock. The European Central Bank raised its key rate to 2.75% on 17 December, its third increase of 2026, saying 'the energy shock that started in March has proven more persistent' (DW). The Bank of Japan raised its rate to 1.5% on 18 December, the highest since 1995, saying the situation in the Middle East had weighed on Japan's economy (Al Jazeera, The Japan Times). Brent trades at {BRENT}.",
+      "updated_at": "2026-12-18"
     },
     {
       "key": "oil",
-      "title": "Oil: Blockade Squeezes Iran as Fujairah Anchorage Attacks Go On",
+      "title": "Oil: Tanker Attacks Spread from Basra to Fujairah",
       "color": "amber",
-      "body": "Brent is at {BRENT} and WTI at {WTI}. CENTCOM says its blockade has kept more than $35 billion of Iranian crude off the market this year, and on 6 December a US aircraft disabled the tanker Fogas for trying to run it; CIA Director Ratcliffe said Iran will lose all its oil revenue by the end of December. Attacks on tankers anchored off Fujairah, the export route that bypasses Hormuz, went on: UKMTO logged another off Khor Fakkan on 6 December, and India said its supertanker Desh Viraat was hit on 5 December. OPEC+ put off its 2027 quota decision on 29 November.",
-      "updated_at": "2026-12-07"
+      "body": "Brent is at {BRENT} and WTI at {WTI}. Attacks on tankers spread across the Gulf's export routes this week: drones hit tankers loading near Iraq's Basra port on 15-16 December, UKMTO reclassified the 16 December incident at the Fujairah anchorage as an attack, and it logged two tankers struck in Hormuz on 17 December. Iran's Guards warned ships doing unauthorised ship-to-ship transfers. Goldman Sachs said on 18 December that shipping costs will likely stay high until the war ends (The New Arab).",
+      "updated_at": "2026-12-18"
     },
     {
       "key": "crypto",
-      "title": "Crypto: EU Proposes Curbs on Russian Sanctions Evasion",
+      "title": "Crypto: EU Sanctions Hit Platforms Used to Evade Russia Curbs",
       "color": "violet",
-      "body": "Bitcoin trades at {BTC} and Ether at {ETH}. On 23 November the European Commission proposed a 22nd sanctions package on Russia that targets cryptocurrency used to get around sanctions, alongside measures on sport and visas, Kyiv Independent reports. It is a proposal: it needs unanimous approval from member states, which some officials hope for before the end of the year. Until it is adopted, it does not change the speed or path of Russia's sanctioned payments.",
-      "updated_at": "2026-11-26"
+      "body": "Bitcoin trades at {BTC} and Ether at {ETH}. The EU's 22nd package of Russia sanctions took effect on 17 December. For the first time the EU used its anti-circumvention tool against a whole country, Kyrgyzstan, which it says systematically lets Russia evade sanctions, barring EU transactions with any Kyrgyzstan-based crypto platform; it also banned dealings with the KuCoin exchange (Kyiv Independent, The Moscow Times). Romania said the same day that Russian-coordinated saboteurs paid their recruits in cryptocurrency (Al Jazeera). Neither item has been tied to a move in crypto prices.",
+      "updated_at": "2026-12-18"
     },
     {
       "key": "gold",

@@ -1596,6 +1596,17 @@
       "expansion": "Type 25 Hyper Velocity Gliding Projectile",
       "definition": "A Japanese ground-launched missile whose warhead glides at hypersonic speed on an unpredictable path, with a range of several hundred kilometres. Japan treats it as part of its counterstrike capability.",
       "category": "military"
+    },
+    {
+      "term": "Ship-to-ship transfer",
+      "aliases": [
+        "ship-to-ship",
+        "STS transfer",
+        "ship-to-ship transfers"
+      ],
+      "expansion": null,
+      "definition": "Moving oil or other cargo from one ship to another at sea or at anchor, instead of at a port terminal. Off Fujairah it lets Gulf crude bypass the Strait of Hormuz; it is also used to hide a cargo's origin.",
+      "category": "shipping"
     }
   ]
 }

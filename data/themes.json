@@ -1,46 +1,48 @@
 {
   "stories": [
     {
-      "headline": "Tanker sinks off Djibouti after projectile strike; four crew missing",
-      "arc": "iran",
-      "status": "confirmed",
-      "body": "UKMTO said a tanker sank after an unknown projectile struck it 33 nautical miles northeast of Djibouti in the Gulf of Aden on 16 December, causing multiple casualties. AFP reported 19 of 23 crew rescued and four missing. Analysts named the ship as the Dominica-flagged tanker Lilac and said the strike fits the Houthi target profile; no attacker has been named."
-    },
-    {
-      "headline": "Drones hit oil tankers at Iraq's Basra port and near Fujairah",
+      "headline": "UKMTO says Djibouti tanker did not sink; four crew still missing",
       "arc": "iran",
       "status": "reported",
-      "body": "Drones hit two tankers loading near Basra on 16 December, setting one ablaze, and targeted a third far offshore, Iraqi officials told Reuters; Baghdad called it a serious violation of its sovereignty. Reuters also reported three tankers struck near Fujairah, injuring one crew member. UKMTO logged another tanker hit leaving Hormuz on 17 December, and Iran's Guards declared a 'new phase' of control of the strait."
+      "body": "UKMTO said on 17 December that the tanker struck off Djibouti on 16 December has not sunk, correcting its first report, which this board carried. The Dominica-flagged Lilac remains on fire with four crew missing; Djibouti's government says seven of 26 aboard are missing and the cause of the fire is unknown. India says the ship was attacked. No one has claimed it."
     },
     {
-      "headline": "Israeli fire kills four UN peacekeepers in southern Syria",
-      "status": "confirmed",
-      "body": "Israeli artillery hit a UN Disengagement Observer Force position in the Mount Hermon area on 16 December, killing four Nepalese peacekeepers, the UN said. Israel's military said the strike was inadvertent and announced an investigation; Prime Minister Eisenkot expressed 'deep regret'. Nepal and Syria condemned it."
-    },
-    {
-      "headline": "EU leaders back opening Ukraine's and Moldova's last accession clusters by year-end; Hungary and Slovakia still hold out",
-      "arc": "ukraine",
-      "status": "reported"
-    },
-    {
-      "headline": "Trump says 1,400 more prisoners should be freed before year-end after a 2,004-prisoner exchange",
-      "arc": "ukraine",
-      "status": "reported"
-    },
-    {
-      "headline": "Canada's intelligence chief says Toronto attacks on synagogues and the US consulate bear the hallmarks of Iranian tradecraft",
+      "headline": "Iraq takes Kataib Hezbollah's Jurf al-Sakhar stronghold without a fight",
       "arc": "iran",
-      "status": "reported"
+      "status": "reported",
+      "body": "Kataib Hezbollah fighters began leaving Jurf al-Sakhar on 17 December, leaving weapons behind, after the army surrounded the town, and counter-terrorism forces seized 181 of the group's drones near Baghdad. On 18 December Prime Minister al-Zaidi visited the town, held by the group for 12 years, and said there is 'no place for armed groups' in Iraq."
     },
     {
-      "headline": "Russia launches 152 drones overnight; strikes kill one in Zaporizhzhia and at least three in Kharkiv",
+      "headline": "UKMTO logs another Hormuz tanker strike; Guards claim mine hits near Khasab",
+      "arc": "iran",
+      "status": "reported",
+      "body": "UKMTO said a tanker in the Strait of Hormuz was struck by an unknown projectile on 17 December, the second logged there that day, and reclassified the 16 December Fujairah anchorage incident as an attack. Iran's Guards said four tankers exploded on 17 December, two after hitting mines north of Khasab, and warned ships doing unauthorised ship-to-ship transfers; none was named."
+    },
+    {
+      "headline": "The EU opens the last accession clusters for Ukraine and Moldova; its 22nd Russia sanctions package takes effect",
       "arc": "ukraine",
       "status": "reported"
     },
     {
-      "headline": "Pentagon declines to deny reports of a troop buildup at Guantanamo as Trump says 'something's going to happen with Cuba'",
+      "headline": "Russia says Ukraine attacked the Crimean Bridge, halting rail traffic for hours; the Kremlin says the holiday truce covers the Black Sea",
+      "arc": "ukraine",
+      "status": "reported"
+    },
+    {
+      "headline": "Putin orders infrastructure for more troops near NATO's newest members; Romania says it foiled Russian-coordinated sabotage",
+      "arc": "ukraine",
+      "status": "reported"
+    },
+    {
+      "headline": "The Houthis claim strikes on refineries in Riyadh and Jizan; Saudi Arabia has not confirmed them",
+      "arc": "iran",
+      "status": "claimed"
+    },
+    {
+      "headline": "The US says China misquoted Trump on Taiwan, as Japan overhauls its security strategy and Beijing warns Tokyo",
+      "arc": "brics",
       "status": "reported"
     }
   ],
-  "since_last_visit_brief": "A tanker sank after a strike off Djibouti and drones hit tankers at Iraq's Basra port, as attacks on shipping spread beyond Hormuz."
+  "since_last_visit_brief": "UKMTO now says the tanker off Djibouti did not sink; Iraq took Kataib Hezbollah's Jurf al-Sakhar stronghold without a fight, and the EU opened Ukraine's last accession clusters."
 }

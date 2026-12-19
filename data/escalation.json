@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "UKMTO logged another tanker struck in Hormuz and says the Djibouti tanker did not sink; Russia says Ukraine hit the Crimean Bridge; Iraq took Jurf al-Sakhar without a fight."
+      "currentLabel": "Drones hit three ships off Romania's coast; Iran's Guards claim two more Hormuz mine hits with traffic 80% below pre-war; Saudi Arabia confirms a Houthi hit in Jazan."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "Putin ordered bases for more troops near NATO's newest members; Washington says Beijing misquoted Trump on Taiwan; the Kremlin says its holiday truce covers the Black Sea."
+      "currentLabel": "Black Sea drone strikes reached a NATO member's coast again, unattributed; Trump plans to meet Kim Jong Un next year; Russia says it cut some arms purchases."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "Putin called strategic nuclear forces 'a guarantee of Russia's sovereignty'; no nuclear-armed state changed its posture or named a use condition."
+      "currentLabel": "Russia's state pollster is reported to be asking about nuclear use in Ukraine; Japan will discuss nuclear-powered submarines; no state changed its nuclear posture."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "The EU opened Ukraine's last accession clusters and its 22nd sanctions package took effect; Romania says it foiled Russian-coordinated sabotage; Japan overhauled its security strategy."
+      "currentLabel": "Trump said US troops could leave South Korea without a trade deal; Japan approved a record defence plan; the UN agreed a slower UNIFIL withdrawal."
     }
   ]
 }

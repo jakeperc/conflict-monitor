@@ -450,6 +450,13 @@
       "t": "339 transits in a week (UKMTO)",
       "s": "339 inbound and outbound transits in the seven days to 25 Nov, about 48 a day, up from 263 the week before and about 65% below pre-war (UKMTO weekly overview via gCaptain, 3 Dec). An all-transits count on a different basis from the Lloyd's List and facilitated-transit points, so not directly comparable",
       "k": "info"
+    },
+    {
+      "d": "2026-12-18",
+      "v": 24.9,
+      "t": "174 transits in a week (UKMTO)",
+      "s": "174 crossings in the past week, about 25 a day and 80% below pre-war, below the 209 reported by the US (UKMTO weekly update via The New Arab, 18 Dec). Same UKMTO all-transits basis as the 25 Nov point (339)",
+      "k": "esc"
     }
   ]
 }

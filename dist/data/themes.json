@@ -1,48 +1,47 @@
 {
   "stories": [
     {
-      "headline": "UKMTO says Djibouti tanker did not sink; four crew still missing",
-      "arc": "iran",
-      "status": "reported",
-      "body": "UKMTO said on 17 December that the tanker struck off Djibouti on 16 December has not sunk, correcting its first report, which this board carried. The Dominica-flagged Lilac remains on fire with four crew missing; Djibouti's government says seven of 26 aboard are missing and the cause of the fire is unknown. India says the ship was attacked. No one has claimed it."
-    },
-    {
-      "headline": "Iraq takes Kataib Hezbollah's Jurf al-Sakhar stronghold without a fight",
-      "arc": "iran",
-      "status": "reported",
-      "body": "Kataib Hezbollah fighters began leaving Jurf al-Sakhar on 17 December, leaving weapons behind, after the army surrounded the town, and counter-terrorism forces seized 181 of the group's drones near Baghdad. On 18 December Prime Minister al-Zaidi visited the town, held by the group for 12 years, and said there is 'no place for armed groups' in Iraq."
-    },
-    {
-      "headline": "UKMTO logs another Hormuz tanker strike; Guards claim mine hits near Khasab",
-      "arc": "iran",
-      "status": "reported",
-      "body": "UKMTO said a tanker in the Strait of Hormuz was struck by an unknown projectile on 17 December, the second logged there that day, and reclassified the 16 December Fujairah anchorage incident as an attack. Iran's Guards said four tankers exploded on 17 December, two after hitting mines north of Khasab, and warned ships doing unauthorised ship-to-ship transfers; none was named."
-    },
-    {
-      "headline": "The EU opens the last accession clusters for Ukraine and Moldova; its 22nd Russia sanctions package takes effect",
-      "arc": "ukraine",
-      "status": "reported"
-    },
-    {
-      "headline": "Russia says Ukraine attacked the Crimean Bridge, halting rail traffic for hours; the Kremlin says the holiday truce covers the Black Sea",
-      "arc": "ukraine",
-      "status": "reported"
-    },
-    {
-      "headline": "Putin orders infrastructure for more troops near NATO's newest members; Romania says it foiled Russian-coordinated sabotage",
-      "arc": "ukraine",
-      "status": "reported"
-    },
-    {
-      "headline": "The Houthis claim strikes on refineries in Riyadh and Jizan; Saudi Arabia has not confirmed them",
-      "arc": "iran",
-      "status": "claimed"
-    },
-    {
-      "headline": "The US says China misquoted Trump on Taiwan, as Japan overhauls its security strategy and Beijing warns Tokyo",
+      "headline": "Trump says US troops could leave South Korea without a trade deal",
       "arc": "brics",
+      "status": "reported",
+      "body": "Trump told South Korea's president Lee Jae Myung at Mar-a-Lago on 18 December that US troops could leave the peninsula unless Seoul agrees a deal on trade and military costs, citing a $90 billion trade deficit. About 28,500 US troops are based there, and Congress restricts cuts. Lee said Seoul is raising defence spending toward 3.5% of GDP. Trump also said he plans to meet Kim Jong Un next year."
+    },
+    {
+      "headline": "Drones hit three merchant ships off Romania's Black Sea coast",
+      "arc": "ukraine",
+      "status": "reported",
+      "body": "Drones hit three ships near Sulina on 18 December, Romanian authorities said, setting the tanker Oris Sofi on fire about 13 km offshore and striking two others 4.3 km and 8.7 km from the coast. Romania sent F-16s to monitor the area. Its foreign ministry called it 'yet another irresponsible escalation' and blamed Russia's war; officials did not say where the drones came from."
+    },
+    {
+      "headline": "Iran's Guards claim two more mine hits; Hormuz traffic 80% below pre-war",
+      "arc": "iran",
+      "status": "reported",
+      "body": "Iran's Guards said two tankers hit mines in the Strait of Hormuz on 19 December and are burning; no ship was named, and UKMTO had logged nothing new since 17 December when this board checked. UKMTO counted 174 crossings in the past week, 80% below pre-war. An AFP tally counts at least 200 attacks on ships since the war began; the IMO counts 27 seafarers killed."
+    },
+    {
+      "headline": "The UN Security Council lets UNIFIL keep some tasks during its withdrawal from Lebanon, which ends in late 2027",
+      "arc": "iran",
+      "status": "confirmed"
+    },
+    {
+      "headline": "Saudi Arabia says a Houthi attack hit an electricity station in Jazan, two days after a strike on a power plant there",
+      "arc": "iran",
+      "status": "reported"
+    },
+    {
+      "headline": "Israel launches a major military operation across the occupied West Bank, closing the entrances to five cities",
+      "status": "reported"
+    },
+    {
+      "headline": "Japan approves a record five-year defence plan, taking security spending to 3% of GDP by 2031",
+      "arc": "brics",
+      "status": "reported"
+    },
+    {
+      "headline": "Russia's defence minister says Moscow cut some arms purchases; an EU naval force boards a second shadow-fleet tanker",
+      "arc": "ukraine",
       "status": "reported"
     }
   ],
-  "since_last_visit_brief": "UKMTO now says the tanker off Djibouti did not sink; Iraq took Kataib Hezbollah's Jurf al-Sakhar stronghold without a fight, and the EU opened Ukraine's last accession clusters."
+  "since_last_visit_brief": "Trump tied US troops in South Korea to a trade deal; drones hit three ships off Romania; Iran's Guards claim two more Hormuz mine hits, with traffic 80% below pre-war."
 }

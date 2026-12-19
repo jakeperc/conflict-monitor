@@ -70712,7 +70712,7 @@
     "id": "2026-12-12-a-blast-at-the-prva-iskra",
     "event_date": "2026-12-12",
     "source_time": null,
-    "headline": "A series of blasts at the Prva Iskra explosives plant in Baric near Belgrade early on 12 December killed 14 people and injured more than 1,700, officials said by 13 December; more than 6,000 residents were displaced, the cause is unclear, and the interim president increased security at defence plants. The acting defence minister said sabotage has not been ruled out.",
+    "headline": "A series of blasts at the Prva Iskra explosives plant in Baric near Belgrade early on 12 December killed 16 people, Serbia's Interior Ministry said on 18 December, up from 14; more than 1,800 were injured and about 6,000 residents were evacuated. The cause is unknown and prosecutors are investigating; the acting defence minister has said sabotage is not ruled out, and the interim president increased security at defence plants.",
     "body": "",
     "sources": [
       {
@@ -70734,6 +70734,11 @@
         "name": "BBC",
         "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
         "published_date": "2026-12-13"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people",
+        "published_date": "2026-12-18"
       }
     ],
     "severity": 2,
@@ -72951,6 +72956,36 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-15-a-tanker-truck-carrying-diesel-to",
+    "event_date": "2026-12-15",
+    "source_time": null,
+    "headline": "A tanker truck carrying diesel to the Russian-occupied Zaporizhzhia nuclear plant was attacked on 15 December, the second such attack this year, and a drone damaged the roof of the plant's training centre, IAEA chief Rafael Grossi said on 18 December, citing the plant's Russian-installed administration; he urged Russia and Ukraine to agree guarantees for fuel deliveries, the Kyiv Post reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93431",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "zaporizhzhia",
+      "nuclear",
+      "iaea"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-16-a-tanker-sank-after-an-unknown",
     "event_date": "2026-12-16",
     "source_time": null,
@@ -74158,6 +74193,208 @@
     ]
   },
   {
+    "id": "2026-12-16-spanish-forces-from-the-eus-operation",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Spanish forces from the EU's Operation Atalanta boarded the sanctioned tanker MD Miranda in the Gulf of Aden on 16 December, found it was sailing without a nationality and let it continue to Shinas, Oman, referring the findings to that port's authorities; it is the operation's second flag-verification boarding of a suspected Russian shadow-fleet tanker this month.",
+    "body": "",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden/",
+        "published_date": "2026-12-18"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/eu-forces-board-russian-shadow-fleet-tanker-in-gulf-of-aden/",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "shadow-fleet",
+      "eu",
+      "atalanta",
+      "gulf-of-aden"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-russian-forces-struck-a-naftogaz-gas",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "Russian forces struck a Naftogaz gas production facility in Kharkiv Oblast on 16 December, halting production while specialists assess the damage, the state energy company said on 17 December; no one was hurt. Naftogaz said Russia had also hit its production infrastructure in Sumy Oblast, where a site suspended operations on the evening of 15 December, the Kyiv Independent reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russian-strike-forces-naftogaz-to-suspend-operations-at-gas-production-facility-in-kharkiv-oblast/",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ukraine",
+      "energy",
+      "gas",
+      "naftogaz"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-german-lawmakers-approved-207-billion-euros",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "German lawmakers approved 20.7 billion euros of defence purchases on 16 December, including the first Taurus NEO long-range cruise missiles and 75 more Leopard 2 A8 tanks, Defense News reported; on 17 December Israel signed a deal worth about $5 billion to supply Germany with missiles, The New Arab reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Defense News",
+        "url": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/",
+        "published_date": "2026-12-17"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/israel-signs-5-billion-missile-deal-germany",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "germany",
+      "defence-spending",
+      "israel"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-16-the-us-house-passed-the-porcupine",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "The US House passed the PORCUPINE Act on 16 December, a year after the Senate, sending it to Trump; it gives Taiwan the shorter congressional review periods for arms sales that NATO members, Japan, Australia, South Korea, Israel and New Zealand get, The Defense Post reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/17/us-speed-arms-taiwan/",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "taiwan",
+      "arms-sales",
+      "congress"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-16-the-g7-the-eu-and-sweden",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "The G7, the EU and Sweden expressed concern on 16 December over reports of a build-up of 'fighters, military equipment, and weaponry along the Ethiopia-Sudan border' and urged de-escalation; Sudan accuses Ethiopia of helping the Rapid Support Forces, which Ethiopia denies, France 24 reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/video/20261218-g7-urges-de-escalation-after-reported-troop-build-up-on-ethiopia-sudan-border",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "ethiopia",
+      "sudan",
+      "g7",
+      "horn-of-africa"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-16-the-bank-of-england-held-its",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "The Bank of England held its key rate at 4% in a 5-4 vote at a meeting ending on 16 December, with four members voting for a rise; it said energy prices remain higher than before the conflict and expects inflation to rise to about 4% by mid-2027 as energy costs feed into bills.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "central-bank",
+      "uk",
+      "inflation",
+      "energy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-17-ukmto-logged-three-more-tankers-struck",
     "event_date": "2026-12-17",
     "source_time": null,
@@ -74992,6 +75229,105 @@
     ]
   },
   {
+    "id": "2026-12-17-us-forces-likely-violated-international-law",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "US forces likely violated international law by moving personnel into hotels and rented housing in densely populated areas of Gulf countries during the Iran war, putting civilians at risk of retaliatory Iranian strikes, Amnesty International said in a report on 17 December, The New Arab reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/us-broke-law-hiding-troops-among-gulf-civilians-iran-war",
+        "published_date": "2026-12-17"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "us-military",
+      "gulf",
+      "amnesty",
+      "civilians"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-russia-has-cut-purchases-of-some",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "Russia has cut purchases of some armoured vehicles, artillery systems and ammunition, Defence Minister Andrei Belousov told the ministry's board, saying lower contract prices and cuts saved 1.5 trillion rubles and would keep defence spending at about 8% of GDP; it is Russia's first procurement cut since the 2022 invasion, the Kyiv Post reported, citing The Moscow Times.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93379",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "russia",
+      "defence-budget",
+      "economy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-17-a-major-cyberattack-on-one-of",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "A major cyberattack on one of the Orlen group's key companies in Poland led Orlen to shut all 30 of its petrol stations in Lithuania on 17 December; supplies resumed late that day and seven stations reopened on 18 December. Orlen has named no attacker; Polish media reports suggested Russian hackers, LRT reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "LRT",
+        "url": "https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland",
+        "published_date": "2026-12-17"
+      },
+      {
+        "name": "LRT",
+        "url": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "cyber-infrastructure",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "poland",
+      "lithuania",
+      "orlen",
+      "cyber",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-18-iraqi-forces-took-control-of-jurf",
     "event_date": "2026-12-18",
     "source_time": null,
@@ -75091,6 +75427,127 @@
       "eu",
       "accession",
       "moldova"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-18-the-un-security-council-adopted-a",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "The UN Security Council adopted a resolution on 18 December letting UNIFIL carry out additional tasks during its drawdown and withdrawal from Lebanon, which is to conclude at the end of 2027, and set a 31 March deadline to decide on future support. Lebanon's prime minister Nawaf Salam said it helps avert a 'security vacuum'; Hezbollah called it 'an extremely dangerous turning point'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UN",
+        "url": "https://press.un.org/en",
+        "published_date": "2026-12-18"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon",
+        "published_date": "2026-12-18"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/un-backs-unifil-lebanon-withdrawal-iran-steps-tanker-attacks",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "unifil",
+      "lebanon",
+      "un-security-council",
+      "hezbollah"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-drones-hit-three-merchant-ships-off",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Drones hit three merchant ships off Romania's coast near Sulina on 18 December, setting the Panama-flagged tanker Oris Sofi on fire about 13 km offshore and striking two others 4.3 km and 8.7 km from the coast, Romanian authorities said. The foreign ministry called it 'yet another irresponsible escalation' and blamed Russia's war; officials did not say where the drones came from.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing",
+        "published_date": "2026-12-18"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "romania",
+      "black-sea",
+      "nato",
+      "shipping",
+      "drones"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-18-trump-told-south-koreas-president-lee",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Trump told South Korea's president Lee Jae Myung at Mar-a-Lago on 18 December that US troops could leave the Korean peninsula unless Seoul reaches a deal on trade and military costs: 'Hopefully we can work something out. And if we can't, we'll have to leave.' He cited a $90 billion trade deficit; about 28,500 US troops are based in South Korea. Lee said Seoul is raising defence spending toward 3.5% of GDP.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+        "published_date": "2026-12-19"
+      },
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261219000655315",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "south-korea",
+      "us",
+      "troops",
+      "trade"
     ],
     "feed_visibility": true,
     "timeline_visibility": true,
@@ -75361,13 +75818,18 @@
     "id": "2026-12-18-japans-cabinet-approved-an-overhaul-of",
     "event_date": "2026-12-18",
     "source_time": null,
-    "headline": "Japan's cabinet approved an overhaul of the country's three key security documents on 18 December, a year ahead of schedule; Prime Minister Sanae Takaichi said Japan will 'substantially boost' its overall national power.",
+    "headline": "Japan's cabinet approved an overhaul of the country's three key security documents on 18 December, a year ahead of schedule; Prime Minister Sanae Takaichi said Japan will 'substantially boost' its overall national power. The new five-year plan sets 66.3 trillion yen of military spending, 54% more than the 2022 plan, taking security spending to 3% of GDP by 2031, and names China Japan's 'greatest strategic challenge', the BBC reported.",
     "body": "",
     "sources": [
       {
         "name": "Japan Times",
         "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
         "published_date": "2026-12-18"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
+        "published_date": "2026-12-19"
       }
     ],
     "severity": 1,
@@ -75388,5 +75850,660 @@
     "lenses": [
       "allies-cohesion"
     ]
+  },
+  {
+    "id": "2026-12-18-ukmto-counted-174-crossings-of-the",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "UKMTO counted 174 crossings of the Strait of Hormuz in the past week, below the 209 reported by the US, and said traffic is down 80% from pre-war levels amid the attacks, The New Arab reported from UKMTO's weekly update on 18 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/un-backs-unifil-lebanon-withdrawal-iran-steps-tanker-attacks",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "ukmto",
+      "transits",
+      "shipping"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-at-least-200-confirmed-attacks-have",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "At least 200 confirmed attacks have struck commercial vessels in and around the Strait of Hormuz since the war began, an AFP tally showed on 18 December; the International Maritime Organization says the attacks have killed at least 27 seafarers, left five missing and injured more than 60, The New Arab reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/israeli-strike-kills-three-gaza-tankers-explode-hormuz",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "imo",
+      "seafarers",
+      "shipping"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-warrisk-insurance-premiums-for-strait-of",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "War-risk insurance premiums for Strait of Hormuz transits have risen to about 7% of a ship's value from about 5% in recent weeks, broker McGill and Partners told Bloomberg; Middle East oil shipments still averaged about 23 million barrels a day in early December, near pre-war levels, Kpler ship-tracking data show, gCaptain reported on 18 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "insurance",
+      "shipping",
+      "oil"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-the-saudiled-coalition-said-the-houthis",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "The Saudi-led coalition said the Houthis attacked an electricity distribution station in Al-Madaya in Saudi Arabia's Jazan region on 18 December, two days after a strike on a power-generation plant there; the energy ministry said it caused a small fire, quickly controlled, with very limited impact on customers. The coalition said it intercepted two ballistic missiles fired toward eastern Saudi Arabia and two drones aimed at the Riyadh region on 17 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/saudi-arabia/houthis-attack-second-power-facility-in-space-of-3-days-in-saudi-arabias-jazan-region-3017017",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "houthi",
+      "saudi-arabia",
+      "energy",
+      "jazan"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-kataib-hezbollah-said-on-18-december",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Kataib Hezbollah said on 18 December that government weapons seizures violated an arms-control agreement signed by Prime Minister Ali al-Zaidi, as his deadline for the group to dissolve its brigades and hand in its weapons expired; al-Zaidi said all armed groups must come under government control. Security forces took over the group's Jurf al-Sakhar stronghold after its fighters withdrew, The New Arab reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/un-backs-unifil-lebanon-withdrawal-iran-steps-tanker-attacks",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iraq",
+      "kataib-hezbollah",
+      "pmf"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-russias-central-bank-held-its-key",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Russia's central bank held its key rate at 14% on 18 December and said it will assess the need for an increase at coming meetings, with annual inflation at 7.8%; it cited a 'more prolonged' contraction of production capacity in some sectors, The Moscow Times reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/18/russian-central-bank-holds-key-rate-at-14-warns-of-possible-hikes-a812565",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "russia",
+      "central-bank",
+      "economy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-valerii-zaluzhnyi-ukraines-ambassador-to-britain",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Valerii Zaluzhnyi, Ukraine's ambassador to Britain and former commander-in-chief, has submitted his resignation, spokesperson Oksana Torop confirmed to the Kyiv Independent on 18 December; Zelensky's adviser said the president had not yet received the letter. Zaluzhnyi is widely seen as a leading potential presidential candidate.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ukraine",
+      "zaluzhnyi",
+      "domestic"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-an-eu-ban-on-all-imports",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "An EU ban on all imports of Russian LNG, including cargoes under long-term contracts, takes effect on 1 January; Russia supplies about 7% of EU gas needs, with roughly one cargo every other day, Bloomberg reported via gCaptain on 18 December, as Europe draws down its gas stocks.",
+    "body": "",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "markets-risk-transmission",
+      "sanctions-financial-warfare"
+    ],
+    "tags": [
+      "eu",
+      "lng",
+      "russia",
+      "energy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-belgian-intelligence-services-found-that-spyware",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Belgian intelligence services found that spyware was used against two POLITICO journalists in Brussels but could not attribute it; officials said its sophistication suggested a non-democratic state or a wealthy individual, and EU lawmakers called on the Commission to act, POLITICO reported on 18 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Politico",
+        "url": "https://www.politico.eu/article/lawmakers-european-commission-spyware-politico-journalists/",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "cyber-infrastructure"
+    ],
+    "tags": [
+      "belgium",
+      "spyware",
+      "press-freedom",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-a-ukrainian-monitoring-channel-reported-a",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "A Ukrainian monitoring channel reported a drone strike and a large fire at the Ilsky oil refinery in Russia's Krasnodar Krai late on 18 December, and drones attacked Rostov-on-Don overnight, likely hitting the Rostvertol military helicopter plant, the independent Russian outlet Astra reported; Rostov's governor said three apartment buildings were damaged. Neither side commented on the refinery strike, and the reports are unverified.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russias-ilsky-oil-refinery/",
+        "published_date": "2026-12-18"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93429",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ukraine",
+      "deep-strike",
+      "refinery",
+      "drones"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-trump-said-on-18-december-that",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Trump said on 18 December that he plans to meet North Korea's leader Kim Jong Un 'sometime next year', which would be their first meeting since 2019; Seoul said Lee urged him to keep pursuing talks with Pyongyang.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+        "published_date": "2026-12-19"
+      },
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261219000655315",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "north-korea",
+      "us",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-18-lee-asked-trump-on-18-december",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Lee asked Trump on 18 December for cooperation to speed up talks on South Korea's nuclear-powered submarines and on its right to enrich uranium and reprocess spent fuel, his national security adviser Wi Sung-lac said; the two reaffirmed cooperation in shipbuilding, including military vessels, Yonhap reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261219000655315",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "south-korea",
+      "nuclear-submarines",
+      "shipbuilding"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-18-trump-said-of-advanced-chips-on",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Trump said of advanced chips on 18 December, 'They're made in Taiwan, to be exact — they're made in China,' appearing to treat products made on the island as Chinese, The Japan Times reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/19/tech/trump-labels-taiwan-chips-china/",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "taiwan",
+      "semiconductors",
+      "trump"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-18-the-us-commerce-department-added-47",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "The US Commerce Department added 47 entities to its Entity List on 18 December, including Megaspeed International Indonesia, flagged over a 'significant risk' of diverting advanced computing chips to end users of concern, Al Jazeera reported, citing Reuters.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "sanctions-financial-warfare"
+    ],
+    "tags": [
+      "export-controls",
+      "semiconductors",
+      "entity-list"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-18-the-state-department-sanctioned-11-entities",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "The State Department sanctioned 11 entities and five individuals linked to Cuba on 18 December, including London-based Havin Bank, majority-owned by Cuba's central bank, and a subsidiary of Cuba's largest state oil company for facilitating 'Russian involvement in Cuba's energy sector', Al Jazeera reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints",
+      "sanctions-financial-warfare"
+    ],
+    "tags": [
+      "cuba",
+      "sanctions",
+      "us",
+      "russia"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-irans-revolutionary-guards-said-two-oil",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Iran's Revolutionary Guards said two oil tankers exploded after striking naval mines in the Strait of Hormuz early on 19 December and were still burning, one north of Oman's Umm al-Ghanam island and the other east of Hormuz. No ship was named, the claim is unverified, and UKMTO's log showed no new incident when this board checked it that morning.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons",
+        "published_date": "2026-12-19"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/israeli-strike-kills-three-gaza-tankers-explode-hormuz",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "irgc",
+      "claim",
+      "mines"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-irans-interior-ministry-said-on-19",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Iran's Interior Ministry said on 19 December that a severe cold forecast could force it to close schools and offices in the coming weeks to save 20 to 30 million cubic metres of gas a day, as a gas shortage brings rolling blackouts and factory shutdowns, Al Jazeera reported, citing IRNA.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "iran",
+      "gas",
+      "energy",
+      "domestic"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-iran-said-its-intelligence-forces-had",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Iran said its intelligence forces had seized nearly 500 smuggled weapons over the past month and accused the US of continuing to arm dissidents, state media reported on 19 December, according to Al Jazeera. The claim is unverified.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iran",
+      "claim",
+      "domestic",
+      "us"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-israels-military-launched-a-major-operation",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Israel's military launched a major operation across the occupied West Bank on 19 December, closing the entrances and exits of Ramallah, Nablus, Qalqilya, Salfit and Tubas after raising its readiness overnight; it cited 'security threats' without details, and Israeli forces detained at least 19 Palestinians in overnight raids, Al Jazeera reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "israel",
+      "west-bank"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-the-state-department-said-on-19",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "The State Department said on 19 December it had notified Congress of 13 arms sales worth $7.775 billion to four countries; Senator Jeanne Shaheen condemned sending '$6 billion in offensive weapons to Israel' and Representative Gregory Meeks accused the administration of 'bypassing Congressional review'. Trump is due to host Israel's prime minister Gadi Eisenkot at Mar-a-Lago on Tuesday, 22 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel",
+        "published_date": "2026-12-19"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/israeli-strike-kills-three-gaza-tankers-explode-hormuz",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "us",
+      "israel",
+      "arms-sales",
+      "congress"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
   }
 ]

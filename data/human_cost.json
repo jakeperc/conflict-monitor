@@ -41,18 +41,18 @@
         {
           "k": "KIA",
           "value": "4",
-          "secondary": "19 in the Pentagon database (22 Sep); 22+ per officials (disputed)",
+          "secondary": "23 in the Pentagon database (29 Oct); 22+ per officials (disputed)",
           "basis": "identified",
-          "as_of": "2026-09-22",
-          "note": "Four deaths are individually named and incident-verified. The Pentagon's public database reached 19 on 22 September with an Army officer's death en route to the region (Washington Post). Officials told the Post at least 22; Hegseth denies any concealment. The value stays at the identified count."
+          "as_of": "2026-10-29",
+          "note": "Four deaths are individually named and incident-verified. The Pentagon's database reached 23 on 29 October with more non-combat deaths recorded (Stars and Stripes). The value stays at the identified count."
         },
         {
           "k": "WIA",
-          "value": "830+",
+          "value": "865",
           "basis": "reported-aggregate",
-          "as_of": "2026-09-18",
-          "note": "More than 830 wounded per the Defense Casualty Analysis System, as relayed by AP via The New Arab on 18 September. Earlier: 417 to 30 June (IG report) and 774 in late August (Military Times). The database itself was not read.",
-          "secondary": "774 in late August (Military Times); 417 to 30 June (inspector general report)"
+          "as_of": "2026-10-29",
+          "note": "865 wounded in the Defense Casualty Analysis System per Stars and Stripes, 29 October: 417 in Operation Epic Fury, 448 in 'overseas operations' since 7 July. Database not read; no later figure found 19 December.",
+          "secondary": "830+ on 18 Sep (AP); 417 to 30 June (inspector general report)"
         }
       ]
     },

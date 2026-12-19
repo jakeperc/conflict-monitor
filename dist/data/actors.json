@@ -26,9 +26,9 @@
       "risk": 76,
       "level": "EXTREME",
       "alignment": "neutral",
-      "note": "Israel struck Hezbollah sites in the Bekaa on 14 December; Hezbollah protests entered a third week, with 150 security personnel wounded.",
-      "details": "Lebanon faces Israeli strikes and a domestic standoff at once. On 14 December Israel's air force struck underground Hezbollah weapons sites in the Bekaa valley, including what the IDF called a missile production site near Janta, the first strike in Lebanon under Israel's new government; no casualties were reported (Times of Israel, Al Jazeera).\n\nHezbollah supporters have protested for two weeks against the referral of a seized weapons case to the Judicial Council. They blocked roads near the central bank on 14 December and held a sit-in at Beirut's main courthouse on 15 December; the information minister said 150 army and security personnel had been wounded. President Aoun says there is 'no going back' on the referral. France is seeking a Security Council vote to keep UNIFIL in a limited role during its withdrawal.",
-      "as_of": "2026-12-15"
+      "note": "The UN Security Council on 18 December let UNIFIL keep some tasks during a withdrawal ending in late 2027; Hezbollah called it dangerous.",
+      "details": "Lebanon faces the end of UNIFIL's mandate on 31 December with a slower exit agreed. The UN Security Council adopted a resolution on 18 December authorising the peacekeepers to undertake additional tasks during their drawdown, aiming to slow the process while keeping the timetable (UN); the phased withdrawal concludes at the end of 2027, and the council set a 31 March deadline to decide on future support (The New Arab). Prime Minister Nawaf Salam said it helps avert a 'security vacuum' in the south. Hezbollah called it 'an extremely dangerous turning point' that disregards Israel's occupation of parts of the south.\n\nIsrael struck Hezbollah weapons sites in the Bekaa, including a missile production site, on 14 December. Hezbollah supporters have protested for weeks over the referral of a weapons case, blocking roads in Beirut and staging a courthouse sit-in.",
+      "as_of": "2026-12-18"
     },
     {
       "name": "USA",
@@ -76,9 +76,9 @@
       "risk": 70,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "Its coalition says it destroyed a Houthi cruise missile aimed at Riyadh on 16 December, after a missile and six drones a day earlier.",
-      "details": "Saudi Arabia is fighting an open war with the Houthis. Its coalition said air defences destroyed a Houthi cruise missile aimed at the Riyadh region on 16 December, after destroying a ballistic missile and three drones aimed at Riyadh and three drones aimed at the west on 15 December; no damage was reported (Arab News). The Houthis claimed strikes on Jeddah port and an East-West pipeline pumping station on 12 December, which Riyadh has not confirmed, after a strike on a Saada prison that the Houthis say killed 57.\n\nA Houthi attack on Riyadh injured 13 and damaged the Kingdom Tower on 8 December. The US civil nuclear deal is signed but not in force; Washington wants Saudi recognition of Israel before finalising it.",
-      "as_of": "2026-12-16"
+      "note": "Its coalition says a Houthi attack hit an electricity station in Jazan on 18 December, two days after a strike on a power plant there.",
+      "details": "Saudi Arabia is absorbing a sustained Houthi missile and drone campaign. The Saudi-led coalition said the Houthis attacked an electricity distribution station in Al-Madaya, Jazan, on 18 December, two days after a strike on a power-generation plant in the area; the energy ministry said the fire was small, quickly controlled and had very limited impact on customers (Arab News). The coalition said it intercepted two ballistic missiles fired toward eastern Saudi Arabia and two drones aimed at the Riyadh region on 17 December, and a Houthi cruise missile aimed at Riyadh on 16 December. The Houthis claim strikes on refineries in Riyadh and Jizan and a gas site in the Eastern Province; Riyadh has not confirmed those.\n\nSaudi aircraft continue to strike Houthi positions in Yemen, where government forces are fighting the Houthis around Taiz. Washington ties a civil nuclear deal with Riyadh to recognition of Israel.",
+      "as_of": "2026-12-18"
     },
     {
       "name": "UAE",
@@ -86,9 +86,9 @@
       "risk": 58,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "Its foreign minister invited Israel's new foreign minister Lapid to visit on 10 December, as tankers at anchor off its east coast remain exposed.",
+      "note": "Drones struck three tankers near its Fujairah anchorage on 16 December, an incident UKMTO reclassified as an attack on 17 December.",
       "details": "On 10 December, the night Israel's new government was sworn in, UAE Foreign Minister Abdullah bin Zayed phoned Israel's new foreign minister Yair Lapid to congratulate him and invited him to visit; Lapid said he would do so soon (Times of Israel). Abu Dhabi received Iran's foreign minister on 8 December.\n\nTankers at anchor off its east coast have been hit: UKMTO logged attacks off Fujairah and Dibba on 4-5 December and off Khor Fakkan on 6 December, and India said its supertanker Desh Viraat was hit at the Fujairah anchorage on 5 December. No attacker has been named. On 2 December the UAE withdrew from the four-country Sudan mediation group with the US, Saudi Arabia and Egypt. It hosted the US-mediated Russia-Ukraine talks that agreed the war's largest prisoner exchange.",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-17",
       "stale_ok": false
     },
     {
@@ -107,9 +107,9 @@
       "risk": 36,
       "level": "ELEVATED",
       "alignment": "partner",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-19",
       "stale_ok": false,
-      "note": "UKMTO logged a tanker hit by a projectile off Khasab on 11 December, after an LNG tanker was set ablaze there on 7 December.",
+      "note": "Iran's Guards claim a tanker hit a mine north of Oman's Umm al-Ghanam island on 19 December; no ship has been named.",
       "details": "Oman sits on the southern side of the Strait of Hormuz, and the waters off its Musandam peninsula and Khasab port are where the war at sea concentrates. On 11 December UKMTO logged a tanker struck on its port side by an unknown projectile 15 nautical miles northeast of Khasab while leaving the strait; the crew is safe and the ship has not been named. On 7 December an outbound LNG tanker was set ablaze 9 nautical miles northeast of Khasab.\n\nIran's Revolutionary Guards have repeatedly claimed tankers hit mines north of Ghannam Island, off Musandam, most recently on 11 and 13 December; none of those claims has matched a UKMTO entry. No Omani government statement on the December attacks has been reported.",
       "flag": "🇴🇲"
     },
@@ -204,7 +204,7 @@
       "risk": 50,
       "level": "HIGH",
       "alignment": "neutral",
-      "note": "Its forces took Kataib Hezbollah's Jurf al-Sakhar stronghold without a fight on 17-18 December; drones hit tankers off Basra on 15-16 December.",
+      "note": "Took over Kataib Hezbollah's Jurf al-Sakhar stronghold after its fighters withdrew; the group says weapons seizures broke an agreement.",
       "details": "Iraq has reasserted state control over Kataib Hezbollah's main base while its oil exports come under attack at sea. After Prime Minister al-Zaidi ordered three Kataib Hezbollah-linked PMF brigades to disband, the army surrounded Jurf al-Sakhar; the group's fighters began withdrawing on 17 December without confrontation, leaving weapons behind, and counter-terrorism forces seized 181 of its drones in raids near Baghdad (The New Arab). On 18 December al-Zaidi visited the town, held by the group for 12 years, and said there is 'no place for armed groups' in Iraq (Al Jazeera).\n\nAt sea, drones hit two tankers loading near Basra's port on 16 December, setting one ablaze, and a third tanker carrying Iraqi crude was targeted more than 185 km from Basra's ports; the tanker Pure Point was struck near Basra on 15 December. Baghdad called the attacks by unidentified drones a serious violation of its sovereignty (Reuters via Arab News). On 12 December Iraq denied seeking Russian S-400 air defences.",
       "as_of": "2026-12-18"
     },
@@ -256,8 +256,8 @@
       "level": "ELEVATED",
       "alignment": "ally",
       "as_of": "2026-12-18",
-      "note": "Its cabinet approved an overhaul of its three security documents a year early on 18 December; China told Tokyo to 'stop crossing the line'.",
-      "details": "Japan is adding long-range firepower on its northern flank. On 11 December it deployed Type-25 hypersonic glide missiles at Camp Kamifurano in central Hokkaido with a new unit of 90 personnel, its second base with the weapon after Camp Fuji in March; a third is planned at Camp Ebino by March 2027 (USNI News; SCMP). Russia's foreign ministry had protested the plan on 8 December, calling it 'absolutely unacceptable' and warning of countermeasures (The Moscow Times). Tokyo says the missiles target no one; analysts expect more Russian drills near Japanese territory.\n\nOn 18 December Japan's cabinet approved a sweeping overhaul of its three key security documents a year ahead of schedule; Prime Minister Sanae Takaichi said Japan will 'substantially boost' its overall national power (The Japan Times). The same day China told Japan to 'stop crossing the line' after Tokyo signed an economic framework agreement with Taiwan (DW), and the Bank of Japan raised its policy rate to 1.5%, saying the situation in the Middle East had weighed on the economy."
+      "note": "Approved a record 66.3 trillion yen five-year defence plan on 18 December, taking security spending to 3% of GDP by 2031.",
+      "details": "Japan is in its biggest military build-up since the Second World War. On 18 December the cabinet approved an overhaul of its three security documents a year ahead of schedule, with a five-year plan of 66.3 trillion yen in military spending, 54% above the 2022 plan, taking total security spending to 3% of GDP by 2031 (BBC). The plan names China Japan's 'greatest strategic challenge', targets 75% domestic weapons production, prioritises combat drones and AI, and flags the risk of wartime shortages of fuel and necessities. It says the government will discuss acquiring nuclear-powered submarines; Prime Minister Sanae Takaichi said Japan's three non-nuclear principles are unchanged.\n\nBeijing accused Tokyo of threatening regional peace, and on 18 December told Japan to 'stop crossing the line' after it signed an economic framework agreement with Taiwan (DW). The Bank of Japan raised its policy rate to 1.5% the same day, saying the situation in the Middle East had weighed on the economy."
     },
     {
       "name": "Romania",
@@ -265,9 +265,9 @@
       "risk": 36,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-17",
-      "note": "Its defence ministry said on 17 December it foiled multiple Russian-coordinated sabotage attempts since late November, including against the Mihail Kogalniceanu air base.",
-      "details": "Romania is now a declared target of Russian sabotage on NATO's eastern flank. Its defence ministry said on 17 December that it had foiled multiple sabotage attempts coordinated by Russia since late November, aimed at the Mihail Kogalniceanu air base, drone and explosives makers and energy sites in Bucharest and three counties; the plotters recruited foreigners on Telegram and paid them in cryptocurrency, and the ministry said the risk remains high. No arrests were announced, and Russia denies waging hybrid warfare (Al Jazeera).\n\nThe Financial Times reported on 11 December that Germany is negotiating with Poland and Romania to deploy missile-tracking radars whose data would pass through NATO to Ukraine. On 7 December Foreign Minister Dan Neculaescu called Russia's demand that NATO forces leave Central and Eastern Europe 'unacceptable'. Romania's coast is where the Black Sea war kills sailors: the cargo ship Khoryv sank after a drone strike about 13 nautical miles off Constanta on 23 October."
+      "as_of": "2026-12-18",
+      "note": "Drones hit three merchant ships off its coast near Sulina on 18 December; its foreign ministry blamed a Russian 'escalation'.",
+      "details": "Romania's coast is again in the line of the Black Sea war. On 18 December drones hit three merchant ships near Sulina, by the Danube mouth: the Panama-flagged tanker Oris Sofi caught fire about 13 km southeast of Sulina, and the GMA Sultan and the Queen B II were hit 4.3 km and 8.7 km from the coast. Romania sent rescue vessels and two F-16s; its foreign ministry called it 'yet another irresponsible escalation' and blamed Russia's war, though officials did not say where the drones came from (Al Jazeera; Kyiv Independent).\n\nA day earlier the defence ministry said it had foiled multiple sabotage attempts coordinated by Russia since late November, aimed at the Mihail Kogalniceanu air base, drone and explosives makers and energy sites, using foreigners recruited on Telegram and paid in cryptocurrency; it announced no arrests, and Russia denies waging hybrid warfare. The cargo ship Khoryv sank after a drone strike off Constanta on 23 October, and three ships were hit near Sulina in mid-November."
     },
     {
       "name": "South Korea",
@@ -275,10 +275,10 @@
       "risk": 38,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-18",
       "stale_ok": false,
-      "note": "Its military said North Korea fired multiple projectiles toward the Yellow Sea on 16 December, including at least one close-range ballistic missile.",
-      "details": "South Korea's exposure to the wars runs through the sea and through Pyongyang. Seoul is preparing to extend the area of its Cheonghae anti-piracy unit to the outer Gulf of Oman, a motion parliament is reviewing; Iran's foreign minister phoned his South Korean counterpart on 26 November to warn against a foreign military presence, and Iran's embassy said Seoul replied it would not join any war. On 24 November South Korea issued its first preliminary air alert and summoned Russia's attaché after about five Russian warplanes neared Ulleung Island.\n\nNorth of the border, South Korea's Defence Intelligence Agency said on 4 December that North Korea's first nuclear-powered submarine, an 8,700-ton boat, has reached the final stage of exterior construction. Kim Jong Un's first state visit to China, from 1 December, ended with no joint statement published, and a North Korean economic delegation returned from Russia on 6 December (Yonhap)."
+      "note": "Trump said on 18 December that US troops could leave unless Seoul agrees a deal on trade and military costs; Lee pledged higher defence spending.",
+      "details": "South Korea's alliance with Washington is now tied in public to trade. At Mar-a-Lago on 18 December, Trump told President Lee Jae Myung that US troops could leave the peninsula unless Seoul reaches a deal on trade and military costs, citing a $90 billion US trade deficit: 'if we can't, we'll have to leave' (Al Jazeera, citing AP and Reuters). About 28,500 US troops are based in South Korea, and Congress has restricted troop cuts in its annual defence bill. In August Trump ordered joint exercises scaled back.\n\nLee answered that Seoul is raising defence spending toward 3.5% of GDP and 'will defend' itself, and asked for US cooperation to speed talks on nuclear-powered submarines and on enrichment and reprocessing rights; the two reaffirmed cooperation in shipbuilding, including military vessels (Yonhap). Trump said he plans to meet Kim Jong Un next year, and Lee urged him to keep pursuing talks. North Korea fired missiles toward the Yellow Sea on 16 December, a day after announcing a 'reset' of its nuclear posture against the US, South Korea and Japan."
     },
     {
       "name": "Germany",
@@ -286,8 +286,8 @@
       "risk": 36,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-13",
-      "note": "Is in talks to deploy missile-tracking radars in Poland and Romania whose data would reach Ukraine through NATO, the Financial Times reported on 11 December.",
+      "as_of": "2026-12-17",
+      "note": "Lawmakers approved 20.7 billion euros of arms purchases on 16 December, including Taurus NEO missiles; Israel agreed a $5 billion missile sale to it.",
       "details": "Germany is building new ways to help Ukraine without becoming a party to the war. The Financial Times reported on 11 December, citing unnamed sources, that Berlin is negotiating with Poland and Romania to deploy at least four missile-tracking radars operated by contractor staff, whose data would feed NATO systems and then reach Ukraine; a deal could come this month, and the three defence ministries declined to comment (Kyiv Post). ARD reported that the BND intelligence service is preparing to give Ukraine target coordinates inside Russia under a law taking effect in January.\n\nPrivately, Defence Minister Pistorius warned Kyiv in November that strikes on Russian ships in the Baltic risk escalation with NATO. The Bundestag approved €11.6 billion for Ukraine in the 2027 budget."
     },
     {
@@ -368,8 +368,8 @@
       "risk": 42,
       "level": "HIGH",
       "alignment": "ally",
-      "as_of": "2026-12-12",
-      "note": "Foreign Minister Sikorski urged allies on 12 December to back shooting down Russian missiles and drones over Ukraine 'before someone dies'.",
+      "as_of": "2026-12-17",
+      "note": "A cyberattack on one of the Orlen energy group's key companies in Poland shut Orlen's 30 Lithuanian petrol stations on 17 December.",
       "details": "Poland is pushing NATO to defend forward. On 12 December Foreign Minister Radosław Sikorski urged allies to back intercepting Russian missiles and drones over western Ukraine before they reach Poland, calling it self-defence and saying it should happen 'before someone dies' (Kyiv Independent). NATO's Rutte said on 1 December there is no consensus, and Moscow has warned of a response; Warsaw has not decided to act alone.\n\nSweden deployed a Patriot system to Rzeszow on 8 December, taking over protection of the Ukrainian aid hub from the Netherlands."
     },
     {
@@ -408,8 +408,8 @@
       "name": "United States",
       "flag": "🇺🇸",
       "goal": "Reopen the Strait on American terms while the economic campaign does the rest of the work.",
-      "move": "Trump said on 17 December another 1,400 prisoners should be freed by year-end after a 2,004-prisoner swap, as the Pentagon declined to deny a Guantanamo troop buildup.",
-      "as_of": "2026-12-17",
+      "move": "Trump tied US troops in South Korea to a trade deal on 18 December; the State Department sanctioned Cuban firms and said it had notified $7.8 billion in arms sales.",
+      "as_of": "2026-12-18",
       "details": "Washington is running pressure and deal-making on several tracks. On Ukraine, US envoys attended the 15-16 December exchange in Belarus that returned 1,002 prisoners per side; Trump said on 17 December another 1,400 should be released before year-end and thanked Putin and Zelensky (Kyiv Post). His claim that Putin wants the war to end while Zelensky does not drew a 'nonsense' reply from Kyiv.\n\nOn Iran it keeps the naval blockade; CENTCOM says seven ships have been disabled since July, most recently the Fogas on 6 December, and Trump told Axios he plans no major decisions on Iran before January. On 16 December the Pentagon declined to deny reports that it plans to move hundreds of troops to Guantanamo Bay for training, after Trump said 'something's going to happen with Cuba' (Al Jazeera). On China, Trump met Xi at the G20 in Miami; the SCMP reported he signalled openness to expanding chip exports. The US and India said interim trade talks reached 'substantial conclusion' (Foreign Policy).",
       "color": "var(--c-blue)"
     },
@@ -435,8 +435,8 @@
       "name": "Israel",
       "flag": "🇮🇱",
       "goal": "Establish a permanent security posture in Lebanon, Syria and Gaza before any framework acquires enforcement, and absorb American objection without paying for it.",
-      "move": "Eisenkot's office expressed 'deep regret' after Israeli fire killed four UN peacekeepers in Syria on 16 December, as his government advanced over 3,000 settlement homes.",
-      "as_of": "2026-12-16",
+      "move": "Launched a major military operation across the occupied West Bank on 19 December, as Washington notified Congress of about $6 billion in weapons for Israel.",
+      "as_of": "2026-12-19",
       "details": "The Knesset approved Eisenkot's government 58-50 on 10 December, ending Netanyahu's term (Al Jazeera; Times of Israel). It depends on informal Arab and ultra-Orthodox support, which limits bold moves; Liberman holds defence and Lapid foreign affairs. Trump called to congratulate him, and Lapid says Israel and the UAE will meet. Strikes in Gaza continued on his first day, killing three. His coalition deal pledges to thwart a nuclear Iran; his predecessor's defence minister accused him of timing the government to derail a US-Israeli strike on Iran, which his party denied. Netanyahu is organising street protests against the government.\n\nOn 16 December Israeli artillery killed four Nepalese UN peacekeepers in southern Syria; Israel called the hit inadvertent and opened an investigation (BBC). The same day it advanced plans for over 3,000 settlement homes, its first under Eisenkot (Times of Israel). Trump says Eisenkot will not let Iran get nuclear weapons and expects to meet him soon.",
       "color": "var(--c-blue)"
     },
@@ -444,8 +444,8 @@
       "name": "Iran",
       "flag": "🇮🇷",
       "goal": "Convert control of the Strait into sanctions relief and compensation, with Washington moving first.",
-      "move": "Its Guards Navy declared a 'new phase of management' of Hormuz traffic on 16 December, and an army general warned of preemptive operations against US vessels.",
-      "as_of": "2026-12-16",
+      "move": "Its Guards claimed two more tankers hit mines in Hormuz on 19 December, while Tehran warns it may close schools and offices to save gas.",
+      "as_of": "2026-12-19",
       "details": "Rezaei said on 14 December the armed forces had the first order to break the blockade and would target US warships that come too close, and that Iran would strike any base used to attack it (Euronews). The Guards said they hit a US drone centre at Kuwait's Ali Al Salem the same day. Rezaei said he had not answered Vice President Vance's October letter. The EU sanctioned Guards cyber units on 14 December.\n\nOn 16 December the Guards Navy declared a 'new phase of management' of the strait and claimed four tankers on fire, which Reuters could not verify; army Brig. Gen. Pourdastan warned of preemptive operations against US vessels.",
       "color": "var(--c-iran)"
     },
@@ -489,8 +489,8 @@
       "name": "Saudi Arabia",
       "flag": "🇸🇦",
       "goal": "Impose costs on Iran's proxy network without owning the escalation rhetorically or opening a second front in Yemen.",
-      "move": "Its coalition intercepts near-daily Houthi missiles and drones aimed at Riyadh, while Washington ties its nuclear deal to recognising Israel.",
-      "as_of": "2026-12-16",
+      "move": "Its coalition confirmed a Houthi hit on a Jazan electricity station on 18 December while intercepting missiles and drones aimed at Riyadh and the east.",
+      "as_of": "2026-12-18",
       "color": "var(--c-amber)",
       "details": "The coalition said it destroyed a Houthi cruise missile aimed at Riyadh on 16 December and a ballistic missile and six drones on 15 December, with no damage reported (Arab News). Saudi Arabia has not confirmed the Houthis' claimed 12 December hits on Jeddah port and a pipeline. Trump pressed Defence Minister Khalid bin Salman on normalising relations with Israel during the G20, and a senior US official says the nuclear deal will not be finalised without it (Euronews)."
     },
@@ -528,8 +528,8 @@
       "name": "Hezbollah / Lebanon",
       "flag": "🇱🇧",
       "goal": "Survive the framework’s disarmament clause without a new war.",
-      "move": "Its supporters blocked roads near the central bank and staged a courthouse sit-in, as Israel struck its Bekaa weapons sites on 14 December.",
-      "as_of": "2026-12-15",
+      "move": "Called the UN Security Council's 18 December UNIFIL resolution 'an extremely dangerous turning point' as Beirut welcomed it.",
+      "as_of": "2026-12-18",
       "stale_ok": false,
       "color": "#e05050",
       "details": "Hezbollah is fighting the referral of its seized explosives case to Lebanon's Judicial Council in the street: its supporters blocked roads near the central bank on 14 December and held a sit-in at Beirut's main courthouse on 15 December, and an MP threatened to expand the mobilisation; the information minister said 150 security personnel had been wounded in two weeks. On 14 December Israel struck underground Hezbollah weapons sites in the Bekaa, including what the IDF called a missile production site."
@@ -584,10 +584,10 @@
     {
       "name": "South Korea",
       "flag": "🇰🇷",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-18",
       "stale_ok": false,
       "goal": "Stay out of the Iran war without breaking with Washington, and keep a path open to US-North Korea dialogue.",
-      "move": "Tracked North Korea's 16 December launch toward the Yellow Sea, its third launch day this month, while its foreign minister nominee urges US-North Korea dialogue.",
+      "move": "Lee answered Trump's 18 December threat to withdraw US troops with higher defence spending and asked for help on nuclear-powered submarines.",
       "details": "Seoul is widening its maritime role in the Gulf while watching Pyongyang's diplomacy. Its government has asked parliament to extend the Cheonghae unit's area to the outer Gulf of Oman; Iran's Araghchi warned against it in a 26 November call, and Iran says Seoul pledged not to join the war. Seoul also summoned Russia's attaché after Russian warplanes neared Ulleung Island on 24 November. Kim Jong Un's first state visit to China, from 1 December, ended with no joint statement published, and a North Korean delegation returned from Russia on 6 December; Seoul's defence intelligence said on 4 December the North's nuclear-powered submarine is in the final stage of exterior construction."
     },
     {
@@ -633,18 +633,18 @@
       "name": "Iran",
       "start": "2026-02-28",
       "threat": 88,
-      "status": "UKMTO logged another tanker struck in Hormuz on 17 December; Iran's Guards claim mine strikes near Khasab and warn ship-to-ship transfer vessels.",
+      "status": "Iran's Guards claim two more tankers hit mines on 19 December; UKMTO counted 174 Hormuz crossings in a week, 80% below pre-war.",
       "color": "var(--c-iran)",
-      "as_of": "2026-12-18"
+      "as_of": "2026-12-19"
     },
     {
       "flag": "🇱🇧",
       "name": "Lebanon",
       "start": "2026-03-02",
       "threat": 70,
-      "status": "Israel struck Hezbollah weapons sites in the Bekaa on 14 December; Hezbollah protests continued with a courthouse sit-in on 15 December.",
+      "status": "The UN Security Council let UNIFIL keep some tasks during a withdrawal ending in late 2027; Hezbollah called the decision dangerous.",
       "color": "#fb923c",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-18"
     },
     {
       "flag": "🇾🇪",

@@ -1607,6 +1607,16 @@
       "expansion": null,
       "definition": "Moving oil or other cargo from one ship to another at sea or at anchor, instead of at a port terminal. Off Fujairah it lets Gulf crude bypass the Strait of Hormuz; it is also used to hide a cargo's origin.",
       "category": "shipping"
+    },
+    {
+      "term": "RO-Alert",
+      "aliases": [
+        "RO-Alert",
+        "RO Alert"
+      ],
+      "expansion": "Romania's emergency alert system",
+      "definition": "Romania's mobile-phone emergency alert system, which sends warnings to people in an affected area, including when drones approach its border regions.",
+      "category": "alliance"
     }
   ]
 }

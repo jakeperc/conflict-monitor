@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Drones hit three ships off Romania's coast; Iran's Guards claim two more Hormuz mine hits with traffic 80% below pre-war; Saudi Arabia confirms a Houthi hit in Jazan."
+      "currentLabel": "Romanian F-16s downed a drone in Romania's airspace; a Houthi drone hit a Jeddah gas firm; Russia halted Crimean Bridge rail after an attack; no great-power fire."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "Black Sea drone strikes reached a NATO member's coast again, unattributed; Trump plans to meet Kim Jong Un next year; Russia says it cut some arms purchases."
+      "currentLabel": "Romania's president named Russia for strikes on ships in its waters; NATO declined to attribute them; US intelligence ties the GRU to Serbia's blasts."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "Russia's state pollster is reported to be asking about nuclear use in Ukraine; Japan will discuss nuclear-powered submarines; no state changed its nuclear posture."
+      "currentLabel": "No state changed its nuclear posture; China protested Japan's security overhaul, which includes talks on nuclear-powered submarines."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Trump said US troops could leave South Korea without a trade deal; Japan approved a record defence plan; the UN agreed a slower UNIFIL withdrawal."
+      "currentLabel": "China protested Japan's security plan; Japan and Canada added aid and tariffs for Ukraine; Trump's Korea troop threat has not become a notice."
     }
   ]
 }

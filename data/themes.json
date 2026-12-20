@@ -1,47 +1,47 @@
 {
   "stories": [
     {
-      "headline": "Trump says US troops could leave South Korea without a trade deal",
-      "arc": "brics",
-      "status": "reported",
-      "body": "Trump told South Korea's president Lee Jae Myung at Mar-a-Lago on 18 December that US troops could leave the peninsula unless Seoul agrees a deal on trade and military costs, citing a $90 billion trade deficit. About 28,500 US troops are based there, and Congress restricts cuts. Lee said Seoul is raising defence spending toward 3.5% of GDP. Trump also said he plans to meet Kim Jong Un next year."
-    },
-    {
-      "headline": "Drones hit three merchant ships off Romania's Black Sea coast",
+      "headline": "Romania's president says Russian drones from Crimea hit three ships",
       "arc": "ukraine",
       "status": "reported",
-      "body": "Drones hit three ships near Sulina on 18 December, Romanian authorities said, setting the tanker Oris Sofi on fire about 13 km offshore and striking two others 4.3 km and 8.7 km from the coast. Romania sent F-16s to monitor the area. Its foreign ministry called it 'yet another irresponsible escalation' and blamed Russia's war; officials did not say where the drones came from."
+      "body": "President Nicușor Dan said there is 'absolutely no doubt' that Russian drones launched from Crimea hit three ships off Sulina on 18 December, citing flight paths and debris analysis. Romanian F-16s shot down a drone that entered its airspace on 19 December; the ministry did not say where it came from. EU leaders condemned the attacks; NATO declined to attribute them."
     },
     {
-      "headline": "Iran's Guards claim two more mine hits; Hormuz traffic 80% below pre-war",
+      "headline": "A Houthi drone attacks a gas company in Jeddah, Saudi Arabia says",
       "arc": "iran",
       "status": "reported",
-      "body": "Iran's Guards said two tankers hit mines in the Strait of Hormuz on 19 December and are burning; no ship was named, and UKMTO had logged nothing new since 17 December when this board checked. UKMTO counted 174 crossings in the past week, 80% below pre-war. An AFP tally counts at least 200 attacks on ships since the war began; the IMO counts 27 seafarers killed."
+      "body": "The Saudi-led coalition said a Houthi drone attacked the Khazeen gas company in Jeddah on 20 December and promised a 'firm response'. The Houthis claim strikes on three Jazan power stations and called for the evacuation of all Saudi Red Sea ports. They say a Saudi strike near Sanaa killed 10; the coalition reported no strike there."
     },
     {
-      "headline": "The UN Security Council lets UNIFIL keep some tasks during its withdrawal from Lebanon, which ends in late 2027",
+      "headline": "AFP finds no mine strikes among 200 Hormuz attack reports",
       "arc": "iran",
-      "status": "confirmed"
+      "status": "reported",
+      "body": "An AFP review of incident reports for some 200 attacks around the Strait of Hormuz found none that mentions a ship striking a mine; experts say the damage fits drones and missiles. Iran's Guards have blamed mines more than 40 times in three months. UKMTO had logged no incident after 17 December when this board checked on 20 December."
     },
     {
-      "headline": "Saudi Arabia says a Houthi attack hit an electricity station in Jazan, two days after a strike on a power plant there",
-      "arc": "iran",
+      "headline": "US intelligence believes Russia's GRU caused the deadly blasts at a Serbian explosives factory, the New York Times reports",
+      "arc": "ukraine",
       "status": "reported"
     },
     {
-      "headline": "Israel launches a major military operation across the occupied West Bank, closing the entrances to five cities",
+      "headline": "Ukraine's SBU says the Kyiv car-bomb suspect is a Russian-born intelligence agent who fled to Belarus",
+      "arc": "ukraine",
       "status": "reported"
     },
     {
-      "headline": "Japan approves a record five-year defence plan, taking security spending to 3% of GDP by 2031",
+      "headline": "Right-wing protesters clash with police in Tel Aviv against Eisenkot; 43 officers hurt",
+      "status": "reported"
+    },
+    {
+      "headline": "China lodges 'serious protests' over Japan's new security documents",
       "arc": "brics",
       "status": "reported"
     },
     {
-      "headline": "Russia's defence minister says Moscow cut some arms purchases; an EU naval force boards a second shadow-fleet tanker",
-      "arc": "ukraine",
+      "headline": "The US lifts sanctions on six firms and nine tankers it had accused of passing off Iranian oil as Iraqi",
+      "arc": "iran",
       "status": "reported"
     }
   ],
-  "since_last_visit_brief": "Trump tied US troops in South Korea to a trade deal; drones hit three ships off Romania; Iran's Guards claim two more Hormuz mine hits, with traffic 80% below pre-war."
+  "since_last_visit_brief": "Romania's president blamed Russian drones for the strikes on three ships; Saudi Arabia says a Houthi drone hit a Jeddah gas firm; AFP finds no mine strikes in Hormuz."
 }

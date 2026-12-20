@@ -74395,6 +74395,37 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-16-the-us-is-considering-a-6",
+    "event_date": "2026-12-16",
+    "source_time": null,
+    "headline": "The US is considering a $6 billion military package for Libya, including up to 12 C-130J transport aircraft, to help bring the rival forces of the Tripoli government and Khalifa Haftar under a joint command, CNN reported on 16 December, according to Al Jazeera.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "libya",
+      "us",
+      "arms-sales",
+      "haftar"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-17-ukmto-logged-three-more-tankers-struck",
     "event_date": "2026-12-17",
     "source_time": null,
@@ -75328,6 +75359,37 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-17-uae-diplomat-mohammed-saif-abdulrahman-almeheiri",
+    "event_date": "2026-12-17",
+    "source_time": null,
+    "headline": "UAE diplomat Mohammed Saif Abdulrahman Almeheiri presented his credentials as envoy to Somaliland's president in Hargeisa on 17 December; Somalia called it a 'flagrant violation' of its sovereignty and demanded the UAE reverse the decision, which falls short of recognising Somaliland, The New Arab reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/uae-envoy-appointment-somaliland-sparks-somalia-backlash",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "uae",
+      "somaliland",
+      "somalia",
+      "horn-of-africa"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-18-iraqi-forces-took-control-of-jurf",
     "event_date": "2026-12-18",
     "source_time": null,
@@ -76138,7 +76200,7 @@
     "id": "2026-12-18-a-ukrainian-monitoring-channel-reported-a",
     "event_date": "2026-12-18",
     "source_time": null,
-    "headline": "A Ukrainian monitoring channel reported a drone strike and a large fire at the Ilsky oil refinery in Russia's Krasnodar Krai late on 18 December, and drones attacked Rostov-on-Don overnight, likely hitting the Rostvertol military helicopter plant, the independent Russian outlet Astra reported; Rostov's governor said three apartment buildings were damaged. Neither side commented on the refinery strike, and the reports are unverified.",
+    "headline": "Ukraine's General Staff said on 19 December that its forces struck the Ilsky oil refinery in Russia's Krasnodar Krai on 18-19 December, causing explosions and fires; the plant processes about 6.6 million tonnes of oil a year. Krasnodar authorities reported a fire at an unnamed enterprise in the Seversky district. Drones also attacked Rostov-on-Don overnight, likely hitting the Rostvertol helicopter plant, the independent Russian outlet Astra reported.",
     "body": "",
     "sources": [
       {
@@ -76150,10 +76212,20 @@
         "name": "Kyiv Post",
         "url": "https://www.kyivpost.com/post/93429",
         "published_date": "2026-12-19"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93462",
+        "published_date": "2026-12-19"
+      },
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/20/ukraine-says-it-hit-oil-refinery-in-southern-russias-krasnodar-region-a812578",
+        "published_date": "2026-12-20"
       }
     ],
     "severity": 1,
-    "confidence": "low",
+    "confidence": "medium",
     "status": "reported",
     "theaters": [
       "russia-ukraine-war"
@@ -76278,13 +76350,18 @@
     "id": "2026-12-18-the-us-commerce-department-added-47",
     "event_date": "2026-12-18",
     "source_time": null,
-    "headline": "The US Commerce Department added 47 entities to its Entity List on 18 December, including Megaspeed International Indonesia, flagged over a 'significant risk' of diverting advanced computing chips to end users of concern, Al Jazeera reported, citing Reuters.",
+    "headline": "The US Commerce Department added 47 entities to its Entity List on 18 December, including Megaspeed International Indonesia, flagged over a 'significant risk' of diverting advanced computing chips to end users of concern, Al Jazeera reported, citing Reuters. Three Japanese firms are among them, including Tokyo-based cloud provider Ubitus, which received an Nvidia investment in 2024, The Japan Times reported.",
     "body": "",
     "sources": [
       {
         "name": "Al Jazeera",
         "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary",
         "published_date": "2026-12-18"
+      },
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/20/companies/japanese-firms-us-export-control-list/",
+        "published_date": "2026-12-20"
       }
     ],
     "severity": 1,
@@ -76339,6 +76416,220 @@
     "chapter_label": null,
     "chapter_kicker": null,
     "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-the-us-treasury-lifted-sanctions-on",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "The US Treasury lifted sanctions on 18 December on Dubai-based Babylon Navigation DMCC, five Marshall Islands firms linked to it and nine tankers, a network it sanctioned in September 2025 for blending Iranian oil with Iraqi oil and selling it as Iraqi; the notice gave no reason, Reuters reported via gCaptain.",
+    "body": "",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "ofac",
+      "sanctions",
+      "iran",
+      "tankers"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-senator-chris-coons-who-takes-over",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Senator Chris Coons, who takes over the Senate Foreign Relations Committee when Democrats assume the chairs on 3 January, told Reuters on 18 December he expects a hearing on how Trump took the US to war with Iran, The New Arab reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/us-senate-will-probe-how-trump-took-us-war-iran-lawmaker",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "us",
+      "congress",
+      "war-powers",
+      "iran"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-sources-in-israels-security-ministry-said",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Sources in Israel's security ministry said on 18 December that Israel is ready to renew its ground invasion of Gaza 'if necessary' to disarm Hamas, Kan reported via The New Arab, after Eisenkot said the army's deployment there would continue 'for a very long time'; a senior Hamas official accused Eisenkot on 19 December of disregarding the Gaza ceasefire, France 24 reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/israel-ready-renew-gaza-land-invasion-report",
+        "published_date": "2026-12-19"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "israel",
+      "gaza",
+      "hamas",
+      "ceasefire"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-an-israeli-drone-strike-on-the",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "An Israeli drone strike on the road between Jarmaq and Aishiyeh in southern Lebanon on 18 December killed two people, whose bodies were recovered the next day; Lebanon's National News Agency said they were travelling in a car, while Israel's military said it targeted two Hezbollah members on a motorcycle, Al Jazeera reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "israel",
+      "lebanon",
+      "hezbollah",
+      "drone-strike"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-chinas-foreign-ministry-said-on-18",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "China's foreign ministry said on 18 December it had 'lodged serious protests' with Japan over the revision of its three key security documents, The Japan Times reported, further straining ties already hurt by Prime Minister Sanae Takaichi's remarks on a Taiwan contingency.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/china-protests-japans-new-security-documents/",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "china",
+      "japan",
+      "security-documents"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-19-romanias-president-nicuor-dan-said-on",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Romania's President Nicușor Dan said on 19 December there is 'absolutely no doubt' that Russia was behind the 18 December drone strikes on three merchant ships off Sulina, saying flight paths showed the drones were launched from Crimea and citing 'scientific evidence from the examination of drone debris'. EU leaders Antonio Costa and Ursula von der Leyen condemned the 'Russian drone attacks'; a NATO spokesperson declined to formally attribute them.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+        "published_date": "2026-12-19"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+        "published_date": "2026-12-19"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/",
+        "published_date": "2026-12-19"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93479",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "romania",
+      "black-sea",
+      "nato",
+      "attribution",
+      "drones"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
   },
   {
     "id": "2026-12-19-irans-revolutionary-guards-said-two-oil",
@@ -76499,6 +76790,679 @@
       "israel",
       "arms-sales",
       "congress"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-romanian-f16s-shot-down-a-drone",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Romanian F-16s shot down a drone that entered Romania's airspace over the Black Sea at about 16:00 on 19 December, the defence ministry said, without naming the drone's origin; earlier an RO-Alert warning sounded and Turkish F-16s scrambled near Snake Island, the Kyiv Post reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/",
+        "published_date": "2026-12-19"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93479",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "romania",
+      "nato",
+      "air-defence",
+      "drones"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-ukraines-sbu-said-on-19-december",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Ukraine's SBU said on 19 December it had identified the suspect in the 11 December Kyiv car bombing as a 66-year-old native of Russia's Tomsk region who lived in occupied Myrnohrad, worked for Russian intelligence and fled via Poland to Belarus before the blast; it did not release his name. The attack killed four people: Brig Gen Serhiy Sirchenko, two other officers and the car's driver.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+        "published_date": "2026-12-19"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/sbu-formally-identifies-suspect-behind-kyiv-car-bomb-attack-that-killed-3-military-servicemen/",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ukraine",
+      "sbu",
+      "kyiv",
+      "sabotage"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-russian-airstrikes-on-zaporizhzhia-killed-three",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Russian airstrikes on Zaporizhzhia killed three people and injured 20 on 19 December, Ukraine's Interior Ministry said; blast waves damaged residential buildings and eight cars caught fire at two locations, the Kyiv Independent reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russian-airstrikes-kill-3-injure-20-in-zaporizhzhia/",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ukraine",
+      "zaporizhzhia",
+      "airstrikes",
+      "civilians"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-japan-will-give-ukraine-an-additional",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Japan will give Ukraine an additional $3.5 billion for state budget programmes through World Bank mechanisms, Zelensky said on 19 December, thanking Prime Minister Sanae Takaichi; Kyiv needs about 17 billion euros to cover its 2027 financing needs, The Japan Times reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/japan-ukraine-budget-aid/",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "japan",
+      "ukraine",
+      "aid",
+      "world-bank"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-19-canada-is-imposing-a-25-tariff",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Canada is imposing a 25% tariff on selected imports containing Russian steel or aluminium, excluding US goods and shipments under 5,000 Canadian dollars, to close third-country loopholes, Finance Minister François-Philippe Champagne and Foreign Minister Anita Anand announced, the Kyiv Post reported on 19 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93446",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "canada",
+      "tariffs",
+      "russia",
+      "sanctions"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-us-intelligence-agencies-have-assessed-that",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "US intelligence agencies have assessed that Russia's military spy service, the GRU, was responsible for the 12 December blasts at Serbia's Prva Iskra explosives factory, which killed at least 16 people, the New York Times reported on 19 December, citing American officials and an allied intelligence official. Serbian authorities have not announced a cause; the CIA, the intelligence director's office and the Kremlin had not commented.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+        "published_date": "2026-12-19"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "serbia",
+      "russia",
+      "sabotage",
+      "intelligence",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-serbias-interim-president-aleksandar-upi-said",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Serbia's interim president Aleksandar Čupić said after a National Security Council session on 19 December that the investigation into the Prva Iskra blasts should be internationalised and international expert help requested; prosecutors entered the site for the first time on 17 December and rule out no cause. A Russian spokeswoman said Moscow was outraged by suggestions of a 'Russian connection', the BBC reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "serbia",
+      "russia",
+      "investigation",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-a-smuggling-balloon-carrying-3000-packets",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "A smuggling balloon carrying 3,000 packets of Belarusian cigarettes crashed into a parked Ryanair plane at Lithuania's Kaunas airport early on 19 December, causing no damage, Lithuanian police told LRT; Vilnius has called the balloon flights part of a Belarusian 'hybrid attack', the Kyiv Independent reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/belarus-smuggler-balloon-hits-ryanair-plane-in-lithuania-airport/",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "cyber-infrastructure"
+    ],
+    "tags": [
+      "lithuania",
+      "belarus",
+      "balloons",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-houthi-spokesman-yahya-saree-said-on",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Houthi spokesman Yahya Saree said on 19 December the group struck three power stations in Saudi Arabia's Jazan region, hitting al-Madaya a second time, and the group later called for the evacuation of all Saudi ports along the Red Sea coast. The Saudi-led coalition said it targeted Houthi assets and three vessels smuggling supplies at the port of Ras Isa, Al Jazeera and Euronews reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+        "published_date": "2026-12-19"
+      },
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "houthi",
+      "saudi-arabia",
+      "jazan",
+      "ras-isa",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-a-houthi-health-ministry-spokesperson-said",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "A Houthi health ministry spokesperson said a Saudi strike on a gas station north of Sanaa on 19 December killed 10 people and injured 33, the Saba agency reported; the Saudi-led coalition did not report any strike on Sanaa, Euronews reported. The toll is a Houthi claim and has not been independently verified.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "yemen",
+      "sanaa",
+      "saudi-arabia",
+      "claim",
+      "civilians"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-an-afp-review-of-incident-reports",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "An AFP review of incident reports for some 200 attacks on ships in and around the Strait of Hormuz found none that mentioned a ship striking a mine, and maritime security experts said the damage was inconsistent with mines; Iran's Guards have blamed incidents on naval mines more than 40 times in three months, and attacks have averaged about one a day since October, The New Arab reported on 19 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "mines",
+      "irgc",
+      "shipping",
+      "afp"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-thousands-of-rightwing-protesters-rallied-in",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Thousands of right-wing protesters rallied in Tel Aviv on 19 December against Prime Minister Gadi Eisenkot, throwing stones and setting fires; police said 43 officers were injured and 45 people arrested. Benjamin Netanyahu, ousted in a Knesset vote, has called for protests until Eisenkot's coalition, formed with the support of Arab parties, falls, the BBC reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "israel",
+      "protests",
+      "eisenkot",
+      "netanyahu"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-israeli-prime-minister-gadi-eisenkot-seeks",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Israeli Prime Minister Gadi Eisenkot seeks a lasting solution to the Iranian threat rather than regime change, Axios reported on 19 December, ahead of his first meeting as prime minister with Trump, who is weighing whether to resume major military operations against Iran in the new year; Netanyahu said the new government risks squandering Israel's wartime gains, Iran International reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612192149",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "israel",
+      "iran",
+      "us",
+      "eisenkot"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-cubas-president-miguel-dazcanel-warned-on",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Cuba's president Miguel Díaz-Canel warned on 19 December that there would be 'hell on earth' if the island is attacked, telling legislators Cuba does not seek war with the US; Trump said on 18 December that 'something very dramatic and positive' would happen in Cuba within two years and that it 'could happen sooner', Al Jazeera reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "us",
+      "diaz-canel",
+      "trump"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-19-libyas-ability-to-finance-imports-is",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Libya's ability to finance imports is under strain after the US Federal Reserve suspended transactions with the Central Bank of Libya this autumn over the process of appointing a new governor in November, Libyan officials and a US official said; the dinar has fallen to almost 12 to the dollar on unofficial markets, and the State Department voiced concern, The New Arab reported on 19 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/libya-faces-import-financing-squeeze-after-us-suspends-central-bank-transfers",
+        "published_date": "2026-12-19"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints",
+      "sanctions-financial-warfare"
+    ],
+    "tags": [
+      "libya",
+      "central-bank",
+      "federal-reserve",
+      "us"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-20-a-houthi-drone-attacked-the-khazeen",
+    "event_date": "2026-12-20",
+    "source_time": null,
+    "headline": "A Houthi drone attacked the Khazeen gas company in Jeddah on 20 December, Saudi-led coalition spokesman Maj Gen Turki al-Maliki said; 'the relevant authorities are currently inspecting the site', and the attacks 'will be met with a firm response', Arab News, Al Jazeera and Euronews reported. Saudi authorities had earlier confirmed Houthi hits on a power plant and an electricity station in Jazan on 16 and 18 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attacks-jeddah-lpg-firm-3017137",
+        "published_date": "2026-12-20"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
+        "published_date": "2026-12-20"
+      },
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "houthi",
+      "saudi-arabia",
+      "jeddah",
+      "energy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-20-russias-transport-ministry-suspended-rail-traffic",
+    "event_date": "2026-12-20",
+    "source_time": null,
+    "headline": "Russia's Transport Ministry suspended rail traffic across the Crimean Bridge early on 20 December to inspect the structure, delaying four Tavria passenger trains, after reports of a large overnight drone and missile attack near the crossing; monitoring channels reported explosions in Kerch, the Kyiv Post and Kyiv Independent reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93474",
+        "published_date": "2026-12-20"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "crimea",
+      "crimean-bridge",
+      "deep-strike",
+      "drones"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-20-irans-parliament-confirmed-hamid-bovard-as",
+    "event_date": "2026-12-20",
+    "source_time": null,
+    "headline": "Iran's parliament confirmed Hamid Bovard as oil minister on 20 December with 246 votes; Bovard said the US had 'targeted nearly a quarter of our gas production capacity', and Iran exported diesel for the first time since September, Al Jazeera reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "iran",
+      "oil",
+      "gas",
+      "energy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-20-us-secretary-of-state-marco-rubio",
+    "event_date": "2026-12-20",
+    "source_time": null,
+    "headline": "US Secretary of State Marco Rubio said in a Fox News interview that Washington is 'no closer' to ending the war with Iran and that oil flows through the Strait of Hormuz have been restored 'to a great extent', Al Jazeera reported on 20 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "us",
+      "iran",
+      "rubio",
+      "hormuz",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-20-jordan-hanged-nine-people-convicted-of",
+    "event_date": "2026-12-20",
+    "source_time": null,
+    "headline": "Jordan hanged nine people convicted of 'terrorist' crimes at dawn on 20 December, including the three men convicted over the October attack on a church funeral in which nine people were killed, its biggest mass execution since 2017, Al Jazeera reported, citing state media.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "jordan",
+      "executions",
+      "terrorism"
     ],
     "feed_visibility": true,
     "timeline_visibility": false,

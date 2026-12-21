@@ -76581,6 +76581,90 @@
     ]
   },
   {
+    "id": "2026-12-18-qatars-prime-minister-and-foreign-minister",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Qatar's prime minister and foreign minister, Sheikh Mohammed bin Abdulrahman Al Thani, said on 18 December that Qatar is continuing to mediate between the US and Iran with regional partners and seeks 'a comprehensive deal' that protects navigation and energy supplies.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-the-usbacked-board-of-peace-and",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "The US-backed Board of Peace and Gaza's administration committee signed an agreement with Egypt on 18 December to train a new Palestinian police force for Gaza, hosted by Egypt's Interior Ministry; no deployment date was given.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training",
+        "published_date": "2026-12-18"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-18-kyrgyzstans-crypto-licensing-agency-said-on",
+    "event_date": "2026-12-18",
+    "source_time": null,
+    "headline": "Kyrgyzstan's crypto licensing agency said on 18 December it will suspend the licence of Bit Uni Broker, one of three Kyrgyz firms in the EU's 22nd sanctions package, from 8 January; Kyrgyzstan's economy minister called the EU's countrywide crypto ban 'disproportionate' and will seek a review.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/kyrgyzstan-bows-to-eus-crypto-sanctions-pressure-ukraine-says/",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "crypto",
+      "sanctions-evasion"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-19-romanias-president-nicuor-dan-said-on",
     "event_date": "2026-12-19",
     "source_time": null,
@@ -77298,6 +77382,69 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-19-poland-condemned-the-18-december-drone",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Poland condemned the 18 December drone strikes on three ships off Romania, which Bucharest attributes to Russian drones from Crimea, saying they threaten NATO states' security; Ursula von der Leyen announced €70 million for Black Sea search and rescue and a fast-tracked Black Sea Maritime Security Hub.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93503",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-19-drone-strikes-near-nyala-in-sudans",
+    "event_date": "2026-12-19",
+    "source_time": null,
+    "headline": "Drone strikes near Nyala, in Sudan's RSF-held South Darfur, reportedly killed dozens of people at a displacement camp and wounded hundreds on 19 December, the UN said; the Emergency Lawyers group says an army drone hit a football pitch, killing 13, including four children. The army has not commented.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+        "published_date": "2026-12-20"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "sudan"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-20-a-houthi-drone-attacked-the-khazeen",
     "event_date": "2026-12-20",
     "source_time": null,
@@ -77340,10 +77487,124 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-20-ukmto-said-two-ships-were-struck",
+    "event_date": "2026-12-20",
+    "source_time": null,
+    "headline": "UKMTO said two ships were struck by unknown projectiles in the Strait of Hormuz on 20 December: a bulk carrier hit on the starboard quarter, which started a fire, and a tanker hit on the bow, whose fire was put out; no casualties were reported. They were UKMTO's first Hormuz entries since 17 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "published_date": "2026-12-20"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz/",
+        "published_date": "2026-12-21"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+        "published_date": "2026-12-21"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "shipping",
+      "ukmto"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-20-a-projectile-hit-a-terminal-at",
+    "event_date": "2026-12-20",
+    "source_time": null,
+    "headline": "A projectile hit a terminal at Saudi Arabia's Jazan port on 20 December, killing a worker from the Philippines and wounding two, an Energy Ministry official told the Saudi Press Agency; the fire was quickly contained and operations were unaffected. The Saudi-led coalition said the Houthis attacked a pier at the port of Jazan City for Basic and Transformation Industries; the Houthis claimed strikes on Jeddah and the East-West pipeline.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
+        "published_date": "2026-12-21"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/saudi-arabia/pier-at-jazan-port-attacked-by-houthis-coalition-3017215",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "saudi-arabia",
+      "houthi"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-20-the-us-senate-blocked-the-115",
+    "event_date": "2026-12-20",
+    "source_time": null,
+    "headline": "The US Senate blocked the $1.15 trillion annual defence policy bill on 20 December, 56-42, four votes short of 60; most Democrats want binding limits on military operations against Iran. The bill, which carried Ukraine aid, has passed every year since 1961. Senators separately voted 73-25 for a short extension of foreign-surveillance powers.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+        "published_date": "2026-12-20"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak",
+        "published_date": "2026-12-20"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "iran-hormuz",
+      "us-brics-rivalry",
+      "russia-ukraine-war"
+    ],
+    "tags": [],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
     "id": "2026-12-20-russias-transport-ministry-suspended-rail-traffic",
     "event_date": "2026-12-20",
     "source_time": null,
-    "headline": "Russia's Transport Ministry suspended rail traffic across the Crimean Bridge early on 20 December to inspect the structure, delaying four Tavria passenger trains, after reports of a large overnight drone and missile attack near the crossing; monitoring channels reported explosions in Kerch, the Kyiv Post and Kyiv Independent reported.",
+    "headline": "Russia's Transport Ministry suspended rail traffic across the Crimean Bridge early on 20 December after a large overnight attack. Ukraine's General Staff said its 'multi-stage' operation scored more than 20 hits on the rail section, with FP-5 Flamingo missiles striking where an arch column meets the bridge, and that all transport links to Crimea were 'completely halted'. Russia's installed head of Crimea said more than 200 drones and missiles were launched.",
     "body": "",
     "sources": [
       {
@@ -77355,10 +77616,20 @@
         "name": "Kyiv Independent",
         "url": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/",
         "published_date": "2026-12-20"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+        "published_date": "2026-12-20"
+      },
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/20/new-ukrainian-strikes-halt-transport-across-crimean-bridge-kyiv-says-a812579",
+        "published_date": "2026-12-20"
       }
     ],
-    "severity": 1,
-    "confidence": "medium",
+    "severity": 3,
+    "confidence": "high",
     "status": "reported",
     "theaters": [
       "russia-ukraine-war"
@@ -77463,6 +77734,421 @@
       "jordan",
       "executions",
       "terrorism"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-20-irans-revolutionary-guards-navy-said-on",
+    "event_date": "2026-12-20",
+    "source_time": null,
+    "headline": "Iran's Revolutionary Guards navy said on 20 December that two tankers it called 'violators' exploded and caught fire after striking naval mines, one north of Ghanam Island and one in the western Strait of Hormuz. It did not name them; the two ships UKMTO logged that day were reported hit by projectiles.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "shipping",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-20-an-unidentified-drone-struck-the-funnel",
+    "event_date": "2026-12-20",
+    "source_time": null,
+    "headline": "An unidentified drone struck the funnel of the Marshall Islands-flagged tanker SHT2 at a ship-to-ship transfer area of Iraq's Basra ports on 20 December and debris hit the Panama-flagged Ophelia 1, Iraq's armed forces media office said; no crew were hurt. A Basra Oil Company source told Al Jazeera crude pumping was halted as a precaution. UKMTO logged a tanker struck 22.5 nautical miles south of Al Faw.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+        "published_date": "2026-12-20"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+        "published_date": "2026-12-20"
+      },
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "shipping",
+      "iraq"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-20-a-car-exploded-in-safadasht-about",
+    "event_date": "2026-12-20",
+    "source_time": null,
+    "headline": "A car exploded in Safadasht, about 65 km west of Tehran, on 20 December, killing a 'senior expert' at a technology company and his driver, Tasnim reported, citing sources who said he was deliberately targeted. Iran's judiciary ordered an investigation; no official confirmed an assassination or named anyone responsible.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "gray-zone",
+      "targeted-killing"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-20-pope-leo-xiv-welcomed-the-planned",
+    "event_date": "2026-12-20",
+    "source_time": null,
+    "headline": "Pope Leo XIV welcomed the planned Christmas and New Year ceasefires between Russia and Ukraine on 20 December and said he hoped 'the commitments undertaken will be honored and that the guns will truly fall silent'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/pope-leo-xiv-urges-russia-ukraine-to-honor-holiday-ceasefires/",
+        "published_date": "2026-12-21"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ceasefire"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-20-the-us-senate-passed-three-bills",
+    "event_date": "2026-12-20",
+    "source_time": null,
+    "headline": "The US Senate passed three bills without objection on 20 December to curb advanced AI-chip exports to China and other 'countries of concern', including a Chip Security Act requiring location tracking on exported chips; Schumer said they target Nvidia. The House is expected to vote on similar bills on 21 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+        "published_date": "2026-12-21"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "sanctions-financial-warfare"
+    ],
+    "tags": [
+      "export-controls"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-20-more-than-150000-hezbollah-supporters-rallied",
+    "event_date": "2026-12-20",
+    "source_time": null,
+    "headline": "More than 150,000 Hezbollah supporters rallied near the government headquarters in Beirut on 20 December, according to an AFP security source, against the state's moves to disarm the group; shots fired as crowds left killed at least one person. Prime Minister Nawaf Salam challenged Hezbollah to seek a referendum on the ban on its military activities, and Naim Qassem called for expelling the US ambassador.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+        "published_date": "2026-12-20"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
+        "published_date": "2026-12-21"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612213671",
+        "published_date": "2026-12-21"
+      },
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "hezbollah",
+      "lebanon"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-20-pakistan-and-india-summoned-each-others",
+    "event_date": "2026-12-20",
+    "source_time": null,
+    "headline": "Pakistan and India summoned each other's diplomats on 20 December over a 17 December shooting near Kasur: Pakistan says Indian border guards killed an unarmed farmer, while India says the man was an armed intruder carrying narcotics.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
+        "published_date": "2026-12-20"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/pakistan-and-india-diplomatic-spat-over-border-killing-0",
+        "published_date": "2026-12-20"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "india",
+      "pakistan"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-21-revolutionary-guards-deputy-commander-mostafa-izadi",
+    "event_date": "2026-12-21",
+    "source_time": null,
+    "headline": "Revolutionary Guards deputy commander Mostafa Izadi said Iran's plans to break the US naval blockade are ready and will be carried out 'whenever we decide' if ordered, Fars reported on 21 December. CENTCOM said on 20 December it has redirected 174 ships and disabled seven since the blockade began; Araghchi said no Iranian 'will kneel before the enemy'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
+        "published_date": "2026-12-21"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+        "published_date": "2026-12-21"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "blockade"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-21-chinas-foreign-ministry-said-on-21",
+    "event_date": "2026-12-21",
+    "source_time": null,
+    "headline": "China's foreign ministry said on 21 December it will take 'necessary measures' to protect Chinese companies after the US sanctioned 12 firms it accuses of helping Iran's oil trade, calling the sanctions illegal and unilateral.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
+        "published_date": "2026-12-21"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "us-brics-rivalry",
+      "iran-hormuz"
+    ],
+    "tags": [],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-21-russian-attacks-killed-six-people-and",
+    "event_date": "2026-12-21",
+    "source_time": null,
+    "headline": "Russian attacks killed six people and injured 17 in Zaporizhzhia region over the past day, and 26 were injured across Ukraine, local authorities said on 21 December. Ukraine's air force said Russia launched 126 drones overnight and 101 were downed; Zelensky said Russia made 180 strikes on Ukraine's energy sector in a week.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russian-attacks-kill-6-injure-26-across-ukraine-over-past-day-as-moscow-continues-devastating-strikes-on-zaporizhzhia/",
+        "published_date": "2026-12-21"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-21-australia-said-on-21-december-it",
+    "event_date": "2026-12-21",
+    "source_time": null,
+    "headline": "Australia said on 21 December it will bring forward production of Lockheed Martin's Precision Strike Missile by four years to 2028 at a new factory and fund a hypersonic cruise-missile plant with the US, citing missile stocks depleted by the Iran and Ukraine wars; it plans to supply the US and possibly Japan.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/world/australia-speeds-up-long-range-missile-production-3017234",
+        "published_date": "2026-12-21"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "posture"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-21-a-team-from-eurojust-the-eus",
+    "event_date": "2026-12-21",
+    "source_time": null,
+    "headline": "A team from Eurojust, the EU's criminal-justice agency, is due in Serbia on 21 December to help investigate the 12 December blast at the Barič munitions plant, which killed 16; Serbia's chief prosecutor says all causes remain open, after a New York Times report that US intelligence blames Russia's GRU.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+        "published_date": "2026-12-21"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "gray-zone",
+      "serbia"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-21-iraqs-federal-government-and-kurdish-authorities",
+    "event_date": "2026-12-21",
+    "source_time": null,
+    "headline": "Iraq's federal government and Kurdish authorities agreed on 21 December to a joint command for the Kurdistan region's international borders, with the Iraqi army leading field operations, after Prime Minister Ali al-Zaidi ordered federal forces to take over Kurdish-run crossings and oil fields.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions",
+        "published_date": "2026-12-21"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "iraq"
     ],
     "feed_visibility": true,
     "timeline_visibility": false,

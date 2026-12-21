@@ -1,47 +1,47 @@
 {
   "stories": [
     {
-      "headline": "Romania's president says Russian drones from Crimea hit three ships",
-      "arc": "ukraine",
-      "status": "reported",
-      "body": "President Nicușor Dan said there is 'absolutely no doubt' that Russian drones launched from Crimea hit three ships off Sulina on 18 December, citing flight paths and debris analysis. Romanian F-16s shot down a drone that entered its airspace on 19 December; the ministry did not say where it came from. EU leaders condemned the attacks; NATO declined to attribute them."
+      "headline": "Two ships hit by projectiles in Hormuz as attacks resume",
+      "arc": "iran",
+      "status": "confirmed",
+      "body": "UKMTO said a bulk carrier and a tanker were struck by unknown projectiles in the Strait of Hormuz on 20 December, starting fires on both; no casualties were reported. They were its first Hormuz entries since 17 December. Iran's Guards claimed two 'violator' tankers hit mines the same day, naming neither. A Guards commander said Iran will break the US blockade 'whenever we decide'."
     },
     {
-      "headline": "A Houthi drone attacks a gas company in Jeddah, Saudi Arabia says",
+      "headline": "Strike on Saudi Arabia's Jazan port kills a worker",
       "arc": "iran",
       "status": "reported",
-      "body": "The Saudi-led coalition said a Houthi drone attacked the Khazeen gas company in Jeddah on 20 December and promised a 'firm response'. The Houthis claim strikes on three Jazan power stations and called for the evacuation of all Saudi Red Sea ports. They say a Saudi strike near Sanaa killed 10; the coalition reported no strike there."
+      "body": "A projectile hit a terminal at Jazan port on 20 December, killing a worker from the Philippines and wounding two, a Saudi Energy Ministry official said; the fire was contained and operations were unaffected. The Saudi-led coalition said the Houthis attacked a pier at the Jazan industrial port. The Houthis claimed strikes on Jeddah and the East-West pipeline, which Riyadh has not confirmed."
     },
     {
-      "headline": "AFP finds no mine strikes among 200 Hormuz attack reports",
-      "arc": "iran",
+      "headline": "Ukraine says its strikes halted all transport across the Crimean Bridge",
+      "arc": "ukraine",
       "status": "reported",
-      "body": "An AFP review of incident reports for some 200 attacks around the Strait of Hormuz found none that mentions a ship striking a mine; experts say the damage fits drones and missiles. Iran's Guards have blamed mines more than 40 times in three months. UKMTO had logged no incident after 17 December when this board checked on 20 December."
+      "body": "Ukraine's General Staff said more than 20 hits on the bridge's rail section, including FP-5 Flamingo missiles at an arch joint, 'completely halted' transport to Crimea. Russia suspended rail traffic on 20 December; its installed Crimea head said over 200 drones and missiles were launched. Ukraine destroyed the road section in November."
     },
     {
-      "headline": "US intelligence believes Russia's GRU caused the deadly blasts at a Serbian explosives factory, the New York Times reports",
-      "arc": "ukraine",
+      "headline": "US Senate blocks the annual defence bill as Democrats seek limits on the Iran war",
+      "arc": "iran",
+      "status": "confirmed"
+    },
+    {
+      "headline": "A drone hits a tanker at Iraq's Basra ports, briefly halting crude pumping",
+      "arc": "iran",
       "status": "reported"
     },
     {
-      "headline": "Ukraine's SBU says the Kyiv car-bomb suspect is a Russian-born intelligence agent who fled to Belarus",
-      "arc": "ukraine",
+      "headline": "A car blast near Tehran kills a technology expert in what Iranian media call a targeted killing",
+      "arc": "iran",
       "status": "reported"
     },
     {
-      "headline": "Right-wing protesters clash with police in Tel Aviv against Eisenkot; 43 officers hurt",
-      "status": "reported"
+      "headline": "A shooting after a mass Hezbollah rally in Beirut kills at least one person",
+      "status": "confirmed"
     },
     {
-      "headline": "China lodges 'serious protests' over Japan's new security documents",
+      "headline": "US Senate passes three bills to curb AI-chip exports to China",
       "arc": "brics",
-      "status": "reported"
-    },
-    {
-      "headline": "The US lifts sanctions on six firms and nine tankers it had accused of passing off Iranian oil as Iraqi",
-      "arc": "iran",
       "status": "reported"
     }
   ],
-  "since_last_visit_brief": "Romania's president blamed Russian drones for the strikes on three ships; Saudi Arabia says a Houthi drone hit a Jeddah gas firm; AFP finds no mine strikes in Hormuz."
+  "since_last_visit_brief": "Two more ships were hit in Hormuz, a strike on Saudi Arabia's Jazan port killed a worker, and Ukraine says it halted all transport across the Crimean Bridge."
 }

@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Romanian F-16s downed a drone in Romania's airspace; a Houthi drone hit a Jeddah gas firm; Russia halted Crimean Bridge rail after an attack; no great-power fire."
+      "currentLabel": "Two ships were hit in Hormuz and a tanker at Basra; a strike on Jazan port killed a worker; Ukraine says the Crimean Bridge is cut; no great-power fire."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "Romania's president named Russia for strikes on ships in its waters; NATO declined to attribute them; US intelligence ties the GRU to Serbia's blasts."
+      "currentLabel": "Poland and the EU backed Romania over the Sulina strikes; NATO has not attributed them; a Guards commander threatened to break the US blockade."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "No state changed its nuclear posture; China protested Japan's security overhaul, which includes talks on nuclear-powered submarines."
+      "currentLabel": "No state changed its nuclear posture; a car bomb near Tehran killed a technology expert, with no tie to Iran's nuclear programme reported."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "China protested Japan's security plan; Japan and Canada added aid and tariffs for Ukraine; Trump's Korea troop threat has not become a notice."
+      "currentLabel": "The US Senate blocked the defence bill over Iran war limits, stalling its Ukraine aid; Australia sped up missile output with the US."
     }
   ]
 }

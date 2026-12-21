@@ -1617,6 +1617,17 @@
       "expansion": "Romania's emergency alert system",
       "definition": "Romania's mobile-phone emergency alert system, which sends warnings to people in an affected area, including when drones approach its border regions.",
       "category": "alliance"
+    },
+    {
+      "term": "Flamingo",
+      "aliases": [
+        "FP-5 Flamingo",
+        "Flamingo",
+        "FP-5"
+      ],
+      "expansion": "FP-5 Flamingo",
+      "definition": "A Ukrainian-made long-range cruise missile that Ukraine uses for deep strikes on Russian and Russian-held targets.",
+      "category": "weapon"
     }
   ]
 }

@@ -6,9 +6,9 @@
       "risk": 82,
       "level": "EXTREME",
       "alignment": "adversary",
-      "note": "Parliament confirmed a new oil minister, who says US strikes hit a quarter of Iran's gas capacity; AFP finds no evidence for its mine claims.",
+      "note": "Its Guards say they fired at a US Patriot site in Kuwait after a strike in Iraq killed three Iranians; it warned the UAE.",
       "details": "Iran is moving from claiming attacks to declaring a campaign against the US blockade. On 14 December Mohsen Rezaei, secretary of the Supreme National Security Council, said the armed forces had been given 'the first order to break the blockade' and would target US warships that come closer than a set distance (Euronews). The Guards said they struck a US drone centre at Kuwait's Ali Al Salem base the same day.\n\nUKMTO logged five merchant ships struck by projectiles in Hormuz on 13-14 December, including an LNG carrier Qatar's Nakilat named as Al Kharsaah, and a dhow incident with two missing. The Guards claimed five tankers hit mines on 13 December; CENTCOM called that false. The EU sanctioned Guards cyber units on 14 December. Iran's ban on ships calling at Israeli ports starts 1 January.\n\nOn 16 December the Guards Navy said four tankers were on fire in the strait and declared a 'new phase of management' of the waterway; Reuters could not verify it. An army general warned the same day of preemptive operations against US vessels. Canada's intelligence chief said Toronto attacks bear the hallmarks of Iranian tradecraft (France 24).",
-      "as_of": "2026-12-20"
+      "as_of": "2026-12-22"
     },
     {
       "name": "Israel",
@@ -16,9 +16,9 @@
       "risk": 80,
       "level": "EXTREME",
       "alignment": "ally",
-      "note": "Right-wing protesters clashed with police in Tel Aviv against Eisenkot on 19 December; Netanyahu vows to fight on until the coalition falls.",
+      "note": "Strikes killed at least seven in Gaza on 21 December, three at a closed UNRWA office; Trump is due to host Prime Minister Eisenkot.",
       "details": "Israel has a new prime minister. The Knesset approved Gadi Eisenkot's minority government on 10 December, with Avigdor Liberman as defence minister and Yair Lapid as foreign minister (Al Jazeera; Times of Israel). Netanyahu, now opposition leader, has promised a daily struggle to bring it down, and its first hard test is expected at the budget vote.\n\nOn 16 December Israeli artillery fire hit a UN Disengagement Observer Force position in the Mount Hermon area of southern Syria, killing four Nepalese peacekeepers; the IDF said it 'inadvertently struck a UN facility' and announced an investigation, and Eisenkot's office expressed 'deep regret' (BBC). The same day the government advanced plans for over 3,000 West Bank settlement homes, its first such approvals (Times of Israel). Eisenkot's coalition deal pledges to stop Iran obtaining a nuclear weapon, and Trump says he expects to meet him soon. Iran's Hormuz authority says ships calling at Israeli ports will be barred from the strait from 1 January.",
-      "as_of": "2026-12-19"
+      "as_of": "2026-12-22"
     },
     {
       "name": "Lebanon",
@@ -46,9 +46,9 @@
       "risk": 52,
       "level": "HIGH",
       "alignment": "adversary",
-      "note": "Vowed on 21 December to protect its firms hit by US sanctions over Iranian oil; the US Senate passed bills curbing AI-chip exports to China.",
+      "note": "Warned of countermeasures after Congress passed AI-chip export curbs on 21 December; its Liaoning carrier returned from a two-month deployment.",
       "details": "In Taiwan's 28 November local elections the governing DPP won 10 of 22 races, its best result in a decade, while the opposition KMT held Taipei (Al Jazeera, BBC). China's Taiwan Affairs Office said the island's politics cannot change the direction of cross-strait exchanges and pledged to keep opposing independence and advance reunification (Al Jazeera). On trade, Beijing called the 25 November US tariff proposal unilateralism and said it reserves the right to respond; the truce measures run to 10 January 2027.\n\nOn China's periphery, the Philippine Coast Guard challenged a Chinese research ship off northern Luzon on 28 November (Japan Times), and Chinese state media showed a Chinese amphibious ship landing tanks at Cambodia's Ream base for a joint exercise. Xi hosted Trump and Putin in Shenzhen on 19 November.",
-      "as_of": "2026-12-21"
+      "as_of": "2026-12-22"
     },
     {
       "name": "Taiwan",
@@ -56,9 +56,9 @@
       "risk": 57,
       "level": "CRITICAL",
       "alignment": "ally",
-      "note": "Its security bureau said on 16 December that 47 GEODNET receivers sit within 20 km of about 70 military bases; GEODNET denies military links.",
+      "note": "Ten Taiwanese firms and two individuals were among 47 entities the US listed on 18 December over chip diversion risk.",
       "details": "Taiwan is adapting its defences to pressure from the east. On 8 December its army used drone strikes for the first time in its annual eastern defence drill, a live-fire exercise in Taitung County against a simulated amphibious landing (Focus Taiwan; SCMP), after Chinese coast guard 'law enforcement patrols' began east of the island on 30 November. On 4 December Trump said 'We'll make a decision' on the pending US$14 billion arms sale, with no timeline (Focus Taiwan).\n\nAt home, the governing DPP won 10 of 22 local races on 28 November while the KMT kept Taipei, and the opposition-controlled legislature's committee froze NT$21.5 billion of the defence budget on 3 December; President Lai said raising defence spending is a shared responsibility, not a provocation. Beijing hosted a KMT delegation on 30 November and repeated its 'reunification' line.",
-      "as_of": "2026-12-16"
+      "as_of": "2026-12-22"
     },
     {
       "name": "Russia",
@@ -86,9 +86,9 @@
       "risk": 58,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "Drones struck three tankers near its Fujairah anchorage on 16 December, an incident UKMTO reclassified as an attack on 17 December.",
+      "note": "UKMTO says an LNG tanker was struck off Khor Fakkan on 22 December; Iran warned it after an ex-commander claimed UAE strikes on Iran.",
       "details": "On 10 December, the night Israel's new government was sworn in, UAE Foreign Minister Abdullah bin Zayed phoned Israel's new foreign minister Yair Lapid to congratulate him and invited him to visit; Lapid said he would do so soon (Times of Israel). Abu Dhabi received Iran's foreign minister on 8 December.\n\nTankers at anchor off its east coast have been hit: UKMTO logged attacks off Fujairah and Dibba on 4-5 December and off Khor Fakkan on 6 December, and India said its supertanker Desh Viraat was hit at the Fujairah anchorage on 5 December. No attacker has been named. On 2 December the UAE withdrew from the four-country Sudan mediation group with the US, Saudi Arabia and Egypt. It hosted the US-mediated Russia-Ukraine talks that agreed the war's largest prisoner exchange.",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-22",
       "stale_ok": false
     },
     {
@@ -119,9 +119,9 @@
       "risk": 38,
       "level": "ELEVATED",
       "alignment": "adversary",
-      "note": "Fired ballistic missiles on 16 December, a day after announcing a 'reset' of its nuclear posture against the US, South Korea and Japan.",
+      "note": "Kim Jong Un said on 21 December the party plenum took 'additional decisive measures' to intensify the nuclear posture; no details were published.",
       "details": "North Korea is turning launches into doctrine. On 15 December senior party official Kim Jong Sik said the country will 'reset' its nuclear posture in response to US, South Korean and Japanese military cooperation, with measures for the year-end party plenary; state media said Kim Jong Un visited a nuclear weapons base on 14 December (France 24). On 16 December South Korea's military said it fired multiple projectiles, including ballistic missiles, its third launch day this month after 9 and 10 December (Euronews).\n\nOn 12 December Pyongyang said Japan's new Hokkaido long-range missile sites will be 'major targets'.",
-      "as_of": "2026-12-16"
+      "as_of": "2026-12-22"
     },
     {
       "name": "Pakistan",
@@ -183,9 +183,9 @@
       "risk": 15,
       "level": "MODERATE",
       "alignment": "neutral",
-      "note": "Satellite images show two Chinese Wing Loong III combat drones at an Ethiopian air base, Defense News reported on 15 December.",
+      "note": "The G7, EU and Sweden voiced concern on 16 December over a reported military build-up on its border with Sudan; Ethiopia denies aiding the RSF.",
       "details": "Ethiopia is building air power while tension rises on two borders. Defense News reported on 15 December that satellite imagery from 29 November shows two Chinese-made Wing Loong III combat drones at an Ethiopian air base, making it the first known foreign operator of the type; the article names the base inconsistently, and Ethiopia did not comment.\n\nSudan accuses Ethiopia of helping the Rapid Support Forces, which Addis Ababa denies; eight states voiced concern on 15 December over build-ups on Sudan's eastern border (Al Jazeera). Ethiopian forces remain massed near Eritrea. Lawmakers approved a presidential system on 3 December, under which Abiy is to become president in April 2027.",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-22",
       "stale_ok": false
     },
     {
@@ -194,8 +194,8 @@
       "risk": 26,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-14",
-      "note": "Blamed Russia's FSB for a June cyberattack on its energy sector on 14 December and sanctioned its Center 16.",
+      "as_of": "2026-12-22",
+      "note": "A London court jailed two men on 17 December for surveilling Iran International journalists, work police tie to Iran's Revolutionary Guards.",
       "details": "Britain is naming state hackers on both of its adversaries. On 14 December Prime Minister Andy Burnham said Russia's FSB was 'almost certainly' behind a June cyberattack on the UK energy sector and added the FSB's Center 16 to UK cyber sanctions; the impact was described as limited, and the Kremlin called it groundless (Kyiv Independent). On 9 December London said Iranian state actors were 'highly likely' behind a July cyberattack on a UK company.\n\nThe Wall Street Journal reported that US intelligence tracked an alleged Iran-linked plot against RAF Fairford for weeks before September arrests; two men are charged."
     },
     {
@@ -204,9 +204,9 @@
       "risk": 50,
       "level": "HIGH",
       "alignment": "neutral",
-      "note": "A drone hit a tanker at its Basra ports on 20 December, briefly halting pumping; Baghdad and the Kurds agreed a joint border command.",
+      "note": "A 21 December drone strike in Dhi Qar killed three Iranians among four dead; US media say US forces did it; Baghdad opened an inquiry.",
       "details": "Iraq has reasserted state control over Kataib Hezbollah's main base while its oil exports come under attack at sea. After Prime Minister al-Zaidi ordered three Kataib Hezbollah-linked PMF brigades to disband, the army surrounded Jurf al-Sakhar; the group's fighters began withdrawing on 17 December without confrontation, leaving weapons behind, and counter-terrorism forces seized 181 of its drones in raids near Baghdad (The New Arab). On 18 December al-Zaidi visited the town, held by the group for 12 years, and said there is 'no place for armed groups' in Iraq (Al Jazeera).\n\nAt sea, drones hit two tankers loading near Basra's port on 16 December, setting one ablaze, and a third tanker carrying Iraqi crude was targeted more than 185 km from Basra's ports; the tanker Pure Point was struck near Basra on 15 December. Baghdad called the attacks by unidentified drones a serious violation of its sovereignty (Reuters via Arab News). On 12 December Iraq denied seeking Russian S-400 air defences.",
-      "as_of": "2026-12-21"
+      "as_of": "2026-12-22"
     },
     {
       "name": "Kuwait",
@@ -214,9 +214,9 @@
       "risk": 55,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "Said its air defences met a drone attack on 14 December, which Iran's Guards say targeted a US drone centre at Ali Al Salem.",
-      "details": "Kuwait hosts US forces and has been hit repeatedly in the Iran war. Early on 14 December its military said air defences responded to a drone attack, and the foreign ministry called continued attacks a 'dangerous escalation' that undermines de-escalation efforts. Iran's Revolutionary Guards, via the state agency IRNA, said they targeted a US drone command centre at Ali Al Salem air base in reply to a reported US strike on a telecommunications tower on Hengam Island; no casualties were reported (The New Arab).\n\nOn 27 November Kuwait summoned Iran's ambassador after a drone strike it blames on Iran killed two Italian technicians at a 'vital site'; Iran denies involvement. It is the first attack on Kuwait reported since then.",
-      "as_of": "2026-12-14"
+      "note": "Iran's Guards say they fired missiles at a US Patriot site at Ali Al Salem on 22 December; Kuwait condemned 'repeated' Iranian aggression.",
+      "details": "Kuwait hosts US forces and has been hit repeatedly in the Iran war. On 22 December Iran's Revolutionary Guards said they fired surface-to-surface missiles at the Patriot missile site at Ali Al Salem air base, in retaliation for an alleged airspace violation and a 'failed US attack' on positions in Jask; Kuwait's military said air defences confronted hostile missile and drone attacks, and sirens sounded nationwide (Al Jazeera). The foreign ministry condemned 'the repeated, illicit Iranian aggressions' as a dangerous escalation. Kuwait's military attributed any explosions to interceptions.\n\nIt was the fourth attack on Kuwait since mid-November, after a 14 December drone attack the Guards said targeted a US drone centre at the same base. On 27 November Kuwait summoned Iran's ambassador after a drone strike it blames on Iran killed two Italian technicians at a 'vital site'; Iran denies involvement.",
+      "as_of": "2026-12-22"
     },
     {
       "name": "Jordan",
@@ -245,9 +245,9 @@
       "risk": 32,
       "level": "ELEVATED",
       "alignment": "neutral",
-      "as_of": "2026-12-16",
-      "note": "The US is weighing a $6 billion military package to unify its rival forces; the Fed's suspension of central bank dealings is squeezing imports.",
-      "details": "Libya has become a crossroads for the board's wars. On 12 December Iran's foreign minister Abbas Araghchi arrived in Tripoli at the head of a political and economic delegation, the first visit by an Iranian foreign minister since 2011 (Iran International); his meetings and their results have not been reported.\n\nOn 22 November the Russian corvette Merkury was struck at the Benghazi naval base held by Khalifa Haftar's forces; Zelensky confirmed Ukraine carried out the attack with naval drones. Two Libyan National Army officers died of their wounds. The Tripoli government condemned the attack and recalled its ambassador to Ukraine on 29 November, and Russia summoned Libya's ambassador on 2 December. A Turkey-Africa summit due in Tripoli was postponed on 7 December."
+      "as_of": "2026-12-22",
+      "note": "Its eastern parliament named Saddam Haftar commander-in-chief on 21 December, replacing his father Khalifa; the US is weighing a military package.",
+      "details": "Libya has become a crossroads for the board's wars. On 21 December the eastern-based House of Representatives named Saddam Haftar commander-in-chief of the Libyan National Army, replacing his 83-year-old father Khalifa, and abolished the deputy post (France 24). On 12 December Iran's foreign minister Abbas Araghchi visited Tripoli, the first visit by an Iranian foreign minister since 2011 (Iran International).\n\nOn 22 November the Russian corvette Merkury was struck at the Benghazi naval base held by Haftar's forces; Zelensky confirmed Ukraine carried out the attack with naval drones. The Tripoli government recalled its ambassador to Ukraine on 29 November, and Russia summoned Libya's ambassador on 2 December. A Turkey-Africa summit due in Tripoli was postponed on 7 December."
     },
     {
       "name": "Japan",
@@ -255,8 +255,8 @@
       "risk": 28,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-19",
-      "note": "China lodged 'serious protests' over its new security documents; it pledged $3.5 billion in budget aid to Ukraine through the World Bank.",
+      "as_of": "2026-12-22",
+      "note": "Announced its first security-aid grant to Palau, ¥660 million, on 22 December; China protested its new security documents.",
       "details": "Japan is in its biggest military build-up since the Second World War. On 18 December the cabinet approved an overhaul of its three security documents a year ahead of schedule, with a five-year plan of 66.3 trillion yen in military spending, 54% above the 2022 plan, taking total security spending to 3% of GDP by 2031 (BBC). The plan names China Japan's 'greatest strategic challenge', targets 75% domestic weapons production, prioritises combat drones and AI, and flags the risk of wartime shortages of fuel and necessities. It says the government will discuss acquiring nuclear-powered submarines; Prime Minister Sanae Takaichi said Japan's three non-nuclear principles are unchanged.\n\nBeijing accused Tokyo of threatening regional peace, and on 18 December told Japan to 'stop crossing the line' after it signed an economic framework agreement with Taiwan (DW). The Bank of Japan raised its policy rate to 1.5% the same day, saying the situation in the Middle East had weighed on the economy."
     },
     {
@@ -306,9 +306,9 @@
       "risk": 40,
       "level": "HIGH",
       "alignment": "neutral",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-22",
       "stale_ok": false,
-      "note": "Condemned Israeli fire that killed four UN peacekeepers on its territory on 16 December; a US envoy wants Israel-Syria buffer-zone talks revived.",
+      "note": "Its foreign minister and Nepal's demanded accountability on 19 December for Israel's strike that killed four peacekeepers, which the UN Security Council condemned.",
       "details": "Syria is taking a military role in the Gulf war while fighting an ISIS insurgency at home. On 10 November the New York Times reported Damascus is weighing sending thousands of troops to Saudi Arabia and Yemen against the Houthis; no decision has been reported. On 3 December four Syrian officers, including the naval commander, were killed at a Saudi naval base during a joint exercise; Syria called it an accidental error, and four Syrian officials told Reuters a Houthi strike killed them (BBC).\n\nOn 16 December Syria condemned Israeli artillery fire that killed four Nepalese UN peacekeepers at a UN position in the Mount Hermon area (BBC). US envoy Tom Barrack said Washington hopes to revive stalled Israel-Syria talks on the buffer zone (Times of Israel). On 25 November a suicide attack blamed on ISIS killed two security personnel at a checkpoint in Hasakah province (Al Jazeera)."
     },
     {
@@ -338,8 +338,8 @@
       "risk": 74,
       "level": "EXTREME",
       "alignment": "partner",
-      "as_of": "2026-12-19",
-      "note": "Its SBU identified the Kyiv car-bomb suspect as a Russian-born agent who fled to Belarus; Japan pledged $3.5 billion in budget aid.",
+      "as_of": "2026-12-22",
+      "note": "Zelensky says its FP-7 ballistic missile hit a Russian target on 22 December; Russian attacks killed seven in a day.",
       "details": "Ukraine is negotiating under fire. On 15 December it brought home 500 soldiers in the first stage of a planned 1,702-for-1,702 exchange mediated by the UAE and the US; hours later a Russian ballistic missile attack on Kyiv killed at least seven people and wounded at least 12, including four children (Kyiv Post).\n\nRussia's defence ministry set truces from 24 December to 00:01 on 26 December, 31 December-2 January and 6-8 January; Kyiv and Washington list the first as 24-26 December. Washington delayed Ukraine's NASAMS interceptors to January, citing a software glitch that Zelensky rejects. Ukraine's General Staff says its drones hit an oil pumping station in Russia's Tambov region on 14 December, and it ordered 11 settlements near Komyshuvakha evacuated."
     },
     {
@@ -348,8 +348,8 @@
       "risk": 30,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-16",
-      "note": "Macron said on 16 December that Ukraine is the country that wants peace, and hosted an 11-country meeting on the Freyja missile interceptor.",
+      "as_of": "2026-12-22",
+      "note": "Macron called on 21 December for a new multinational mission in southern Lebanon as UNIFIL's mandate ends on 31 December.",
       "details": "France is positioning itself against Washington's reading of the war. Hosting Zelensky in Paris on 16 December, Macron said 'If there is one country that wants peace, it is Ukraine' and that Russia is 'entirely bogged down', which Reuters called an apparent rebuke to Trump, who had said Putin wants a deal and Zelensky does not. An 11-country coalition met the same day on Freyja, a European anti-ballistic interceptor meant as a cheaper alternative to Patriot; Macron put its first test in early 2027 (Reuters via Arab News; Kyiv Post).\n\nParis has also moved against Russian hybrid activity. Foreign Minister Jean-Noel Barrot said on 5-6 December that France will halve the tourist visas it issues to Russians in 2027 and tighten checks on Russian diplomats (Al Jazeera/AFP). On 9 December the armed forces ministry said it has started a programme for a 2,500 km ground-launched ballistic missile, with initial capability by 2035 (Defense News). France made Europe's first government attribution of an Iranian cyber-sabotage campaign, blaming the Revolutionary Guard for October attacks on supermarket refrigeration."
     },
     {
@@ -368,8 +368,8 @@
       "risk": 42,
       "level": "HIGH",
       "alignment": "ally",
-      "as_of": "2026-12-17",
-      "note": "A cyberattack on one of the Orlen energy group's key companies in Poland shut Orlen's 30 Lithuanian petrol stations on 17 December.",
+      "as_of": "2026-12-22",
+      "note": "Its security agency said on 21 December that four men detained in November took GRU instructions for arson plots in Riga and Gdansk.",
       "details": "Poland is pushing NATO to defend forward. On 12 December Foreign Minister Radosław Sikorski urged allies to back intercepting Russian missiles and drones over western Ukraine before they reach Poland, calling it self-defence and saying it should happen 'before someone dies' (Kyiv Independent). NATO's Rutte said on 1 December there is no consensus, and Moscow has warned of a response; Warsaw has not decided to act alone.\n\nSweden deployed a Patriot system to Rzeszow on 8 December, taking over protection of the Ukrainian aid hub from the Netherlands."
     },
     {
@@ -388,9 +388,9 @@
       "risk": 40,
       "level": "ELEVATED",
       "alignment": "ally",
-      "note": "Unveiled a ten-year, €27 billion defence plan on 15 December with a new air-defence brigade; reports differ on its missile plans.",
+      "note": "Will bar Russians and Belarusians without long-term residence from buying property from 1 January, under rules adopted on 17 December.",
       "details": "Estonia is rearming on Russia's border. On 15 December it unveiled a ten-year defence plan worth about €27 billion, adding an air-defence brigade and light fighters and modernising its CV90 vehicles (ERR News, Breaking Defense). Breaking Defense said ballistic-missile development is postponed for lack of resources; ERR said the plan lays the groundwork for long-range strike.\n\nIts security service says a group claiming two foiled arson attempts on drone maker Threod is backed by Russian services, and Estonia keeps its Russian road crossings shut.",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-22"
     },
     {
       "name": "Belgium",
@@ -398,9 +398,9 @@
       "risk": 28,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-13",
-      "note": "Prime Minister Bart De Wever resigned on 12 December after budget talks failed; his government stays on as caretaker.",
-      "details": "Belgium, which hosts NATO and the EU institutions, lost its government on 12 December. Prime Minister Bart De Wever, a Flemish conservative leading a five-party coalition, resigned after months of failed talks on an austerity budget to find about €10 billion in savings; King Philippe accepted the resignation and asked the government to handle day-to-day affairs as a caretaker (BBC, New York Times). The king had refused an earlier resignation in November.\n\nIt is unclear whether a new coalition can be formed or early elections are needed; Belgium once went 541 days without an elected government in 2010-11. De Wever stays in charge on temporary budgets until a successor is appointed."
+      "as_of": "2026-12-22",
+      "note": "Its caretaker government postponed buying 11 more F-35s on 21 December despite a US ambassador's letter urging the purchase 'without delay'.",
+      "details": "Belgium, which hosts NATO and the EU institutions, lost its government on 12 December when Prime Minister Bart De Wever resigned after failed talks on about €10 billion of austerity savings; King Philippe asked the government to stay on as caretaker (BBC, New York Times).\n\nOn 21 December Foreign Minister Maxime Prévot said it would be 'inappropriate' for a caretaker government to approve buying 11 more F-35 fighters, worth several billion euros, and the decision was postponed (Politico). US Ambassador Bill White had urged the purchase 'without delay', citing NATO readiness and Belgium's F-16 donations to Ukraine (Kyiv Independent). It is unclear whether a new coalition can be formed or early elections are needed."
     }
   ],
   "chess_players": [
@@ -408,8 +408,8 @@
       "name": "United States",
       "flag": "🇺🇸",
       "goal": "Reopen the Strait on American terms while the economic campaign does the rest of the work.",
-      "move": "Lifted sanctions on six firms and nine tankers tied to Iranian oil smuggling on 18 December without giving a reason, while Trump weighs resuming strikes on Iran.",
-      "as_of": "2026-12-18",
+      "move": "US media, citing an official, say its forces struck Iranian-backed fighters in Iraq on 21 December; Congress sent Trump curbs on AI-chip exports to China.",
+      "as_of": "2026-12-22",
       "details": "Washington is running pressure and deal-making on several tracks. On Ukraine, US envoys attended the 15-16 December exchange in Belarus that returned 1,002 prisoners per side; Trump said on 17 December another 1,400 should be released before year-end and thanked Putin and Zelensky (Kyiv Post). His claim that Putin wants the war to end while Zelensky does not drew a 'nonsense' reply from Kyiv.\n\nOn Iran it keeps the naval blockade; CENTCOM says seven ships have been disabled since July, most recently the Fogas on 6 December, and Trump told Axios he plans no major decisions on Iran before January. On 16 December the Pentagon declined to deny reports that it plans to move hundreds of troops to Guantanamo Bay for training, after Trump said 'something's going to happen with Cuba' (Al Jazeera). On China, Trump met Xi at the G20 in Miami; the SCMP reported he signalled openness to expanding chip exports. The US and India said interim trade talks reached 'substantial conclusion' (Foreign Policy).",
       "color": "var(--c-blue)"
     },
@@ -417,8 +417,8 @@
       "name": "China",
       "flag": "🇨🇳",
       "goal": "Keep buying Iranian oil and refuse the enforcement architecture, while raising maritime pressure on Taiwan without committing to a campaign.",
-      "move": "Xi met Trump during the Miami G20 on 15 December; Chinese state media say they discussed Japan and the Korean peninsula, as US chip cases continue.",
-      "as_of": "2026-12-15",
+      "move": "Its commerce ministry condemned the US chip package passed on 21 December and warned of countermeasures; the Liaoning carrier returned to Qingdao after two months.",
+      "as_of": "2026-12-22",
       "details": "A week after hosting Trump and Putin in Shenzhen, Beijing faces a US proposal of tariffs up to 20% on China, with 40% signalled if talks fail. Its commerce ministry called the probe 'a typical act of unilateralism', said it reserves the right to respond and urged a return to dialogue, but has announced no countermeasure; the trade truce runs to January and Trump and Xi are due to meet at the G20 in Miami next month (Al Jazeera). Around Taiwan's 28 November local elections its defence ministry counted about 33 Chinese military aircraft sorties over two days, and Taipei accuses Beijing of interference, which China rejects (France 24, Al Jazeera). Since 18 November China requires export licences for drone parts including engines used in Russia's Geran drones.",
       "color": "var(--c-brics)"
     },
@@ -426,8 +426,8 @@
       "name": "Taiwan",
       "flag": "🇹🇼",
       "goal": "Hold operational readiness through Balikatan 2026 and post-summit PLA posture window; deepen alignment with Japan and the Philippines",
-      "move": "Flagged 47 GEODNET positioning receivers near about 70 military bases on 16 December while awaiting Trump's decision on a US$14 billion arms sale.",
-      "as_of": "2026-12-16",
+      "move": "Ten of its firms were put on the US Entity List on 18 December over chip diversion, as a US$14 billion arms sale awaits Trump's decision.",
+      "as_of": "2026-12-22",
       "details": "Taipei's strategy is to harden the island and keep Washington committed. Its army used drone strikes for the first time in the annual eastern defence drill in Taitung on 8 December, practising against an amphibious landing on a coast off which Chinese coast guard patrols began on 30 November (Focus Taiwan; SCMP). Trump said on 4 December he will decide on the pending US$14 billion arms sale but gave no timeline, with Xi expected at the G20 in Florida in mid-December (Focus Taiwan).\n\nThe budget is the domestic constraint: the opposition-led legislature's committee froze NT$21.5 billion of defence spending on 3 December, and President Lai called a bigger budget a duty, not a provocation. The DPP's gains in the 28 November local elections strengthened his hand, while Beijing courts the opposition KMT.",
       "color": "#22d3ee"
     },
@@ -444,8 +444,8 @@
       "name": "Iran",
       "flag": "🇮🇷",
       "goal": "Convert control of the Strait into sanctions relief and compensation, with Washington moving first.",
-      "move": "Its Guards claimed two more tankers hit mines in Hormuz on 19 December, while Tehran warns it may close schools and offices to save gas.",
-      "as_of": "2026-12-19",
+      "move": "Its Guards say they fired missiles at a US Patriot site in Kuwait on 22 December, citing a 'failed US attack' on Jask, after three Iranians died in Iraq.",
+      "as_of": "2026-12-22",
       "details": "Rezaei said on 14 December the armed forces had the first order to break the blockade and would target US warships that come too close, and that Iran would strike any base used to attack it (Euronews). The Guards said they hit a US drone centre at Kuwait's Ali Al Salem the same day. Rezaei said he had not answered Vice President Vance's October letter. The EU sanctioned Guards cyber units on 14 December.\n\nOn 16 December the Guards Navy declared a 'new phase of management' of the strait and claimed four tankers on fire, which Reuters could not verify; army Brig. Gen. Pourdastan warned of preemptive operations against US vessels.",
       "color": "var(--c-iran)"
     },
@@ -462,8 +462,8 @@
       "name": "Ukraine",
       "flag": "🇺🇦",
       "goal": "Convert deep strikes from claimed damage into measurable losses of Russian export revenue and launch capacity.",
-      "move": "Brought home 1,002 prisoners in the war's largest exchange; Zelensky offered to step aside if Russia stops the war, and EU leaders backed opening its last accession clusters.",
-      "as_of": "2026-12-16",
+      "move": "Used its own FP-7 ballistic missile for the first time on 22 December, Zelensky says, while Russia moves Crimea rail passengers by ferry after the bridge strikes.",
+      "as_of": "2026-12-22",
       "details": "Kyiv pairs pressure with offers. Russia and Ukraine exchanged 500 prisoners each on 15 December and 502 each on 16 December in Belarus, with US envoys present; Trump says 1,400 more should be freed before year-end (Kyiv Post). Zelensky told Reuters he would step aside and not run again if Russia agreed to stop the war, called Trump's claim that he does not want peace 'nonsense', and ruled out Russia, Ukraine and Belarus as venues for a meeting with Putin; the Kremlin repeated its invitation to Moscow (Kyiv Independent; Kyiv Post). EU leaders backed opening the last clusters of its accession talks by year-end on 16 December.\n\nOn 11 December a car bomb in central Kyiv killed Brig Gen Serhiy Sirchenko and three others; Zelensky said the suspected organiser was identified. Ukraine says it hit the Perm gunpowder plant on 16 December, and it told the OSCE it found uranium in Russian missile debris, pending laboratory tests.",
       "color": "#facc15"
     },
@@ -498,8 +498,8 @@
       "name": "UAE",
       "flag": "🇦🇪",
       "goal": "Keep the Strait open and stay out of the war, while holding the US relationship without joining an American campaign against Iran.",
-      "move": "Its ambassador met Israel's new prime minister Eisenkot on 16 December to discuss strategic cooperation, as tankers off its east coast remain exposed.",
-      "as_of": "2026-12-16",
+      "move": "Has not confirmed a retired commander's podcast claim that it struck Iran; Tehran says it will 'revise our calculations' and the Guards threaten any base used.",
+      "as_of": "2026-12-22",
       "stale_ok": false,
       "color": "var(--text-mid)",
       "details": "Abu Dhabi's strategy through this war has been to absorb rather than escalate, stay useful to Washington and keep channels open to both Tehran and Jerusalem. It received Iran's foreign minister on 8 December, his first visit since the war began, and on 16 December its ambassador Mohamed Al Khaja met Israel's new prime minister Gadi Eisenkot to discuss ways to 'deepen strategic cooperation' (Times of Israel). On 2 December it withdrew from the four-country Sudan mediation group with the US, Saudi Arabia and Egypt, saying its peace vision 'did not win consensus' (Al Jazeera). It hosted the US-mediated Russia-Ukraine talks on 10-11 November.\n\nThe costs of the Gulf war are rising: the ADNOC-managed LPG tanker Tara Gas was hit north of Khasab on 17 November (Reuters, via gCaptain), and on 19 November Somalia expelled the UAE ambassador, accusing it of an 'open invasion' (Al Jazeera)."
@@ -538,8 +538,8 @@
       "name": "North Korea",
       "flag": "🇰🇵",
       "goal": "Sustain CRINK operational coordination via arms (artillery shells) and troops to Russia in exchange for tech, energy, and food; preserve ICBM/SLBM ladder as posture-signaling reserve; quiet stretch in May 2026 maintains optionality without provoking US/JK-PH posture firming",
-      "move": "Announced a nuclear-posture 'reset' on 15 December and fired ballistic missiles the next day, its third launch day this month.",
-      "as_of": "2026-12-16",
+      "move": "Kim said its party plenum adopted 'additional decisive measures' on the nuclear posture and changed the armed forces' formation, in remarks carried on 22 December.",
+      "as_of": "2026-12-22",
       "stale_ok": false,
       "details": "Senior party official Kim Jong Sik said on 15 December that the North will reset the goals of its nuclear forces in response to US, South Korean and Japanese cooperation, with further measures due at the year-end plenary (France 24). On 16 December it fired multiple projectiles including ballistic missiles (Euronews). It named Japan's Hokkaido missile sites as targets on 12 December.",
       "color": "var(--c-brics)"
@@ -548,19 +548,19 @@
       "name": "United Kingdom",
       "flag": "🇬🇧",
       "color": "var(--c-blue)",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-22",
       "goal": "Lead a broad European and Commonwealth position on the West Bank without getting ahead of Washington on Israel policy.",
-      "move": "Attributed a June energy-sector cyberattack to Russia's FSB and sanctioned its Center 16, a week after blaming Iran for a July attack.",
+      "move": "Jailed two men on 17 December for surveilling Iran International journalists at the direction, police say, of Iran's Guards or intelligence middlemen.",
       "details": "Burnham said on 14 December that the FSB almost certainly carried out the June cyberattack on the UK energy sector; Britain sanctioned the FSB's Center 16 (Kyiv Independent). On 9 December it said Iranian state actors were highly likely behind a July attack on a UK company, and it has charged two men over an alleged Iran-linked plot against RAF Fairford."
     },
     {
       "name": "Kuwait",
       "flag": "🇰🇼",
       "goal": "Stay a basing partner without becoming a belligerent, and avoid making a strike on its own soil into a public quarrel.",
-      "move": "Called a 14 December drone attack a dangerous escalation; Iran's Guards say they targeted a US drone centre at Ali Al Salem.",
-      "as_of": "2026-12-14",
+      "move": "Condemned 'the repeated, illicit Iranian aggressions' after Iran's Guards said they fired missiles at a US Patriot site at Ali Al Salem on 22 December.",
+      "as_of": "2026-12-22",
       "color": "var(--c-amber)",
-      "details": "Kuwait's military said air defences responded to a drone attack early on 14 December; its foreign ministry condemned continued attacks as a dangerous escalation. Iran's Guards said the target was a US drone command centre at Ali Al Salem air base. Kuwait summoned Iran's ambassador on 27 November after a drone strike killed two Italian technicians; it has not announced a new diplomatic step."
+      "details": "Kuwait's military said air defences confronted hostile missile and drone attacks on 22 December, after Iran's Guards said they fired surface-to-surface missiles at the US Patriot site at Ali Al Salem air base (Al Jazeera); it attributed any explosions to interceptions. The foreign ministry called the attacks a dangerous escalation. It is the fourth attack on Kuwait since mid-November; Kuwait summoned Iran's ambassador on 27 November after a drone strike killed two Italian technicians, and has announced no new diplomatic step."
     },
     {
       "name": "Jordan",
@@ -595,18 +595,18 @@
       "flag": "🇪🇪",
       "color": "#38bdf8",
       "goal": "Raise the cost of Russian sabotage on its soil without giving Moscow a pretext on the border.",
-      "move": "Unveiled a €27 billion ten-year defence plan on 15 December while keeping its Russian road crossings shut.",
+      "move": "Adopted rules on 17 December barring Russians and Belarusians without long-term residence from buying property from 1 January, to counter hybrid operations.",
       "details": "Estonia's new ten-year plan adds an air-defence brigade and light fighters; sources differ on whether ballistic-missile development is postponed (Breaking Defense) or prepared (ERR News). Its road crossings with Russia stay closed after an alleged Russian-backed arson attempt on drone maker Threod.",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-22"
     },
     {
       "name": "Belgium",
       "flag": "🇧🇪",
       "color": "var(--text-mid)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-22",
       "goal": "Pass an austerity budget and keep a stable government while hosting NATO and the EU institutions.",
-      "move": "De Wever resigned on 12 December after budget talks failed; the king asked his government to stay on as caretaker.",
-      "details": "Prime Minister Bart De Wever resigned on 12 December after one of his five coalition parties refused to back austerity cuts of about €10 billion; King Philippe accepted and asked the government to stay on in a caretaker capacity (BBC, New York Times). De Wever said the crisis 'comes at the worst possible moment'. A new coalition or early elections are both possible."
+      "move": "Shelved an F-35 purchase on 21 December, saying a caretaker government should not approve it; the US ambassador had urged it 'without delay'.",
+      "details": "Prime Minister Bart De Wever resigned on 12 December after budget talks failed, and his government stays on as caretaker. On 21 December Foreign Minister Maxime Prévot said approving 11 more F-35s, worth several billion euros, would be 'inappropriate' for a caretaker, and the decision was postponed (Politico). US Ambassador Bill White had urged the purchase 'without delay' (Kyiv Independent)."
     }
   ],
   "theaters": [
@@ -615,27 +615,27 @@
       "name": "China",
       "start": "2026-05-14",
       "threat": 62,
-      "status": "Xi met Trump at the G20 on 15 December, Chinese state media said; its coast guard fired water cannon at a Philippine ship on 5 December.",
+      "status": "Congress sent AI-chip curbs to Trump on 21 December and Beijing warned of countermeasures; the Liaoning carrier returned after two months at sea.",
       "color": "#c97a1a",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-22"
     },
     {
       "flag": "🇹🇼",
       "name": "Taiwan",
       "start": "2026-05-14",
       "threat": 56,
-      "status": "Taiwan's security bureau said on 16 December that GEODNET receivers near military bases could threaten security; a US$14 billion arms sale awaits Trump's decision.",
+      "status": "The US listed ten Taiwanese firms over chip diversion on 18 December; a US$14 billion arms sale awaits Trump's decision.",
       "color": "#22d3ee",
-      "as_of": "2026-12-16"
+      "as_of": "2026-12-22"
     },
     {
       "flag": "🇮🇷",
       "name": "Iran",
       "start": "2026-02-28",
       "threat": 88,
-      "status": "Iran's Guards claim two more tankers hit mines on 19 December; UKMTO counted 174 Hormuz crossings in a week, 80% below pre-war.",
+      "status": "Iran's Guards say they fired at a US site in Kuwait; UKMTO logged tankers hit off the UAE, Oman and Iraq, and at Jizan.",
       "color": "var(--c-iran)",
-      "as_of": "2026-12-19"
+      "as_of": "2026-12-22"
     },
     {
       "flag": "🇱🇧",
@@ -660,9 +660,9 @@
       "name": "Ukraine",
       "start": "2022-02-24",
       "threat": 72,
-      "status": "Romania's president blamed Russian drones for strikes on ships in its waters; Russia halted Crimean Bridge rail traffic after an overnight attack.",
+      "status": "Ukraine says it fired its first FP-7 ballistic missile; Russia will ferry Crimea rail passengers after the bridge attack; seven killed in a day.",
       "color": "#fb923c",
-      "as_of": "2026-12-20"
+      "as_of": "2026-12-22"
     },
     {
       "flag": "🇸🇩",

@@ -1,16 +1,16 @@
 {
   "dashboard_title": "Global Conflict Monitor",
   "war_start": "2026-02-28T00:00:00",
-  "now": "2026-12-21T04:38:00-05:00",
+  "now": "2026-12-22T04:49:00-05:00",
   "ww3_pct": 66,
-  "ww3_now_label": "Dec 21 · Two ships hit in Hormuz; strike on Jazan port kills worker",
-  "base_last_update": "12/21/2026 · 04:38 EST",
-  "last_built": "2026-12-21T09:44:06.811Z",
+  "ww3_now_label": "Dec 22 · Iran fires at US site in Kuwait; tankers hit off UAE",
+  "base_last_update": "12/22/2026 · 04:49 EST",
+  "last_built": "2026-12-22T09:53:49.803Z",
   "version": "2.0.0",
   "notes": "Generated from index.html via scripts/extract-data.js. Future automations edit data/ files only.",
   "hormuz_status": {
     "label": "CONTESTED",
-    "note": "UKMTO logged two ships struck by projectiles in the Strait on 20 December, its first Hormuz entries since 17 December. CENTCOM says it has redirected 174 ships.",
-    "as_of": "2026-12-21"
+    "note": "UKMTO logged a tanker struck north of Sohar on 21 December and an LNG tanker off Khor Fakkan on 22 December; Iran's navy claims a mine strike near Khasab.",
+    "as_of": "2026-12-22"
   }
 }

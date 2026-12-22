@@ -1,47 +1,48 @@
 {
   "stories": [
     {
-      "headline": "Two ships hit by projectiles in Hormuz as attacks resume",
+      "headline": "Iran fires missiles at US Patriot site in Kuwait, Guards say",
       "arc": "iran",
+      "status": "reported",
+      "body": "Iran's Revolutionary Guards said they fired surface-to-surface missiles at the Patriot site at Ali Al Salem air base on 22 December, citing an airspace violation and a 'failed US attack' on Jask. Kuwait said air defences met missile and drone attacks and condemned 'the repeated, illicit Iranian aggressions'. A day earlier a drone strike in Iraq, which US media say US forces carried out, killed three Iranians."
+    },
+    {
+      "headline": "Tankers struck off the UAE, Oman and Iraq and at Jizan",
+      "arc": "iran",
+      "status": "reported",
+      "body": "UKMTO said an LNG tanker was struck by a projectile off Khor Fakkan, UAE, on 22 December, after tankers were hit north of Sohar, Oman, and south-east of Al Faw, Iraq. It also logged a late report of a tanker struck while alongside Saudi Arabia's Jizan oil terminal on 20 December. UKMTO reported no casualties."
+    },
+    {
+      "headline": "Congress sends AI-chip curbs on China to Trump; Beijing warns",
+      "arc": "brics",
       "status": "confirmed",
-      "body": "UKMTO said a bulk carrier and a tanker were struck by unknown projectiles in the Strait of Hormuz on 20 December, starting fires on both; no casualties were reported. They were its first Hormuz entries since 17 December. Iran's Guards claimed two 'violator' tankers hit mines the same day, naming neither. A Guards commander said Iran will break the US blockade 'whenever we decide'."
+      "body": "The US House passed a package of AI-chip export controls 331-0 on 21 December after a unanimous Senate vote; it includes a Chip Security Act requiring location tracking on exported chips. China's commerce ministry warned of countermeasures, and EU institutions objected to the MATCH Act's reach over chip-tool makers such as ASML. Trump has not said whether he will sign."
     },
     {
-      "headline": "Strike on Saudi Arabia's Jazan port kills a worker",
-      "arc": "iran",
-      "status": "reported",
-      "body": "A projectile hit a terminal at Jazan port on 20 December, killing a worker from the Philippines and wounding two, a Saudi Energy Ministry official said; the fire was contained and operations were unaffected. The Saudi-led coalition said the Houthis attacked a pier at the Jazan industrial port. The Houthis claimed strikes on Jeddah and the East-West pipeline, which Riyadh has not confirmed."
-    },
-    {
-      "headline": "Ukraine says its strikes halted all transport across the Crimean Bridge",
-      "arc": "ukraine",
-      "status": "reported",
-      "body": "Ukraine's General Staff said more than 20 hits on the bridge's rail section, including FP-5 Flamingo missiles at an arch joint, 'completely halted' transport to Crimea. Russia suspended rail traffic on 20 December; its installed Crimea head said over 200 drones and missiles were launched. Ukraine destroyed the road section in November."
-    },
-    {
-      "headline": "US Senate blocks the annual defence bill as Democrats seek limits on the Iran war",
-      "arc": "iran",
-      "status": "confirmed"
-    },
-    {
-      "headline": "A drone hits a tanker at Iraq's Basra ports, briefly halting crude pumping",
-      "arc": "iran",
-      "status": "reported"
-    },
-    {
-      "headline": "A car blast near Tehran kills a technology expert in what Iranian media call a targeted killing",
-      "arc": "iran",
-      "status": "reported"
-    },
-    {
-      "headline": "A shooting after a mass Hezbollah rally in Beirut kills at least one person",
-      "status": "confirmed"
-    },
-    {
-      "headline": "US Senate passes three bills to curb AI-chip exports to China",
+      "headline": "Kim Jong Un says North Korea took 'additional decisive measures' to intensify its nuclear posture",
       "arc": "brics",
       "status": "reported"
+    },
+    {
+      "headline": "Iran warns the UAE after a retired commander claims it struck Iran",
+      "arc": "iran",
+      "status": "reported"
+    },
+    {
+      "headline": "Kushner says a US guarantee for Ukraine waits on a Europe-Russia security framework",
+      "arc": "ukraine",
+      "status": "reported"
+    },
+    {
+      "headline": "Poland says four men it detained took Russian military intelligence orders for arson plots",
+      "arc": "ukraine",
+      "status": "reported"
+    },
+    {
+      "headline": "Ukraine says it used its own FP-7 ballistic missile against Russia for the first time",
+      "arc": "ukraine",
+      "status": "claimed"
     }
   ],
-  "since_last_visit_brief": "Two more ships were hit in Hormuz, a strike on Saudi Arabia's Jazan port killed a worker, and Ukraine says it halted all transport across the Crimean Bridge."
+  "since_last_visit_brief": "Iran says it fired missiles at a US site in Kuwait after a strike in Iraq killed three Iranians; tankers were hit off the UAE and Oman."
 }

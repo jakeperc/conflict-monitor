@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Two ships were hit in Hormuz and a tanker at Basra; a strike on Jazan port killed a worker; Ukraine says the Crimean Bridge is cut; no great-power fire."
+      "currentLabel": "Iran's Guards say they fired at a US Patriot site in Kuwait after a strike in Iraq killed three Iranians; tankers were hit off the UAE and Oman."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "Poland and the EU backed Romania over the Sulina strikes; NATO has not attributed them; a Guards commander threatened to break the US blockade."
+      "currentLabel": "Congress sent AI-chip curbs on China to Trump and Beijing warned of countermeasures; Poland tied arson plots to Russia's GRU."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "No state changed its nuclear posture; a car bomb near Tehran killed a technology expert, with no tie to Iran's nuclear programme reported."
+      "currentLabel": "Kim said North Korea took 'additional decisive measures' on its nuclear posture, naming no weapon or test; no other state changed posture."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "The US Senate blocked the defence bill over Iran war limits, stalling its Ukraine aid; Australia sped up missile output with the US."
+      "currentLabel": "EU institutions objected to the MATCH Act; Belgium shelved F-35s; Kushner tied Ukraine guarantees to a Europe-Russia framework."
     }
   ]
 }

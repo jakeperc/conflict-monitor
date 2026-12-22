@@ -1628,6 +1628,63 @@
       "expansion": "FP-5 Flamingo",
       "definition": "A Ukrainian-made long-range cruise missile that Ukraine uses for deep strikes on Russian and Russian-held targets.",
       "category": "weapon"
+    },
+    {
+      "term": "FP-7",
+      "aliases": [
+        "FP-7"
+      ],
+      "expansion": "FP-7",
+      "definition": "A Ukrainian-made ballistic missile. Zelensky said it was first used against a Russian military target on 22 December 2026.",
+      "category": "weapon"
+    },
+    {
+      "term": "MATCH Act",
+      "aliases": [
+        "MATCH Act"
+      ],
+      "expansion": "MATCH Act",
+      "definition": "A US bill in the chip export-control package Congress passed in December 2026, aimed at chip-making equipment; EU institutions criticised its reach over European suppliers such as ASML.",
+      "category": "sanctions"
+    },
+    {
+      "term": "Ali Al Salem",
+      "aliases": [
+        "Ali Al Salem air base",
+        "Ali Al Salem"
+      ],
+      "expansion": "Ali Al Salem Air Base",
+      "definition": "A Kuwaiti air base west of Kuwait City that is the US Air Force's main airlift hub in the region; Iran's Revolutionary Guards claimed attacks on it in December 2026.",
+      "category": "geography"
+    },
+    {
+      "term": "S-200",
+      "aliases": [
+        "S-200"
+      ],
+      "expansion": "S-200",
+      "definition": "A Soviet-era long-range surface-to-air missile. Russia says Ukraine repurposed one for a ballistic strike on Moscow, the first such attack Russia has acknowledged.",
+      "category": "weapon"
+    },
+    {
+      "term": "ABW",
+      "aliases": [
+        "ABW"
+      ],
+      "expansion": "Agencja Bezpieczeństwa Wewnętrznego (Internal Security Agency)",
+      "definition": "Poland's internal security and counter-intelligence agency.",
+      "category": "institution"
+    },
+    {
+      "term": "Kataib Hezbollah",
+      "aliases": [
+        "Kataib Hezbollah",
+        "Kata'ib Hezbollah",
+        "Kataib Hizbollah"
+      ],
+      "expansion": "Kataib Hezbollah",
+      "definition": "An Iran-backed Iraqi Shia armed group, part of Iraq's Popular Mobilisation Forces, that has attacked US forces.",
+      "category": "actor"
     }
   ]
 }

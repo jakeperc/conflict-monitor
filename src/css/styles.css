@@ -331,9 +331,6 @@
       white-space: normal !important; line-height: 1.4;
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
     }
-    /* In the half-width lead cards "· Lead development" (already the section title) pushed
-       the arc name off the dot's line. */
-    .lead-cards-compact .lead-kicker-tail { display: none; }
     /* Outlook indicator and open-question rows: two lines collapsed, as on phones, instead
        of one line cut off mid-sentence. The full text still shows when a row is opened. */
     .row-title { overflow-wrap: anywhere; }
@@ -341,7 +338,7 @@
   }
   /* Portrait tablets (641–900px): bottom tab bar layout, but twice a phone's width. */
   @media (min-width: 641px) and (max-width: 900px) {
-    /* The two quieter lead cards sit side by side, as in landscape, instead of stacking. */
+    /* The four lead cards stay two by two, as in landscape, instead of stacking. */
     .lead-cards-compact { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
     /* "Latest card" wrapped onto a line of its own, pushed to the right edge. */
     .ai-head-latest { flex-basis: 100%; margin-left: 0 !important; }
@@ -554,9 +551,6 @@
     }
     .tl-content { padding-right: 4px !important; }
     .tl-chapter { padding: 16px 14px 16px 18px !important; }
-    /* Lead card header: the arc name stays on one line; "· Lead development" repeats the
-       section header above, so it is dropped here. */
-    .lead-kicker-tail { display: none; }
     /* Analysis: header strip stacks. */
     .ai-head-divider { display: none; }
     .ai-head-arcs { flex-basis: 100%; order: 2; }

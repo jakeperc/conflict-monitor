@@ -73,8 +73,8 @@ const DATA_NOTES = {
   'meta.json': ['main', 'the headline index (ww3_pct), the time of the last update (base_last_update), the Strait of Hormuz status and the war start date'],
   'escalation.json': ['main', 'the ladder rungs with their trigger text, and the four axes with a score and a one-line reason each'],
   'events.json': ['main', 'every event on file: id, event_date, headline, body, sources, severity 1-5, confidence, status, theaters, tags'],
-  'ai_cards.json': ['main', 'the analysis cards and the three arc leads (title, summary, facts, what changed, what to watch)'],
-  'themes.json': ['main', "the day's stories (headline, paragraph, arc, verification status) and the since-your-last-visit brief"],
+  'ai_cards.json': ['main', 'the analysis cards and the four Overview cards: three fixed arc leads and flex_lead, whose subject changes with the news (title, summary, facts, what changed, what to watch)'],
+  'themes.json': ['main', "the day's other stories, beyond the four Overview cards (headline, paragraph, arc, verification status), and the since-your-last-visit brief"],
   'actors.json': ['main', 'risk countries, the main actors and the theaters'],
   'markets.json': ['main', 'dated history for oil, fuel prices, Hormuz transits and the headline index'],
   'glossary.json': ['main', 'the glossary: term, expansion and definition'],
@@ -164,6 +164,7 @@ function renderLlms(ctx) {
     ['Iran and Hormuz', ai_cards.iran_lead],
     ['US-BRICS', ai_cards.brics_lead],
     ['Russia-Ukraine', ai_cards.ukraine_lead],
+    [ai_cards.flex_lead && ai_cards.flex_lead.label, ai_cards.flex_lead],
   ].filter(([, l]) => l && l.title);
   const reading = { meta, escalation, events, leads };
 

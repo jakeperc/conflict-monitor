@@ -108,7 +108,7 @@ function renderTimeline(timeline, chapters) {
     </section>`;
 }
 
-// The day's ranked stories: the same list the Overview front page shows.
+// The day's other stories: the same "Also today" list the Overview shows under its four cards.
 const STORY_ARC_LABEL = { iran: 'Iran / Epic Fury', brics: 'US-BRICS rivalry', ukraine: 'Russia-Ukraine' };
 const STORY_STATUS_LABEL = { confirmed: 'Confirmed', reported: 'Reported', claimed: 'Claimed' };
 function renderStories(stories) {
@@ -121,7 +121,7 @@ function renderStories(stories) {
   }).join('\n      ');
   return `
     <section id="today">
-      <h2>Today</h2>
+      <h2>Also today</h2>
       ${items}
     </section>`;
 }
@@ -155,7 +155,8 @@ function renderPillar(lead, pillarId) {
   const bottom = lead.bottom_line ? `<p class="bottom-line"><strong>Bottom line:</strong> ${cleanText(lead.bottom_line)}</p>` : '';
   const changed = lead.changed ? `<h3>What changed</h3><p>${cleanText(lead.changed)}</p>` : '';
   const watch = lead.watch ? `<h3>What to watch</h3><p>${cleanText(lead.watch)}</p>` : '';
-  const kicker = lead.kicker ? `<p class="kicker">${escapeHtml(lead.kicker)}</p>` : '';
+  const kickerText = lead.kicker || lead.label;
+  const kicker = kickerText ? `<p class="kicker">${escapeHtml(kickerText)}</p>` : '';
   return `
     <article id="${escapeAttr(pillarId)}">
       <h2>${cleanText(lead.title || '')}</h2>
@@ -292,12 +293,16 @@ function renderMarketsSnapshot(payload) {
 // ---------------------------------------------------------------------------
 function renderStaticContent(payload) {
   const meta = payload.meta || {};
+  // key_devs opens with the card titles, which the arcs section already prints.
+  const cardTitles = [payload.iran_lead, payload.ukraine_lead, payload.brics_lead, payload.flex_lead]
+    .filter(Boolean).map((l) => ({ headline: l.title }));
   const pillars = `
     <section id="pillars">
       <h2>Conflict arcs</h2>
       ${renderPillar(payload.iran_lead, 'pillar-iran')}
-      ${renderPillar(payload.brics_lead, 'pillar-brics')}
       ${renderPillar(payload.ukraine_lead, 'pillar-ukraine')}
+      ${renderPillar(payload.brics_lead, 'pillar-brics')}
+      ${renderPillar(payload.flex_lead, 'pillar-flex')}
     </section>`;
 
   // `hidden` attribute keeps the content in the HTML (so crawlers and LLMs that
@@ -309,9 +314,9 @@ function renderStaticContent(payload) {
     ${renderBreaking(payload.init_breaking)}
     ${renderLatestUpdates(payload.init_news, 20)}
     ${renderTimeline(payload.timeline, payload.timeline_chapters)}
-    ${renderStories(payload.stories)}
-    ${renderKeyDevelopments(payload.key_devs, payload.stories)}
     ${pillars}
+    ${renderStories(payload.stories)}
+    ${renderKeyDevelopments(payload.key_devs, [...(payload.stories || []), ...cardTitles])}
     ${renderEscalation(meta, payload.escalation_axes, payload.escalation_ladder)}
     ${renderOutlook(payload.outlook)}
     ${renderMarketsSnapshot(payload)}

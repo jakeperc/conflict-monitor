@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Themes: the day's stories",
-  "description": "The Overview front page. `stories` is the current shape: the day's stories once, ranked by importance (the first is the lead story, the next two are shown as cards, the rest as one-line briefs). `sections` and `key_developments` are the older shape, still accepted. scripts/validate-data.js checks that one of the two shapes is present.",
+  "description": "The Overview's Also today list. `stories` is the current shape: the day's stories that the four cards (ai_cards.json leads) do not carry, ranked by importance. `sections` and `key_developments` are the older shape, still accepted. scripts/validate-data.js checks that one of the two shapes is present.",
   "type": "object",
   "properties": {
     "stories": {

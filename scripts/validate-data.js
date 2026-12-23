@@ -161,8 +161,8 @@ for (const [dataFile, schemaFile, opts] of checks) {
 }
 
 // themes.json holds the day's stories in one of two shapes: `stories[]` (current), or the
-// older `sections[]` + `key_developments[]` pair. One of them must be present, and the three
-// stories the Overview shows as cards (the lead and the two under it) need a paragraph.
+// older `sections[]` + `key_developments[]` pair. One of them must be present. Stories that
+// retell one of the Overview's four cards are flagged further down, with the other soft warnings.
 {
   const themes = loadJson('themes.json');
   if (themes !== null) {
@@ -170,13 +170,6 @@ for (const [dataFile, schemaFile, opts] of checks) {
     const hasLegacy = Array.isArray(themes.sections) && Array.isArray(themes.key_developments);
     if (!hasStories && !hasLegacy) {
       err('themes.json', '$: needs either a non-empty stories[] or both sections[] and key_developments[]');
-    }
-    if (hasStories) {
-      themes.stories.slice(0, 3).forEach((s, i) => {
-        if (!s || typeof s.body !== 'string' || !s.body.trim()) {
-          err('themes.json', `$.stories[${i}].body: the first three stories are shown as cards and need a body`);
-        }
-      });
     }
   }
 }
@@ -434,6 +427,35 @@ function lintCodes(file, label, text) {
     warn(file, `${label} contains an internal ID code (FC-/IND-/GAP-/PAT-) that would reach readers — strip from the plain-language layer`);
   }
 }
+// Share (0-1) of the distinct words of `a` that also appear in `b`, ignoring short words.
+const OVERLAP_WARN = 0.6;
+function wordOverlap(a, b) {
+  const words = (s) => new Set((String(s).toLowerCase().match(/[a-z0-9]{4,}/g) || []));
+  const x = words(a), y = words(b);
+  return x.size ? [...x].filter((w) => y.has(w)).length / x.size : 0;
+}
+
+// The Overview tells each development once: on one of the four cards, or under "Also today".
+// Soft warnings, because shared names make some overlap normal.
+{
+  const cards = loadJson('ai_cards.json');
+  const themes = loadJson('themes.json');
+  if (cards && cards.flex_lead && themes && Array.isArray(themes.stories)) {
+    for (const k of ['iran_lead', 'ukraine_lead', 'brics_lead', 'flex_lead'].filter((n) => cards[n])) {
+      const lead = cards[k];
+      const card = `${lead.title} ${lead.summary}`;
+      if (lead.changed && wordOverlap(lead.changed, card) >= OVERLAP_WARN) {
+        warn('ai_cards.json', `${k}.changed mostly repeats the card's own title and summary; it should add what they leave out`);
+      }
+      themes.stories.forEach((s, i) => {
+        if (s && s.headline && wordOverlap(s.headline, card) >= OVERLAP_WARN) {
+          warn('themes.json', `stories[${i}] retells ${k}; "Also today" lists only what the four cards do not carry`);
+        }
+      });
+    }
+  }
+}
+
 {
   const cards = loadJson('ai_cards.json');
   if (cards && typeof cards === 'object') {
@@ -441,7 +463,7 @@ function lintCodes(file, label, text) {
       lintCodes('ai_cards.json', `cards[${i}].summary`, c.summary);
       lintCodes('ai_cards.json', `cards[${i}].bottom_line`, c.bottom_line);
     });
-    for (const k of ['iran_lead', 'brics_lead', 'ukraine_lead']) {
+    for (const k of ['iran_lead', 'brics_lead', 'ukraine_lead', 'flex_lead']) {
       const lead = cards[k];
       if (!lead) continue;
       lintCodes('ai_cards.json', `${k}.summary`, lead.summary);

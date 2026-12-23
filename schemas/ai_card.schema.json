@@ -24,8 +24,36 @@
         }
       }
     },
-    "iran_lead":    { "type": "object", "required": ["pillar", "title", "summary"] },
-    "brics_lead":   { "type": "object", "required": ["pillar", "title", "summary"] },
-    "ukraine_lead": { "type": "object", "required": ["pillar", "title", "summary"] }
+    "iran_lead": {
+      "type": "object",
+      "required": ["pillar", "title", "summary"],
+      "properties": { "status": { "type": "string", "enum": ["confirmed", "reported", "claimed"] } }
+    },
+    "brics_lead": {
+      "type": "object",
+      "required": ["pillar", "title", "summary"],
+      "properties": { "status": { "type": "string", "enum": ["confirmed", "reported", "claimed"] } }
+    },
+    "ukraine_lead": {
+      "type": "object",
+      "required": ["pillar", "title", "summary"],
+      "properties": { "status": { "type": "string", "enum": ["confirmed", "reported", "claimed"] } }
+    },
+    "flex_lead": {
+      "type": "object",
+      "description": "The fourth Overview card: the biggest story line outside the three arcs that day (Russia-Europe, US/NATO vs CRINK, cyber...). label is the card's heading. feed_arc, when set, is the Feed filter its Sourced events link opens.",
+      "required": ["pillar", "label", "title", "summary", "status", "changed", "watch", "updated_at"],
+      "properties": {
+        "pillar":     { "type": "string", "enum": ["flex"] },
+        "label":      { "type": "string", "minLength": 1, "maxLength": 28 },
+        "title":      { "type": "string", "minLength": 1 },
+        "summary":    { "type": "string", "minLength": 1 },
+        "status":     { "type": "string", "enum": ["confirmed", "reported", "claimed"] },
+        "changed":    { "type": "string", "minLength": 1 },
+        "watch":      { "type": "string", "minLength": 1 },
+        "feed_arc":   { "type": "string", "enum": ["iran-hormuz", "us-brics-rivalry", "russia-ukraine-war", "cyber-infrastructure"] },
+        "updated_at": { "type": "string" }
+      }
+    }
   }
 }

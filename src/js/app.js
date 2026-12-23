@@ -94,7 +94,7 @@ const TIER3_STATE_OUTLETS = new Set(window.__DATA__.tier3_state_outlets || []);
 const isTier3State = (name) => TIER3_STATE_OUTLETS.has(String(name || "").toUpperCase().trim());
 
 const KEY_DEVS = window.__DATA__.key_devs;
-// The day's ranked stories for the Overview front page (data/themes.json `stories`).
+// The Overview's "Also today" list (data/themes.json `stories`): the news the four cards do not carry.
 const STORIES = Array.isArray(window.__DATA__.stories) ? window.__DATA__.stories : [];
 
 const ESCALATION_LADDER = window.__DATA__.escalation_ladder;
@@ -196,8 +196,12 @@ const BRICS_LEAD = window.__DATA__.brics_lead;
 // Lead Development structured TL;DR — Russia-Ukraine War pillar (third ACTIVE arc, added 2026-05-23)
 const UKRAINE_LEAD = window.__DATA__.ukraine_lead;
 
+// The fourth Overview card: the biggest story line outside the three arcs, chosen by the daily
+// pipeline (Russia-Europe, US/NATO vs CRINK, cyber...). It names itself with `label`. Null on
+// data written before the four-card layout.
+const FLEX_LEAD = window.__DATA__.flex_lead || null;
+
 // Render-side compatibility: legacy LEAD_TLDR consumers see the Iran lead.
-// Hero will explicitly render IRAN_LEAD, BRICS_LEAD, and UKRAINE_LEAD side-by-side.
 const LEAD_TLDR = IRAN_LEAD;
 
 // Each lead's `facts` are not rendered in the app: the sourced events behind a lead live on
@@ -2503,31 +2507,21 @@ const AXIS_HELP = {
   alliance:   "How fragmented the Western alliances are. This score is inverted: HIGHER means alliances are MORE divided and less unified (worse); lower means they're holding together.",
 };
 
-// Lead Development card — one pillar's TL;DR. Collapsed: kicker, plain-news title, summary.
+// Lead card — one of the four Overview cards. Collapsed: kicker, status, plain-news title, summary.
 // Expanded ("Read full briefing"): cohesion/lenses (BRICS) + changed/watch — a mid-depth tier.
 // Two exits from the expanded card: "Sourced events" opens the Feed filtered to the arc (the
 // dated, cited events), and "Full analysis" opens the arc's first Analysis card.
-// Used for IRAN_LEAD (DANGER accent), BRICS_LEAD (crimson), and UKRAINE_LEAD.
-function LeadCard({ lead, accent, accentText, arc, openCountry, showFull, setShowFull, setTab, openFeed, dominant = false, delay = 950 }) {
+// Used for IRAN_LEAD, UKRAINE_LEAD, BRICS_LEAD and FLEX_LEAD.
+function LeadCard({ lead, label, accent, accentText, arc, analysisArc = arc, openCountry, showFull, setShowFull, setTab, openFeed, dominant = false, wide = false, delay = 950 }) {
   const at = accentText || accent; // text-safe accent — use for text/labels; fills/borders use accent
   return (
-    <Card className="choreographed lead-card" style={{ animationDelay:`${delay}ms`, borderLeft:`3px solid ${accent}`, padding:"22px 26px", display:"flex", flexDirection:"column" }}>
+    <Card className="choreographed lead-card" style={{ animationDelay:`${delay}ms`, borderLeft:`3px solid ${accent}`, padding:"22px 26px", display:"flex", flexDirection:"column", gridColumn: wide ? "1 / -1" : undefined }}>
       <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", marginBottom:14, flexWrap:"wrap", gap:8 }}>
         <div style={{ display:"flex", alignItems:"center", gap:10, flexWrap:"wrap", rowGap:6 }}>
           <span style={{ width:7, height:7, borderRadius:"50%", background:accent, animation:"ping 1.6s ease infinite", boxShadow:`0 0 0 2px ${alpha(accent, .13)}, 0 0 8px ${alpha(accent, .53)}` }} />
-          {(() => {
-            // "Epic Fury · Lead Development": on phones the tail repeats the section header above,
-            // so it is hidden there and the arc name stays on one line.
-            const k = String(lead.kicker || "");
-            const cut = k.indexOf("·");
-            return (
-              <M style={{ fontSize:FS.xs, color:at, letterSpacing:".18em", fontWeight:700, textTransform:"uppercase", whiteSpace:"nowrap" }}>
-                {cut > 0 ? <>{k.slice(0, cut).trim()}<span className="lead-kicker-tail"> · {k.slice(cut + 1).trim()}</span></> : k}
-              </M>
-            );
-          })()}
-          <SourceBadge kind="scenario" />
+          <M style={{ fontSize:FS.xs, color:at, letterSpacing:".18em", fontWeight:700, textTransform:"uppercase" }}>{label}</M>
           {dominant && <span style={{ fontSize:FS.xs, fontWeight:700, letterSpacing:".1em", textTransform:"uppercase", color:at, background:alpha(accent, .12), border:`1px solid ${alpha(accent, .3)}`, padding:"2px 8px", borderRadius:999, lineHeight:1.2 }}>Today's lead</span>}
+          <StoryStatus status={lead.status} />
         </div>
         <M style={{ fontSize:11, color:TEXT_DIM, letterSpacing:".06em", fontVariantNumeric:"tabular-nums" }}>{lead.updated_at || "—"}</M>
       </div>
@@ -2547,8 +2541,9 @@ function LeadCard({ lead, accent, accentText, arc, openCountry, showFull, setSho
           background:"none", border:"none", padding:0,
           color:at, fontSize:12, fontWeight:600, letterSpacing:".04em", cursor:"pointer",
           display:"inline-flex", alignItems:"center", gap:6,
-          alignSelf:"flex-start",
+          alignSelf:"flex-start", marginTop:"auto",
         }}
+        aria-expanded={showFull}
       >{showFull ? "− Hide full briefing" : "+ Read full briefing"}</button>
       {showFull && (
         <div style={{ marginTop:14, paddingTop:14, borderTop:`1px solid ${BORDER}` }}>
@@ -2588,13 +2583,13 @@ function LeadCard({ lead, accent, accentText, arc, openCountry, showFull, setSho
                   lens.state_label === "firming"   ? AMBER  : TEXT_MID;
                 return (
                   <div key={i} className="lens-row" style={{ display:"grid", gridTemplateColumns:"minmax(110px, 130px) auto 1fr", gap:10, alignItems:"baseline", padding:"6px 0", borderBottom: i < lead.lenses.length - 1 ? `1px solid ${BORDER}` : "none" }}>
-                    <M style={{ fontSize:11, fontWeight:600, color:TEXT_HI, letterSpacing:".02em" }}>{lens.name}</M>
-                    <span className="lens-badge" style={{
+                    <M style={{ fontSize:11, fontWeight:600, color:TEXT_HI, letterSpacing:".02em" }}>{lens.label || lens.name}</M>
+                    {lens.state_label ? <span className="lens-badge" style={{
                       fontSize:FS.xs, fontWeight:700, color:stateColor, background:alpha(stateColor, .12),
                       border:`1px solid ${alpha(stateColor, .28)}`, padding:"2px 7px", borderRadius:999,
                       letterSpacing:".10em", textTransform:"uppercase", lineHeight:1.2, whiteSpace:"nowrap",
                       textAlign:"center",
-                    }}>{lens.state_label}</span>
+                    }}>{lens.state_label}</span> : <span />}
                     <div style={{ fontSize:11.5, color:TEXT_BODY, lineHeight:1.5, fontWeight:450 }}>{lens.oneline}</div>
                   </div>
                 );
@@ -2602,18 +2597,18 @@ function LeadCard({ lead, accent, accentText, arc, openCountry, showFull, setSho
             </div>
           )}
           <div style={{ display:"flex", flexDirection:"column", gap:10, marginBottom:16 }}>
-            <div style={{ display:"flex", gap:14, alignItems:"flex-start" }}>
+            {lead.changed && <div style={{ display:"flex", gap:14, alignItems:"flex-start" }}>
               <span style={{ flexShrink:0, marginTop:4, fontSize:FS.xs, fontWeight:700, color:AMBER, letterSpacing:".14em", width:92, textTransform:"uppercase" }}>Changed 24h</span>
               <div style={{ fontSize:13, color:TEXT_BODY, lineHeight:1.6, fontWeight:450 }}>{linkifyText(lead.changed, openCountry)}</div>
-            </div>
-            <div style={{ display:"flex", gap:14, alignItems:"flex-start" }}>
+            </div>}
+            {lead.watch && <div style={{ display:"flex", gap:14, alignItems:"flex-start" }}>
               <span style={{ flexShrink:0, marginTop:4, fontSize:FS.xs, fontWeight:700, color:at, letterSpacing:".14em", width:92, textTransform:"uppercase" }}>Watch</span>
               <div style={{ fontSize:13, color:TEXT_BODY, lineHeight:1.6, fontWeight:450 }}>{linkifyText(lead.watch, openCountry)}</div>
-            </div>
+            </div>}
           </div>
           {(openFeed || setTab) && (
             <div style={{ display:"flex", flexWrap:"wrap", gap:8, marginTop:2 }}>
-              {openFeed && (
+              {openFeed && arc && (
                 <button
                   onClick={() => openFeed({ arc, view: "timeline" })}
                   className="pressable"
@@ -2625,9 +2620,9 @@ function LeadCard({ lead, accent, accentText, arc, openCountry, showFull, setSho
                   }}
                 >Sourced events →</button>
               )}
-              {setTab && (
+              {setTab && analysisArc && (
                 <button
-                  onClick={() => setTab("analysis", arc)}
+                  onClick={() => setTab("analysis", analysisArc)}
                   className="pressable"
                   style={{
                     background:alpha(VIOLET, .08), border:`1px solid ${alpha(VIOLET, .28)}`,
@@ -2850,12 +2845,13 @@ function GlobePreviewCard({ setTab }) {
 }
 
 // ── Overview front page ──────────────────────────────────────────────────────
-// One ranked list of the day's stories (data/themes.json `stories`) shown at three sizes:
-// the lead story as a hero, the next two as cards, the rest as one-line briefs. It replaced
-// three sections that each retold the same stories (Today · What Changed, Lead Developments,
-// Developing Themes). The three arc leads stay reachable underneath as briefings that open
-// on demand. `arc` and `status` are editorial fields set by the daily pipeline, never
-// inferred here: a story without them shows no arc colour and no verification tag.
+// Two sections, each story told once:
+//   1. Four cards: Epic Fury, Russia-Ukraine, US-BRICS (the ai_cards.json leads) and a fourth
+//      whose subject changes with the news (`flex_lead`). Each holds its own briefing.
+//   2. "Also today": the remaining stories (themes.json `stories`), with a "This week" tab
+//      listing the biggest events of the last seven days from events.json.
+// `arc` and `status` are editorial fields set by the daily pipeline, never inferred here: a
+// story without them shows no arc colour and no verification tag.
 const STORY_ARCS = {
   iran:    { accent: IRAN,        text: IRAN,        label: "Epic Fury" },
   brics:   { accent: BRICS,       text: BRICS_TEXT,  label: "US-BRICS Rivalry" },
@@ -2879,176 +2875,150 @@ function StoryStatus({ status }) {
   );
 }
 
-function StoryKicker({ arc, children }) {
+// The week's biggest events: the seven days ending on the board's date, ranked by the severity
+// each event was given when it was logged, then timeline picks, then newest first.
+const WEEK_MAX = 10;
+const WEEK_END = String(window.__DATA__.meta.now || "").slice(0, 10);
+const WEEK_START = (() => {
+  const d = new Date(`${WEEK_END}T00:00:00Z`);
+  if (isNaN(d)) return "";
+  d.setUTCDate(d.getUTCDate() - 6);
+  return d.toISOString().slice(0, 10);
+})();
+const WEEK_EVENTS = !WEEK_START ? [] : (window.__DATA__.events || [])
+  .filter(e => e.event_date >= WEEK_START && e.event_date <= WEEK_END && !e.is_chapter_divider)
+  .sort((a, b) => (b.severity - a.severity)
+    || (Number(b.timeline_visibility) - Number(a.timeline_visibility))
+    || b.event_date.localeCompare(a.event_date))
+  .slice(0, WEEK_MAX);
+const THEATER_ACCENT = { "iran-hormuz": IRAN, "russia-ukraine-war": UKRAINE_WAR, "us-brics-rivalry": BRICS };
+const shortDay = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", { month:"short", day:"numeric", timeZone:"UTC" });
+
+function ExpandButton({ open, onClick }) {
   return (
-    <div style={{ display:"flex", alignItems:"center", gap:10, flexWrap:"wrap", rowGap:6 }}>
-      {arc && <M style={{ fontSize:FS.xs, color:arc.text, letterSpacing:".18em", fontWeight:700, textTransform:"uppercase", whiteSpace:"nowrap" }}>{arc.label}</M>}
-      {children}
+    <button
+      onClick={onClick}
+      aria-expanded={open}
+      aria-label={open ? "Hide details" : "Show details"}
+      className="pressable tap-ext"
+      style={{
+        width:24, height:24, borderRadius:6, padding:0, cursor:"pointer",
+        display:"inline-flex", alignItems:"center", justifyContent:"center",
+        background:RAISE_2, border:`1px solid ${BORDER}`,
+        fontSize:14, color:TEXT_MID, lineHeight:1, flexShrink:0,
+      }}
+    >{open ? "−" : "+"}</button>
+  );
+}
+
+function TodayRow({ s, first, openCountry }) {
+  const [open, setOpen] = useState(false);
+  const arc = STORY_ARCS[s.arc] || null;
+  return (
+    <div style={{ borderTop: first ? "none" : `1px solid ${BORDER}`, padding:"11px 0" }}>
+      <div style={{ display:"flex", gap:12, alignItems:"center" }}>
+        <span title={arc ? arc.label : undefined} style={{ flexShrink:0, width:7, height:7, borderRadius:"50%", background: arc ? arc.accent : TEXT_MID }} />
+        <div style={{ flex:1, minWidth:0, fontSize:14.5, color:TEXT_HI, lineHeight:1.5, fontWeight: open ? 600 : 450 }}>{linkifyCountries(s.headline, openCountry)}</div>
+        <StoryStatus status={s.status} />
+        {s.body && <ExpandButton open={open} onClick={() => setOpen(o => !o)} />}
+      </div>
+      {open && s.body && (
+        <div style={{ fontSize:14, color:TEXT_BODY, lineHeight:1.65, margin:"8px 0 4px 19px", maxWidth:"78ch" }}>{linkifyText(s.body, openCountry)}</div>
+      )}
     </div>
   );
 }
 
-function FrontPage({ stories, leads, openCountry, setTab, openFeed }) {
-  const [openBrief, setOpenBrief] = useState({});
-  const [openArc, setOpenArc] = useState(null);
-  const [leadFull, setLeadFull] = useState({});
+// Event headlines run to several sentences, so a row is cut short (two lines, four on a phone);
+// opening it shows the whole text and links its sources.
+function WeekRow({ ev, first, openCountry }) {
+  const [open, setOpen] = useState(false);
+  const phone = useIsMobile(640);
+  const accent = THEATER_ACCENT[(ev.theaters || [])[0]] || TEXT_MID;
+  const clamp = open ? null : { display:"-webkit-box", WebkitLineClamp: phone ? 4 : 2, WebkitBoxOrient:"vertical", overflow:"hidden" };
+  return (
+    <div style={{ borderTop: first ? "none" : `1px solid ${BORDER}`, padding:"11px 0" }}>
+      <div style={{ display:"flex", gap:12, alignItems:"flex-start" }}>
+        <span style={{ flexShrink:0, width:7, height:7, borderRadius:"50%", background:accent, marginTop:7 }} />
+        <M style={{ flexShrink:0, width:46, fontSize:12, color:TEXT_MID, fontWeight:600, lineHeight:"21px" }}>{shortDay(ev.event_date)}</M>
+        <div style={{ flex:1, minWidth:0 }}>
+          <div style={{ fontSize:14, color:TEXT_HI, lineHeight:1.5, ...clamp }}>
+            <StatusBadge status={ev.status} />{linkifyCountries(ev.headline, openCountry)}
+          </div>
+          {open && (ev.sources || []).length > 0 && (
+            <div style={{ fontSize:12, color:TEXT_DIM, marginTop:6, display:"flex", flexWrap:"wrap", gap:"4px 12px" }}>
+              {ev.sources.map((src, i) => src.url
+                ? <a key={i} href={src.url} target="_blank" rel="noopener noreferrer" style={{ color:BLUE, textDecoration:"none" }}>{src.name} ↗</a>
+                : <span key={i}>{src.name}</span>)}
+            </div>
+          )}
+        </div>
+        <ExpandButton open={open} onClick={() => setOpen(o => !o)} />
+      </div>
+    </div>
+  );
+}
+
+function FrontPage({ stories, cards, openCountry, setTab, openFeed }) {
+  const [full, setFull] = useState({});
+  const [span, setSpan] = useState("today");
   const list = (stories || []).filter(s => s && s.headline);
-  const hero = list[0];
-  // The two cards under the hero need a paragraph to stand on; a story without one is a brief.
-  const secondaries = list.slice(1, 3).filter(s => s.body);
-  const briefs = list.slice(1).filter(s => !secondaries.includes(s));
-  const arcOf = (s) => STORY_ARCS[s.arc] || null;
-  const heroArc = hero ? arcOf(hero) : null;
-  const heroAccent = heroArc ? heroArc.accent : AMBER;
-  const heroText = heroArc ? heroArc.text : AMBER;
-  const heroLead = hero && hero.arc ? (leads || []).find(l => l.id === hero.arc) : null;
-  const openIt = (leads || []).find(l => l.id === openArc) || null;
-  // "Epic Fury · Lead Development" → "Epic Fury": the arc's own name as the pipeline writes it.
-  const leadLabel = (it) => {
-    const k = String((it.lead && it.lead.kicker) || "");
-    const cut = k.indexOf("·");
-    return (cut > 0 ? k.slice(0, cut).trim() : k) || (STORY_ARCS[it.id] && STORY_ARCS[it.id].label) || it.id;
-  };
+  // Data written before the four-card layout repeats the arc leads as its first three stories.
+  const briefs = FLEX_LEAD ? list : list.filter((s, i) => i > 2 || !s.arc);
+  // Cards sit in pairs. Opening a briefing gives both cards of its row the full width, so a long
+  // briefing is readable and leaves no empty column beside it.
+  const rowOpen = (i) => [i, i ^ 1].some(j => cards[j] && full[cards[j].id]);
+  const weekly = span === "week";
   return (
     <div style={{ display:"flex", flexDirection:"column", gap:18 }}>
-      {hero && (
-        <Card className="choreographed lead-card" style={{ animationDelay:"180ms", borderLeft:`3px solid ${heroAccent}`, padding:"24px 28px" }}>
-          <div style={{ display:"flex", alignItems:"center", gap:10, flexWrap:"wrap", rowGap:6, marginBottom:14 }}>
-            <span style={{ width:7, height:7, borderRadius:"50%", background:heroAccent, animation:"ping 1.6s ease infinite", boxShadow:`0 0 0 2px ${alpha(heroAccent, .13)}, 0 0 8px ${alpha(heroAccent, .53)}` }} />
-            <StoryKicker arc={heroArc}>
-              <span style={{ fontSize:FS.xs, fontWeight:700, letterSpacing:".1em", textTransform:"uppercase", color:heroText, background:alpha(heroAccent, .12), border:`1px solid ${alpha(heroAccent, .3)}`, padding:"2px 8px", borderRadius:999, lineHeight:1.2 }}>Today's lead</span>
-              <StoryStatus status={hero.status} />
-            </StoryKicker>
-          </div>
-          <div className="display" style={{ fontSize:28, fontWeight:600, color:TEXT_HI, lineHeight:1.16, letterSpacing:"-.02em", marginBottom: hero.body ? 14 : 0, maxWidth:"26ch", fontVariationSettings:"'opsz' 28" }}>
-            {hero.headline}
-          </div>
-          {hero.body && (
-            <div className="lead-card-summary" style={{ fontSize:15.5, color:TEXT_HI, lineHeight:1.6, fontWeight:450, maxWidth:"74ch" }}>
-              {linkifyText(hero.body, openCountry)}
-            </div>
-          )}
-          {heroLead && openFeed && (
-            <div style={{ marginTop:16 }}>
-              <button
-                onClick={() => openFeed({ arc: heroLead.arc, view: "timeline" })}
-                className="pressable"
-                style={{
-                  background:alpha(BLUE, .08), border:`1px solid ${alpha(BLUE, .28)}`,
-                  color:BLUE, fontSize:12, fontWeight:600, letterSpacing:".04em",
-                  padding:"7px 12px", borderRadius:999, cursor:"pointer",
-                  display:"inline-flex", alignItems:"center", gap:6,
-                }}
-              >Sourced events →</button>
-            </div>
-          )}
-        </Card>
-      )}
+      <div className="lead-cards-compact" style={{ display:"grid", gridTemplateColumns:"repeat(2, minmax(0, 1fr))", gap:14 }}>
+        {cards.map((c, i) => (
+          <LeadCard
+            key={c.id}
+            {...c}
+            wide={rowOpen(i)}
+            delay={180 + i * 60}
+            openCountry={openCountry}
+            showFull={!!full[c.id]}
+            setShowFull={(v) => setFull(o => ({ ...o, [c.id]: typeof v === "function" ? v(!!o[c.id]) : v }))}
+            setTab={setTab}
+            openFeed={openFeed}
+          />
+        ))}
+      </div>
 
-      {secondaries.length > 0 && (
-        <div className="lead-cards-compact" style={{ display:"grid", gridTemplateColumns: secondaries.length > 1 ? "1fr 1fr" : "1fr", gap:14 }}>
-          {secondaries.map((s, i) => {
-            const arc = arcOf(s);
-            return (
-              <Card key={i} className="choreographed" style={{ animationDelay:`${240 + i * 60}ms`, borderLeft:`3px solid ${arc ? arc.accent : "var(--border-strong)"}`, padding:"18px 20px" }}>
-                <StoryKicker arc={arc}><StoryStatus status={s.status} /></StoryKicker>
-                <div className="display" style={{ fontSize:18, fontWeight:600, color:TEXT_HI, lineHeight:1.25, letterSpacing:"-.012em", margin: (arc || STORY_STATUS[s.status]) ? "10px 0 8px" : "0 0 8px", fontVariationSettings:"'opsz' 18" }}>
-                  {s.headline}
-                </div>
-                <div style={{ fontSize:13.5, color:TEXT_BODY, lineHeight:1.6 }}>{linkifyText(s.body, openCountry)}</div>
-              </Card>
-            );
-          })}
-        </div>
-      )}
-
-      {briefs.length > 0 && (
+      {(briefs.length > 0 || WEEK_EVENTS.length > 0) && (
         <RevealOnView delay={80}>
         <Card style={{ padding:"18px 20px 8px" }}>
-          <Eyebrow mb={4} color={AMBER}>Also today</Eyebrow>
-          <div style={{ display:"flex", flexDirection:"column" }}>
-            {briefs.map((s, i) => {
-              const arc = arcOf(s);
-              const open = !!openBrief[i];
-              return (
-                <div key={i} style={{ borderTop: i ? `1px solid ${BORDER}` : "none", padding:"11px 0" }}>
-                  <div style={{ display:"flex", gap:12, alignItems:"center" }}>
-                    <span title={arc ? arc.label : undefined} style={{ flexShrink:0, width:7, height:7, borderRadius:"50%", background: arc ? arc.accent : TEXT_MID }} />
-                    <div style={{ flex:1, minWidth:0, fontSize:14.5, color:TEXT_HI, lineHeight:1.5, fontWeight: open ? 600 : 450 }}>{linkifyCountries(s.headline, openCountry)}</div>
-                    <StoryStatus status={s.status} />
-                    {s.body && (
-                      <button
-                        onClick={() => setOpenBrief(o => ({ ...o, [i]: !o[i] }))}
-                        aria-expanded={open}
-                        aria-label={open ? "Hide details" : "Show details"}
-                        className="pressable tap-ext"
-                        style={{
-                          width:24, height:24, borderRadius:6, padding:0, cursor:"pointer",
-                          display:"inline-flex", alignItems:"center", justifyContent:"center",
-                          background:RAISE_2, border:`1px solid ${BORDER}`,
-                          fontSize:14, color:TEXT_MID, lineHeight:1, flexShrink:0,
-                        }}
-                      >{open ? "−" : "+"}</button>
-                    )}
-                  </div>
-                  {open && s.body && (
-                    <div style={{ fontSize:14, color:TEXT_BODY, lineHeight:1.65, margin:"8px 0 4px 19px", maxWidth:"78ch" }}>{linkifyText(s.body, openCountry)}</div>
-                  )}
-                </div>
-              );
-            })}
+          <div style={{ display:"flex", alignItems:"center", gap:10, flexWrap:"wrap", marginBottom:6 }}>
+            <Eyebrow mb={0} color={AMBER}>{weekly ? "Biggest events this week" : "Also today"}</Eyebrow>
+            {weekly && <InfoTip>{`The ${WEEK_EVENTS.length} highest-rated events dated ${shortDay(WEEK_START)} to ${shortDay(WEEK_END)}, ranked by the severity the board gave each one when it was logged. That rating is an editorial judgement.`}</InfoTip>}
+            <div role="group" aria-label="Time span" style={{ marginLeft:"auto", display:"flex", gap:6 }}>
+              {[["today", "Today"], ["week", "Weekly"]].map(([k, name]) => (
+                <button
+                  key={k}
+                  onClick={() => setSpan(k)}
+                  aria-pressed={span === k}
+                  className="pressable tap-ext"
+                  style={{
+                    fontSize:12, fontWeight:600, letterSpacing:".04em", cursor:"pointer",
+                    color: span === k ? AMBER : TEXT_BODY,
+                    background: span === k ? alpha(AMBER, .12) : RAISE_1,
+                    border:`1px solid ${span === k ? alpha(AMBER, .4) : BORDER}`,
+                    borderRadius:999, padding:"6px 14px",
+                  }}
+                >{name}</button>
+              ))}
+            </div>
           </div>
+          {weekly
+            ? WEEK_EVENTS.map((ev, i) => <WeekRow key={ev.id} ev={ev} first={i === 0} openCountry={openCountry} />)
+            : briefs.map((s, i) => <TodayRow key={s.headline} s={s} first={i === 0} openCountry={openCountry} />)}
+          {(weekly ? WEEK_EVENTS : briefs).length === 0 && (
+            <div style={{ fontSize:13, color:TEXT_MID, padding:"11px 0" }}>{weekly ? "No events logged in the last seven days." : "Nothing beyond the cards above today."}</div>
+          )}
         </Card>
         </RevealOnView>
-      )}
-
-      {(leads || []).length > 0 && (
-        <div>
-          <Eyebrow mb={10} color={TEXT_MID} style={{ paddingLeft:2 }}>Arc briefings</Eyebrow>
-          <div style={{ display:"flex", flexWrap:"wrap", gap:8 }}>
-            {leads.map(it => {
-              const on = openArc === it.id;
-              const at = it.accentText || it.accent;
-              return (
-                <button
-                  key={it.id}
-                  onClick={() => setOpenArc(on ? null : it.id)}
-                  aria-expanded={on}
-                  className="pressable"
-                  style={{
-                    display:"inline-flex", alignItems:"center", gap:8, cursor:"pointer",
-                    fontSize:12, fontWeight:600, letterSpacing:".04em",
-                    color: on ? at : TEXT_BODY,
-                    background: on ? alpha(it.accent, .12) : RAISE_1,
-                    border:`1px solid ${on ? alpha(it.accent, .4) : BORDER}`,
-                    borderRadius:999, padding:"8px 14px",
-                  }}
-                >
-                  <span style={{ width:7, height:7, borderRadius:"50%", background:it.accent, flexShrink:0 }} />
-                  {leadLabel(it)}
-                  <span aria-hidden="true" style={{ color: on ? at : TEXT_MID }}>{on ? "−" : "+"}</span>
-                </button>
-              );
-            })}
-          </div>
-          {openIt && (
-            <div style={{ marginTop:14 }}>
-              <LeadCard
-                key={openIt.id}
-                lead={openIt.lead}
-                accent={openIt.accent}
-                accentText={openIt.accentText}
-                arc={openIt.arc}
-                delay={0}
-                openCountry={openCountry}
-                showFull={leadFull[openIt.id] !== false}
-                setShowFull={(v) => setLeadFull(o => ({ ...o, [openIt.id]: typeof v === "function" ? v(o[openIt.id] !== false) : v }))}
-                setTab={setTab}
-                openFeed={openFeed}
-              />
-            </div>
-          )}
-        </div>
       )}
     </div>
   );
@@ -3056,15 +3026,19 @@ function FrontPage({ stories, leads, openCountry, setTab, openFeed }) {
 
 function OverviewTab({ mkt, gas, ww3, openCountry, setTab, openFeed }) {
   const conflictDay = Math.floor((NOW - WAR_START) / 86400000);
-  const LEADS_RAW = [
+  // The three arcs keep fixed places; the fourth card is whatever else matters most today.
+  // Salience is editorial (set per lead in ai_cards.json by the daily pipeline), never inferred
+  // from prose; it only decides which card carries the "Today's lead" tag.
+  const leadCards = [
     { id:"iran",    lead: IRAN_LEAD,    accent: IRAN,        arc:"iran-hormuz" },
-    { id:"brics",   lead: BRICS_LEAD,   accent: BRICS, accentText: BRICS_TEXT, arc:"us-brics-rivalry" },
     { id:"ukraine", lead: UKRAINE_LEAD, accent: UKRAINE_WAR, arc:"russia-ukraine-war" },
-  ];
-  // Salience is editorial (set per-lead in ai_cards.json by the daily pipeline); never inferred from prose.
-  const EDITORIAL_FALLBACK = { iran: 1, brics: 2, ukraine: 3 };
-  const salienceOf = (it) => (it.lead && it.lead.salience != null ? it.lead.salience : EDITORIAL_FALLBACK[it.id]);
-  const orderedLeads = [...LEADS_RAW].sort((a, b) => salienceOf(a) - salienceOf(b));
+    { id:"brics",   lead: BRICS_LEAD,   accent: BRICS, accentText: BRICS_TEXT, arc:"us-brics-rivalry" },
+    { id:"flex",    lead: FLEX_LEAD,    accent: CYAN,        arc: FLEX_LEAD && FLEX_LEAD.feed_arc, analysisArc: null },
+  ].filter(c => c.lead).map(c => ({
+    ...c,
+    label: c.id === "flex" ? c.lead.label : STORY_ARCS[c.id].label,
+    dominant: c.lead.salience === 1,
+  }));
   const isMobileOv = useIsMobile(640);
   const ww3Delta = WW3_DELTA != null ? WW3_DELTA : (ww3 - WW3_HISTORY[WW3_HISTORY.length - 2]);
   // Hormuz: last dated anchor (single source of truth); legacy array tail only
@@ -3107,7 +3081,10 @@ function OverviewTab({ mkt, gas, ww3, openCountry, setTab, openFeed }) {
 
   return (
     <div style={{ display:"flex", flexDirection:"column", gap:18 }}>
-      {/* Hero — WW3 trajectory chart anchors the page; secondary KPIs sit underneath */}
+      {/* The news first: four cards, then "Also today" with its weekly tab. */}
+      <FrontPage stories={STORIES} cards={leadCards} openCountry={openCountry} setTab={setTab} openFeed={openFeed} />
+
+      {/* Escalation Index — WW3 trajectory chart; secondary KPIs sit underneath */}
       <Card className="choreographed" style={{
           animationDelay:"700ms", padding:0, overflow:"hidden", position:"relative",
           background:`
@@ -3394,13 +3371,7 @@ function OverviewTab({ mkt, gas, ww3, openCountry, setTab, openFeed }) {
           checkable number sits beside the judgement one. */}
       <TrackRecordCard setTab={setTab} />
 
-      {/* Front page — the day's stories once, ranked: lead story, two secondaries, briefs,
-          then the three arc briefings on demand. Replaced Today · What Changed, Lead
-          Developments and Developing Themes, which retold the same stories three times. */}
-      <FrontPage stories={STORIES} leads={orderedLeads} openCountry={openCountry} setTab={setTab} openFeed={openFeed} />
-
-      {/* Next 7 Days — soonest-resolving open forecasts. Sits after the front page so
-          reported developments (fact) come before forecasts (inference). */}
+      {/* Next 7 Days · Catalysts — soonest-resolving open forecasts. */}
       <Next7Strip setTab={setTab} />
 
       {/* Theater Globe preview — static 2D thumbnail of the board; opens the Globe tab.

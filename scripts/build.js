@@ -817,9 +817,14 @@ const stories = hasStories
 const themeSections = !hasStories && Array.isArray(themes.sections)
   ? themes.sections
   : stories.filter((s) => s.body).map((s) => ({ title: s.headline, body: s.body }));
+// With the four-card layout (flex_lead present) the stories exclude what the cards carry, so
+// the briefing deck's list starts with the four card titles.
+const cardLeads = ai_cards.flex_lead
+  ? [ai_cards.iran_lead, ai_cards.ukraine_lead, ai_cards.brics_lead, ai_cards.flex_lead].filter(Boolean)
+  : [];
 const keyDevs = !hasStories && Array.isArray(themes.key_developments)
   ? themes.key_developments
-  : stories.map((s) => s.headline);
+  : [...cardLeads.map((l) => l.title), ...stories.map((s) => s.headline)];
 if (hasStories && (themes.sections || themes.key_developments)) {
   console.warn('  themes.json has stories[] plus old sections/key_developments; the old keys are ignored.');
 }
@@ -842,6 +847,7 @@ const payload = {
   iran_lead: ai_cards.iran_lead,
   brics_lead: ai_cards.brics_lead,
   ukraine_lead: ai_cards.ukraine_lead,
+  flex_lead: ai_cards.flex_lead || null,
   glossary: glossary.terms || [],
   tier3_state_outlets: tier3StateOutlets,
   risk_countries: actors.risk_countries,

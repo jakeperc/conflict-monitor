@@ -102,7 +102,8 @@
       "23 Dec: Iran's Guards claim two US-escorted tankers hit mines and a US drone was downed near Qeshm."
     ],
     "changed": "Eisenkot said an air campaign cannot bring down Iran's government, a break with Netanyahu, who urged new strikes that morning. Iraq's prime minister warned the US envoy after the Dhi Qar strike, which Reuters says killed three Quds Force commanders; the Guards vowed a 'harsh response'. The State Department warned that hostilities 'have the potential to escalate rapidly'. The Guards claim two US-escorted tankers hit mines and a US drone was downed; neither is confirmed. A UN agency reported 'clear progress' with Tehran on a humanitarian Hormuz channel.",
-    "watch": "Iranian retaliation for Dhi Qar against US forces or Gulf hosts; whether Washington acknowledges the strike; further blockade runners disabled; UKMTO details on the Basra tanker and the bulk-carrier incident; any Saudi confirmation of the Houthi claims on Jizan and the Uthmaniyah gas plant; a start date for the UN humanitarian mechanism; Hegseth's 12 January Senate testimony."
+    "watch": "Iranian retaliation for Dhi Qar against US forces or Gulf hosts; whether Washington acknowledges the strike; further blockade runners disabled; UKMTO details on the Basra tanker and the bulk-carrier incident; any Saudi confirmation of the Houthi claims on Jizan and the Uthmaniyah gas plant; a start date for the UN humanitarian mechanism; Hegseth's 12 January Senate testimony.",
+    "status": "confirmed"
   },
   "brics_lead": {
     "kicker": "US-BRICS Rivalry · Lead Development",
@@ -111,7 +112,7 @@
     "updated_at": "12/23/2026 · 04:43 EST",
     "title": "China fines Japanese firms over gallium; North Korea threatens Japan",
     "summary": "China's commerce ministry fined two Japanese-controlled firms for exporting gallium without permission, one by about 445 million yuan, its largest disclosed export-control penalty. North Korea repeated that it would target sites in Japan hosting long-range weapons. US officials told the New York Times that Nvidia chips reached Iranian drones through Southeast Asia and China.",
-    "changed": "The gallium fines follow probes in June and July and China's 18 December protest over Japan's new security documents; the ministry did not link the fines to it. North Korea's foreign ministry called Japan's buildup 'reckless'. Trump has not signed or vetoed the AI-chip export package Congress passed on 21 December. Lithuania voted to bar Russians and Belarusians from buying property near strategic sites, and Poland's president vetoed an anti-disinformation sanctions bill.",
+    "changed": "The gallium fines follow probes in June and July and China's 18 December protest over Japan's new security documents; the ministry did not link the fines to it. North Korea's foreign ministry called Japan's buildup 'reckless'. Trump has not signed or vetoed the AI-chip export package Congress passed on 21 December.",
     "watch": "Whether Trump signs the chip package before Congress ends on 3 January; any Chinese measure against Japan tied to its security documents; a North Korean launch or test after Kim's plenum; whether the chip-smuggling findings bring new US enforcement; Armenia's dispute with Moscow over its EU referendum.",
     "lenses": [
       {
@@ -138,7 +139,8 @@
       "22 Dec: Lithuania votes to bar Russians and Belarusians from buying property near strategic sites.",
       "22 Dec: Poland's president vetoes an anti-disinformation sanctions bill.",
       "22 Dec: The Kremlin says Armenia must leave the Eurasian Economic Union if it votes to align with the EU."
-    ]
+    ],
+    "status": "reported"
   },
   "ukraine_lead": {
     "kicker": "Russia-Ukraine · Lead Development",
@@ -155,7 +157,19 @@
       "22 Dec: German police arrest two Latvians over an alleged arson plot against a drone-parts maker.",
       "22 Dec: The Kremlin denies any role in Serbia's Prva Iskra blast as the toll rises to 20."
     ],
-    "changed": "The barrage hit energy and transport sites; Kyiv suspended electric public transport and closed its bridges during the attack, and the power supplier YASNO said outages would likely last all day. Ukraine's air force had not published its own count. Russia said it downed 852 Ukrainian drones overnight. The IMF released about $1.6 billion. Germany arrested two Latvians over an arson plot against a drone-parts maker, and the Kremlin denied any role in Serbia's Prva Iskra blast, which Western officials tie to Russia.",
-    "watch": "Whether both sides observe the 24-25 December truce, and the New Year and Orthodox Christmas pauses that follow; the air force's count of the 22-23 December attack; repairs to Kyiv's power grid; any German attribution of the arson plot; Serbia's investigation; the next prisoner exchange stage."
+    "changed": "The barrage hit energy and transport sites; Kyiv suspended electric public transport and closed its bridges during the attack, and the power supplier YASNO said outages would likely last all day. Ukraine's air force had not published its own count. Russia said it downed 852 Ukrainian drones overnight. The IMF released about $1.6 billion.",
+    "watch": "Whether both sides observe the 24-25 December truce, and the New Year and Orthodox Christmas pauses that follow; the air force's count of the 22-23 December attack; repairs to Kyiv's power grid; any German attribution of the arson plot; Serbia's investigation; the next prisoner exchange stage.",
+    "status": "reported"
+  },
+  "flex_lead": {
+    "pillar": "flex",
+    "label": "Russia-Europe",
+    "updated_at": "12/23/2026 · 04:43 EST",
+    "status": "reported",
+    "title": "Kremlin denies role in Serbia blast; Germany arrests two over arson plot",
+    "summary": "The Kremlin 'categorically' denied any role in the 12 December Prva Iskra explosives factory blast in Serbia as the toll rose to 20; Western officials told the New York Times that drones flown on Russia's orders appear to have set it off. German police arrested two Latvians over an alleged plot to burn a drone-parts maker, without accusing Russia.",
+    "changed": "Lithuania's parliament voted on 22 December to bar Russians and Belarusians from buying property near strategic sites from 1 January, if the president signs. The same day Poland's president vetoed a bill that would have let Warsaw sanction those behind foreign disinformation without EU unanimity; Prime Minister Donald Tusk condemned the veto.",
+    "watch": "Findings from the Serbian investigation, where prosecutors say all causes remain open; whether German investigators name a sponsor for the arson plot; whether NATO formally attributes the 18 December drone strikes on ships off Romania, which Bucharest blames on Russia.",
+    "feed_arc": "russia-ukraine-war"
   }
 }

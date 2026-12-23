@@ -1,45 +1,24 @@
 {
   "stories": [
     {
-      "headline": "Trump says no immediate plan for new Iran strikes after Eisenkot talks",
-      "arc": "iran",
-      "status": "confirmed",
-      "body": "After their first meeting, at Mar-a-Lago on 22 December, Trump said he and Israel's Prime Minister Gadi Eisenkot had 'no immediate plan' for new military action against Iran: 'We're not looking for anything immediate.' Eisenkot said an air campaign cannot bring down Iran's government, a break with Netanyahu, who urged new strikes that morning. Trump said he would back Israeli action against Hamas if it refuses to disarm."
-    },
-    {
-      "headline": "Russia fires nearly 30 missiles at Ukraine on eve of Christmas truce",
-      "arc": "ukraine",
-      "status": "reported",
-      "body": "Zelensky said Russia launched nearly 30 ballistic-trajectory missiles and more than 140 drones overnight into 23 December, with Kyiv a main target. At least 10 people were killed across Kyiv, Zaporizhzhia and Dnipro, and about 330,000 people in Kyiv lost power. The first of three holiday truces begins on 24 December; both sides have pledged to observe them."
-    },
-    {
-      "headline": "US disables blockade runner as ships are hit off UAE and Iraq",
-      "arc": "iran",
-      "status": "reported",
-      "body": "CENTCOM said a US aircraft disabled the Panama-flagged cargo ship Ken G in the Gulf of Oman on 22 December after it tried to evade the blockade. UKMTO logged a cargo ship struck off Khor Fakkan and a late report of a tanker hit near Iraq's Basrah Oil Terminal, and a Qatari company said its LNG tanker Al Shamal was hit. No crew were hurt."
-    },
-    {
       "headline": "Pakistan strikes two sites in Afghanistan; the Taliban say 12 civilians were killed",
       "status": "reported"
     },
     {
-      "headline": "Iraq warns the US envoy over the Dhi Qar strike, which Reuters says killed three Quds Force commanders",
+      "headline": "Houthis say a strike on a camp in Sanaa killed at least 17; each side blames the other",
+      "status": "claimed"
+    },
+    {
+      "headline": "Hezbollah supporters close all roads to downtown Beirut as protests against the government escalate",
+      "status": "reported"
+    },
+    {
+      "headline": "Incoming Senate Armed Services chairman summons Hegseth to testify on the Iran war on 12 January",
       "arc": "iran",
       "status": "reported"
     },
     {
-      "headline": "China fines two Japanese-controlled firms over gallium exports, its largest disclosed export-control penalty",
-      "arc": "brics",
-      "status": "reported"
-    },
-    {
-      "headline": "Germany arrests two Latvians over an alleged arson plot against a maker of drone parts used in Ukraine",
-      "arc": "ukraine",
-      "status": "reported"
-    },
-    {
-      "headline": "North Korea repeats that sites in Japan hosting long-range weapons would be targets",
-      "arc": "brics",
+      "headline": "US strike on a boat in the Caribbean kills two, the fourth such strike in under a week",
       "status": "reported"
     }
   ],

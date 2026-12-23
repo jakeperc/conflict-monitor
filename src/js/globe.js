@@ -29,6 +29,7 @@ import { ARC_FILTERS, MAP_LEGEND, toAtlasName, atlasToKey, chessMatches } from '
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const D2R = Math.PI / 180;
+const PHONE_W = 640;                 // one box at a time; matches the phone @container query in src/css/globe.css
 const COMPACT_W = 999;               // matches the @container query in src/css/globe.css
 const WIN = 30;                      // trailing window (days) for event tempo
 const IDLE_FPS = 30, IDLE_STOP_MS = 60000, WAKE_MS = 2500;
@@ -63,7 +64,9 @@ const MARKUP = `
       <button type="button" role="tab" data-tab="board" aria-selected="true">Board</button>
       <button type="button" role="tab" data-tab="events" aria-selected="false">Events</button>
       <button type="button" role="tab" data-tab="country" aria-selected="false">Countries</button>
+      <button type="button" role="tab" data-tab="replay" class="only-p" aria-selected="false">Replay</button>
     </nav>
+    <button id="g-close" type="button" aria-label="Close this panel and show the globe">×</button>
     <div id="g-panels" class="card">
       <section id="g-p-board" class="panel on" role="tabpanel"></section>
       <section id="g-p-events" class="panel" role="tabpanel"></section>
@@ -110,6 +113,7 @@ export function mountGlobe(root, DATA, opts = {}) {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const coarse = matchMedia('(pointer: coarse)').matches;
   const isCompact = () => root.clientWidth <= COMPACT_W;
+  const isPhone = () => root.clientWidth <= PHONE_W;
   const cleanups = [];
   const on = (target, type, fn, o) => { target.addEventListener(type, fn, o); cleanups.push(() => target.removeEventListener(type, fn, o)); };
   let active = false, destroyed = false, G = null, rafId = 0;
@@ -421,14 +425,25 @@ export function mountGlobe(root, DATA, opts = {}) {
     if (isCompact()) right.classList.toggle('closed', open ? false : same ? !right.classList.contains('closed') : false);
     for (const b of $('#g-tabs').children) b.setAttribute('aria-selected', String(b.dataset.tab === tab && !(isCompact() && right.classList.contains('closed'))));
     for (const p of ['index', 'board', 'events', 'country']) $('#g-p-' + p).classList.toggle('on', p === tab);
+    syncPhone();
     if (tab === 'events') renderEvents(true);
     if (tab === 'country') renderCountry(true);
     G?.layout(); wake();
   }
-  function closeSheetOnCompact() { if (isCompact()) { $('#g-right').classList.add('closed'); for (const b of $('#g-tabs').children) b.setAttribute('aria-selected', 'false'); G?.layout(); } }
-  let compactNow = null;
+  function closeSheetOnCompact() { if (isCompact()) { $('#g-right').classList.add('closed'); for (const b of $('#g-tabs').children) b.setAttribute('aria-selected', 'false'); syncPhone(); G?.layout(); } }
+  // Phones show one box at a time: the replay controls are a tab like the others, and the
+  // arc filter sits in whichever open box it filters (Events, otherwise Replay).
+  function syncPhone() {
+    const phone = isPhone(), open = !$('#g-right').classList.contains('closed'), chips = $('#g-chips');
+    root.classList.toggle('replay-open', phone && open && S.tab === 'replay');
+    if (phone && open && S.tab === 'events') { if (chips.parentNode !== $('#g-panels')) $('#g-panels').prepend(chips); }
+    else if (chips.parentNode !== $('.dock-b')) $('.dock-b').append(chips);
+  }
+  let compactNow = null, phoneNow = null;
   function placeIndexPanel() {
-    const c = isCompact(); if (c === compactNow) return; compactNow = c;
+    const c = isCompact(), ph = isPhone();
+    if (ph !== phoneNow) { phoneNow = ph; if (!ph && S.tab === 'replay') { S.tab = 'board'; $('#g-p-board').classList.add('on'); closeSheetOnCompact(); } syncPhone(); }
+    if (c === compactNow) return; compactNow = c;
     const p = $('#g-p-index');
     if (c) { $('#g-panels').prepend(p); p.classList.remove('card'); p.classList.toggle('on', S.tab === 'index'); $('#g-right').classList.add('closed'); for (const b of $('#g-tabs').children) b.setAttribute('aria-selected', 'false'); }
     else { $('#g-left').append(p); p.classList.add('card'); $('#g-right').classList.remove('closed'); if (S.tab === 'index') S.tab = 'board'; setTab(S.tab, true); }
@@ -436,6 +451,7 @@ export function mountGlobe(root, DATA, opts = {}) {
   }
   on($('#g-tabs'), 'click', e => { const b = e.target.closest('button'); if (b) setTab(b.dataset.tab); });
   on($('#g-chip'), 'click', () => setTab('index', true));
+  on($('#g-close'), 'click', closeSheetOnCompact);
 
   // ---------------------------------------------------------------- dock + timeline
   const ICON = { play: '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>', pause: '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 1.5h3.2v11H2.5zM8.3 1.5h3.2v11H8.3z" fill="currentColor"/></svg>' };
@@ -465,6 +481,7 @@ export function mountGlobe(root, DATA, opts = {}) {
     $('#g-play').innerHTML = S.playing ? ICON.pause : ICON.play;
     $('#g-play').setAttribute('aria-label', S.playing ? 'Pause the replay' : now ? 'Replay from ' + fmtShort.format(dateOf(Math.max(0, WAR))) : 'Resume the replay');
     $('#g-whenDate').textContent = fmtDay(d);
+    const rt = $('#g-tabs [data-tab="replay"]'); rt.textContent = now ? 'Replay' : fmtShort.format(dateOf(d)); rt.classList.toggle('past', !now);
     const warDay = d - WAR;
     $('#g-whenSub').textContent = now ? `Now · day ${warDay} of the war · ${perTot[d]} event${perTot[d] === 1 ? '' : 's'} today` : (warDay >= 0 ? `Day ${warDay} of the war` : `${-warDay} day${warDay === -1 ? '' : 's'} before the war`) + ` · ${perTot[d]} event${perTot[d] === 1 ? '' : 's'}` + (d < DENSE ? ' · sparse file' : '');
     $('#g-nowBtn').setAttribute('aria-pressed', String(now));
@@ -1020,7 +1037,7 @@ export function mountGlobe(root, DATA, opts = {}) {
       const rel = el => { const b = el.getBoundingClientRect(); return { l: b.left - r.left, r: b.right - r.left, t: b.top - r.top, b: b.bottom - r.top }; };
       const dock = rel($('#g-dock'));
       let syOpen = null;
-      if (isCompact()) { sy0 = rel($('#g-brand')).b; sy1 = Math.min(dock.t, rel($('#g-tabs')).t); if (!$('#g-right').classList.contains('closed')) syOpen = Math.max(sy0 + 90, rel($('#g-panels')).t); }
+      if (isCompact()) { sy0 = rel($('#g-brand')).b; sy1 = Math.min($('#g-dock').offsetHeight ? dock.t : CH, rel($('#g-tabs')).t); if (!isPhone() && !$('#g-right').classList.contains('closed')) syOpen = Math.max(sy0 + 90, rel($('#g-panels')).t); }
       else { sx0 = rel($('#g-left')).r; sx1 = rel($('#g-right')).l; sy1 = dock.t; }
       const sw = Math.max(80, sx1 - sx0), sh = Math.max(80, sy1 - sy0), cx = (sx0 + sx1) / 2, cy = (sy0 + (syOpen ?? sy1)) / 2;
       SAFE = [sx0, sy0, sx1, syOpen ?? sy1];

@@ -267,3 +267,47 @@
 @media (prefers-reduced-motion:reduce){
   .globe-root *{transition-duration:.01ms !important}
 }
+
+/* Phones: one box at a time. The globe is the resting view under a slim header and one tab
+   row. A tab opens a single box over the globe; Replay is a tab too, so the timeline no
+   longer shares the screen with the reading panels. Last in the file so it wins over the
+   compact and touch rules above. */
+.globe-root .only-p,.globe-root #g-close{display:none}
+@container globe (max-width: 640px){
+  .globe-root .only-p{display:block}
+  /* !important: the dashboard's phone rule pads every .card, which these small boxes cannot spare. */
+  .globe-root #g-brand{height:52px;padding:0 8px 0 14px !important}
+  .globe-root #g-right{top:68px;bottom:8px;max-height:none;gap:8px}
+  .globe-root #g-right.closed{top:auto}
+  .globe-root #g-tabs{padding:4px !important;gap:0}
+  .globe-root #g-tabs button{height:44px;font-size:10.5px;letter-spacing:.02em}
+  .globe-root #g-tabs button.past{color:var(--amber)}
+  .globe-root #g-panels{padding:0 !important;background:rgba(9,11,19,.97)}
+  .globe-root #g-panels .panel{padding:18px 18px 24px}
+  .globe-root #g-right:not(.closed) #g-close{display:grid;place-items:center;position:absolute;right:6px;top:6px;width:44px;height:44px;border-radius:50%;font-size:22px;line-height:1;color:var(--ink-2);z-index:2}
+  .globe-root .ph,.globe-root .idx-h{padding-right:36px;margin-bottom:14px}
+  .globe-root .ph h3{font-size:16px}
+  .globe-root #g-panels>.chips{overflow-x:auto;gap:8px;margin-right:54px;padding:13px 0 0 18px}
+  .globe-root #g-panels>.chips~.panel{padding-top:16px}
+  .globe-root #g-panels>.chips~.panel .ph{padding-right:0}
+  .globe-root .ev{padding:16px 0;gap:8px 12px}
+  .globe-root .ev .h{font-size:15px;line-height:1.5;-webkit-line-clamp:5}
+  .globe-root .ev .m{font-size:11.5px}
+  .globe-root .row{padding:11px 6px}
+  .globe-root .row .d{font-size:13px}
+  .globe-root .crow{padding:12px 6px}
+  .globe-root .crow .n{font-size:14px}
+  .globe-root .pill{height:34px;padding:0 13px}
+  .globe-root #g-ladder .l,.globe-root .axis .lab{font-size:13.5px}
+  .globe-root .axis button{height:36px}
+
+  .globe-root #g-dock{display:none}
+  .globe-root.replay-open #g-panels,.globe-root.replay-open #g-right #g-close{display:none}
+  .globe-root.replay-open #g-right{top:auto}
+  .globe-root.replay-open #g-dock{display:flex;height:auto;bottom:70px;padding:14px !important;gap:14px}
+  .globe-root .dock-row{gap:14px}
+  .globe-root .dock-b{flex-wrap:wrap;overflow:visible;gap:12px}
+  .globe-root .dock-b .chips{overflow-x:auto;gap:8px;width:100%}
+  .globe-root #g-play{width:44px;height:44px}
+  .globe-root #g-tl{flex:none;height:112px}
+}

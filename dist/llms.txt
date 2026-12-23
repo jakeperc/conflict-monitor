@@ -21,13 +21,13 @@
 ## Data
 
 - [actors.json](https://conflict-monitor.jakepercy.com/data/actors.json): risk countries, the main actors and the theaters
-- [ai_cards.json](https://conflict-monitor.jakepercy.com/data/ai_cards.json): the analysis cards and the three arc leads (title, summary, facts, what changed, what to watch)
+- [ai_cards.json](https://conflict-monitor.jakepercy.com/data/ai_cards.json): the analysis cards and the four Overview cards: three fixed arc leads and flex_lead, whose subject changes with the news (title, summary, facts, what changed, what to watch)
 - [escalation.json](https://conflict-monitor.jakepercy.com/data/escalation.json): the ladder rungs with their trigger text, and the four axes with a score and a one-line reason each
 - [events.json](https://conflict-monitor.jakepercy.com/data/events.json): every event on file: id, event_date, headline, body, sources, severity 1-5, confidence, status, theaters, tags
 - [glossary.json](https://conflict-monitor.jakepercy.com/data/glossary.json): the glossary: term, expansion and definition
 - [markets.json](https://conflict-monitor.jakepercy.com/data/markets.json): dated history for oil, fuel prices, Hormuz transits and the headline index
 - [meta.json](https://conflict-monitor.jakepercy.com/data/meta.json): the headline index (ww3_pct), the time of the last update (base_last_update), the Strait of Hormuz status and the war start date
-- [themes.json](https://conflict-monitor.jakepercy.com/data/themes.json): the day's stories (headline, paragraph, arc, verification status) and the since-your-last-visit brief
+- [themes.json](https://conflict-monitor.jakepercy.com/data/themes.json): the day's other stories, beyond the four Overview cards (headline, paragraph, arc, verification status), and the since-your-last-visit brief
 
 ## Methodology
 

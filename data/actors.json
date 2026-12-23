@@ -6,9 +6,9 @@
       "risk": 82,
       "level": "EXTREME",
       "alignment": "adversary",
-      "note": "Its Guards say they fired at a US Patriot site in Kuwait after a strike in Iraq killed three Iranians; it warned the UAE.",
+      "note": "Its Guards vow a 'harsh response' to the Dhi Qar strike, which Reuters says killed three Quds Force commanders, and claim mine hits on tankers.",
       "details": "Iran is moving from claiming attacks to declaring a campaign against the US blockade. On 14 December Mohsen Rezaei, secretary of the Supreme National Security Council, said the armed forces had been given 'the first order to break the blockade' and would target US warships that come closer than a set distance (Euronews). The Guards said they struck a US drone centre at Kuwait's Ali Al Salem base the same day.\n\nUKMTO logged five merchant ships struck by projectiles in Hormuz on 13-14 December, including an LNG carrier Qatar's Nakilat named as Al Kharsaah, and a dhow incident with two missing. The Guards claimed five tankers hit mines on 13 December; CENTCOM called that false. The EU sanctioned Guards cyber units on 14 December. Iran's ban on ships calling at Israeli ports starts 1 January.\n\nOn 16 December the Guards Navy said four tankers were on fire in the strait and declared a 'new phase of management' of the waterway; Reuters could not verify it. An army general warned the same day of preemptive operations against US vessels. Canada's intelligence chief said Toronto attacks bear the hallmarks of Iranian tradecraft (France 24).",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     {
       "name": "Israel",
@@ -16,9 +16,9 @@
       "risk": 80,
       "level": "EXTREME",
       "alignment": "ally",
-      "note": "Strikes killed at least seven in Gaza on 21 December, three at a closed UNRWA office; Trump is due to host Prime Minister Eisenkot.",
+      "note": "Prime Minister Eisenkot met Trump on 22 December; Trump said there is no immediate plan for new strikes on Iran.",
       "details": "Israel has a new prime minister. The Knesset approved Gadi Eisenkot's minority government on 10 December, with Avigdor Liberman as defence minister and Yair Lapid as foreign minister (Al Jazeera; Times of Israel). Netanyahu, now opposition leader, has promised a daily struggle to bring it down, and its first hard test is expected at the budget vote.\n\nOn 16 December Israeli artillery fire hit a UN Disengagement Observer Force position in the Mount Hermon area of southern Syria, killing four Nepalese peacekeepers; the IDF said it 'inadvertently struck a UN facility' and announced an investigation, and Eisenkot's office expressed 'deep regret' (BBC). The same day the government advanced plans for over 3,000 West Bank settlement homes, its first such approvals (Times of Israel). Eisenkot's coalition deal pledges to stop Iran obtaining a nuclear weapon, and Trump says he expects to meet him soon. Iran's Hormuz authority says ships calling at Israeli ports will be barred from the strait from 1 January.",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     {
       "name": "Lebanon",
@@ -36,9 +36,9 @@
       "risk": 64,
       "level": "HIGH",
       "alignment": "ally",
-      "note": "Treasury lifted sanctions on a tanker network accused of passing off Iranian oil as Iraqi; Democrats plan a Senate hearing on the war's origins.",
+      "note": "Trump says there is no immediate plan for new Iran strikes; the State Department warns hostilities 'have the potential to escalate rapidly'.",
       "details": "The United States enforces a naval blockade of Iran and hosts the G20. Trump told the summit on 14 December that 'sometimes to end a war you have to enter a war, for example with Iran', and CENTCOM said it had redirected 170 commercial vessels since the blockade resumed on 14 July (Euronews). Iran's security chief says forces have been ordered to break the blockade.\n\nThe US nuclear deal with Saudi Arabia is signed but not in force; a senior official said it will not be finalised without Saudi recognition of Israel (Euronews, 14 December). On Ukraine, Washington delayed NASAMS interceptors to January and allied-paid Patriots await sign-off. OFAC extended a Sakhalin-2 licence to June 2027 on 14 December.",
-      "as_of": "2026-12-18"
+      "as_of": "2026-12-23"
     },
     {
       "name": "China",
@@ -46,9 +46,9 @@
       "risk": 52,
       "level": "HIGH",
       "alignment": "adversary",
-      "note": "Warned of countermeasures after Congress passed AI-chip export curbs on 21 December; its Liaoning carrier returned from a two-month deployment.",
+      "note": "Fined two Japanese-controlled firms over gallium exports; US officials say Nvidia chips reached Iranian drones through Southeast Asia and China.",
       "details": "In Taiwan's 28 November local elections the governing DPP won 10 of 22 races, its best result in a decade, while the opposition KMT held Taipei (Al Jazeera, BBC). China's Taiwan Affairs Office said the island's politics cannot change the direction of cross-strait exchanges and pledged to keep opposing independence and advance reunification (Al Jazeera). On trade, Beijing called the 25 November US tariff proposal unilateralism and said it reserves the right to respond; the truce measures run to 10 January 2027.\n\nOn China's periphery, the Philippine Coast Guard challenged a Chinese research ship off northern Luzon on 28 November (Japan Times), and Chinese state media showed a Chinese amphibious ship landing tanks at Cambodia's Ream base for a joint exercise. Xi hosted Trump and Putin in Shenzhen on 19 November.",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     {
       "name": "Taiwan",
@@ -97,9 +97,9 @@
       "risk": 36,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "Its prime minister said on 18 December Qatar is still mediating between the US and Iran; two of its LNG carriers were hit this month.",
+      "note": "Qatar Transport Co. said its jointly owned LNG tanker Al Shamal was hit by an unidentified object in the Gulf on 22 December; crew unhurt.",
       "details": "Qatar's LNG fleet is now a repeated target. On 14 December its shipping company Nakilat said the carrier Al Kharsaah was struck by an unidentified object in the Strait of Hormuz, with no crew hurt; UKMTO logged an LNG tanker hit off Khasab that day with an engine-room fire, without naming it (Al Jazeera, gCaptain). No one has been blamed for this attack. On 8 December Qatar accused Iran of attacking the carrier Umm Salal, calling it a hostile act.\n\nBloomberg satellite analysis cited by gCaptain shows heat at nearly all operable Ras Laffan production units, the most since the March attack, while two damaged units need years of repair. Qatar remains the main US-Iran channel and joined a 15 December statement on Sudan.",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-23",
       "stale_ok": false
     },
     {
@@ -119,9 +119,9 @@
       "risk": 38,
       "level": "ELEVATED",
       "alignment": "adversary",
-      "note": "Kim Jong Un said on 21 December the party plenum took 'additional decisive measures' to intensify the nuclear posture; no details were published.",
+      "note": "Its foreign ministry repeated on 23 December that sites in Japan hosting long-range weapons would be targets, KCNA said.",
       "details": "North Korea is turning launches into doctrine. On 15 December senior party official Kim Jong Sik said the country will 'reset' its nuclear posture in response to US, South Korean and Japanese military cooperation, with measures for the year-end party plenary; state media said Kim Jong Un visited a nuclear weapons base on 14 December (France 24). On 16 December South Korea's military said it fired multiple projectiles, including ballistic missiles, its third launch day this month after 9 and 10 December (Euronews).\n\nOn 12 December Pyongyang said Japan's new Hokkaido long-range missile sites will be 'major targets'.",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     {
       "name": "Pakistan",
@@ -129,9 +129,9 @@
       "risk": 25,
       "level": "ELEVATED",
       "alignment": "neutral",
-      "note": "Summoned India's deputy envoy on 20 December, saying Indian border guards killed an unarmed farmer near Kasur on 17 December.",
+      "note": "Said it struck two sites in Afghanistan's Paktika overnight into 23 December, killing 19 fighters; the Taliban say 12 civilians died.",
       "details": "Pakistan faces insurgency at home and a hostile border. On 15 December separatists opened fire on vehicles on the coastal highway near Pasni in Balochistan, killing 10 civilians and a soldier, the military said; the Balochistan Liberation Front said it attacked navy and coastguard headquarters, and the interior minister blamed India-backed groups, which India denies (Al Jazeera). It came less than two weeks after the attack on the Reko Diq mine.\n\nPakistan and Afghanistan traded cross-border strikes around 8 December. Pakistani forces are deployed in Saudi Arabia under the Mecca pact.",
-      "as_of": "2026-12-21"
+      "as_of": "2026-12-23"
     },
     {
       "name": "Vatican",
@@ -204,9 +204,9 @@
       "risk": 50,
       "level": "HIGH",
       "alignment": "neutral",
-      "note": "A 21 December drone strike in Dhi Qar killed three Iranians among four dead; US media say US forces did it; Baghdad opened an inquiry.",
+      "note": "Its prime minister warned the US envoy on 22 December over the Dhi Qar strike, which Reuters says killed three Quds Force commanders.",
       "details": "Iraq has reasserted state control over Kataib Hezbollah's main base while its oil exports come under attack at sea. After Prime Minister al-Zaidi ordered three Kataib Hezbollah-linked PMF brigades to disband, the army surrounded Jurf al-Sakhar; the group's fighters began withdrawing on 17 December without confrontation, leaving weapons behind, and counter-terrorism forces seized 181 of its drones in raids near Baghdad (The New Arab). On 18 December al-Zaidi visited the town, held by the group for 12 years, and said there is 'no place for armed groups' in Iraq (Al Jazeera).\n\nAt sea, drones hit two tankers loading near Basra's port on 16 December, setting one ablaze, and a third tanker carrying Iraqi crude was targeted more than 185 km from Basra's ports; the tanker Pure Point was struck near Basra on 15 December. Baghdad called the attacks by unidentified drones a serious violation of its sovereignty (Reuters via Arab News). On 12 December Iraq denied seeking Russian S-400 air defences.",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     {
       "name": "Kuwait",
@@ -255,8 +255,8 @@
       "risk": 28,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-22",
-      "note": "Announced its first security-aid grant to Palau, ¥660 million, on 22 December; China protested its new security documents.",
+      "as_of": "2026-12-23",
+      "note": "China fined two Japanese-controlled firms over gallium exports on 23 December; North Korea repeated a threat to target its long-range weapons sites.",
       "details": "Japan is in its biggest military build-up since the Second World War. On 18 December the cabinet approved an overhaul of its three security documents a year ahead of schedule, with a five-year plan of 66.3 trillion yen in military spending, 54% above the 2022 plan, taking total security spending to 3% of GDP by 2031 (BBC). The plan names China Japan's 'greatest strategic challenge', targets 75% domestic weapons production, prioritises combat drones and AI, and flags the risk of wartime shortages of fuel and necessities. It says the government will discuss acquiring nuclear-powered submarines; Prime Minister Sanae Takaichi said Japan's three non-nuclear principles are unchanged.\n\nBeijing accused Tokyo of threatening regional peace, and on 18 December told Japan to 'stop crossing the line' after it signed an economic framework agreement with Taiwan (DW). The Bank of Japan raised its policy rate to 1.5% the same day, saying the situation in the Middle East had weighed on the economy."
     },
     {
@@ -286,9 +286,9 @@
       "risk": 36,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-17",
-      "note": "Lawmakers approved 20.7 billion euros of arms purchases on 16 December, including Taurus NEO missiles; Israel agreed a $5 billion missile sale to it.",
-      "details": "Germany is building new ways to help Ukraine without becoming a party to the war. The Financial Times reported on 11 December, citing unnamed sources, that Berlin is negotiating with Poland and Romania to deploy at least four missile-tracking radars operated by contractor staff, whose data would feed NATO systems and then reach Ukraine; a deal could come this month, and the three defence ministries declined to comment (Kyiv Post). ARD reported that the BND intelligence service is preparing to give Ukraine target coordinates inside Russia under a law taking effect in January.\n\nPrivately, Defence Minister Pistorius warned Kyiv in November that strikes on Russian ships in the Baltic risk escalation with NATO. The Bundestag approved €11.6 billion for Ukraine in the 2027 budget."
+      "as_of": "2026-12-23",
+      "note": "Police arrested two Latvians over an alleged arson plot against a maker of drone parts used in Ukraine; no state was named.",
+      "details": "Germany is building new ways to help Ukraine without becoming a party to the war. The Financial Times reported on 11 December, citing unnamed sources, that Berlin is negotiating with Poland and Romania to deploy at least four missile-tracking radars operated by contractor staff, whose data would feed NATO systems and then reach Ukraine; a deal could come this month, and the three defence ministries declined to comment (Kyiv Post). ARD reported that the BND intelligence service is preparing to give Ukraine target coordinates inside Russia under a law taking effect in January.\n\nPrivately, Defence Minister Pistorius warned Kyiv in November that strikes on Russian ships in the Baltic risk escalation with NATO. The Bundestag approved €11.6 billion for Ukraine in the 2027 budget.\n\nOn 22 December Baden-Württemberg police said two Latvian men, 26 and 34, who had recently entered Germany were arrested on terrorism charges for planning an arson attack on a company making drone parts, having stashed Molotov cocktail ingredients nearby. The state's interior minister said the parts go into drones in Ukraine; neither he nor the police accused Russia (Kyiv Independent)."
     },
     {
       "name": "Canada",
@@ -338,8 +338,8 @@
       "risk": 74,
       "level": "EXTREME",
       "alignment": "partner",
-      "as_of": "2026-12-22",
-      "note": "Zelensky says its FP-7 ballistic missile hit a Russian target on 22 December; Russian attacks killed seven in a day.",
+      "as_of": "2026-12-23",
+      "note": "Russia fired nearly 30 ballistic-trajectory missiles and 140-plus drones overnight into 23 December, Zelensky says; truces begin 24 December.",
       "details": "Ukraine is negotiating under fire. On 15 December it brought home 500 soldiers in the first stage of a planned 1,702-for-1,702 exchange mediated by the UAE and the US; hours later a Russian ballistic missile attack on Kyiv killed at least seven people and wounded at least 12, including four children (Kyiv Post).\n\nRussia's defence ministry set truces from 24 December to 00:01 on 26 December, 31 December-2 January and 6-8 January; Kyiv and Washington list the first as 24-26 December. Washington delayed Ukraine's NASAMS interceptors to January, citing a software glitch that Zelensky rejects. Ukraine's General Staff says its drones hit an oil pumping station in Russia's Tambov region on 14 December, and it ordered 11 settlements near Komyshuvakha evacuated."
     },
     {
@@ -358,9 +358,9 @@
       "risk": 22,
       "level": "MODERATE",
       "alignment": "ally",
-      "as_of": "2026-12-16",
-      "note": "Hungary and Slovakia are the last holdouts on opening Ukraine's final EU accession clusters, which EU leaders backed opening by year-end on 16 December.",
-      "details": "Under Péter Magyar, prime minister since May, Hungary has moved from the EU's most Russia-friendly government to one taking measures against Moscow: it designated Russia a threat in August and expelled ten Russian diplomatic staff in September. Magyar met Zelensky in Zakarpattia on 24 November and agreed gas and diesel supplies, new border crossings and about $22 million in humanitarian aid (Kyiv Independent).\n\nAccession is the sticking point. By 16 December Poland had dropped its objection, leaving Hungary and Slovakia as the last holdouts on opening the final clusters of Ukraine's membership talks; EU leaders said they support opening the remaining clusters for Ukraine and Moldova by the end of the year (Kyiv Independent). Euromaidan Press, citing sources, reported Budapest ties its consent to the EU budget and a €45 billion loan for Ukraine; Hungary has not confirmed that. Magyar still presses Kyiv on Hungarian-language schooling, and Hungary plans to be able to do without Russian gas by November 2027 (Euronews)."
+      "as_of": "2026-12-23",
+      "note": "Ukraine's and Moldova's last EU accession clusters were opened on 18 December; Hungary and Slovakia had been the last holdouts.",
+      "details": "Under Péter Magyar, prime minister since May, Hungary has moved from the EU's most Russia-friendly government to one taking measures against Moscow: it designated Russia a threat in August and expelled ten Russian diplomatic staff in September. Magyar met Zelensky in Zakarpattia on 24 November and agreed gas and diesel supplies, new border crossings and about $22 million in humanitarian aid (Kyiv Independent).\n\nAccession talks have moved on. By 16 December Poland had dropped its objection, leaving Hungary and Slovakia as the last holdouts on the final clusters of Ukraine's membership talks; on 18 December the EU opened the last clusters for Ukraine and Moldova, so all six are open (Kyiv Independent). Euromaidan Press, citing sources, reported Budapest ties its consent to the EU budget and a €45 billion loan for Ukraine; Hungary has not confirmed that. Magyar still presses Kyiv on Hungarian-language schooling, and Hungary plans to be able to do without Russian gas by November 2027 (Euronews)."
     },
     {
       "name": "Poland",
@@ -368,8 +368,8 @@
       "risk": 42,
       "level": "HIGH",
       "alignment": "ally",
-      "as_of": "2026-12-22",
-      "note": "Its security agency said on 21 December that four men detained in November took GRU instructions for arson plots in Riga and Gdansk.",
+      "as_of": "2026-12-23",
+      "note": "President Nawrocki vetoed a bill to sanction Russian disinformation on 22 December; Prime Minister Tusk condemned the veto.",
       "details": "Poland is pushing NATO to defend forward. On 12 December Foreign Minister Radosław Sikorski urged allies to back intercepting Russian missiles and drones over western Ukraine before they reach Poland, calling it self-defence and saying it should happen 'before someone dies' (Kyiv Independent). NATO's Rutte said on 1 December there is no consensus, and Moscow has warned of a response; Warsaw has not decided to act alone.\n\nSweden deployed a Patriot system to Rzeszow on 8 December, taking over protection of the Ukrainian aid hub from the Netherlands."
     },
     {
@@ -378,8 +378,8 @@
       "risk": 34,
       "level": "ELEVATED",
       "alignment": "ally",
-      "as_of": "2026-12-19",
-      "note": "A Belarusian smuggling balloon hit a parked Ryanair plane at Kaunas airport on 19 December, causing no damage.",
+      "as_of": "2026-12-23",
+      "note": "Parliament voted on 22 December, 88 in favour with four abstentions, to bar Russians and Belarusians from buying property near strategic sites.",
       "details": "Lithuania is warning about Kaliningrad while easing some border measures. Foreign Minister Kęstutis Budrys said on 16 December, at a news conference in Ukraine, that Russian intelligence services had attempted to organise false-flag operations from Kaliningrad against neighbouring countries to blame Ukraine, that allies had been informed and that Vilnius was prepared to respond; he said troop numbers in the exclave had fallen significantly since early 2022 (LRT). Its interior minister proposed on 14 December limiting Russian transit travellers to Kaliningrad to two crossings and 24 hours in the country (LRT).\n\nIts interior minister said on 8 December that about 100 troops who had helped border guards on the Kaliningrad frontier were withdrawn at the end of November, a deployment officials say could return. On 9 December Taiwan's foreign minister said Lithuania's leaders have shifted toward renaming the Taiwanese Representative Office in Vilnius, which China punished Lithuania for in 2021; talks are under way and Taiwan rejects a rename (LRT)."
     },
     {
@@ -408,9 +408,9 @@
       "name": "United States",
       "flag": "🇺🇸",
       "goal": "Reopen the Strait on American terms while the economic campaign does the rest of the work.",
-      "move": "US media, citing an official, say its forces struck Iranian-backed fighters in Iraq on 21 December; Congress sent Trump curbs on AI-chip exports to China.",
-      "as_of": "2026-12-22",
-      "details": "Washington is running pressure and deal-making on several tracks. On Ukraine, US envoys attended the 15-16 December exchange in Belarus that returned 1,002 prisoners per side; Trump said on 17 December another 1,400 should be released before year-end and thanked Putin and Zelensky (Kyiv Post). His claim that Putin wants the war to end while Zelensky does not drew a 'nonsense' reply from Kyiv.\n\nOn Iran it keeps the naval blockade; CENTCOM says seven ships have been disabled since July, most recently the Fogas on 6 December, and Trump told Axios he plans no major decisions on Iran before January. On 16 December the Pentagon declined to deny reports that it plans to move hundreds of troops to Guantanamo Bay for training, after Trump said 'something's going to happen with Cuba' (Al Jazeera). On China, Trump met Xi at the G20 in Miami; the SCMP reported he signalled openness to expanding chip exports. The US and India said interim trade talks reached 'substantial conclusion' (Foreign Policy).",
+      "move": "Trump said after meeting Eisenkot there is no immediate plan for new strikes on Iran; US forces disabled the blockade runner Ken G on 22 December.",
+      "as_of": "2026-12-23",
+      "details": "Washington is running pressure and deal-making on several tracks. On Ukraine, US envoys attended the 15-16 December exchange in Belarus that returned 1,002 prisoners per side; Trump said on 17 December another 1,400 should be released before year-end and thanked Putin and Zelensky (Kyiv Post). His claim that Putin wants the war to end while Zelensky does not drew a 'nonsense' reply from Kyiv.\n\nOn Iran it keeps the naval blockade; US forces disabled the Panama-flagged Ken G on 22 December, the eighth ship disabled since July by gCaptain's count, and after meeting Eisenkot that day Trump said 'we're not looking for anything immediate' on Iran. On 16 December the Pentagon declined to deny reports that it plans to move hundreds of troops to Guantanamo Bay for training, after Trump said 'something's going to happen with Cuba' (Al Jazeera). On China, Trump met Xi at the G20 in Miami; the SCMP reported he signalled openness to expanding chip exports. The US and India said interim trade talks reached 'substantial conclusion' (Foreign Policy).",
       "color": "var(--c-blue)"
     },
     {
@@ -435,17 +435,17 @@
       "name": "Israel",
       "flag": "🇮🇱",
       "goal": "Establish a permanent security posture in Lebanon, Syria and Gaza before any framework acquires enforcement, and absorb American objection without paying for it.",
-      "move": "Launched a major military operation across the occupied West Bank on 19 December, as Washington notified Congress of about $6 billion in weapons for Israel.",
-      "as_of": "2026-12-19",
-      "details": "The Knesset approved Eisenkot's government 58-50 on 10 December, ending Netanyahu's term (Al Jazeera; Times of Israel). It depends on informal Arab and ultra-Orthodox support, which limits bold moves; Liberman holds defence and Lapid foreign affairs. Trump called to congratulate him, and Lapid says Israel and the UAE will meet. Strikes in Gaza continued on his first day, killing three. His coalition deal pledges to thwart a nuclear Iran; his predecessor's defence minister accused him of timing the government to derail a US-Israeli strike on Iran, which his party denied. Netanyahu is organising street protests against the government.\n\nOn 16 December Israeli artillery killed four Nepalese UN peacekeepers in southern Syria; Israel called the hit inadvertent and opened an investigation (BBC). The same day it advanced plans for over 3,000 settlement homes, its first under Eisenkot (Times of Israel). Trump says Eisenkot will not let Iran get nuclear weapons and expects to meet him soon.",
+      "move": "Eisenkot said after meeting Trump that an air campaign cannot bring down Iran's government, and ordered a Knesset probe of Netanyahu's strike claim.",
+      "as_of": "2026-12-23",
+      "details": "The Knesset approved Eisenkot's government 58-50 on 10 December, ending Netanyahu's term (Al Jazeera; Times of Israel). It depends on informal Arab and ultra-Orthodox support, which limits bold moves; Liberman holds defence and Lapid foreign affairs. Trump called to congratulate him, and Lapid says Israel and the UAE will meet. Strikes in Gaza continued on his first day, killing three. His coalition deal pledges to thwart a nuclear Iran; his predecessor's defence minister accused him of timing the government to derail a US-Israeli strike on Iran, which his party denied. Netanyahu is organising street protests against the government.\n\nOn 16 December Israeli artillery killed four Nepalese UN peacekeepers in southern Syria; Israel called the hit inadvertent and opened an investigation (BBC). The same day it advanced plans for over 3,000 settlement homes, its first under Eisenkot (Times of Israel). Eisenkot met Trump at Mar-a-Lago on 22 December; Trump said they had 'no immediate plan' for new action against Iran, and Eisenkot said regime change is not a realistic military objective (France 24; Al Jazeera).",
       "color": "var(--c-blue)"
     },
     {
       "name": "Iran",
       "flag": "🇮🇷",
       "goal": "Convert control of the Strait into sanctions relief and compensation, with Washington moving first.",
-      "move": "Its Guards say they fired missiles at a US Patriot site in Kuwait on 22 December, citing a 'failed US attack' on Jask, after three Iranians died in Iraq.",
-      "as_of": "2026-12-22",
+      "move": "Its Guards claim two US-escorted tankers hit mines and a US drone was downed near Qeshm, and vow revenge for the Dhi Qar strike.",
+      "as_of": "2026-12-23",
       "details": "Rezaei said on 14 December the armed forces had the first order to break the blockade and would target US warships that come too close, and that Iran would strike any base used to attack it (Euronews). The Guards said they hit a US drone centre at Kuwait's Ali Al Salem the same day. Rezaei said he had not answered Vice President Vance's October letter. The EU sanctioned Guards cyber units on 14 December.\n\nOn 16 December the Guards Navy declared a 'new phase of management' of the strait and claimed four tankers on fire, which Reuters could not verify; army Brig. Gen. Pourdastan warned of preemptive operations against US vessels.",
       "color": "var(--c-iran)"
     },
@@ -453,9 +453,9 @@
       "name": "Russia",
       "flag": "🇷🇺",
       "goal": "Absorb strikes on export infrastructure without acknowledging damage, while keeping the war's economic pressure pointed at Ukraine through winter.",
-      "move": "Putin ordered infrastructure for more troops near NATO's newest members on 17 December; the Kremlin said its holiday ceasefires will cover the Black Sea.",
-      "as_of": "2026-12-17",
-      "details": "Putin told the G20 on 14 December the war is not an 'invasion' (Al Jazeera). Russia's defence ministry set truces from 24 December (to 00:01 on 26 December), 31 December-2 January and 6-8 January. The first 500-for-500 stage of a 1,702-each exchange took place on 15 December, and a Russian missile attack on Kyiv killed at least seven that evening (Kyiv Post). Putin says the Sarmat ICBM is on combat duty.",
+      "move": "Denied 'categorically' on 22 December any role in Serbia's Prva Iskra blast, which Western officials tie to Russia, before holiday truces from 24 December.",
+      "as_of": "2026-12-23",
+      "details": "Putin told the G20 on 14 December the war is not an 'invasion' (Al Jazeera). Russia's defence ministry set truces from 24 December (to 00:01 on 26 December), 31 December-2 January and 6-8 January. The first 500-for-500 stage of a 1,702-each exchange took place on 15 December, and a Russian missile attack on Kyiv killed at least seven that evening (Kyiv Post). Putin says the Sarmat ICBM is on combat duty. On 22 December Peskov called reports linking Russian military intelligence to Serbia's Prva Iskra explosion 'completely empty accusations' (The Moscow Times), and warned Armenia it must leave the Eurasian Economic Union if it votes to align with the EU.",
       "color": "var(--c-ukraine-war)"
     },
     {
@@ -633,9 +633,9 @@
       "name": "Iran",
       "start": "2026-02-28",
       "threat": 88,
-      "status": "Iran's Guards say they fired at a US site in Kuwait; UKMTO logged tankers hit off the UAE, Oman and Iraq, and at Jizan.",
+      "status": "US forces disabled a blockade runner; ships were hit off Khor Fakkan and near Basra; Trump says there is no immediate plan for new strikes.",
       "color": "var(--c-iran)",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     {
       "flag": "🇱🇧",
@@ -660,9 +660,9 @@
       "name": "Ukraine",
       "start": "2022-02-24",
       "threat": 72,
-      "status": "Ukraine says it fired its first FP-7 ballistic missile; Russia will ferry Crimea rail passengers after the bridge attack; seven killed in a day.",
+      "status": "Russia fired nearly 30 missiles and 140-plus drones before the 24-25 December truce, Zelensky says; at least 10 were killed.",
       "color": "#fb923c",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     {
       "flag": "🇸🇩",

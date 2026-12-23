@@ -70712,7 +70712,7 @@
     "id": "2026-12-12-a-blast-at-the-prva-iskra",
     "event_date": "2026-12-12",
     "source_time": null,
-    "headline": "A series of blasts at the Prva Iskra explosives plant in Baric near Belgrade early on 12 December killed 16 people, Serbia's Interior Ministry said on 18 December, up from 14; more than 1,800 were injured and about 6,000 residents were evacuated. The cause is unknown and prosecutors are investigating; the acting defence minister has said sabotage is not ruled out, and the interim president increased security at defence plants.",
+    "headline": "A series of blasts at the Prva Iskra explosives plant in Baric near Belgrade early on 12 December killed 20 people, Serbia's acting interior minister said on 22 December, up from 16 on 18 December; more than 1,700 were injured and about 6,000 residents were evacuated. Serbia says the cause is still under investigation; the acting defence minister has said sabotage is not ruled out.",
     "body": "",
     "sources": [
       {
@@ -70739,6 +70739,16 @@
         "name": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people",
         "published_date": "2026-12-18"
+      },
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/22/kremlin-denies-role-in-serbia-explosives-blast-as-death-toll-rises-to-20-a812595",
+        "published_date": "2026-12-22"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+        "published_date": "2026-12-22"
       }
     ],
     "severity": 2,
@@ -74936,7 +74946,7 @@
     "id": "2026-12-17-the-eus-22nd-package-of-russia",
     "event_date": "2026-12-17",
     "source_time": null,
-    "headline": "The EU's 22nd package of Russia sanctions took effect on 17 December. It adds 74 shadow-fleet vessels, for 735 in all, bans services to Russian-insured tankers, bars Kyrgyz crypto platforms and the KuCoin exchange, and moves the renewal of economic sanctions from 12 to 36 months.",
+    "headline": "The EU's 22nd package of Russia sanctions took effect on 17 December. It adds 74 shadow-fleet vessels, for 735 in all, bars Kyrgyz crypto platforms and the KuCoin exchange, and moves the renewal of economic sanctions from 12 to 36 months. Its ban on services to tankers with Russian protection-and-indemnity insurance applies from 19 March 2027.",
     "body": "",
     "sources": [
       {
@@ -74948,6 +74958,11 @@
         "name": "Kyiv Independent",
         "url": "https://kyivindependent.com/eu-passes-new-russia-sanctions-package-but-the-system-is-showing-signs-of-fatigue/",
         "published_date": "2026-12-17"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/",
+        "published_date": "2026-12-22"
       }
     ],
     "severity": 2,
@@ -79175,6 +79190,144 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-22-after-meeting-israeli-prime-minister-gadi",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "After meeting Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on 22 December, Trump said the two had 'no immediate plan' for new military action against Iran: 'We're not looking for anything immediate. Iran is doing very poorly.' Netanyahu had urged both that morning to 'act forcefully against Iran'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+        "published_date": "2026-12-23"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+        "published_date": "2026-12-23"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm",
+        "published_date": "2026-12-22"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "iran-hormuz",
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "us-israel"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-22-centcom-said-a-us-military-aircraft",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "CENTCOM said a US military aircraft disabled the Panama-flagged cargo ship Ken G in the Gulf of Oman on 22 December with precision munitions, without harming the crew, after it left Bandar Abbas and repeatedly tried to evade the blockade; gCaptain counts it as the eighth ship US forces have disabled since July, and CENTCOM says 175 have been redirected.",
+    "body": "",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
+        "published_date": "2026-12-22"
+      },
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "blockade",
+      "us-forces"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-22-iraqs-prime-minister-ali-alzaidi-told",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "Iraq's prime minister Ali al-Zaidi told US chargé d'affaires Steven Fagin on 22 December that Baghdad would not tolerate violations of its sovereignty after the Dhi Qar drone strike, his office said. Reuters, citing two regional officials briefed by Tehran, reported the strike killed three mid-ranking commanders of the Guards' Quds Force; the Guards vowed a 'decisive and harsh response'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612231428",
+        "published_date": "2026-12-23"
+      },
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "iraq",
+      "us-forces"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-22-a-strike-on-the-ahfad-bilal",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "A strike on the Ahfad Bilal camp in Sanaa's Bani al-Harith district killed at least 17 people, including children, and wounded 30 on 22 December, the Houthi-run health ministry said, blaming Saudi aircraft; the Saudi-backed government's military spokesman said a Houthi ballistic missile hit the area. The Houthis said they answered with three attacks in Saudi Arabia, including on Jizan and the Uthmaniyah gas plant; Riyadh has not confirmed them.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
+        "published_date": "2026-12-22"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "disputed",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "yemen",
+      "saudi",
+      "houthis"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-22-irans-foreign-minister-called-the-dhi",
     "event_date": "2026-12-22",
     "source_time": null,
@@ -79376,5 +79529,790 @@
     "lenses": [
       "allies-cohesion"
     ]
+  },
+  {
+    "id": "2026-12-22-eisenkot-told-reporters-after-meeting-trump",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "Eisenkot told reporters after meeting Trump that 'an aerial campaign cannot bring down the regime' in Iran and that defining regime change as a military objective would be 'a strategic mistake', The Times of Israel reported, as carried by Al Jazeera. He also said the US and Israel agreed to prevent Iran from developing chemical weapons.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "us-israel"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-22-ukmto-said-the-master-of-a",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "UKMTO said the master of a cargo ship reported being struck by an unknown projectile 10 nautical miles east of Khor Fakkan, UAE, on 22 December, with all crew safe. It also logged a time-late report of a tanker struck on the starboard side near Iraq's Basrah Oil Terminal, with no casualties, and an advisory on an incident involving a bulk carrier and military forces in the Gulf of Oman.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "published_date": "2026-12-22"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "shipping",
+      "ukmto"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-22-qatar-transport-co-said-its-jointly",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "Qatar Transport Co. said its jointly owned LNG tanker Al Shamal was hit by an unidentified object in the Gulf on 22 December; the ship was damaged and no crew were hurt. European gas futures rose as much as 2.6% on the attacks.",
+    "body": "",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/",
+        "published_date": "2026-12-23"
+      },
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "shipping",
+      "lng",
+      "qatar"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-22-the-us-state-department-warned-citizens",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "The US State Department warned citizens across the Middle East on 22 December that 'the hostilities have the potential to escalate rapidly' and that Iran, the Houthis and allied groups may target US interests worldwide; Iran's National Security Council secretary Mohsen Rezaei said 'a painful revenge awaits' Iran's enemies.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "us-forces"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-22-jorge-moreira-da-silva-head-of",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "Jorge Moreira da Silva, head of the UN Office for Project Services, met Iran's Foreign Minister Abbas Araghchi in Tehran on 22 December and said talks on a UN plan for safe passage of humanitarian cargo through Hormuz were 'very productive' and marked 'clear progress'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "diplomacy",
+      "un"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-22-an-afp-review-relayed-by-the",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "An AFP review relayed by The New Arab found attacks on ships in the Strait of Hormuz now average about one a day, up from one every three days since October, and at least seven tankers were attacked off Iraq in about a week; maritime experts said Iran is likely behind the Iraq attacks, which no one has claimed.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/iran-likely-behind-ship-attacks-iraq-maritime-experts",
+        "published_date": "2026-12-22"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "shipping",
+      "iraq"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-22-us-defence-officials-told-the-new",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "US defence officials told the New York Times that Nvidia chips, moved to Iran through middlemen in Southeast Asia and China this year, were found in Iranian drones that attacked US forces and their allies in the Middle East.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+        "published_date": "2026-12-22"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "export-controls"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-22-incoming-senate-armed-services-chairman-jack",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "Incoming Senate Armed Services chairman Jack Reed summoned Defense Secretary Pete Hegseth on 22 December to testify on 12 January on the Iran war's 'changing strategic rationales' and a means to bring it to a conclusion.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january",
+        "published_date": "2026-12-22"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "us-politics"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-22-prime-minister-gadi-eisenkot-instructed-a",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "Prime Minister Gadi Eisenkot instructed a Knesset committee on 22 December to investigate Benjamin Netanyahu's claim that he had planned a strike on Iran just before the new government was sworn in.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
+        "published_date": "2026-12-22"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "israel-politics"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-22-the-imfs-executive-board-completed-two",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "The IMF's executive board completed two reviews of Ukraine's programme on 22 December, releasing about $1.6 billion and bringing disbursements under the four-year $8.1 billion facility to about $3.9 billion; IMF staff expect the economy to shrink 0.8% in 2026 and 1% in 2027.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93732",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "imf"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-22-german-police-said-on-22-december",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "German police said on 22 December that two Latvian men, 26 and 34, were arrested on terrorism charges in Baden-Württemberg for planning an arson attack on a company making drone parts; the state's interior minister said the parts go into drones in Ukraine. Neither he nor the police accused Russia, as investigations continue.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/germany-arrests-2-latvian-nationals-on-suspicion-of-planning-arson-attack-on-defense-company/",
+        "published_date": "2026-12-22"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "gray-zone",
+      "sabotage",
+      "germany"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-22-kremlin-spokesman-dmitry-peskov-categorically-denied",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "Kremlin spokesman Dmitry Peskov 'categorically' denied on 22 December any Russian role in the Prva Iskra blast in Serbia, calling the reports 'completely empty accusations', as the toll rose to 20; the New York Times reported that Western officials believe drones flown on Russia's orders appear to have set off the explosions.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/22/kremlin-denies-role-in-serbia-explosives-blast-as-death-toll-rises-to-20-a812595",
+        "published_date": "2026-12-22"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+        "published_date": "2026-12-22"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "gray-zone",
+      "serbia",
+      "sabotage"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-22-kremlin-spokesman-dmitry-peskov-said-on",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "Kremlin spokesman Dmitry Peskov said on 22 December that if Armenians vote in a 2027 referendum to align with the EU, Armenia will need to end its relations with the Russia-led Eurasian Economic Union; Prime Minister Nikol Pashinyan said Armenia cannot be a member of both.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/22/armenia-faces-point-of-no-return-after-2027-eu-vote-kremlin-says-a812598",
+        "published_date": "2026-12-22"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "armenia",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-22-polands-president-karol-nawrocki-vetoed-a",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "Poland's President Karol Nawrocki vetoed a bill on 22 December that would have let Warsaw sanction those behind foreign disinformation without EU unanimity, saying the powers could be abused before next year's election; Prime Minister Donald Tusk condemned the veto.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Politico",
+        "url": "https://www.politico.eu/article/poland-president-invokes-orwell-1984-block-bill-targeting-russia-disinformation/",
+        "published_date": "2026-12-22"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "cyber-infrastructure"
+    ],
+    "tags": [
+      "gray-zone",
+      "poland"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-22-lithuanias-parliament-voted-on-22-december",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "Lithuania's parliament voted on 22 December, 88 in favour with four abstentions, to bar Russian and Belarusian citizens from buying property near strategic sites and military territory from 1 January 2027 if the president signs; the deputy foreign minister said it aims to reduce intelligence and hybrid threats.",
+    "body": "",
+    "sources": [
+      {
+        "name": "LRT",
+        "url": "https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites",
+        "published_date": "2026-12-22"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "gray-zone",
+      "lithuania"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-22-us-southern-command-said-on-22",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "US Southern Command said on 22 December it is conducting a series of maritime and amphibious training events in the Caribbean, including near US Naval Station Guantanamo Bay, Cuba, covering maritime interdiction, personnel recovery and casualty evacuation.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana",
+        "published_date": "2026-12-22"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "us-forces"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-22-us-southern-command-said-a-strike",
+    "event_date": "2026-12-22",
+    "source_time": null,
+    "headline": "US Southern Command said a strike on a high-speed boat in the Caribbean on 22 December killed two people it called narco-terrorists, the fourth such US strike in less than a week, Al Jazeera reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "us-forces",
+      "caribbean"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-23-russia-launched-nearly-30-missiles-on",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "Russia launched nearly 30 missiles on ballistic trajectories and more than 140 drones at Ukraine from the evening of 22 December into 23 December, Zelensky said, with Kyiv a main target; two people were killed and at least 21 injured in the capital and about 330,000 people lost power there. At least 10 were killed across Kyiv, Zaporizhzhia and Dnipro, the BBC reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+        "published_date": "2026-12-23"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+        "published_date": "2026-12-23"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "missile-strike",
+      "energy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-23-pakistan-said-it-struck-two-sites",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "Pakistan said it struck two sites in Afghanistan's Paktika province overnight into 23 December, killing 19 fighters; the Taliban government said the strikes in Barmal district killed 12 civilians, mostly women and children, and wounded 20.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike",
+        "published_date": "2026-12-23"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/multiple-deaths-after-pakistan-strikes-two-afghan-sites",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "pakistan",
+      "afghanistan"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-23-irans-revolutionary-guards-navy-said-on",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "Iran's Revolutionary Guards navy said on 23 December that two oil tankers it said were escorted by US combat aircraft caught fire after striking mines north of Khasab and east of Musandam, and that it brought down a US MQM-170 drone south of Qeshm island, its 13th such seizure, Al Jazeera reported, citing IRIB and IRNA. Neither claim has been confirmed.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "shipping",
+      "claim",
+      "us-forces"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-23-russias-defence-ministry-said-on-23",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "Russia's defence ministry said on 23 December its air defences destroyed 852 Ukrainian drones overnight over about 20 regions and Crimea, hours before the first holiday ceasefire.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "drones",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-23-north-koreas-foreign-ministry-said-on",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "North Korea's foreign ministry said on 23 December, via KCNA, that it would set areas of Japan where long-range attack weapons are deployed as 'important targets' of its strategic weapons, repeating an earlier warning after Japan adopted new security documents.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/23/north-korea-threatens-to-target-japan-over-reckless-military-buildup-kcna-says",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "north-korea",
+      "japan"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-23-chinas-commerce-ministry-fined-two-japanesecontrolled",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "China's commerce ministry fined two Japanese-controlled firms on 23 December for exporting gallium without permission: Shin-Etsu (Changting) Technology about 445 million yuan, the largest publicly disclosed penalty under China's 2020 Export Control Law, and Ganzhou Santoku Rare Earth Industries nearly 74 million yuan.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/china-fines-japan-firms-mineral-exports/",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "sanctions-financial-warfare"
+    ],
+    "tags": [
+      "export-controls",
+      "critical-minerals",
+      "japan"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-23-the-saudiled-coalitions-spokesperson-said-on",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "The Saudi-led coalition's spokesperson said on 23 December that air defences intercepted and destroyed a drone launched by Yemen's Houthis towards the Riyadh area, Al Jazeera reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "yemen",
+      "saudi",
+      "houthis"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-23-hezbollah-supporters-closed-all-roads-to",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "Hezbollah supporters closed all roads to downtown Beirut on 23 December, leaving the city 'in a state of paralysis', Al Jazeera's correspondent reported, as the group escalates its protests against the government after Sunday's mass rally.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "lebanon",
+      "hezbollah",
+      "protests"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
   }
 ]

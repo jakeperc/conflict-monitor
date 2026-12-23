@@ -1,48 +1,47 @@
 {
   "stories": [
     {
-      "headline": "Iran fires missiles at US Patriot site in Kuwait, Guards say",
+      "headline": "Trump says no immediate plan for new Iran strikes after Eisenkot talks",
       "arc": "iran",
-      "status": "reported",
-      "body": "Iran's Revolutionary Guards said they fired surface-to-surface missiles at the Patriot site at Ali Al Salem air base on 22 December, citing an airspace violation and a 'failed US attack' on Jask. Kuwait said air defences met missile and drone attacks and condemned 'the repeated, illicit Iranian aggressions'. A day earlier a drone strike in Iraq, which US media say US forces carried out, killed three Iranians."
-    },
-    {
-      "headline": "Tankers struck off the UAE, Oman and Iraq and at Jizan",
-      "arc": "iran",
-      "status": "reported",
-      "body": "UKMTO said an LNG tanker was struck by a projectile off Khor Fakkan, UAE, on 22 December, after tankers were hit north of Sohar, Oman, and south-east of Al Faw, Iraq. It also logged a late report of a tanker struck while alongside Saudi Arabia's Jizan oil terminal on 20 December. UKMTO reported no casualties."
-    },
-    {
-      "headline": "Congress sends AI-chip curbs on China to Trump; Beijing warns",
-      "arc": "brics",
       "status": "confirmed",
-      "body": "The US House passed a package of AI-chip export controls 331-0 on 21 December after a unanimous Senate vote; it includes a Chip Security Act requiring location tracking on exported chips. China's commerce ministry warned of countermeasures, and EU institutions objected to the MATCH Act's reach over chip-tool makers such as ASML. Trump has not said whether he will sign."
+      "body": "After their first meeting, at Mar-a-Lago on 22 December, Trump said he and Israel's Prime Minister Gadi Eisenkot had 'no immediate plan' for new military action against Iran: 'We're not looking for anything immediate.' Eisenkot said an air campaign cannot bring down Iran's government, a break with Netanyahu, who urged new strikes that morning. Trump said he would back Israeli action against Hamas if it refuses to disarm."
     },
     {
-      "headline": "Kim Jong Un says North Korea took 'additional decisive measures' to intensify its nuclear posture",
-      "arc": "brics",
+      "headline": "Russia fires nearly 30 missiles at Ukraine on eve of Christmas truce",
+      "arc": "ukraine",
+      "status": "reported",
+      "body": "Zelensky said Russia launched nearly 30 ballistic-trajectory missiles and more than 140 drones overnight into 23 December, with Kyiv a main target. At least 10 people were killed across Kyiv, Zaporizhzhia and Dnipro, and about 330,000 people in Kyiv lost power. The first of three holiday truces begins on 24 December; both sides have pledged to observe them."
+    },
+    {
+      "headline": "US disables blockade runner as ships are hit off UAE and Iraq",
+      "arc": "iran",
+      "status": "reported",
+      "body": "CENTCOM said a US aircraft disabled the Panama-flagged cargo ship Ken G in the Gulf of Oman on 22 December after it tried to evade the blockade. UKMTO logged a cargo ship struck off Khor Fakkan and a late report of a tanker hit near Iraq's Basrah Oil Terminal, and a Qatari company said its LNG tanker Al Shamal was hit. No crew were hurt."
+    },
+    {
+      "headline": "Pakistan strikes two sites in Afghanistan; the Taliban say 12 civilians were killed",
       "status": "reported"
     },
     {
-      "headline": "Iran warns the UAE after a retired commander claims it struck Iran",
+      "headline": "Iraq warns the US envoy over the Dhi Qar strike, which Reuters says killed three Quds Force commanders",
       "arc": "iran",
       "status": "reported"
     },
     {
-      "headline": "Kushner says a US guarantee for Ukraine waits on a Europe-Russia security framework",
+      "headline": "China fines two Japanese-controlled firms over gallium exports, its largest disclosed export-control penalty",
+      "arc": "brics",
+      "status": "reported"
+    },
+    {
+      "headline": "Germany arrests two Latvians over an alleged arson plot against a maker of drone parts used in Ukraine",
       "arc": "ukraine",
       "status": "reported"
     },
     {
-      "headline": "Poland says four men it detained took Russian military intelligence orders for arson plots",
-      "arc": "ukraine",
+      "headline": "North Korea repeats that sites in Japan hosting long-range weapons would be targets",
+      "arc": "brics",
       "status": "reported"
-    },
-    {
-      "headline": "Ukraine says it used its own FP-7 ballistic missile against Russia for the first time",
-      "arc": "ukraine",
-      "status": "claimed"
     }
   ],
-  "since_last_visit_brief": "Iran says it fired missiles at a US site in Kuwait after a strike in Iraq killed three Iranians; tankers were hit off the UAE and Oman."
+  "since_last_visit_brief": "Trump says there is no immediate plan for new strikes on Iran, while Russia hit Kyiv with nearly 30 missiles before Ukraine's Christmas truce."
 }

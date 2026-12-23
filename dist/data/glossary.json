@@ -1685,6 +1685,53 @@
       "expansion": "Kataib Hezbollah",
       "definition": "An Iran-backed Iraqi Shia armed group, part of Iraq's Popular Mobilisation Forces, that has attacked US forces.",
       "category": "actor"
+    },
+    {
+      "term": "Quds Force",
+      "aliases": [
+        "Quds Force"
+      ],
+      "expansion": "Quds Force",
+      "definition": "The Revolutionary Guards' branch for operations abroad, which arms and advises allied groups such as Kataib Hezbollah.",
+      "category": "actor"
+    },
+    {
+      "term": "UNOPS",
+      "aliases": [
+        "UNOPS",
+        "UN Office for Project Services"
+      ],
+      "expansion": "United Nations Office for Project Services",
+      "definition": "The UN agency leading planning for a safe-passage mechanism for humanitarian cargo through the Strait of Hormuz.",
+      "category": "institution"
+    },
+    {
+      "term": "MQM-170",
+      "aliases": [
+        "MQM-170"
+      ],
+      "expansion": "MQM-170 Outlaw",
+      "definition": "A small US target and surveillance drone; Iran's Guards say they have brought down 13 since the war began.",
+      "category": "weapon"
+    },
+    {
+      "term": "EAEU",
+      "aliases": [
+        "EAEU",
+        "Eurasian Economic Union"
+      ],
+      "expansion": "Eurasian Economic Union",
+      "definition": "A Russia-led trade bloc of Russia, Belarus, Kazakhstan, Kyrgyzstan and Armenia.",
+      "category": "institution"
+    },
+    {
+      "term": "Paktika",
+      "aliases": [
+        "Paktika"
+      ],
+      "expansion": "Paktika province",
+      "definition": "A mountainous province of eastern Afghanistan on the border with Pakistan.",
+      "category": "geography"
     }
   ]
 }

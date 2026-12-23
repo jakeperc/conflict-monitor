@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Iran's Guards say they fired at a US Patriot site in Kuwait after a strike in Iraq killed three Iranians; tankers were hit off the UAE and Oman."
+      "currentLabel": "Trump says no immediate Iran strike plan, but US forces disabled a blockade runner, ships were hit near Hormuz, and Russia fired nearly 30 missiles at Ukraine."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "Congress sent AI-chip curbs on China to Trump and Beijing warned of countermeasures; Poland tied arson plots to Russia's GRU."
+      "currentLabel": "China fined two Japanese firms over gallium exports; the Kremlin denied Western claims it was behind Serbia's blast; US officials say Nvidia chips reached Iran."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "Kim said North Korea took 'additional decisive measures' on its nuclear posture, naming no weapon or test; no other state changed posture."
+      "currentLabel": "North Korea repeated that Japan's long-range weapons sites would be targets of its strategic weapons; no test or new deployment was reported."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "EU institutions objected to the MATCH Act; Belgium shelved F-35s; Kushner tied Ukraine guarantees to a Europe-Russia framework."
+      "currentLabel": "Trump and Eisenkot agree on no immediate Iran strike; Iraq warned the US envoy over a strike on its soil; Poland's president vetoed a disinformation bill."
     }
   ]
 }

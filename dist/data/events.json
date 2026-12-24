@@ -79592,7 +79592,7 @@
     "id": "2026-12-22-qatar-transport-co-said-its-jointly",
     "event_date": "2026-12-22",
     "source_time": null,
-    "headline": "Qatar Transport Co. said its jointly owned LNG tanker Al Shamal was hit by an unidentified object in the Gulf on 22 December; the ship was damaged and no crew were hurt. European gas futures rose as much as 2.6% on the attacks.",
+    "headline": "Qatar's Nakilat confirmed that its 217,000-cubic-metre Q-Flex LNG carrier Al Shamal, jointly owned with Seapeak, was struck by an unidentified object in the Gulf on 22 December; no crew were hurt and damage is being assessed. gCaptain reported that the LNG carrier GasLog Greece was also struck off the UAE that day, starting a fire the crew put out. European gas futures rose as much as 2.6% on the attacks.",
     "body": "",
     "sources": [
       {
@@ -79603,6 +79603,11 @@
       {
         "name": "Euronews",
         "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+        "published_date": "2026-12-23"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
         "published_date": "2026-12-23"
       }
     ],
@@ -80061,7 +80066,7 @@
     "id": "2026-12-23-russia-launched-nearly-30-missiles-on",
     "event_date": "2026-12-23",
     "source_time": null,
-    "headline": "Russia launched nearly 30 missiles on ballistic trajectories and more than 140 drones at Ukraine from the evening of 22 December into 23 December, Zelensky said, with Kyiv a main target; two people were killed and at least 21 injured in the capital and about 330,000 people lost power there. At least 10 were killed across Kyiv, Zaporizhzhia and Dnipro, the BBC reported.",
+    "headline": "Russia fired 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 drones at Ukraine in attacks that began late on 22 December, Zelensky said, with Kyiv a main target. At least 16 people were killed across Ukraine before the Christmas truce, the BBC reported, and Al Jazeera put the toll at 20; six died in Kyiv, where about 330,000 people lost power.",
     "body": "",
     "sources": [
       {
@@ -80077,6 +80082,16 @@
       {
         "name": "France 24",
         "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+        "published_date": "2026-12-23"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire",
+        "published_date": "2026-12-23"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
         "published_date": "2026-12-23"
       }
     ],
@@ -80131,15 +80146,177 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-23-drones-attacked-three-oil-tankers-near",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "Drones attacked three oil tankers near Basra port on 23 December and Iraq was unable to export oil that day, an Iraqi security official told Al Jazeera; at least two tankers had been attacked there the day before, which gCaptain named as Ophelia I and Trident 9. UKMTO logged a tanker struck by an unknown projectile south of Basra, with minor damage and all crew safe.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+        "published_date": "2026-12-23"
+      },
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "published_date": "2026-12-24"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "shipping",
+      "iraq",
+      "oil",
+      "ukmto"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-23-a-48hour-christmas-ceasefire-between-russia",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "A 48-hour Christmas ceasefire between Russia and Ukraine began at 23:00 Kyiv time (21:00 GMT) on 23 December and appeared to be holding, the BBC reported; it is the first of three. Ukraine's air force said Russia launched 52 attack drones between 18:00 and 23:00, and by the morning of 24 December it had reported no new Russian missile or drone launches since the truce began.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
+        "published_date": "2026-12-23"
+      },
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-as-christmas-truce-takes-effect-a812609",
+        "published_date": "2026-12-24"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93815",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ceasefire"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-23-finlands-air-force-said-its-fa18",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "Finland's air force said its F/A-18 Hornets shot down an object, likely a drone or missile, that crossed the eastern border with Russia, over central Finland at 11:55 on 23 December; no one was hurt and officials would not say whether it came from Russia. Air Force commander Timo Herranen said it was believed to be the first time since World War II that Finland had fired on a hostile target on its own territory.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
+        "published_date": "2026-12-23"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "airspace",
+      "finland",
+      "nato"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-23-us-treasury-secretary-scott-bessent-and",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on 23 December a six-month extension of the US-China trade truce, which was due to expire on 10 January; China's commerce ministry confirmed it, citing the 'important consensus reached by the two heads of state' in Miami. Tariffs are frozen at current levels until 10 July, France 24 reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+        "published_date": "2026-12-23"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "us-brics-rivalry",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "trade",
+      "tariffs"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
     "id": "2026-12-23-irans-revolutionary-guards-navy-said-on",
     "event_date": "2026-12-23",
     "source_time": null,
-    "headline": "Iran's Revolutionary Guards navy said on 23 December that two oil tankers it said were escorted by US combat aircraft caught fire after striking mines north of Khasab and east of Musandam, and that it brought down a US MQM-170 drone south of Qeshm island, its 13th such seizure, Al Jazeera reported, citing IRIB and IRNA. Neither claim has been confirmed.",
+    "headline": "Iran's Revolutionary Guards navy said on 23 December that oil tankers it said were escorted by US combat aircraft exploded and caught fire after hitting mines in the Strait of Hormuz: two north of Khasab and east of Musandam, Al Jazeera reported citing IRIB and IRNA, and three in a statement carried by Euronews. It said it brought down a US MQM-170 drone, its 13th. CENTCOM and UKMTO have not commented.",
     "body": "",
     "sources": [
       {
         "name": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+        "published_date": "2026-12-23"
+      },
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
         "published_date": "2026-12-23"
       }
     ],
@@ -80289,12 +80466,17 @@
     "id": "2026-12-23-hezbollah-supporters-closed-all-roads-to",
     "event_date": "2026-12-23",
     "source_time": null,
-    "headline": "Hezbollah supporters closed all roads to downtown Beirut on 23 December, leaving the city 'in a state of paralysis', Al Jazeera's correspondent reported, as the group escalates its protests against the government after Sunday's mass rally.",
+    "headline": "Hezbollah supporters closed roads across Beirut on 23 December, including the main airport road, leaving the city 'in a state of paralysis', Al Jazeera's correspondent reported; Euronews called them the most extensive closures since protests began on 1 December. Prime Minister Nawaf Salam said the closures and the burning of trees downtown 'sows the seeds of strife we have long warned against'; the organisers denied any role in the fire.",
     "body": "",
     "sources": [
       {
         "name": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+        "published_date": "2026-12-23"
+      },
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-",
         "published_date": "2026-12-23"
       }
     ],
@@ -80308,6 +80490,598 @@
       "lebanon",
       "hezbollah",
       "protests"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-23-the-basra-provincial-council-said-on",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "The Basra Provincial Council said on 23 December that a committee set up by Iraq's prime minister Ali al-Zaidi confirmed the attacks on tankers did not originate from inside Iraqi territory, and al-Zaidi ordered officials to travel to Iran to investigate 'causes and motives', Al Jazeera reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "iraq",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-23-josh-gruenbaum-a-senior-adviser-to",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "Josh Gruenbaum, a senior adviser to the US-backed Board of Peace, told Al Jazeera Arabic on 23 December that an International Stabilisation Force is expected to deploy to Gaza by February 2027, and that any path to reconstruction 'is going to start and end' with Hamas's demilitarisation.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "gaza",
+      "board-of-peace"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-23-a-drone-struck-the-main-offices",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "A drone struck the main offices of the International Committee of the Red Cross in Kyiv on 23 December, lightly injuring one person, the ICRC said, condemning the strike; Ukraine's foreign minister called it 'an assault on the principles of humanity and respect for human life'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93793",
+        "published_date": "2026-12-23"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "icrc",
+      "drones"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-23-canadas-foreign-minister-anita-anand-said",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "Canada's Foreign Minister Anita Anand said on 23 December that Canada is summoning Russia's ambassador after a Russian strike damaged a building in Kyiv housing Canadian government personnel; all staff are 'safe and accounted for', and she called threats to diplomatic missions 'indefensible'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/canada-to-summon-russian-ambassador-after-strike-damages-diplomatic-accommodation-in-kyiv/",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "canada",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-23-spacex-confirmed-it-imposed-speed-limits",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "SpaceX confirmed it imposed speed limits on Starlink in Ukraine in October, citing 'extensive' unauthorised drone activity, and said the US Air Force confirmed the caps were consistent with its contract; Ukraine's embassy said it had understood such use was permitted. The limits remain in Russian-occupied areas.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "starlink",
+      "drones"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-23-japans-government-approved-new-military-fortifications",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "Japan's government approved new military fortifications on Iwo Jima, including a base for Air Self-Defense Force fighters and MQ-9B SeaGuardian drones, to deter China, Military Times reported on 23 December, citing the Yomiuri Shimbun.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Military Times",
+        "url": "https://www.militarytimes.com/news/your-military/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "japan"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-23-the-un-mission-in-afghanistan-said",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "The UN mission in Afghanistan said a Pakistani air strike in Paktika on 23 December killed 'at least eight civilians' and injured 19, including children. Afghanistan's defence ministry spokesman Sadeequllah Nasrat later said Afghan forces carried out retaliatory strikes on a 'joint intelligence facility' in Pakistan's North Waziristan, leaving it 'completely destroyed'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "pakistan",
+      "afghanistan"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-23-the-us-state-department-confirmed-on",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "The US State Department confirmed on 23 December the death of Mahmood Habibi, an Afghan American who disappeared in Afghanistan more than four years ago: 'The Taliban detained Mahmood over four years ago, and earlier this week we confirmed he is deceased.' DNA samples provided by the Taliban confirmed it.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "afghanistan",
+      "us-hostages"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-ukmto-said-a-tanker-was-struck",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "UKMTO said a tanker was struck by an unknown projectile while at anchor near Shinas, Oman, on 24 December, with all crew safe. In a second warning it said local authorities reported a tanker struck by an unknown projectile at anchor 22 nautical miles north of Sohar, 'resulting in multiple casualties'. It also logged a late report, issued 23 December, of an LNG tanker struck in the southern Gulf; the crew is safe.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "published_date": "2026-12-24"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "shipping",
+      "ukmto",
+      "oman"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-kuwait-condemned-what-it-called-an",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Kuwait condemned what it called an Iranian attack on the Qatari LNG tanker Al Shamal, Al Jazeera reported on 24 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "kuwait",
+      "qatar",
+      "lng",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-irans-revolutionary-guards-said-on-24",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Iran's Revolutionary Guards said on 24 December that they destroyed an autonomous US unmanned surface vessel in Hormuz and shot down a US MQ-9 drone south of Jask, their 60th, and that three tankers passing 'covertly' with US air support hit mines, one east of the strait and two west, Al Jazeera reported, citing IRNA and Fars. Iran reserves the right to respond 'without geographical restrictions', they said. None is confirmed.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+        "published_date": "2026-12-24"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/iran-says-it-destroyed-us-unmanned-vessel-in-strait-of-hormuz-3017604",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "claim",
+      "us-forces",
+      "drones"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-coalition-spokesman-turki-almaliki-said-saudi",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Coalition spokesman Turki al-Maliki said Saudi forces intercepted a Houthi ballistic missile fired at the kingdom's east on 24 December: 'Debris from the interception fell without causing any injuries.' Earlier they intercepted four drones fired at Riyadh. Houthi spokesman Yahya Saree claimed hits on the Yanbu refinery, causing a fire, and on Riyadh. On 23 December air strikes hit factories, markets and homes in Sanaa, causing dozens of casualties, Al Jazeera reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "yemen",
+      "saudi",
+      "houthis"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-hezbollah-paused-its-beirut-protests-for",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Hezbollah paused its Beirut protests for Christmas and vowed to return, Arab News reported on 24 December; Al Jazeera's live page reported a two-day pause.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/hezbollah-pauses-beirut-protests-for-christmas-vows-to-return-3017611",
+        "published_date": "2026-12-24"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "lebanon",
+      "hezbollah",
+      "protests"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-ukrainian-negotiator-david-arakhamia-said-on",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Ukrainian negotiator David Arakhamia said on 24 December that the US had launched a mechanism to monitor the Christmas ceasefire, overseen by US European Command with representatives of Ukraine's military intelligence agency (HUR) and Russia's (GRU): 'The U.S. side will monitor the situation and prepare relevant reports several times a day.'",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ceasefire",
+      "us-diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-zelensky-said-on-24-december-that",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Zelensky said on 24 December that Ukraine had proposed keeping the ceasefire uninterrupted for at least two weeks, from Christmas through Orthodox Christmas in January, instead of three 48-hour pauses.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93815",
+        "published_date": "2026-12-24"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ceasefire"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-the-governors-of-russias-rostov-and",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "The governors of Russia's Rostov and Bryansk regions said Ukrainian drone strikes killed two people and injured six overnight as the truce began; Rostov's governor said the attack involved more than 20 drones. On 23 December Russian officials claimed a Ukrainian missile was downed over Leningrad region for the first time, near Lake Ladoga.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-as-christmas-truce-takes-effect-a812609",
+        "published_date": "2026-12-24"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/gas-station-reportedly-damaged-in-southern-russia-authorities-claim-ukrainian-missile-downed-over-leningrad-oblast-for-first-time/",
+        "published_date": "2026-12-23"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "claim",
+      "drones"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-ukraines-foreign-minister-andrii-sybiha-said",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Ukraine's Foreign Minister Andrii Sybiha said on 24 December that 'certain Russian missiles flew through Belarusian airspace' during the 23 December attack, and called Belarus 'an accomplice to Russian aggression against Ukraine'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russian-missiles-flew-over-belarus-during-attack-on-ukraine-kyiv-says/",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "belarus",
+      "airspace"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-taiwans-coast-guard-said-on-24",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Taiwan's coast guard said on 24 December that three Chinese government vessels, accompanied by China Coast Guard ship 2102, sailed from Xiamen along the boundary of Taiwan's restricted waters in Beijing's second 'special maritime law enforcement operation' east of Taiwan since June; it sent patrol ships to monitor them and said China has no jurisdiction there.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Focus Taiwan",
+        "url": "https://focustaiwan.tw/politics/202612240009",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "taiwan",
+      "china-coast-guard"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-24-a-bomb-exploded-at-a-funeral",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "A bomb exploded at a funeral in Qambar Khel village, in the Bara area of Pakistan's Khyber Pakhtunkhwa province near the Afghan border, on 24 December, killing at least 18 people and wounding 52, emergency services spokesman Bilal Faizi told the AP; several of the wounded were in critical condition.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "pakistan",
+      "terrorism"
     ],
     "feed_visibility": true,
     "timeline_visibility": false,

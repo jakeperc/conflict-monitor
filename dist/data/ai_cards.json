@@ -29,24 +29,24 @@
       "icon": "🎯",
       "color": "var(--c-iran)",
       "arc": "iran-hormuz",
-      "updated_at": "12/23/2026 · 04:43 EST",
+      "updated_at": "12/24/2026 · 04:46 EST",
       "confidence": "MODERATE",
-      "confidenceNote": "Ken G from gCaptain and Euronews citing CENTCOM (read); UKMTO #262-#264 read in the browser; Al Shamal from gCaptain's Bloomberg copy and Euronews (read); the Guards' claims from the Al Jazeera live page (browser), unconfirmed.",
-      "title": "US disables blockade runner as ships are hit off UAE and Iraq",
-      "summary": "CENTCOM said a US aircraft disabled the Panama-flagged cargo ship Ken G in the Gulf of Oman on 22 December. UKMTO logged a cargo ship struck off Khor Fakkan and a late report of a tanker hit near Basrah Oil Terminal, and a Qatari company said its LNG tanker Al Shamal was hit.",
-      "body": "The blockade of Iran is being enforced by force more often. CENTCOM said a US military aircraft struck the Panama-flagged cargo ship Ken G in the Gulf of Oman on 22 December with precision munitions, fully disabling its propulsion without harming the crew, after it left Bandar Abbas and repeatedly tried to evade US forces (gCaptain; Euronews). gCaptain counts it as the eighth commercial ship US forces have disabled since the blockade was reinstated in July; CENTCOM says 175 have been redirected.\n\nAttacks on merchant ships continued across the Gulf. UKMTO said the master of a cargo ship reported being struck by an unknown projectile 10 nautical miles east of Khor Fakkan, UAE, on 22 December, with all crew safe, after an LNG tanker was hit off the same port earlier that day. It also logged a time-late report of a tanker struck on the starboard side near Iraq's Basrah Oil Terminal, with no casualties and no date given for the strike, and an advisory on an incident involving a bulk carrier and military forces in the Gulf of Oman. Qatar Transport Co. said its jointly owned LNG tanker Al Shamal was hit by an unidentified object in the Gulf the same day; the ship was damaged and the crew unhurt (gCaptain's Bloomberg copy). European gas futures rose as much as 2.6% on the attacks.\n\nAn AFP review relayed by The New Arab found attacks in the Strait of Hormuz now average about one a day, up from one every three days since October, and at least seven tankers were attacked off Iraq in about a week. Maritime experts told AFP that Iran is likely behind the Iraq attacks, which no side has claimed; Baghdad says it is unclear who is responsible.\n\nIran's Guards navy offers its own account. It said on 23 December that two oil tankers it said were escorted by US combat aircraft caught fire after striking mines north of Khasab and east of Musandam, and that it brought down a US MQM-170 drone south of Qeshm, its 13th such seizure (Al Jazeera, citing IRIB and IRNA). Neither claim has been confirmed, and an AFP review earlier this month found no attack report that cited a mine.\n\nThe US State Department told Americans across the Middle East on 22 December that 'the hostilities have the potential to escalate rapidly' and that Iran, the Houthis and allied groups may target US interests worldwide (Euronews).\n\nWhat would change the read: a CENTCOM account of the Khor Fakkan and Basra strikes or of the Guards' drone claim; a death among the crews; an Iranian attack on a US warship; more blockade runners disabled."
+      "confidenceNote": "UKMTO #265-#268 read in the browser; the Basra attacks and Iraq's export halt from Al Jazeera (read), citing an Iraqi security official; tanker names and Nakilat's confirmation from gCaptain (read); the Guards' claims from Al Jazeera's live page (browser) and Euronews (read), unconfirmed.",
+      "title": "Drone attacks halt Iraq's oil exports as tankers are hit off Oman",
+      "summary": "Drones attacked three tankers near Basra on 23 December and Iraq could not export oil that day, an Iraqi security official said. On 24 December UKMTO logged two tankers struck at anchor off Oman, one 22 nautical miles north of Sohar with 'multiple casualties'. Qatar's Nakilat confirmed its LNG carrier Al Shamal was hit.",
+      "body": "The war on Gulf shipping has reached Iraq's oil exports. Drones attacked three oil tankers near Basra port on 23 December, and Iraq was unable to export oil that day because of the escalating attacks, an Iraqi security official told Al Jazeera. UKMTO logged a tanker struck by an unknown projectile south of Basra that day, with minor damage and its crew safe. At least two tankers had been hit at Basra the day before; gCaptain named them as Ophelia I and Trident 9.\n\nOn 24 December the attacks reached Omani anchorages. UKMTO said a tanker was struck by an unknown projectile at anchor near Shinas, with all crew safe, and in a second warning that local authorities reported a tanker struck at anchor 22 nautical miles north of Sohar, 'resulting in multiple casualties'. Neither ship has been named, and no casualty figure has been given. UKMTO also logged a late report, issued 23 December, from the master of an LNG tanker struck in the southern Gulf; the crew is safe.\n\nQatar's Nakilat confirmed that its 217,000-cubic-metre Q-Flex carrier Al Shamal, jointly owned with Seapeak, was struck by an unidentified object in the Gulf on 22 December, and gCaptain reported that a second LNG carrier, GasLog Greece, was struck off the UAE that day, starting a fire the crew put out.\n\nNo one has claimed the attacks off Iraq and Oman. Iran's Revolutionary Guards give their own account: they said tankers escorted by US warplanes exploded after hitting mines in Hormuz on 23 December, three by a statement carried by Euronews, and on 24 December that they had destroyed a US unmanned surface vessel in the strait and shot down a US MQ-9 south of Jask (Al Jazeera live page). CENTCOM and UKMTO have not commented on the claims.\n\nOil fell regardless: Brent dropped 2% to $92.06 on 23 December after Trump said he had no intention of taking 'imminent military action against Iran' (Euronews).\n\nWhat would change the read: a casualty count or ship names for the Sohar attack; Iraq resuming loadings, or a longer halt; a CENTCOM account of the Guards' claims; an attack on a ship berthed in a Gulf Arab port."
     },
     {
       "lens": "EPIC FURY · DIPLOMATIC TRACK",
       "icon": "🕊",
       "color": "var(--c-iran)",
       "arc": "iran-hormuz",
-      "updated_at": "12/23/2026 · 04:43 EST",
+      "updated_at": "12/24/2026 · 04:46 EST",
       "confidence": "MODERATE",
-      "confidenceNote": "Iraq's warning and the Reuters Quds Force account from Iran International (read); CENTCOM's no-comment and the UNOPS talks from Euronews (read); Hegseth's summons from Al Jazeera (read); the chip findings from the New York Times (read).",
-      "title": "Iraq warns US envoy after Dhi Qar strike; UN reports Hormuz progress",
-      "summary": "Iraq's prime minister told the US chargé d'affaires on 22 December that Baghdad will not tolerate violations of its sovereignty after the Dhi Qar strike, which Reuters says killed three Quds Force commanders. The head of a UN agency reported 'clear progress' with Iran on safe passage for humanitarian cargo through Hormuz.",
-      "body": "Iraq is caught in the middle. Prime Minister Ali al-Zaidi told US chargé d'affaires Steven Fagin on 22 December that his government would not tolerate violations of Iraq's sovereignty after the 21 December drone strike in Dhi Qar, and would not let Iraqi territory be used to attack neighbouring countries, his office said (Iran International). Reuters, citing two regional officials briefed by Tehran, reported that the strike killed three mid-ranking commanders of the Revolutionary Guards' Quds Force who had been sent to help Kataib Hezbollah withstand pressure from Baghdad; Axios and Al-Monitor cited US officials as saying American forces carried it out. CENTCOM has declined to comment (Euronews). The Guards demanded the expulsion of US forces from the region and promised a 'decisive and harsh response', and Iran's National Security Council secretary Mohsen Rezaei said 'a painful revenge awaits' Iran's enemies.\n\nThe strike came three days after a government deadline expired for three Kataib Hezbollah brigades of the Popular Mobilization Forces, which al-Zaidi had ordered dissolved, to hand over their weapons.\n\nA humanitarian channel is still being built. Jorge Moreira da Silva, head of the UN Office for Project Services, met Foreign Minister Abbas Araghchi in Tehran on 22 December and said talks on a UN plan for safe passage of humanitarian cargo through Hormuz were 'very productive' and marked 'clear progress' (Euronews). He has said a mechanism for five fertiliser ships a day could run within seven to 10 days of a US-Iran decision; neither government has announced one.\n\nIn Washington, incoming Senate Armed Services chairman Jack Reed summoned Defense Secretary Pete Hegseth to testify on 12 January on the war's 'changing strategic rationales' and a means to end it (Al Jazeera). US defence officials told the New York Times that Nvidia chips smuggled through Southeast Asia and China this year were found in Iranian drones that attacked US forces.\n\nWhat would change the read: a US acknowledgement of the Dhi Qar strike; Iraqi steps against US forces or the PMF brigades; an agreed start for the UN Hormuz mechanism; Iranian retaliation that kills US personnel."
+      "confidenceNote": "Iraq's committee finding and envoys from Al Jazeera (read); the Guards' statements from Al Jazeera's live page (browser); Kuwait's condemnation from a post on the same page that rotated off before it could be re-checked (single source, low confidence); Trump's remark and oil prices from Euronews (read).",
+      "title": "Iraq sends officials to Tehran over attacks on tankers off Basra",
+      "summary": "Iraq's prime minister ordered officials to Iran to investigate the 'causes and motives' of the tanker attacks after an Iraqi committee found they did not come from inside Iraq. Kuwait condemned what it called an Iranian attack on the Qatari LNG tanker Al Shamal, while Iran's Guards claimed new hits on US drones.",
+      "body": "Baghdad is looking east for answers. The Basra Provincial Council said on 23 December that an investigative committee set up by Prime Minister Ali al-Zaidi confirmed the attacks on tankers did not originate from inside Iraqi territory, and al-Zaidi ordered officials to travel to Iran to investigate 'causes and motives' (Al Jazeera). The attacks intensified after the drone strike in Iraq that killed members of Iran's Revolutionary Guards, which Tehran blamed on the United States and al-Zaidi condemned as a violation of international law. Maritime experts told AFP on 22 December that Iran is likely behind the attacks off Iraq; no one has claimed them.\n\nKuwait has gone further. It condemned what it called an Iranian attack on the Qatari LNG tanker Al Shamal (Al Jazeera live page). No Qatari statement blaming Iran was found this run.\n\nIran's Guards are raising the stakes in the air and at sea. On 24 December they said they had destroyed a US unmanned surface vessel in the Strait of Hormuz and shot down a US MQ-9 south of Jask, and that Iran reserves the right to respond 'without geographical restrictions' (Al Jazeera live page). The US has not responded publicly.\n\nWashington's line is unchanged: Trump said on 22 December he had no intention of taking 'imminent military action against Iran', and oil fell on the remark (Euronews). Defense Secretary Pete Hegseth is due to testify to the Senate on 12 January.\n\nWhat would change the read: Iraqi officials returning from Tehran with an Iranian denial or an admission; another Gulf state blaming Iran; a CENTCOM response to the Guards' claims; a US strike on Iranian territory."
     },
     {
       "lens": "ALLIANCE · TRUMP–NETANYAHU",
@@ -65,59 +65,58 @@
       "icon": "🎯",
       "color": "var(--c-green)",
       "arc": "cross-cutting",
-      "updated_at": "12/23/2026 · 04:43 EST",
+      "updated_at": "12/24/2026 · 04:46 EST",
       "confidence": "MODERATE",
-      "confidenceNote": "Scores per RISK_METHODOLOGY.md; each development cited from pages read this run (France 24, BBC, gCaptain, UKMTO, Kyiv Independent, Al Jazeera, Japan Times, Euronews).",
-      "title": "Risk holds at 66 as Trump rules out immediate Iran strikes",
-      "summary": "The score holds at 66: kinetic 75, great-power 70, WMD 60, alliance 60. Trump said there is no immediate plan for new strikes on Iran, but US forces disabled another blockade runner and ships were hit off the UAE and Iraq. Russia fired nearly 30 missiles at Ukraine before the Christmas truce.",
-      "body": "The score holds at 66: kinetic 75, great-power 70, WMD 60, alliance 60.\n\nKinetic stays at 75. Trump said after meeting Eisenkot that there is no immediate plan for new strikes on Iran, and Eisenkot said an air campaign cannot topple Tehran, which lowers the near-term chance of a renewed air war. The fighting at sea did not slow: CENTCOM disabled the blockade runner Ken G, UKMTO logged a cargo ship struck off Khor Fakkan and a tanker hit near Basra, a Qatari LNG tanker was hit, and the Guards vowed a 'harsh response' to the Dhi Qar strike. Russia fired nearly 30 ballistic-trajectory missiles and more than 140 drones at Ukraine overnight into 23 December, killing at least 10. Pakistan struck Afghanistan again. None of this is fire between major powers or a new state front, which the 80 band needs.\n\nGreat-power holds at 70. China fined two Japanese-controlled firms over gallium exports, its largest disclosed export-control penalty, without tying it to Tokyo's security policy. US officials say Nvidia chips reached Iranian drones through China. The Kremlin denied Western claims that it was behind Serbia's Prva Iskra blast, and Germany arrested two Latvians over a plot against a drone-parts maker, naming no state.\n\nWMD holds at 60. North Korea repeated that Japan's long-range weapons sites would be targets of its strategic weapons; no test or new deployment was reported.\n\nAlliance holds at 60. Washington and the new Israeli government stand together against an immediate strike; Iraq warned the US envoy over a strike on its soil but took no step against US forces. Poland's president vetoed an anti-disinformation sanctions bill, a domestic split rather than an allied one.\n\nTrend stays Rising: attacks on ships near Hormuz now average about one a day, Iran has promised revenge for Dhi Qar, and the State Department warns of rapid escalation. Offsets: Trump's 'We're not looking for anything immediate', a UN agency's reported progress with Tehran on a humanitarian Hormuz channel, and Ukraine's holiday truces from 24 December.\n\nWhat would move the score: Iranian fire that kills US personnel or a US strike on Iranian territory would test kinetic 80; a Chinese measure aimed at US firms would raise great-power; a North Korean nuclear or long-range test would raise WMD; a Gulf state or Iraq curbing US basing would raise alliance."
+      "confidenceNote": "Scores per RISK_METHODOLOGY.md; each development cited from pages read this run (UKMTO, Al Jazeera, gCaptain, BBC, Kyiv Independent, Kyiv Post, France 24, Focus Taiwan).",
+      "title": "Risk holds at 66 as Ukraine truce begins and Gulf attacks spread",
+      "summary": "The score holds at 66: kinetic 75, great-power 70, WMD 60, alliance 60. Drone attacks halted Iraq's oil exports and tankers were hit off Oman, one with casualties. Ukraine's Christmas truce began after a deadly barrage, and the US and China extended their trade truce.",
+      "body": "The score holds at 66: kinetic 75, great-power 70, WMD 60, alliance 60.\n\nKinetic stays at 75. The war at sea widened: drones attacked three tankers near Basra and Iraq could not export oil on 23 December, and on 24 December UKMTO logged two tankers struck at anchor off Oman, one north of Sohar with 'multiple casualties'. Iran's Guards claim they destroyed a US unmanned vessel and shot down an MQ-9. Russia fired 76 missiles and more than 240 drones at Ukraine before the truce, Zelensky said, and at least 16 people were killed. Against that, a 48-hour truce in Ukraine began at 23:00 Kyiv time on 23 December and appears to be holding. None of this is fire between major powers or a new state front, which the 80 band needs.\n\nGreat-power holds at 70. Finland shot down an object that crossed its border from Russia, which its air force commander believes is the first time since World War II it has fired on a hostile target at home, but officials have not said where it came from. The US and China extended their trade truce to 10 July, while China ran a second law-enforcement operation east of Taiwan. These roughly offset.\n\nWMD holds at 60. No nuclear, chemical or long-range missile test or new deployment was reported.\n\nAlliance holds at 60. Kuwait blamed Iran for an attack on a Qatari tanker; Iraq sent officials to Tehran over the Basra attacks; Ukraine says Belarus let Russian missiles cross its airspace.\n\nTrend stays Rising: the Basra halt and the Sohar casualties are a step up in attacks on Gulf energy shipping, which an AFP review on 22 December put at about one a day near Hormuz. Offsets: the Ukraine truce and its US monitoring, the US-China extension, and Trump's statement that he plans no imminent action against Iran.\n\nWhat would move the score: a confirmed Iranian attack that kills US personnel, or a US strike on Iran, would test kinetic 80; Finland naming Russia, or a Russian strike on NATO territory, would raise great-power; a nuclear or long-range missile test would raise WMD; a Gulf state curbing US basing would raise alliance."
     },
     {
       "lens": "EASTERN FRONT · WAR & CHANNELS",
       "icon": "🌻",
       "color": "var(--c-ukraine-war)",
       "arc": "russia-ukraine-war",
-      "updated_at": "12/23/2026 · 04:43 EST",
+      "updated_at": "12/24/2026 · 04:46 EST",
       "confidence": "MODERATE",
-      "confidenceNote": "Zelensky's figures and the Kyiv toll from the Kyiv Independent (read); the wider toll from the BBC (read); power cuts and Russia's drone claim from France 24's live page and the Kyiv Post (read); the IMF from the Kyiv Post (read); Germany from the Kyiv Independent (read); Serbia from The Moscow Times and the New York Times (read).",
-      "title": "Russia fires nearly 30 missiles at Ukraine before Christmas truce",
-      "summary": "Zelensky said Russia launched nearly 30 ballistic-trajectory missiles and more than 140 drones overnight into 23 December, hitting energy and transport sites. At least 10 people were killed across Kyiv, Zaporizhzhia and Dnipro. The first of three holiday truces begins on 24 December, and both sides have pledged to observe them.",
-      "body": "Russia used the last night before the holiday truces for one of its heaviest recent attacks on Kyiv. Zelensky said Russia launched nearly 30 missiles on ballistic trajectories and more than 140 drones from the evening of 22 December, with Kyiv and its region among the main targets and energy and transport sites hit; 'Ahead of the agreed Christmas ceasefire, Russia is showing its utterly senseless evil and desire to destroy lives,' he said (Kyiv Independent). Ukraine's air force had not published its own count by mid-morning (Kyiv Post).\n\nIn Kyiv two people were killed and at least 21 injured, a five-storey building collapsed, and all the city's bridges were closed during a second ballistic strike around 9 a.m. that appeared aimed at the Northern Bridge (Kyiv Independent). About 330,000 people lost power, the supplier DTEK said, and the city suspended electric public transport (France 24). Across Kyiv, Zaporizhzhia and Dnipro at least 10 people were killed, the BBC reported; in Zaporizhzhia a drone killed a woman and her two daughters. Zelensky said Russia wants to cut Zaporizhzhia in two by destroying its bridges over the Dnipro.\n\nRussia's defence ministry said it destroyed 852 Ukrainian drones overnight over about 20 regions and Crimea, and said it hit a vessel carrying military cargo at Chornomorsk (France 24).\n\nThe truces are three pauses agreed with US mediation: 24-25 December, 31 December-1 January and 5-7 January, covering hostilities and long-range strikes (Kyiv Independent). Both sides have pledged to observe them (France 24). The Kremlin has said the pauses extend to the Black Sea only if Ukraine does not strike there.\n\nMoney and sabotage moved too. The IMF released about $1.6 billion on 22 December and expects Ukraine's economy to shrink in 2026 and 2027 (Kyiv Post). German police arrested two Latvians over a planned arson attack on a maker of drone parts used in Ukraine, without naming a state behind it. The Kremlin 'categorically' denied a role in Serbia's Prva Iskra blast, where the toll has risen to 20; the New York Times reports Western officials believe drones flown on Russia's orders set it off.\n\nWhat would change the read: launches during the 24-25 December pause; the air force's count of this attack; a Russian or Ukrainian strike on the other's energy system during the truces; a German attribution of the arson plot."
+      "confidenceNote": "The truce start from the BBC (read); air force statements from The Moscow Times and the Kyiv Post (read); Zelensky's count and the toll from Al Jazeera and the BBC (read); the monitoring mechanism, Canada and Leningrad from the Kyiv Independent (read); the ICRC from the Kyiv Post (read); Starlink from the BBC (read).",
+      "title": "Christmas truce takes hold after barrage kills at least 16",
+      "summary": "A 48-hour ceasefire began at 23:00 Kyiv time on 23 December and appeared to be holding; Ukraine's air force reported no new Russian launches by the next morning. Strikes before it killed at least 16 people. The US is monitoring compliance, and Zelensky wants an uninterrupted two-week truce.",
+      "body": "The first holiday pause is holding so far. The 48-hour ceasefire began at 23:00 Kyiv time (21:00 GMT) on 23 December and appeared to be holding, the BBC reported; it is the first of three, with the next over New Year and Orthodox Christmas, each starting at 23:01 Kyiv time (Kyiv Independent). Ukraine's air force said Russia launched 52 attack drones between 18:00 and 23:00 on 23 December (The Moscow Times), and by the next morning it had reported no new Russian missile or drone launches since the truce began (Kyiv Post).\n\nThe truce followed a heavy barrage. Zelensky said Russia fired 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 drones in attacks that began late on 22 December (Al Jazeera). At least 16 people were killed across Ukraine, the BBC reported, including six in Kyiv; Al Jazeera put the toll at 20. A drone struck the ICRC's main offices in Kyiv, lightly injuring one person (Kyiv Post), and Canada is summoning Russia's ambassador after a strike damaged a building housing its staff (Kyiv Independent).\n\nThis truce has a referee. The US launched a monitoring mechanism overseen by US European Command, with representatives of Ukraine's military intelligence (HUR) and Russia's (GRU), reporting several times a day, Ukrainian negotiator David Arakhamia said (Kyiv Independent). During the 32-hour Easter truce in April, Ukraine reported more than 10,000 Russian violations. Zelensky said Ukraine had proposed keeping the ceasefire uninterrupted for at least two weeks (Kyiv Post).\n\nBoth sides struck until the last hour. Russian governors said Ukrainian drones killed two people and injured six in the Rostov and Bryansk regions, and Russian officials claimed a Ukrainian missile was downed over Leningrad region for the first time (The Moscow Times; Kyiv Independent). SpaceX confirmed it slowed Starlink service in Ukraine in October over what it called unauthorised drone use (BBC).\n\nWhat would change the read: violations reported by the US monitors; long-range launches before the truce ends late on 25 December; a Russian answer to the two-week proposal; the prisoner exchange the BBC expects within days."
     }
   ],
   "iran_lead": {
     "kicker": "Epic Fury · Lead Development",
     "pillar": "iran",
     "salience": 1,
-    "updated_at": "12/23/2026 · 04:43 EST",
-    "title": "Trump says no immediate Iran strike plan; US disables blockade runner",
-    "summary": "Trump said after meeting Israel's Prime Minister Eisenkot on 22 December that 'we're not looking for anything immediate' on Iran. The same day CENTCOM said a US aircraft disabled the cargo ship Ken G for trying to run the blockade, UKMTO logged ships hit off Khor Fakkan and near Basra, and Qatar's Al Shamal LNG tanker was hit.",
+    "updated_at": "12/24/2026 · 04:46 EST",
+    "title": "Drone attacks on tankers off Basra halt Iraq's oil exports",
+    "summary": "Drones attacked three tankers near Basra on 23 December and Iraq could not export oil that day, an Iraqi security official told Al Jazeera; UKMTO logged a tanker struck south of Basra. On 24 December UKMTO logged two tankers hit at anchor off Oman, one 22 nautical miles north of Sohar 'resulting in multiple casualties'.",
     "facts": [
-      "22 Dec: Trump says he and Eisenkot have 'no immediate plan' for new military action against Iran.",
-      "22 Dec: CENTCOM says a US aircraft disabled the Panama-flagged cargo ship Ken G in the Gulf of Oman.",
-      "22 Dec: UKMTO says a cargo ship was struck 10 nm east of Khor Fakkan and logs a late report of a tanker hit near Basrah Oil Terminal.",
-      "22 Dec: Qatar Transport Co. says its LNG tanker Al Shamal was hit by an unidentified object.",
-      "22 Dec: Iraq's prime minister warns the US chargé d'affaires over the Dhi Qar strike.",
-      "22 Dec: The State Department warns hostilities 'have the potential to escalate rapidly'.",
-      "23 Dec: Iran's Guards claim two US-escorted tankers hit mines and a US drone was downed near Qeshm."
+      "23 Dec: Drones attack three tankers near Basra; an Iraqi security official says Iraq cannot export oil.",
+      "23 Dec: UKMTO logs a tanker struck south of Basra, with minor damage.",
+      "23 Dec: Iraq's prime minister orders officials to Iran to investigate the attacks.",
+      "24 Dec: UKMTO logs tankers struck at anchor near Shinas and 22 nm north of Sohar, the latter with multiple casualties.",
+      "24 Dec: Kuwait condemns what it calls an Iranian attack on the Qatari LNG tanker Al Shamal.",
+      "24 Dec: Iran's Guards claim a US unmanned vessel destroyed and an MQ-9 shot down."
     ],
-    "changed": "Eisenkot said an air campaign cannot bring down Iran's government, a break with Netanyahu, who urged new strikes that morning. Iraq's prime minister warned the US envoy after the Dhi Qar strike, which Reuters says killed three Quds Force commanders; the Guards vowed a 'harsh response'. The State Department warned that hostilities 'have the potential to escalate rapidly'. The Guards claim two US-escorted tankers hit mines and a US drone was downed; neither is confirmed. A UN agency reported 'clear progress' with Tehran on a humanitarian Hormuz channel.",
-    "watch": "Iranian retaliation for Dhi Qar against US forces or Gulf hosts; whether Washington acknowledges the strike; further blockade runners disabled; UKMTO details on the Basra tanker and the bulk-carrier incident; any Saudi confirmation of the Houthi claims on Jizan and the Uthmaniyah gas plant; a start date for the UN humanitarian mechanism; Hegseth's 12 January Senate testimony.",
-    "status": "confirmed"
+    "changed": "Iraq's prime minister sent officials to Iran to investigate the 'causes and motives' after an Iraqi committee found the attacks did not come from inside Iraq. Kuwait condemned what it called an Iranian attack on the Qatari LNG tanker Al Shamal, which its operator Nakilat confirmed was hit on 22 December. Iran's Guards said they destroyed a US unmanned vessel in Hormuz and shot down a US MQ-9 south of Jask, and that three US-escorted tankers hit mines; none of this is confirmed.",
+    "watch": "Whether Iraq resumes loadings at Basra and what its officials hear in Tehran; casualty figures and ship names for the Sohar and Shinas attacks; any CENTCOM response to the Guards' drone and vessel claims; whether other Gulf states follow Kuwait in blaming Iran; UKMTO's account of the 22 December bulk-carrier incident.",
+    "status": "reported"
   },
   "brics_lead": {
     "kicker": "US-BRICS Rivalry · Lead Development",
     "pillar": "brics",
-    "salience": 3,
-    "updated_at": "12/23/2026 · 04:43 EST",
-    "title": "China fines Japanese firms over gallium; North Korea threatens Japan",
-    "summary": "China's commerce ministry fined two Japanese-controlled firms for exporting gallium without permission, one by about 445 million yuan, its largest disclosed export-control penalty. North Korea repeated that it would target sites in Japan hosting long-range weapons. US officials told the New York Times that Nvidia chips reached Iranian drones through Southeast Asia and China.",
-    "changed": "The gallium fines follow probes in June and July and China's 18 December protest over Japan's new security documents; the ministry did not link the fines to it. North Korea's foreign ministry called Japan's buildup 'reckless'. Trump has not signed or vetoed the AI-chip export package Congress passed on 21 December.",
-    "watch": "Whether Trump signs the chip package before Congress ends on 3 January; any Chinese measure against Japan tied to its security documents; a North Korean launch or test after Kim's plenum; whether the chip-smuggling findings bring new US enforcement; Armenia's dispute with Moscow over its EU referendum.",
+    "salience": 4,
+    "updated_at": "12/24/2026 · 04:46 EST",
+    "title": "US and China extend trade truce by six months, freezing tariffs",
+    "summary": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on 23 December that the US-China trade truce, due to expire on 10 January, will run six more months; China's commerce ministry confirmed it, citing the 'important consensus' Trump and Xi reached in Miami. Tariffs stay frozen until 10 July, France 24 reported.",
+    "changed": "Taiwan's coast guard said China began a second 'special maritime law enforcement operation' east of Taiwan, with three government vessels and coast guard ship 2102 sailing along its restricted waters; Taipei said China has no jurisdiction there. Japan's government approved a new Air Self-Defense Force base for fighters and MQ-9B drones on Iwo Jima to deter China. Trump has still not signed or vetoed the AI-chip export bill.",
+    "watch": "Whether Trump signs the chip bill before Congress ends on 3 January and how Beijing responds; any purchases or export-control steps attached to the truce; how long China's operation east of Taiwan lasts; any Chinese measure against Japan over its security documents.",
     "lenses": [
       {
         "label": "Bilateral US-China",
-        "oneline": "US officials told the New York Times Nvidia chips smuggled through Southeast Asia and China were found in Iranian drones."
+        "oneline": "Washington and Beijing extended their trade truce to 10 July, freezing tariffs at current levels."
       },
       {
         "label": "BRICS bloc",
@@ -125,51 +124,50 @@
       },
       {
         "label": "CRINK",
-        "oneline": "North Korea repeated it would target Japan's long-range weapons sites; the Kremlin denied Western claims of a role in Serbia's blast."
+        "oneline": "No new joint step among China, Russia, Iran and North Korea found this run."
       },
       {
         "label": "Allies Cohesion",
-        "oneline": "China fined two Japanese firms over gallium exports; Germany arrested two Latvians over an arson plot on a drone-parts maker."
+        "oneline": "Japan approved a new air base on Iwo Jima for fighters and MQ-9B drones to deter China."
       }
     ],
     "facts": [
-      "23 Dec: China fines Shin-Etsu (Changting) Technology about 445 million yuan over gallium exports.",
-      "23 Dec: North Korea says areas of Japan hosting long-range weapons would be 'important targets'.",
-      "22 Dec: US officials tell the New York Times Nvidia chips were found in Iranian drones.",
-      "22 Dec: Lithuania votes to bar Russians and Belarusians from buying property near strategic sites.",
-      "22 Dec: Poland's president vetoes an anti-disinformation sanctions bill.",
-      "22 Dec: The Kremlin says Armenia must leave the Eurasian Economic Union if it votes to align with the EU."
+      "23 Dec: Bessent and Greer announce a six-month extension of the US-China trade truce.",
+      "23 Dec: China's commerce ministry confirms the extension.",
+      "24 Dec: Taiwan's coast guard reports China's second maritime law enforcement operation east of Taiwan.",
+      "23 Dec: Japan approves a new military base on Iwo Jima, Military Times reports."
     ],
-    "status": "reported"
+    "status": "confirmed"
   },
   "ukraine_lead": {
     "kicker": "Russia-Ukraine · Lead Development",
     "pillar": "ukraine",
     "salience": 2,
-    "updated_at": "12/23/2026 · 04:43 EST",
-    "title": "Russia fires nearly 30 missiles at Ukraine on eve of Christmas truce",
-    "summary": "Zelensky said Russia launched nearly 30 ballistic-trajectory missiles and more than 140 drones overnight into 23 December, with Kyiv a main target. At least 10 people were killed across Kyiv, Zaporizhzhia and Dnipro, and about 330,000 people in Kyiv lost power. The first of three holiday truces begins on 24 December.",
+    "updated_at": "12/24/2026 · 04:46 EST",
+    "title": "Christmas truce takes hold after Russian barrage kills at least 16",
+    "summary": "A 48-hour truce began at 23:00 Kyiv time on 23 December and appeared to be holding; by the next morning Ukraine's air force had reported no new Russian launches. The barrage before it killed at least 16 people, the BBC reported, and Zelensky said Russia fired 76 missiles and more than 240 drones.",
     "facts": [
-      "23 Dec: Zelensky says Russia launched nearly 30 ballistic-trajectory missiles and more than 140 drones overnight.",
-      "23 Dec: At least 10 people are killed across Kyiv, Zaporizhzhia and Dnipro, the BBC reports.",
-      "23 Dec: Russia's defence ministry says it destroyed 852 Ukrainian drones overnight.",
-      "22 Dec: The IMF board releases about $1.6 billion for Ukraine.",
-      "22 Dec: German police arrest two Latvians over an alleged arson plot against a drone-parts maker.",
-      "22 Dec: The Kremlin denies any role in Serbia's Prva Iskra blast as the toll rises to 20."
+      "23 Dec: A 48-hour Christmas ceasefire begins at 23:00 Kyiv time and appears to be holding.",
+      "23 Dec: Zelensky says Russia fired 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 drones.",
+      "24 Dec: The US launches a truce-monitoring mechanism under European Command, Arakhamia says.",
+      "24 Dec: Zelensky says Ukraine proposed keeping the ceasefire for at least two weeks.",
+      "23 Dec: A drone strikes the ICRC's main offices in Kyiv.",
+      "23 Dec: Canada summons Russia's ambassador after a strike damages a building housing its staff in Kyiv."
     ],
-    "changed": "The barrage hit energy and transport sites; Kyiv suspended electric public transport and closed its bridges during the attack, and the power supplier YASNO said outages would likely last all day. Ukraine's air force had not published its own count. Russia said it downed 852 Ukrainian drones overnight. The IMF released about $1.6 billion.",
-    "watch": "Whether both sides observe the 24-25 December truce, and the New Year and Orthodox Christmas pauses that follow; the air force's count of the 22-23 December attack; repairs to Kyiv's power grid; any German attribution of the arson plot; Serbia's investigation; the next prisoner exchange stage.",
+    "changed": "The US launched a monitoring mechanism run by European Command, with representatives of Ukraine's and Russia's military intelligence, reporting several times a day. Zelensky proposed an uninterrupted two-week truce. Russian governors said Ukrainian drones killed two in Rostov and Bryansk as the truce began, and Russia claimed it downed a Ukrainian missile over Leningrad region for the first time. A drone hit the ICRC's Kyiv offices, and Canada is summoning Russia's ambassador over damage to a building housing its staff. SpaceX confirmed it slowed Starlink in Ukraine in October.",
+    "watch": "Whether the truce holds until it ends late on 25 December and what the US monitors report; the New Year pause from 30 December and the Orthodox Christmas pause from 5 January; any Russian answer to Zelensky's two-week proposal; the prisoner exchange the BBC expects within days; the air force's own count of the 22-23 December attack.",
     "status": "reported"
   },
   "flex_lead": {
     "pillar": "flex",
     "label": "Russia-Europe",
-    "updated_at": "12/23/2026 · 04:43 EST",
-    "status": "reported",
-    "title": "Kremlin denies role in Serbia blast; Germany arrests two over arson plot",
-    "summary": "The Kremlin 'categorically' denied any role in the 12 December Prva Iskra explosives factory blast in Serbia as the toll rose to 20; Western officials told the New York Times that drones flown on Russia's orders appear to have set it off. German police arrested two Latvians over an alleged plot to burn a drone-parts maker, without accusing Russia.",
-    "changed": "Lithuania's parliament voted on 22 December to bar Russians and Belarusians from buying property near strategic sites from 1 January, if the president signs. The same day Poland's president vetoed a bill that would have let Warsaw sanction those behind foreign disinformation without EU unanimity; Prime Minister Donald Tusk condemned the veto.",
-    "watch": "Findings from the Serbian investigation, where prosecutors say all causes remain open; whether German investigators name a sponsor for the arson plot; whether NATO formally attributes the 18 December drone strikes on ships off Romania, which Bucharest blames on Russia.",
-    "feed_arc": "russia-ukraine-war"
+    "feed_arc": "russia-ukraine-war",
+    "salience": 3,
+    "status": "confirmed",
+    "updated_at": "12/24/2026 · 04:46 EST",
+    "title": "Finland shoots down object that crossed its border from Russia",
+    "summary": "Finnish fighters shot down an object that crossed the border from Russia on 23 December; officials said it was likely a drone or missile and would not say where it came from. The air force commander said it was believed to be the first time since World War II Finland had fired on a hostile target on its territory.",
+    "changed": "No one was hurt; the object came down in a sparsely populated area near Havukkamäki, about 440 km north of Helsinki. Defence Minister Antti Häkkänen authorised the shootdown, and the Border Guard opened an investigation into a suspected airspace violation and contacted Russian border authorities. Separately, Ukraine's foreign minister said some Russian missiles in the 23 December attack flew through Belarusian airspace, calling Belarus 'an accomplice'.",
+    "watch": "Finland's identification of the object and where it was launched; whether Helsinki or NATO attributes it to Russia; what Russian border authorities tell Finland; any action by Ukraine's partners on Belarus's role in Russian strikes."
   }
 }

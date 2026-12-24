@@ -1732,6 +1732,63 @@
       "expansion": "Paktika province",
       "definition": "A mountainous province of eastern Afghanistan on the border with Pakistan.",
       "category": "geography"
+    },
+    {
+      "term": "Sohar",
+      "aliases": [
+        "Sohar"
+      ],
+      "expansion": "Sohar",
+      "definition": "A port and industrial city on Oman's Gulf of Oman coast, north-west of Muscat.",
+      "category": "geography"
+    },
+    {
+      "term": "Nakilat",
+      "aliases": [
+        "Nakilat",
+        "Qatar Gas Transport Company"
+      ],
+      "expansion": "Qatar Gas Transport Company",
+      "definition": "The Qatari shipping company that owns and operates LNG carriers, including the Al Shamal.",
+      "category": "institution"
+    },
+    {
+      "term": "EUCOM",
+      "aliases": [
+        "EUCOM",
+        "US European Command"
+      ],
+      "expansion": "United States European Command",
+      "definition": "The US military command for Europe, which oversees monitoring of Ukraine's Christmas ceasefire.",
+      "category": "institution"
+    },
+    {
+      "term": "UNAMA",
+      "aliases": [
+        "UNAMA"
+      ],
+      "expansion": "United Nations Assistance Mission in Afghanistan",
+      "definition": "The UN political mission in Afghanistan, which reports civilian casualties there.",
+      "category": "institution"
+    },
+    {
+      "term": "Khyber Pakhtunkhwa",
+      "aliases": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "expansion": "Khyber Pakhtunkhwa province",
+      "definition": "A province of north-western Pakistan on the Afghan border; its capital is Peshawar.",
+      "category": "geography"
+    },
+    {
+      "term": "MQ-9",
+      "aliases": [
+        "MQ-9",
+        "MQ-9 Reaper"
+      ],
+      "expansion": "MQ-9 Reaper",
+      "definition": "A US long-endurance drone used for surveillance and strikes; Japan flies an unarmed variant, the MQ-9B SeaGuardian.",
+      "category": "weapon"
     }
   ]
 }

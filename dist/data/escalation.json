@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Trump says no immediate Iran strike plan, but US forces disabled a blockade runner, ships were hit near Hormuz, and Russia fired nearly 30 missiles at Ukraine."
+      "currentLabel": "Drone attacks halted Iraq's oil exports and tankers were hit off Oman, one with casualties; Ukraine's Christmas truce began after a barrage that killed 16."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "China fined two Japanese firms over gallium exports; the Kremlin denied Western claims it was behind Serbia's blast; US officials say Nvidia chips reached Iran."
+      "currentLabel": "The US and China extended their trade truce to July; Finland shot down an object from Russia; China ran a second operation east of Taiwan."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "North Korea repeated that Japan's long-range weapons sites would be targets of its strategic weapons; no test or new deployment was reported."
+      "currentLabel": "No nuclear, chemical or long-range missile test or new deployment was reported this run."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Trump and Eisenkot agree on no immediate Iran strike; Iraq warned the US envoy over a strike on its soil; Poland's president vetoed a disinformation bill."
+      "currentLabel": "Kuwait blamed Iran for an attack on a Qatari tanker; Iraq sent officials to Tehran; Japan approved a new air base on Iwo Jima."
     }
   ]
 }

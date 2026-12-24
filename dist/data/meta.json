@@ -1,16 +1,16 @@
 {
   "dashboard_title": "Global Conflict Monitor",
   "war_start": "2026-02-28T00:00:00",
-  "now": "2026-12-23T04:43:00-05:00",
+  "now": "2026-12-24T04:46:00-05:00",
   "ww3_pct": 66,
-  "ww3_now_label": "Dec 23 · Trump: no immediate Iran strike; Kyiv hit before truce",
-  "base_last_update": "12/23/2026 · 04:43 EST",
-  "last_built": "2026-12-23T15:27:43.035Z",
+  "ww3_now_label": "Dec 24 · Basra attacks halt Iraq oil exports; Ukraine truce holds",
+  "base_last_update": "12/24/2026 · 04:46 EST",
+  "last_built": "2026-12-24T09:52:00.749Z",
   "version": "2.0.0",
   "notes": "Generated from index.html via scripts/extract-data.js. Future automations edit data/ files only.",
   "hormuz_status": {
     "label": "CONTESTED",
-    "note": "UKMTO logged a cargo ship struck off Khor Fakkan and a late report of a tanker hit near Basrah Oil Terminal on 22 December; US forces disabled the blockade runner Ken G.",
-    "as_of": "2026-12-23"
+    "note": "UKMTO logged tankers struck at anchor near Shinas and north of Sohar, Oman, on 24 December, the latter with multiple casualties, and a tanker hit south of Basra on 23 December.",
+    "as_of": "2026-12-24"
   }
 }

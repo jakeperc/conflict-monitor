@@ -1,26 +1,33 @@
 {
   "stories": [
     {
-      "headline": "Pakistan strikes two sites in Afghanistan; the Taliban say 12 civilians were killed",
-      "status": "reported"
-    },
-    {
-      "headline": "Houthis say a strike on a camp in Sanaa killed at least 17; each side blames the other",
-      "status": "claimed"
-    },
-    {
-      "headline": "Hezbollah supporters close all roads to downtown Beirut as protests against the government escalate",
-      "status": "reported"
-    },
-    {
-      "headline": "Incoming Senate Armed Services chairman summons Hegseth to testify on the Iran war on 12 January",
+      "headline": "Saudi Arabia downs Houthi missile and drones; Houthis claim refinery hit",
       "arc": "iran",
+      "status": "reported",
+      "body": "Saudi-led coalition spokesman Turki al-Maliki said Saudi forces intercepted a Houthi ballistic missile fired towards the east of the kingdom on 24 December and that 'debris from the interception fell without causing any injuries'; hours earlier they intercepted four drones fired at Riyadh. Houthi spokesman Yahya Saree claimed a hit on the Yanbu refinery, and air strikes on 23 December hit factories, markets and homes in Sanaa, causing dozens of casualties. Riyadh has not confirmed any damage."
+    },
+    {
+      "headline": "Bomb at a funeral in north-western Pakistan kills at least 18",
+      "status": "reported",
+      "body": "A bomb exploded at a funeral in Qambar Khel village, in the Bara area of Khyber Pakhtunkhwa near the Afghan border, on 24 December, killing at least 18 people and wounding 52, emergency services spokesman Bilal Faizi told the AP. Several of the wounded are in critical condition. It was not yet known whether a suicide bomber or a planted device caused the blast."
+    },
+    {
+      "headline": "UN says Pakistani strike killed eight Afghan civilians; Kabul claims retaliation",
+      "status": "reported",
+      "body": "The UN mission in Afghanistan said a Pakistani air strike in Paktika on 23 December killed 'at least eight civilians' and injured 19, including children; the Taliban government says 12 civilians died. Afghanistan's defence ministry spokesman later said Afghan forces struck a 'joint intelligence facility' in North Waziristan, leaving it 'completely destroyed'. Pakistan says its strikes killed 19 TTP fighters."
+    },
+    {
+      "headline": "Hezbollah supporters block Beirut's airport road, then pause their protests for Christmas",
       "status": "reported"
     },
     {
-      "headline": "US strike on a boat in the Caribbean kills two, the fourth such strike in under a week",
+      "headline": "Board of Peace adviser says an international stabilisation force should reach Gaza by February",
       "status": "reported"
+    },
+    {
+      "headline": "US confirms the death of Mahmood Habibi, an American the Taliban detained more than four years ago",
+      "status": "confirmed"
     }
   ],
-  "since_last_visit_brief": "Trump says there is no immediate plan for new strikes on Iran, while Russia hit Kyiv with nearly 30 missiles before Ukraine's Christmas truce."
+  "since_last_visit_brief": "Drone attacks on tankers halted Iraq's oil exports and tankers were hit off Oman, while Ukraine's Christmas truce began after a deadly barrage."
 }

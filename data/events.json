@@ -80149,7 +80149,7 @@
     "id": "2026-12-23-drones-attacked-three-oil-tankers-near",
     "event_date": "2026-12-23",
     "source_time": null,
-    "headline": "Drones attacked three oil tankers near Basra port on 23 December and Iraq was unable to export oil that day, an Iraqi security official told Al Jazeera; at least two tankers had been attacked there the day before, which gCaptain named as Ophelia I and Trident 9. UKMTO logged a tanker struck by an unknown projectile south of Basra, with minor damage and all crew safe.",
+    "headline": "Drones attacked three oil tankers near Basra port on 23 December, and an Iraqi security official told Al Jazeera Iraq was unable to export oil that day; Iraq's Oil Ministry later disputed that account, saying shipments continued, but warned further attacks would hurt them. gCaptain named two tankers attacked there the day before as Ophelia I and Trident 9. UKMTO logged a tanker struck south of Basra, with minor damage.",
     "body": "",
     "sources": [
       {
@@ -80166,6 +80166,16 @@
         "name": "gCaptain",
         "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
         "published_date": "2026-12-23"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612243856",
+        "published_date": "2026-12-24"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612253646",
+        "published_date": "2026-12-25"
       }
     ],
     "severity": 3,
@@ -80301,6 +80311,36 @@
     "lenses": [
       "bilateral-us-china"
     ]
+  },
+  {
+    "id": "2026-12-23-qatar-condemned-iran-on-23-december",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "Qatar condemned Iran on 23 December for targeting its LNG carrier Al Shamal the previous day, Iran International reported; weeks earlier Doha brought an attack on another Qatari gas carrier, Umm Salal, before the United Nations.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612243856",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "qatar",
+      "lng",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
   },
   {
     "id": "2026-12-23-irans-revolutionary-guards-navy-said-on",
@@ -80738,10 +80778,99 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-23-the-us-is-pressing-iraq-to",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "The US is pressing Iraq to stop the smuggling of Iranian oil and tighten customs controls on its border with Iran, The Wall Street Journal reported on 23 December, citing US and Iraqi officials, according to Iran International; a US official said smuggling is the top item in Treasury talks with Baghdad.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612242569",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iraq",
+      "sanctions",
+      "oil"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-23-the-iaea-said-the-russianoccupied-zaporizhzhia",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "The IAEA said the Russian-occupied Zaporizhzhia nuclear power plant had replenished its diesel reserves to about 20 days, the Kyiv Post reported on 25 December; Director General Rafael Grossi warned that consumption could rise with winter heating, as talks continue to restore a second external power line.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93906",
+        "published_date": "2026-12-25"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "nuclear",
+      "zaporizhzhia",
+      "iaea"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-23-russia-launched-a-rare-large-mechanised",
+    "event_date": "2026-12-23",
+    "source_time": null,
+    "headline": "Russia launched a rare large mechanised assault on Mala Tokmachka in Zaporizhzhia region on 23 December, involving 30 tanks and 10 armoured vehicles according to one field report, Al Jazeera reported; Ukrainian analyst Konstantyn Mashovets said defenders destroyed or damaged at least nine tanks and that the attack failed to break through.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning",
+        "published_date": "2026-12-25"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "zaporizhzhia",
+      "ground-war"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-24-ukmto-said-a-tanker-was-struck",
     "event_date": "2026-12-24",
     "source_time": null,
-    "headline": "UKMTO said a tanker was struck by an unknown projectile while at anchor near Shinas, Oman, on 24 December, with all crew safe. In a second warning it said local authorities reported a tanker struck by an unknown projectile at anchor 22 nautical miles north of Sohar, 'resulting in multiple casualties'. It also logged a late report, issued 23 December, of an LNG tanker struck in the southern Gulf; the crew is safe.",
+    "headline": "UKMTO said a projectile impact was reported on a tanker at anchor near Shinas, Oman, on 24 December, then confirmed with the tanker's company security officer that the tanker was not struck: 'The impact was sustained by a tug attached to the vessel.' In a second warning it said local authorities reported a tanker struck at anchor 22 nautical miles north of Sohar, 'resulting in multiple casualties'.",
     "body": "",
     "sources": [
       {
@@ -80752,6 +80881,11 @@
       {
         "name": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+        "published_date": "2026-12-24"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
         "published_date": "2026-12-24"
       }
     ],
@@ -80765,6 +80899,180 @@
       "shipping",
       "ukmto",
       "oman"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-indias-foreign-ministry-said-on-24",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "India's foreign ministry said on 24 December that the Nicaragua-flagged tanker MT AL TARF, carrying 13 Indian crew, was attacked near Oman: at least eight were rescued, three injured were taken to Omani hospitals and two remain missing. It said 'these attacks must end' and safe navigation must be restored. India's shipping minister said the Omani Coast Guard is searching.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "shipping",
+      "india",
+      "oman",
+      "seafarers"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-putin-said-on-24-december-the",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Putin said on 24 December the Christmas truce had seen 'some minor violations, but they are of no significant consequence', and Zelensky said there were no major aerial attacks but 'dead and injured' from smaller drone attacks, shelling and gunfire. The UK, France, Germany, Italy, Poland and the European Commission called for a 'full and continuous ceasefire'; the Kremlin said it had not discussed extending it.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+        "published_date": "2026-12-24"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ceasefire"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-trump-told-nbc-news-he-is",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Trump told NBC News he is 'not going to do a veto' of the Export Controls Modernization Act, which keeps a ban on exports of Nvidia's Blackwell chips and similarly powerful processors to China for at least 18 months. China's embassy in Washington said that otherwise 'China will respond with resolute countermeasures', and its commerce ministry accused the US of abusing export controls in a WTO compliance report.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+        "published_date": "2026-12-25"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+        "published_date": "2026-12-25"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/world/trump-says-will-not-veto-us-chip-export-control-bill-3017718",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "chips",
+      "export-controls"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-24-turkey-said-on-24-december-it",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Turkey said on 24 December it had begun the process of transferring its Russian-made S-400 air defence systems, Al Jazeera reported, a step towards Ankara's return to the US F-35 programme; no recipient or timetable was announced.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "turkey",
+      "s-400",
+      "f-35"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-24-trump-told-nbc-news-on-24",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Trump told NBC News on 24 December that 'over the next couple of weeks we'll figure it out' whether US military action in Cuba is necessary, adding: 'Cuba is a little bit early on the schedule.' He called Cuba a 'failed nation' in a 'very weakened state' and said Secretary of State Marco Rubio talks to Cuba 'a lot'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+        "published_date": "2026-12-24"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation",
+        "published_date": "2026-12-25"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "us-military"
     ],
     "feed_visibility": true,
     "timeline_visibility": true,
@@ -81064,12 +81372,17 @@
     "id": "2026-12-24-a-bomb-exploded-at-a-funeral",
     "event_date": "2026-12-24",
     "source_time": null,
-    "headline": "A bomb exploded at a funeral in Qambar Khel village, in the Bara area of Pakistan's Khyber Pakhtunkhwa province near the Afghan border, on 24 December, killing at least 18 people and wounding 52, emergency services spokesman Bilal Faizi told the AP; several of the wounded were in critical condition.",
+    "headline": "A suicide bomber attacked a funeral in the Bara area of Pakistan's Khyber Pakhtunkhwa province, near the Afghan border, on 24 December, killing at least 27 people; provincial government spokeswoman Samar Bilour said 37 were injured, after officials first put the toll at 18.",
     "body": "",
     "sources": [
       {
         "name": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+        "published_date": "2026-12-24"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
         "published_date": "2026-12-24"
       }
     ],
@@ -81088,5 +81401,674 @@
     "chapter_label": null,
     "chapter_kicker": null,
     "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-ukmto-said-the-master-of-a",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "UKMTO said the master of a tanker reported a 'maritime security incident' 19 nautical miles northeast of Khasab, Oman, on 24 December while completing an outbound transit of the Strait of Hormuz; the crew are safe and no environmental impact was reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "shipping",
+      "ukmto",
+      "oman"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-a-tanker-the-golden-eagle-was",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "A tanker, the Golden Eagle, was hit near Basra on 24 December, Iran International reported. Iraqi government spokesman Haider al-Aboudi said the same day that the attacks had cost Iraq 700 million dollars, that all 13 drones used were launched from outside Iraq, and that a delegation would go to Iran within two days to reject them; he did not blame Tehran.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612253646",
+        "published_date": "2026-12-25"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/iraq-says-tanker-attacks-have-caused-more-than-700-million-in-damage-3017719",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "shipping",
+      "iraq",
+      "oil"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-two-vehicles-belonging-to-kataib-hezbollah",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Two vehicles belonging to Kataib Hezbollah exploded at Jurf al-Sakhar, south of Baghdad, on 24 December. An Iraqi military spokesman told Al Jazeera six people were killed and Reuters reported five, but security spokesman Lt Gen Saad Maan said there were no victims as of early 25 December. Sources close to the group told AFP it was an air attack; the state news agency cited a source blaming an oil pipeline incident.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq",
+        "published_date": "2026-12-24"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/five-killed-in-iraq-militia-incident-cause-disputed-3017720",
+        "published_date": "2026-12-25"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "disputed",
+    "theaters": [
+      "secondary-flashpoints",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iraq",
+      "kataib-hezbollah",
+      "pmf"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-iraqs-prime-minister-ali-alzaidi-said",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Iraq's Prime Minister Ali al-Zaidi said on 24 December that 'security forces will be present throughout Iraq, and there will be no areas outside the authority of the state', and that his government aims to end the issue of uncontrolled weapons 'within the next six months' and separate the factions from the Popular Mobilisation Forces, the Iraqi News Agency reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country",
+        "published_date": "2026-12-25"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+        "published_date": "2026-12-25"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iraq",
+      "pmf"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-israeli-prime-minister-gadi-eisenkot-told",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Israeli Prime Minister Gadi Eisenkot told his security cabinet on 24 December that Israel was preparing a military campaign to support the US naval blockade of Iran, Channel 12 reported, according to Iran International. At Mossad he said: 'We have important months ahead.' Ynet reported that he and Trump agreed Iranian nuclear progress, faster missile production or chemical weapons could justify military action.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612244290",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "israel",
+      "blockade",
+      "red-lines"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-macron-said-he-conveyed-to-irans",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Macron said he conveyed to Iran's President Masoud Pezeshkian in a call on 24 December France's 'strongest condemnation of Iran's hostile actions against France', which 'must cease immediately'. Paris accuses the Revolutionary Guards of October's cyberattacks on refrigerators in hundreds of French supermarkets; Pezeshkian's office called the allegations 'baseless and unfounded'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
+        "published_date": "2026-12-24"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "france",
+      "cyber",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-houthi-fighters-seized-the-strategic-alarous",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Houthi fighters seized the strategic al-Arous area overlooking Yemen's besieged city of Taiz, Al Jazeera reported on 24 December, and air strikes hit Houthi positions in Tabat al-Sallal, east of the city. On 25 December the Saudi-led coalition said its air defences 'intercepted and destroyed' a Houthi drone launched towards Riyadh.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+        "published_date": "2026-12-24"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+        "published_date": "2026-12-25"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "yemen",
+      "houthis",
+      "saudi"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-ukraines-general-staff-said-russian-forces",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Ukraine's General Staff said Russian forces carried out 101 combat clashes, used 4,033 kamikaze drones and made 655 shelling attacks on 24 December despite the truce; in Zaporizhzhia region 516 strikes hit 47 settlements, wounding four. Russia's defence ministry said its forces were 'strictly observing' the truce and accused Ukraine of 346 violations, according to Interfax.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93909",
+        "published_date": "2026-12-25"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+        "published_date": "2026-12-25"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ceasefire",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-a-russian-drone-hit-a-residential",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "A Russian drone hit a residential high-rise in Kherson on Christmas night despite the truce, setting two ninth-floor apartments on fire; firefighters evacuated two women, Ukraine's State Emergency Service said on 25 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93913",
+        "published_date": "2026-12-25"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "drones",
+      "ceasefire"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-trump-said-on-24-december-that",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Trump said on 24 December that the US would help Ukraine get more Patriot air defence missiles through NATO allies: 'We're sending them to NATO. NATO pays for them,' the Kyiv Post reported, citing Clash Report and BNO News.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93904",
+        "published_date": "2026-12-25"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "air-defence",
+      "us-aid",
+      "nato"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-belgiums-defence-minister-theo-francken-said",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Belgium's Defence Minister Theo Francken said on 24 December he had signed the transfer of 10 F-16 fighter jets to Ukraine, part of Belgium's pledge of 30 aircraft by 2028: 'Just signed the transfer of 10 F16 fighter jets to our friends from the East.'",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93874",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "belgium",
+      "f-16"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-ukraine-received-the-bodies-of-251",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Ukraine received the bodies of 251 presumed soldiers in an exchange with Russia, Ukrainian authorities said on 24 December; Russia received the bodies of 22 soldiers in return, Russian military journalist Alexander Kots said.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/24/russia-returns-bodies-of-251-to-ukraine-in-exchange-deal-a812611",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "exchange"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-former-british-defence-secretary-ben-wallace",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Former British defence secretary Ben Wallace said he was scheduled to appear before a Russian military court in Moscow on 24 December on terrorism charges, The Moscow Times reported; the charges stem from his September 2025 remarks that Western allies should give Ukraine the means to 'smash the Kerch Bridge'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/24/former-british-defense-minister-says-russia-summoned-him-to-military-court-a812610",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "uk",
+      "courts"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-trinidad-and-tobago-downgraded-diplomatic-ties",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Trinidad and Tobago downgraded diplomatic ties with Cuba 'effective immediately', its foreign ministry said, while keeping consular relations; Cuba's foreign ministry said on 24 December the move reflects 'total submission to the US policy that this government has adopted'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount",
+        "published_date": "2026-12-25"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "caribbean",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-24-sudans-foreign-ministry-said-on-24",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Sudan's foreign ministry said on 24 December that drones from Ethiopian territory struck the villages of Basinda and Taya near Doka, in eastern Gadarif state, this week, and the government asserted its right to respond. Ethiopia's Prime Minister Abiy Ahmed said Ethiopia would not allow attacks on Sudan from its territory and warned the RSF to stay away from the border.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "sudan",
+      "ethiopia",
+      "drones"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-25-irans-revolutionary-guards-said-on-25",
+    "event_date": "2026-12-25",
+    "source_time": null,
+    "headline": "Iran's Revolutionary Guards said on 25 December, via Fars, that two tankers involved in 'a ship-to-ship oil transfer and smuggling operation' exploded and caught fire after hitting naval mines, one east of the Strait of Hormuz and the other north of Ghanem Island. On 24 December US Treasury Secretary Scott Bessent accused the Guards of lying about tankers hitting mines, saying the strait is 'open for all except the IRGC'. Neither ship has been named.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+        "published_date": "2026-12-25"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+        "published_date": "2026-12-24"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "claim",
+      "mines",
+      "shipping"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-25-irans-foreign-minister-abbas-araghchi-said",
+    "event_date": "2026-12-25",
+    "source_time": null,
+    "headline": "Iran's Foreign Minister Abbas Araghchi said on 25 December that Tehran cannot be isolated or besieged and that reopening the Strait of Hormuz depends on the United States halting 'aggression' and ending the war, Al Jazeera reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+        "published_date": "2026-12-25"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "diplomacy",
+      "hormuz"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-25-israeli-warplanes-struck-wadi-zibqin-in",
+    "event_date": "2026-12-25",
+    "source_time": null,
+    "headline": "Israeli warplanes struck Wadi Zibqin in southern Lebanon, close to the border, and Mayfdoun in Nabatieh district on 25 December, Lebanon's National News Agency reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+        "published_date": "2026-12-25"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "lebanon",
+      "airstrikes"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-25-russian-deputy-prime-minister-marat-khusnullin",
+    "event_date": "2026-12-25",
+    "source_time": null,
+    "headline": "Russian Deputy Prime Minister Marat Khusnullin announced on 25 December that vehicle traffic across the Crimean Bridge had resumed under a temporary scheme after repeated Ukrainian strikes, without giving details, the Kyiv Post reported; ferries are carrying train passengers while the railway section is repaired.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/93922",
+        "published_date": "2026-12-25"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "crimea",
+      "kerch-bridge"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-25-japan-said-on-25-december-it",
+    "event_date": "2026-12-25",
+    "source_time": null,
+    "headline": "Japan said on 25 December it will spend a record 1.66 trillion yen (10.25 billion dollars) on hosting US troops over five years, raising its contribution by more than half, after its cabinet approved a record 151.66 trillion yen budget for 2027 with a 50 percent increase in defence spending.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn",
+        "published_date": "2026-12-25"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "japan",
+      "us-forces",
+      "defence-budget"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-25-chinas-foreign-ministry-spokesman-guo-jiakun",
+    "event_date": "2026-12-25",
+    "source_time": null,
+    "headline": "China's foreign ministry spokesman Guo Jiakun said on 25 December that the US should 'immediately cease its threats of force against Cuba, as well as all forms of blockades and sanctions', and that China will 'firmly support' Cuba in safeguarding its sovereignty.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
+        "published_date": "2026-12-25"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "cuba",
+      "china"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
   }
 ]

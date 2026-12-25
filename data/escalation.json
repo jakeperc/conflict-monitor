@@ -56,13 +56,13 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Drone attacks halted Iraq's oil exports and tankers were hit off Oman, one with casualties; Ukraine's Christmas truce began after a barrage that killed 16."
+      "currentLabel": "Tankers were hit off Oman and Basra and two Indian crew are missing; Ukraine's Christmas truce largely held, though Kyiv counted 101 clashes on 24 December."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "The US and China extended their trade truce to July; Finland shot down an object from Russia; China ran a second operation east of Taiwan."
+      "currentLabel": "Trump said he will sign AI-chip curbs and China threatened 'resolute countermeasures'; Trump said he will decide on Cuba military action within weeks."
     },
     {
       "key": "wmd",
@@ -74,7 +74,7 @@
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Kuwait blamed Iran for an attack on a Qatari tanker; Iraq sent officials to Tehran; Japan approved a new air base on Iwo Jima."
+      "currentLabel": "Qatar condemned Iran over Al Shamal; Turkey began transferring its Russian S-400s; Japan raised its payment for US troops to a record."
     }
   ]
 }

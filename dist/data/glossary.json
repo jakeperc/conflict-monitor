@@ -1789,6 +1789,64 @@
       "expansion": "MQ-9 Reaper",
       "definition": "A US long-endurance drone used for surveillance and strikes; Japan flies an unarmed variant, the MQ-9B SeaGuardian.",
       "category": "weapon"
+    },
+    {
+      "term": "Khasab",
+      "aliases": [
+        "Khasab"
+      ],
+      "expansion": "Khasab",
+      "definition": "A port town on Oman's Musandam peninsula, on the southern shore of the Strait of Hormuz.",
+      "category": "geography"
+    },
+    {
+      "term": "Jurf al-Sakhar",
+      "aliases": [
+        "Jurf al-Sakhar"
+      ],
+      "expansion": "Jurf al-Sakhar",
+      "definition": "A town in Iraq's Babil province, south of Baghdad, long held by Kataib Hezbollah. Iraqi authorities said its fighters withdrew in December 2026; the group has not confirmed it.",
+      "category": "geography"
+    },
+    {
+      "term": "Popular Mobilisation Forces",
+      "aliases": [
+        "Popular Mobilisation Forces",
+        "PMF"
+      ],
+      "expansion": "Popular Mobilisation Forces",
+      "definition": "An umbrella organisation of armed groups formally incorporated into Iraq's security forces; some of its brigades are linked to Iran-backed groups such as Kataib Hezbollah.",
+      "category": "institution"
+    },
+    {
+      "term": "Gadarif",
+      "aliases": [
+        "Gadarif",
+        "Gedaref"
+      ],
+      "expansion": "Gadarif state",
+      "definition": "A state in eastern Sudan on the border with Ethiopia.",
+      "category": "geography"
+    },
+    {
+      "term": "Blackwell",
+      "aliases": [
+        "Blackwell",
+        "Blackwell chips"
+      ],
+      "expansion": "Nvidia Blackwell",
+      "definition": "Nvidia's most advanced family of AI processors; US rules bar their export to China.",
+      "category": "sanctions"
+    },
+    {
+      "term": "S-400",
+      "aliases": [
+        "S-400",
+        "S-400s"
+      ],
+      "expansion": "S-400 Triumf",
+      "definition": "A Russian long-range surface-to-air missile system. Turkey's purchase of it led the US to remove Turkey from the F-35 programme in 2019.",
+      "category": "weapon"
     }
   ]
 }

@@ -2,17 +2,17 @@
   "cards": [
     {
       "key": "equities",
-      "title": "Equities: Central Banks Raise Rates on the War's Energy Shock",
+      "title": "Equities: Trump Backs Chip Curbs as China Threatens Countermeasures",
       "color": "blue",
-      "body": "The S&P 500 stands at {SPX} and the Nasdaq at {NDX}. Two major central banks tightened this week because of the war's energy shock. The European Central Bank raised its key rate to 2.75% on 17 December, its third increase of 2026, saying 'the energy shock that started in March has proven more persistent' (DW). The Bank of Japan raised its rate to 1.5% on 18 December, the highest since 1995, saying the situation in the Middle East had weighed on Japan's economy (Al Jazeera, The Japan Times). Brent trades at {BRENT}.",
-      "updated_at": "2026-12-18"
+      "body": "The S&P 500 stands at {SPX} and the Nasdaq at {NDX}. Chip curbs are back as a risk for technology shares: Trump told NBC News he is 'not going to do a veto' of the bill that keeps a ban on exports of Nvidia's Blackwell chips and similarly powerful processors to China for at least 18 months, and China's embassy warned of 'resolute countermeasures' (Al Jazeera). China's yuan weakened against the dollar on 25 December on the prospect of tighter curbs, Reuters reported. The US-China trade truce, extended on 23 December, freezes tariffs until 10 July. No report this run tied a move in US indices to the bill.",
+      "updated_at": "2026-12-25"
     },
     {
       "key": "oil",
-      "title": "Oil: Tanker Attacks Spread from Basra to Fujairah",
+      "title": "Oil: Attacks off Iraq Raise Costs as Exports Continue",
       "color": "amber",
-      "body": "Brent is at {BRENT} and WTI at {WTI}. Attacks on tankers spread across the Gulf's export routes this week: drones hit tankers loading near Iraq's Basra port on 15-16 December, UKMTO reclassified the 16 December incident at the Fujairah anchorage as an attack, and it logged two tankers struck in Hormuz on 17 December. Iran's Guards warned ships doing unauthorised ship-to-ship transfers. Goldman Sachs said on 18 December that shipping costs will likely stay high until the war ends (The New Arab).",
-      "updated_at": "2026-12-18"
+      "body": "Brent is at {BRENT} and WTI at {WTI}. The attacks on tankers off Iraq continued: another tanker, the Golden Eagle, was hit near Basra on 24 December, and Iraq's government spokesman said the attacks have cost the country 700 million dollars and are making buyers hesitant to purchase Iraqi crude. Iraq's Oil Ministry says shipments have continued, disputing an official's account that exports had halted. Kpler data put the region's oil exports at about 73% of pre-war levels by last week, and the IMF says Iran's own seaborne exports have effectively fallen to zero (Iran International).",
+      "updated_at": "2026-12-25"
     },
     {
       "key": "crypto",

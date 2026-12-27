@@ -1847,6 +1847,45 @@
       "expansion": "S-400 Triumf",
       "definition": "A Russian long-range surface-to-air missile system. Turkey's purchase of it led the US to remove Turkey from the F-35 programme in 2019.",
       "category": "weapon"
+    },
+    {
+      "term": "Al Jubail",
+      "aliases": [
+        "Al Jubail",
+        "Jubail"
+      ],
+      "expansion": "Al Jubail",
+      "definition": "An industrial port city on Saudi Arabia's Gulf coast, north of Dammam.",
+      "category": "geography"
+    },
+    {
+      "term": "Porvoo",
+      "aliases": [
+        "Porvoo"
+      ],
+      "expansion": "Porvoo",
+      "definition": "A town on Finland's southern coast, on the Gulf of Finland east of Helsinki.",
+      "category": "geography"
+    },
+    {
+      "term": "Nordic-Baltic Eight",
+      "aliases": [
+        "NB8",
+        "Nordic-Baltic Eight"
+      ],
+      "expansion": "Nordic-Baltic Eight",
+      "definition": "A cooperation group of Denmark, Estonia, Finland, Iceland, Latvia, Lithuania, Norway and Sweden.",
+      "category": "institution"
+    },
+    {
+      "term": "Expeditionary sea base",
+      "aliases": [
+        "expeditionary sea base",
+        "Hershel Woody Williams"
+      ],
+      "expansion": "Expeditionary sea base",
+      "definition": "A large US Navy support ship that serves as a floating base for helicopters, special operations and mine-countermeasure missions.",
+      "category": "weapon"
     }
   ]
 }

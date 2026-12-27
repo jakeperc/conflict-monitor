@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Tankers were hit off Oman and Basra and two Indian crew are missing; Ukraine's Christmas truce largely held, though Kyiv counted 101 clashes on 24 December."
+      "currentLabel": "Kataib Hezbollah claimed a drone attack on a US base in Kuwait; Russia struck Kyiv an hour after the truce ended; a tanker was hit off Al Jubail."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 70,
-      "currentLabel": "Trump said he will sign AI-chip curbs and China threatened 'resolute countermeasures'; Trump said he will decide on Cuba military action within weeks."
+      "currentLabel": "Finland says a Russian Kh-101 carrying explosives entered its airspace; China vows countermeasures to the US chip law; a US warship was filmed off Cuba."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "No nuclear, chemical or long-range missile test or new deployment was reported this run."
+      "currentLabel": "South Korea says it has begun work on nuclear-powered submarines; no nuclear or long-range missile test was reported this run."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Qatar condemned Iran over Al Shamal; Turkey began transferring its Russian S-400s; Japan raised its payment for US troops to a record."
+      "currentLabel": "Gulf states, the GCC and the Arab League condemned the drone attacks on Kuwait from Iraq; Nordic and Baltic leaders backed Finland."
     }
   ]
 }

@@ -1,36 +1,46 @@
 {
   "stories": [
     {
-      "headline": "Blasts hit Kataib Hezbollah vehicles in Iraq; accounts of the toll conflict",
-      "arc": "iran",
+      "headline": "US Navy ship filmed off Cuba as the FAA reroutes Florida flights for 'special operations'",
       "status": "reported",
-      "body": "Two Kataib Hezbollah vehicles exploded at Jurf al-Sakhar on 24 December. An Iraqi military spokesman said six died and Reuters said five, but security spokesman Lt Gen Saad Maan said there were no victims; AFP's sources said an air attack, the state news agency a pipeline fire. US envoy Tom Barrack warned some would 'seek to stage or misattribute' events. Prime Minister al-Zaidi said forces will deploy 'throughout Iraq'."
+      "body": "The expeditionary sea base USS Hershel 'Woody' Williams was filmed about 12 km off Playa Covarrubias, Cuba, on 24 December from a passing cruise ship; Reuters said it verified the video. The FAA rerouted international arrivals to several south Florida airports until 21:00 on 26 December, citing unspecified 'special operations'. Trump said on 24 December he would decide in the 'next couple of weeks' whether military operations were necessary."
     },
     {
-      "headline": "Macron tells Iran its 'hostile actions' must stop; Tehran rejects cyber charge",
-      "arc": "iran",
+      "headline": "Sudan calls Ethiopian 'aggression' through the RSF a 'declaration of war'",
       "status": "reported",
-      "body": "In a call on 24 December, Macron told President Pezeshkian that Iran's 'hostile actions against France' must 'cease immediately'. Paris blames the Revolutionary Guards for October's cyberattacks on refrigerators in hundreds of French supermarkets. Pezeshkian's office called the allegations 'baseless and unfounded' and said Iran 'has never sought to carry out such actions'."
+      "body": "Sudan's foreign minister Mohieddin Salem said on 26 December that attacks from Ethiopia through the Rapid Support Forces amount to a 'declaration of war', after the army said RSF fighters crossed from Ethiopia into Gadarif state. Ethiopia 'categorically rejects' the charge. The UN's migration agency says 378,439 people have been displaced in Blue Nile state this year."
     },
     {
-      "headline": "Toll from Pakistan funeral suicide bombing rises to 27",
-      "status": "reported",
-      "body": "A suicide bomber attacked a funeral in the Bara area of Khyber Pakhtunkhwa, near the Afghan border, on 24 December. Provincial government spokeswoman Samar Bilour said at least 27 people were killed and 37 injured, after officials first gave 18 dead. Pakistan's security forces say the militancy there comes from Afghanistan; the Taliban government denies it."
-    },
-    {
-      "headline": "Sudan says drones from Ethiopia struck border villages; Abiy says Ethiopia will not allow attacks from its soil",
-      "status": "reported"
-    },
-    {
-      "headline": "Houthis seize high ground above Taiz; coalition says it downed a drone aimed at Riyadh",
-      "arc": "iran",
-      "status": "reported"
-    },
-    {
-      "headline": "Former UK defence secretary Ben Wallace says a Moscow military court summoned him on terrorism charges",
+      "headline": "US intelligence blames Russia for Serbian plant blasts, the New York Times says; Trump asks 'Why would it be Russia?'",
       "arc": "ukraine",
+      "status": "reported",
+      "body": "The New York Times wrote on 25 December that US and allied intelligence has determined the 12 December blasts at Serbia's Prva Iskra explosives plant were a Russian act of sabotage; Russia denies it. Asked on 24 December, Trump said 'I wouldn't know' and asked 'Why would it be Russia?', AP reported."
+    },
+    {
+      "headline": "Air strike hits fuel ship at Yemen's Ras Isa port; Houthis blame Saudi Arabia",
+      "arc": "iran",
+      "status": "reported",
+      "body": "A vessel trying to unload fuel at the Houthi-held port was hit on 25 December, Yemeni military sources told Reuters. Houthi media said two people were killed and 10 wounded; the Saudi-led coalition denied targeting civilians."
+    },
+    {
+      "headline": "Thousands more families flee as Houthis press on the heights above Taiz",
+      "arc": "iran",
+      "status": "reported",
+      "body": "Taiz officials said more than 4,000 families were displaced in 24 hours, about 65,000 families in all, and Yemen's foreign minister called for international action to lift the Houthi blockade of the city."
+    },
+    {
+      "headline": "Boko Haram kills 56 Chadian soldiers near the Niger border, Chad's army says",
+      "status": "reported"
+    },
+    {
+      "headline": "Armenian official asks whether Russia plans to bomb Yerevan after a Russian spy chief's warning",
+      "status": "reported"
+    },
+    {
+      "headline": "Eisenkot says Israel and the US will set up a strategic forum on war goals",
+      "arc": "iran",
       "status": "reported"
     }
   ],
-  "since_last_visit_brief": "Tanker attacks went on off Oman and Basra as Qatar blamed Iran, Ukraine's truce largely held, and Trump said he will sign China chip curbs."
+  "since_last_visit_brief": "An Iraqi militia said it attacked a US base in Kuwait, Finland blamed a Russian cruise missile for its airspace breach, and Russia struck Kyiv as the truce ended."
 }

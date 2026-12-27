@@ -44,9 +44,9 @@ function main() {
     if (now - heldAt < L.HOLD_RELEASE_MS) {
       say("SKIP", `the update of ${h.date} is held (${h.file}); it releases itself after ${L.localStamp(new Date(heldAt + L.HOLD_RELEASE_MS))}`);
     }
-    L.setHold(h, { status: "released", released_at: new Date().toISOString(), released_by: "auto (24 h)" });
-    L.log("should-run", `released ${h.file} after 24 h`);
-    say("PUBLISH_PENDING", `the hold on the update of ${h.date} is older than 24 h and was released`);
+    L.setHold(h, { status: "released", released_at: new Date().toISOString(), released_by: `auto (${L.HOLD_RELEASE_H} h)` });
+    L.log("should-run", `released ${h.file} after ${L.HOLD_RELEASE_H} h`);
+    say("PUBLISH_PENDING", `the hold on the update of ${h.date} is older than ${L.HOLD_RELEASE_H} h and was released`);
   }
   if (L.readHolds().some(x => x.status === "released")) say("PUBLISH_PENDING", "a released hold is waiting to be published");
 

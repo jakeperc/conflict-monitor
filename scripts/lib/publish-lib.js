@@ -26,7 +26,8 @@ const OUTLETS = "schemas/known_outlets.json";
 const INDEX = "dist/index.html";
 const MB = 1048576;
 const HOUR = 3600e3;
-const HOLD_RELEASE_MS = 24 * HOUR;
+const HOLD_RELEASE_H = 20; // under 24: only the daily 04:06 check releases a hold, and updates finish after it, so 24 h always missed the next check (issue 41)
+const HOLD_RELEASE_MS = HOLD_RELEASE_H * HOUR;
 const LOCK_STALE_MS = 30 * 60e3;
 const CADENCE_MS = 12 * HOUR; // daily (Jake, 2026-11-23; was 40 h, every other day): the 04:00 task fires daily; 12 h stops a same-day double run without making a late run or a hand publish skip the next morning
 const TRAILER = "Published-by: publish.js";
@@ -514,7 +515,7 @@ function journal(line) {
 }
 
 module.exports = {
-  ROOT, P, TEST_ROOT, PUBLIC_DATA, INTERNAL_DATA, OUTLETS, INDEX, MB, HOUR, HOLD_RELEASE_MS, CADENCE_MS, TRAILER,
+  ROOT, P, TEST_ROOT, PUBLIC_DATA, INTERNAL_DATA, OUTLETS, INDEX, MB, HOUR, HOLD_RELEASE_H, HOLD_RELEASE_MS, CADENCE_MS, TRAILER,
   NOREPLY, HOME_LABEL, Refusal,
   ymd, hm, yesterday, hours, localStamp, log, rawLog, run, git, tryGit, npmTest,
   flags, lockInfo, takeLock, releaseLock, readState, writeState,

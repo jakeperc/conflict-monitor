@@ -199,7 +199,7 @@ async function main() {
         L.saveRecord(rec, false);
         const pushed = L.pushRecord(rec, scanner);
         L.journal(`publish held the update of ${runDate}: ${reasons.join("; ")} (record ${pushed})`);
-        return new Done("HELD", `the update of ${runDate} ${reasons.join("; ")}. It releases itself after 24 h unless kept. Run record ${pushed}.`);
+        return new Done("HELD", `the update of ${runDate} ${reasons.join("; ")}. It releases itself after ${L.HOLD_RELEASE_H} h unless kept. Run record ${pushed}.`);
       }
     }
 

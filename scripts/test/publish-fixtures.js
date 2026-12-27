@@ -281,6 +281,11 @@ const CASES = {
     word(publish(W), "PUBLISHED", 0);
     expect(fs.readFileSync(path.join(W.project, "automation", "holds", holdFiles(W)[0]), "utf8").includes("status: published"), "hold not marked published");
   },
+  "a 19 h hold stays, and a 23 h hold is released by the next morning's check"() {
+    const W = holdCase({ actor: "Gamma" }, /actor/);
+    ageHold(W, 19); word(shouldRun(W), "SKIP", 0);
+    ageHold(W, 23); word(shouldRun(W), "PUBLISH_PENDING", 0);
+  },
   "KEEP marker keeps an expired hold"() {
     const W = holdCase({ actor: "Gamma" }, /actor/); const head = originHead(W);
     ageHold(W, 30);

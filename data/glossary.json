@@ -1886,6 +1886,43 @@
       "expansion": "Expeditionary sea base",
       "definition": "A large US Navy support ship that serves as a floating base for helicopters, special operations and mine-countermeasure missions.",
       "category": "weapon"
+    },
+    {
+      "term": "Guantanamo Bay",
+      "aliases": [
+        "Guantanamo Bay",
+        "Guantánamo Bay"
+      ],
+      "expansion": "Guantanamo Bay",
+      "definition": "A US naval base on the southeast coast of Cuba, held by the United States since 1903.",
+      "category": "geography"
+    },
+    {
+      "term": "Monroe Doctrine",
+      "aliases": [
+        "Monroe Doctrine"
+      ],
+      "expansion": "Monroe Doctrine",
+      "definition": "A US policy dating from 1823 that opposes outside powers interfering in the Americas; the Trump administration cites its own version to justify military action there.",
+      "category": "policy"
+    },
+    {
+      "term": "Sapsan",
+      "aliases": [
+        "Sapsan"
+      ],
+      "expansion": "Sapsan",
+      "definition": "A ballistic missile designed and built in Ukraine.",
+      "category": "weapon"
+    },
+    {
+      "term": "KOSPI",
+      "aliases": [
+        "KOSPI"
+      ],
+      "expansion": "KOSPI",
+      "definition": "South Korea's main share index.",
+      "category": "market"
     }
   ]
 }

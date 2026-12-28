@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Kataib Hezbollah claimed a drone attack on a US base in Kuwait; Russia struck Kyiv an hour after the truce ended; a tanker was hit off Al Jubail."
+      "currentLabel": "The US struck a shipyard in Havana; Israel killed Hezbollah's military chief near Beirut; Ukraine says it hit two Russian missile plants; four more tankers were struck."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
-      "score": 70,
-      "currentLabel": "Finland says a Russian Kh-101 carrying explosives entered its airspace; China vows countermeasures to the US chip law; a US warship was filmed off Cuba."
+      "score": 75,
+      "currentLabel": "The US used force against Cuba, a Russian partner, and Moscow and Beijing condemned it; a US chip law aimed at China is due on 2 January."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "South Korea says it has begun work on nuclear-powered submarines; no nuclear or long-range missile test was reported this run."
+      "currentLabel": "Iran says nuclear work continues 'stronger than before' and rules out exporting uranium; Trump again threatened its Pickaxe Mountain site; no test was reported."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Gulf states, the GCC and the Arab League condemned the drone attacks on Kuwait from Iraq; Nordic and Baltic leaders backed Finland."
+      "currentLabel": "France called the US strike on Cuba illegal and Germany saw no sufficient evidence to justify it; Taiwan rejected Trump's wording; no ally was reported to have limited cooperation."
     }
   ]
 }

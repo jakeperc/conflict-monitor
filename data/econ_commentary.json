@@ -2,10 +2,10 @@
   "cards": [
     {
       "key": "equities",
-      "title": "Equities: Trump Backs Chip Curbs as China Threatens Countermeasures",
+      "title": "Equities: Shares Slip After Havana Strike and Chip-Curb Decision",
       "color": "blue",
-      "body": "The S&P 500 stands at {SPX} and the Nasdaq at {NDX}. Chip curbs are back as a risk for technology shares: Trump told NBC News he is 'not going to do a veto' of the bill that keeps a ban on exports of Nvidia's Blackwell chips and similarly powerful processors to China for at least 18 months, and China's embassy warned of 'resolute countermeasures' (Al Jazeera). China's yuan weakened against the dollar on 25 December on the prospect of tighter curbs, Reuters reported. The US-China trade truce, extended on 23 December, freezes tariffs until 10 July. No report this run tied a move in US indices to the bill.",
-      "updated_at": "2026-12-25"
+      "body": "The S&P 500 stands at {SPX} and the Nasdaq at {NDX}. US shares opened lower on 28 December after the strike on Havana and Trump's post on the chip bill: about ten minutes into trading the S&P 500 was down 0.6 percent and the Nasdaq 0.9 percent (The New Arab). Trump will let the AI-chip export curbs on China become law without signing them, due on 2 January (France 24). In Seoul the KOSPI fell 2.05 percent, with Samsung Electronics down 2.72 percent and SK hynix 3.74 percent, as investors weighed the curbs (Yonhap). The dollar gained after the strike was announced (Bloomberg, via gCaptain).",
+      "updated_at": "2026-12-28"
     },
     {
       "key": "oil",

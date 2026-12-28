@@ -144,7 +144,8 @@
     66,
     66,
     66,
-    66
+    66,
+    68
   ],
   "hormuz_history": [
     138,
@@ -253,7 +254,7 @@
   ],
   "brent_history_last_date": "2026-07-22",
   "gas_nat_history_last_date": "2026-05-14",
-  "ww3_history_last_date": "2026-12-26",
+  "ww3_history_last_date": "2026-12-28",
   "brent_daily": [
     {
       "d": "2026-07-22",
@@ -1744,6 +1745,22 @@
       "oh": 2.824,
       "cin": 2.798,
       "diesel": 4.95
+    },
+    {
+      "d": "2026-12-27",
+      "nat": 3.341,
+      "ca": 5.182,
+      "oh": 2.797,
+      "cin": 2.769,
+      "diesel": 4.912
+    },
+    {
+      "d": "2026-12-28",
+      "nat": 3.334,
+      "ca": 5.176,
+      "oh": 2.782,
+      "cin": 2.746,
+      "diesel": 4.907
     }
   ],
   "diesel_eia_weekly": [

@@ -1,6 +1,6 @@
 {
   "_note": "World-map overlay content (arcs, hotspots, fills, labels). Created 2026-08-26 (operator-directed) to replace hardcoded overlays in src/js/app.js that had rotted to April-era facts (carrier positions, 'ceasefire on life support'). This file is EDITORIAL — the daily pipeline may update it like any other data/*.json: keep arcs to active kinetic engagements per the current board record, keep 'as_of' honest (bump only when content changes), never add a marker or arc that is not established on a dashboard surface. Coordinates are [lng, lat]. Colors are CSS vars or literal hex matching the app palette.",
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-28",
   "arcs": [
     {
       "id": "russia-ukraine",
@@ -16,7 +16,7 @@
       "colorLit": "#8a9a5b",
       "kind": "war",
       "delay": 0,
-      "note": "Russia struck Kyiv about an hour after the Christmas truce expired at 23:01 on 25 Dec; one killed, 13 injured, water cut on the east bank."
+      "note": "Russia launched 197 drones overnight into 28 Dec, 155 of them jet-powered; at least 10 people were killed across Ukraine in a day."
     },
     {
       "id": "ukraine-deepstrike",
@@ -25,15 +25,15 @@
         50.45
       ],
       "to": [
-        51.82,
-        55.63
+        32.05,
+        54.78
       ],
       "color": "var(--c-ukraine-war)",
       "colorLit": "#8a9a5b",
       "kind": "strike",
       "delay": 1.1,
-      "endLabel": "TATARSTAN",
-      "note": "Ukraine says its FP-7 ballistic missile hit a Russian target, 22 Dec; drones hit a bridge at Henichesk, Russian-installed officials say."
+      "endLabel": "SMOLENSK",
+      "note": "Ukraine says it hit the Smolensk Aviation Plant overnight into 28 Dec and a missile-parts plant in Karachev the night before."
     },
     {
       "id": "houthi-yanbu",
@@ -66,7 +66,7 @@
       "colorLit": "#c1554d",
       "kind": "strike",
       "delay": 3.3,
-      "note": "Kataib Hezbollah claimed a 24 Dec drone attack on a US base in Kuwait, launched from Iraq; UKMTO says a tanker was hit off Al Jubail on 25 Dec."
+      "note": "UKMTO logged four more tankers struck by projectiles in entries dated 26-27 Dec, three in Hormuz and one off Jubail; the US blockade of Iran continues."
     },
     {
       "id": "israel-lebanon",
@@ -82,7 +82,7 @@
       "colorLit": "#fb923c",
       "kind": "strike",
       "delay": 4.4,
-      "note": "Israel struck Hezbollah weapons sites in the Bekaa, including a missile production site near Janta, 14 Dec."
+      "note": "Israel killed Hezbollah's military chief south of Beirut, 26 Dec, and struck Nabi Chit in the Bekaa, 27 Dec."
     },
     {
       "id": "israel-gaza",
@@ -206,6 +206,40 @@
         32.6
       ],
       "note": "UNAMA says a Pakistani strike in Paktika on 23 Dec killed at least eight civilians; Afghanistan claims a retaliatory strike in North Waziristan."
+    },
+    {
+      "id": "us-cuba",
+      "from": [
+        -80.2,
+        25.8
+      ],
+      "to": [
+        -82.35,
+        23.14
+      ],
+      "color": "#fb923c",
+      "colorLit": "#fb923c",
+      "kind": "strike",
+      "delay": 1.6,
+      "endLabel": "HAVANA",
+      "note": "US F-35s struck a naval shipyard in the Port of Havana, 28 Dec; Cuba says one person was injured and cut diplomatic ties."
+    },
+    {
+      "id": "houthi-riyadh",
+      "from": [
+        44.2,
+        15.35
+      ],
+      "to": [
+        46.7,
+        24.7
+      ],
+      "color": "#eab308",
+      "colorLit": "#eab308",
+      "kind": "strike",
+      "delay": 2.5,
+      "endLabel": "RIYADH",
+      "note": "Debris from an intercepted Houthi missile killed two women and injured 24 people in Riyadh, 26 Dec."
     }
   ],
   "hotspots": [
@@ -289,7 +323,8 @@
     "Kuwait": "rgba(245,158,11,.10)",
     "Oman": "rgba(245,158,11,.16)",
     "United States of America": "rgba(99,102,241,.18)",
-    "Belarus": "rgba(244,63,94,.20)"
+    "Belarus": "rgba(244,63,94,.20)",
+    "Cuba": "rgba(251,146,60,.55)"
   },
   "labels": [
     {
@@ -385,6 +420,15 @@
       ],
       "color": "#e8a542",
       "size": 11
+    },
+    {
+      "name": "CUBA",
+      "pos": [
+        -78.5,
+        20.2
+      ],
+      "color": "#fb923c",
+      "size": 10
     }
   ]
 }

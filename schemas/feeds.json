@@ -1,7 +1,7 @@
 {
   "$comment": "Feed registry for scripts/fetch-feeds.js. Operator-owned like known_outlets.json — the pipeline RUNS the script (npm run fetch:feeds) but never edits this file. 'outlet' must equal a canonical name or alias in known_outlets.json (tier is looked up at runtime, not stored here — single source of truth). Order matters: feeds are processed top-to-bottom and dedupe keeps the FIRST copy of a headline, so keep tier-1 outlets first. Set enabled:false to bench a feed without losing its entry. MAINTENANCE: re-point the gdelt-* queries whenever project-memory/theaters-registry.md reframes the arcs — a static query set silently drifts off-target when the arc framing changes (as it did 2026-05-23). Watch automation/research/feed-health-log.jsonl for feed rot; items_kept:0 on an ok feed means it serves only stale content (prune candidate).",
   "version": "1.2.0",
-  "last_reviewed": "2026-11-10",
+  "last_reviewed": "2026-12-28",
   "changelog_2026-10-20": "Operator-directed after a deep sweep found the daily runs missing cold-war-style tension precursors (espionage, sabotage, posture, Indo-Pacific, Arctic, economic coercion). (1) Window is now adaptive: back to the previous digest + overlap_hours, floor window_hours, cap max_window_hours (the ~60h run gate left ~1.5 days of every gap uncovered). (2) flag_categories added beside the legacy kinetic flag_terms; non-kinetic hits are listed first in the headlines view as 'tension-precursor leads'. (3) 19 feeds added, probed live 2026-10-20 (HTTP 200, current items). Outlets marked lead-only are NOT in known_outlets.json: they widen discovery but cannot be cited until Jake approves a tier.",
   "defaults": {
     "window_hours": 36,
@@ -619,6 +619,42 @@
       "notes": "added 2026-10-20 Lead-only until 2026-11-10; now 4-specialty in known_outlets.json. Maritime: ship attacks, shadow-fleet boardings, cable incidents, sinkings."
     },
     {
+      "name": "yahoo-gold",
+      "outlet": "Yahoo Finance",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GC=F&region=US&lang=en-US",
+      "max_items": 20,
+      "notes": "verified 2026-12-28: gold futures headlines, same-day. Aggregator: some links go to other publishers (24/7 Wall St., press releases). Credit the publisher on the page, and use only finance.yahoo.com or directory-outlet pages."
+    },
+    {
+      "name": "yahoo-bitcoin",
+      "outlet": "Yahoo Finance",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD&region=US&lang=en-US",
+      "max_items": 20,
+      "notes": "verified 2026-12-28: Bitcoin headlines, same-day. Same aggregator caveat as yahoo-gold."
+    },
+    {
+      "name": "bloomberg-markets",
+      "outlet": "Bloomberg",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://feeds.bloomberg.com/markets/news.rss",
+      "max_items": 20,
+      "notes": "verified 2026-12-28: carries a daily gold headline. Article pages return 403, so items are headline-level leads."
+    },
+    {
+      "name": "decrypt",
+      "outlet": "Decrypt",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://decrypt.co/feed",
+      "max_items": 20,
+      "notes": "verified 2026-12-28: article pages readable with read-article.js."
+    },
+    {
       "name": "gdelt-hormuz",
       "outlet": "GDELT",
       "type": "gdelt",
@@ -643,5 +679,6 @@
       "notes": "Russia-Ukraine arc. Same caveats as gdelt-hormuz."
     }
   ],
-  "changelog_2026-11-10": "Operator-approved after the 2026-11-10 coverage audit. (1) Watch regions widened to the Horn of Africa, Sudan, Iraq, Afghanistan/Pakistan, the Caucasus, Libya, the DRC, the Sahel and Latin America; \"georgia\" replaced by tbilisi/georgian dream (it fired on US election results). Yemen/Houthi deliberately NOT added: they are arc topics. \"mali\" is matched as bamako / in mali / mali's (bare \"mali\" hits Somalia). (2) New categories: diplomatic (D: ruptures, legal and domestic-stability process) and macro (M: rates, inflation, energy, currency). (3) USGS items never count as watch-region leads (earthquakes). (4) per_feed_cap 30->60 and global_cap 700->900, with a higher ceiling in fetch-feeds.js, so the rolling feed store (fetch-feeds.js --accumulate every 4h) reaches the digest. (5) Yonhap, Japan Times, LRT, ERR News, gCaptain, Breaking Defense, The Diplomat and DW are now in known_outlets.json at 4-specialty."
+  "changelog_2026-11-10": "Operator-approved after the 2026-11-10 coverage audit. (1) Watch regions widened to the Horn of Africa, Sudan, Iraq, Afghanistan/Pakistan, the Caucasus, Libya, the DRC, the Sahel and Latin America; \"georgia\" replaced by tbilisi/georgian dream (it fired on US election results). Yemen/Houthi deliberately NOT added: they are arc topics. \"mali\" is matched as bamako / in mali / mali's (bare \"mali\" hits Somalia). (2) New categories: diplomatic (D: ruptures, legal and domestic-stability process) and macro (M: rates, inflation, energy, currency). (3) USGS items never count as watch-region leads (earthquakes). (4) per_feed_cap 30->60 and global_cap 700->900, with a higher ceiling in fetch-feeds.js, so the rolling feed store (fetch-feeds.js --accumulate every 4h) reaches the digest. (5) Yonhap, Japan Times, LRT, ERR News, gCaptain, Breaking Defense, The Diplomat and DW are now in known_outlets.json at 4-specialty.",
+  "changelog_2026-12-28": "Gold and Bitcoin sources added at the operator's request: the gold card had gone 43 days and the crypto card 10 days without a refresh because no feed covered either asset."
 }

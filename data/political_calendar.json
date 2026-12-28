@@ -2,7 +2,7 @@
   "_note": "Allied political calendar and leadership register. Added 2026-09-02 (operator-approved) after two failures of the same class: the UK changed prime minister on 2026-07-20 and the board carried no UK entry for six days, and Hungary changed government on 2026-05-09 and the board still carried nothing four months later. A 24-hour news sweep structurally cannot see a fact whose news cycle already closed — only a standing calendar can. Maintained by the daily planner; see 2-plan.md prep step 5b.",
   "as_of": "2026-11-01",
   "maintenance": {
-    "cadence": "Review every run. Re-verify any leader whose last_verified is more than 45 days old; that check is the whole point of this file.",
+    "cadence": "Review every run. Re-verify every leader whose last_verified is more than 21 days old; the data check warns at 21 days and makes it mandatory work at 30.",
     "sourcing": "Elections: an official electoral commission or a directory outlet. Leaders: a government primary (kormany.hu, elysee.fr, gov.uk) or two directory outlets. Wikipedia may locate a URL but is never the citation."
   },
   "elections": [
@@ -147,8 +147,8 @@
       "role": "prime minister",
       "name": "Andy Burnham",
       "since": "2026-07-20",
-      "last_verified": "2026-11-23",
-      "source": "gov.uk/government/people/andy-burnham, fetched 2026-10-29, HTTP 200 (announcements to 28 Oct)",
+      "last_verified": "2026-12-28",
+      "source": "gov.uk/government/people/andy-burnham, read 2026-12-28 (names Burnham as Prime Minister; announcements to 24 Dec)",
       "note": "Replaced Keir Starmer. The board discovered this six days late on 2026-07-26 while carrying no UK actor entry — the failure this file exists to prevent."
     },
     {
@@ -156,8 +156,8 @@
       "role": "prime minister",
       "name": "Péter Magyar",
       "since": "2026-05-09",
-      "last_verified": "2026-11-23",
-      "source": "Al Jazeera 2026-04-13 (election) + official gazette action reported 2026-08-26; two independent fetches; re-verified 2026-10-26 at kormany.hu (government page names Magyar Péter as miniszterelnök, items dated 22–25 Oct)",
+      "last_verified": "2026-12-28",
+      "source": "kormany.hu, read 2026-12-28 (front page carries Magyar Péter items dated 20 and 26 Dec and calls him miniszterelnök); Al Jazeera 2026-04-13 (election)",
       "note": "Replaced Viktor Orban after Fidesz lost the 12 April 2026 election. Verified 2026-09-02."
     },
     {
@@ -183,9 +183,9 @@
       "role": "commander-in-chief of the armed forces",
       "name": "Mykhailo Drapatyi",
       "since": "2026-07-21",
-      "last_verified": "2026-11-10",
-      "source": "Kyiv Independent 2026-09-02 + Euromaidan Press 2026-09-08; Presidential Decree No. 630 of 21 July 2026 located via RBC-Ukraine on 2026-09-09 (decree text not retrieved; president.gov.ua 403)",
-      "note": "Military rather than head-of-government entry. Re-checked 2026-11-10: Kyiv Independent carries a 10 Nov feature headline on '100 days' under Commander-in-Chief Drapatyi (headline-level; decree text still not retrieved)."
+      "last_verified": "2026-12-28",
+      "source": "Ukrinform 2026-12-28 (Zelensky cites a front-line report from Commander-in-Chief Mykhailo Drapatyi); Ministry of Defence of Ukraine official page, read 2026-12-28; Presidential Decree No. 630 of 21 July 2026 via RBC-Ukraine (decree text not read; president.gov.ua 403)",
+      "note": "Military rather than head-of-government entry. Re-checked 2026-12-28: still in post. The decree is dated 21 July; the Ministry of Defence page gives 22 July as the appointment date."
     },
     {
       "country": "Israel",

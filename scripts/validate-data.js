@@ -683,7 +683,29 @@ function wordOverlap(a, b) {
       const who = c.key || i;
       if (!isIso(c.updated_at)) { warn('econ_commentary.json', `cards[${i}] (${who}) has no valid updated_at date`); return; }
       const db = daysBehind(c.updated_at);
-      if (db > 7) warn('econ_commentary.json', `cards[${i}] (${who}) is ${db} days stale (updated_at ${c.updated_at} vs ${refLabel}) — refresh the narrative or re-date it`);
+      if (db > 7) warn('econ_commentary.json', `cards[${i}] (${who}) is ${db} days stale (updated_at ${c.updated_at} vs ${refLabel}) — refresh the narrative from new reporting; never re-date it alone`);
+      if (db > 21) staleWatch.push({ source: 'econ_commentary.json', series: `${who} card`, days_stale: db, last_dated_point: c.updated_at, fix: 'read a current market report on this asset (Yahoo Finance, Bloomberg, CNBC, Decrypt or The Block) and rewrite the card; never bump updated_at without one' });
+      if (!staleWatchAsOf) staleWatchAsOf = refLabel;
+    });
+  }
+
+  // Leaders (2026-12-28): the 45-day re-check lived only in the planner's prompt, so an
+  // entry could pass it unnoticed (Ukraine's commander-in-chief reached 48 days). Warn at
+  // 21 days and escalate at 30, so a missed check becomes mandatory work on the next run.
+  const calendar = fs.existsSync(path.join(DATA, 'political_calendar.json')) ? loadJson('political_calendar.json') : null;
+  if (calendar && Array.isArray(calendar.leaders)) {
+    calendar.leaders.forEach((l, i) => {
+      const who = `${l.country || i}: ${l.role || 'leader'} (${l.name || 'unnamed'})`;
+      const fix = 'confirm the holder on an official page, or in a current directory-outlet report that names them in the post; then set last_verified to that date';
+      if (!staleWatchAsOf) staleWatchAsOf = refLabel;
+      if (!isIso(l.last_verified)) {
+        warn('political_calendar.json', `leaders[${i}] ${who} has no valid last_verified date — ${fix}`);
+        staleWatch.push({ source: 'political_calendar.json', series: who, days_stale: null, last_dated_point: null, fix });
+        return;
+      }
+      const db = daysBehind(l.last_verified);
+      if (db > 21) warn('political_calendar.json', `leaders[${i}] ${who} was last verified ${db} days ago (${l.last_verified} vs ${refLabel}) — ${fix}`);
+      if (db > 30) staleWatch.push({ source: 'political_calendar.json', series: who, days_stale: db, last_dated_point: l.last_verified, fix });
     });
   }
 
@@ -761,9 +783,9 @@ function wordOverlap(a, b) {
 
 // ---------------------------------------------------------------------------
 // Stale-watch sidecar (2026-08-26) — machine-readable escalation record.
-// Written every run (even when empty). An item here has survived 3x its own
-// routine staleness threshold — i.e. weeks of ordinary warnings without being
-// resolved — and needs a forced action, not another silent log line.
+// Written every run (even when empty). An item here has passed its escalation
+// threshold (3x the routine one for most series, 30 days for leaders) without being
+// resolved, and needs a forced action, not another silent log line.
 // ---------------------------------------------------------------------------
 try {
   const STALE_WATCH_PATH = path.join(__dirname, '..', 'automation', 'logs', 'stale-watch.json');
@@ -776,7 +798,7 @@ try {
   fs.writeFileSync(STALE_WATCH_PATH, JSON.stringify(staleWatchOut, null, 2) + '\n', 'utf8');
   if (staleWatchOut.escalations.length) {
     console.warn('');
-    console.warn(`\u2757 STALE-WATCH ESCALATION: ${staleWatchOut.escalations.length} item(s) past 3x their staleness threshold — see automation/logs/stale-watch.json`);
+    console.warn(`\u2757 STALE-WATCH ESCALATION: ${staleWatchOut.escalations.length} item(s) past their escalation threshold — see automation/logs/stale-watch.json`);
     for (const e of staleWatchOut.escalations) {
       console.warn(`   - [${e.source}] ${e.series}: ${e.days_stale === null ? 'no dated points at all' : e.days_stale + 'd stale'} — ${e.fix}`);
     }

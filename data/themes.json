@@ -1,49 +1,49 @@
 {
   "stories": [
     {
-      "headline": "Debris from a Houthi missile kills two women in Riyadh, the capital's first deaths since October",
+      "headline": "Russia's spy service threatens Poland and Romania over German missile-tracking radars",
+      "arc": "ukraine",
+      "status": "reported",
+      "body": "The Foreign Intelligence Service said on 28 December that both countries face 'inevitable negative consequences' if they host the radars, and that its first retaliatory strikes in a war with NATO would hit them. Germany is negotiating to place at least four there to detect Russian ballistic missiles, the Financial Times reported this month."
+    },
+    {
+      "headline": "South Korea's parliament widens its naval mission towards the Strait of Hormuz",
       "arc": "iran",
+      "status": "reported",
+      "body": "Lawmakers voted 215 to 14 on 29 December to let the Cheonghae unit operate south of Oman until the end of 2027, with a patrol aircraft and unmanned mine-countermeasure equipment. Trump had pressed Seoul for months to contribute. A ruling-party lawmaker said it was 'absolutely not a back-door troop deployment'."
+    },
+    {
+      "headline": "Commander of the Yemeni government's Taiz operations is killed",
+      "arc": "iran",
+      "status": "reported",
+      "body": "Yemen's presidency announced the death of Maj. Gen. Hamdi Shukri on 28 December without saying how he died. The Houthis said they had targeted him in a 'precise' operation. Fighting around the besieged city has intensified."
+    },
+    {
+      "headline": "UN warns of wider war as thousands more flee fighting on Sudan's border with Ethiopia",
       "status": "confirmed",
-      "body": "Saudi civil defence said debris from an intercepted missile killed an Egyptian and a Syrian and injured 24 people on 26 December. The Houthis said they targeted two power stations. A day later the Saudi-led coalition said the Houthis had attacked an electrical transformer in Jeddah and promised 'a firm response'."
+      "body": "The UN's migration agency said another 3,550 people fled in two days. Secretary-General António Guterres called for an end to cross-border attacks. Sudan has recalled its ambassador to Ethiopia, which denies backing the paramilitary fighters."
     },
     {
-      "headline": "Iraq arrests Kataib Hezbollah commanders; Iran brokers a temporary truce, The New Arab reports",
+      "headline": "Lithuania charges five over supplies to Russia's military industry",
+      "arc": "ukraine",
+      "status": "reported",
+      "body": "Three Russians and two Lithuanians are in pretrial detention. Investigators say two companies were run as fronts on assignments from Russian intelligence and used intermediary firms in Hong Kong, China, Turkey, Thailand and the UAE."
+    },
+    {
+      "headline": "US emergency oil stocks fall to their lowest on record",
+      "status": "reported",
+      "body": "The Strategic Petroleum Reserve held 255.7 million barrels last week, the least in records going back to 1982, Energy Department data show. Iraq has begun trucking some crude through Syria to avoid the Gulf."
+    },
+    {
+      "headline": "Hezbollah rebuilt with weapons looted from Syrian bases, New York Times finds",
       "arc": "iran",
       "status": "reported",
-      "body": "The militia told people to stay 250 metres from the US embassy in Baghdad on 26 December after more than 14 members were detained, and Iraq went to its highest alert. The deadline passed without an attack. Iraqi sources say Iran then secured a pause; Prime Minister Ali al-Zaidi refuses to free the detainees."
+      "body": "The paper says the group collected heavy weapons after Bashar al-Assad's fall in 2024 and recruited former members of his security forces. Hezbollah's media office called the accounts 'baseless allegations'."
     },
     {
-      "headline": "Sudan declares Ethiopia an 'aggressor state' as thousands flee border fighting",
-      "status": "reported",
-      "body": "Sudan says Rapid Support Forces fighters crossed from Ethiopia on 25 December to attack the border town of Gallabat; the paramilitaries say they took it from inside Sudan. Nearly 5,000 people fled in one day, the UN's migration agency said. Ethiopia denies involvement and calls for a ceasefire."
-    },
-    {
-      "headline": "Armed Russian drone crashes in Poland and another explodes in Moldova",
-      "arc": "ukraine",
-      "status": "reported",
-      "body": "The drone flew about 20 km into Poland on 26 December and crashed near Hrubieszów, hurting no one; Poland's defence minister said Ukrainian forces appeared to have knocked it off course. Early on 27 December a suspected Russian drone exploded in northern Moldova, 250 metres from a house. Poland's foreign minister promised a response."
-    },
-    {
-      "headline": "Finnish police confirm the missile shot down on 23 December was a Russian Kh-101",
-      "arc": "ukraine",
-      "status": "reported"
-    },
-    {
-      "headline": "Student-backed Radomir Saicic wins Serbia's presidency in a landslide",
-      "status": "confirmed",
-      "body": "The chemistry professor's win on 27 December completes the removal of Aleksandar Vucic's party from power. The new leadership inherits the inquiry into the 12 December explosives-plant blasts, which US and allied intelligence officials blame on Russia; Moscow denies it."
-    },
-    {
-      "headline": "Two sanctioned Russian tankers circle near a cable linking the Faroe Islands to Britain",
-      "arc": "ukraine",
-      "status": "reported",
-      "body": "The Listiga and Prisma spent days about 80 km off the islands, The Telegraph reported. Neither crossed the cable and no damage was reported. An investigator who plotted their tracks said the ships kept their signals on and that the behaviour was 'meant to be seen'."
-    },
-    {
-      "headline": "Yemen's government says its forces advance near Taiz; both sides blame each other for a market strike",
-      "arc": "iran",
+      "headline": "Saddam Haftar takes command of eastern Libya's army from his father",
       "status": "reported"
     }
   ],
-  "since_last_visit_brief": "The US struck a shipyard in Havana and Cuba cut diplomatic ties; Israel killed Hezbollah's military chief; Trump will let AI-chip curbs on China become law unsigned."
+  "since_last_visit_brief": "Britain refused to back the US strike on Cuba; Putin admitted a Russian missile entered Finland; a drone attack killed an Indian sailor in the Gulf."
 }

@@ -1923,6 +1923,35 @@
       "expansion": "KOSPI",
       "definition": "South Korea's main share index.",
       "category": "market"
+    },
+    {
+      "term": "Cheonghae",
+      "aliases": [
+        "Cheonghae",
+        "Cheonghae unit"
+      ],
+      "expansion": "Cheonghae",
+      "definition": "South Korea's naval anti-piracy unit, based in the Gulf of Aden since 2009.",
+      "category": "military"
+    },
+    {
+      "term": "CXMT",
+      "aliases": [
+        "CXMT"
+      ],
+      "expansion": "CXMT",
+      "definition": "ChangXin Memory Technologies, China's biggest maker of DRAM memory chips.",
+      "category": "tech"
+    },
+    {
+      "term": "Pantsir",
+      "aliases": [
+        "Pantsir",
+        "Pantsir-S2"
+      ],
+      "expansion": "Pantsir",
+      "definition": "A Russian short-range air-defence system that combines missiles and guns.",
+      "category": "weapon"
     }
   ]
 }

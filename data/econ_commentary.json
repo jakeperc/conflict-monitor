@@ -9,10 +9,10 @@
     },
     {
       "key": "oil",
-      "title": "Oil: Attacks off Iraq Raise Costs as Exports Continue",
+      "title": "Oil: Tanker Attacks Support Prices as US Reserves Hit Record Low",
       "color": "amber",
-      "body": "Brent is at {BRENT} and WTI at {WTI}. The attacks on tankers off Iraq continued: another tanker, the Golden Eagle, was hit near Basra on 24 December, and Iraq's government spokesman said the attacks have cost the country 700 million dollars and are making buyers hesitant to purchase Iraqi crude. Iraq's Oil Ministry says shipments have continued, disputing an official's account that exports had halted. Kpler data put the region's oil exports at about 73% of pre-war levels by last week, and the IMF says Iran's own seaborne exports have effectively fallen to zero (Iran International).",
-      "updated_at": "2026-12-25"
+      "body": "Brent is at {BRENT} and WTI at {WTI}. Prices rose in early trading on 29 December after more ships were struck in the Strait of Hormuz and Iran refused talks that exclude the US blockade; Brent had settled 0.7 percent lower the day before (Reuters, via Arab News). The US Strategic Petroleum Reserve fell to 255.7 million barrels last week, the lowest in records going back to 1982. Iraq has sent a second cargo of crude through Syria to avoid the Gulf, but it takes more than 5,000 truckloads to fill one mid-sized tanker (Bloomberg, via gCaptain). Iran's foreign minister acknowledged problems exporting oil under the blockade (Al Jazeera).",
+      "updated_at": "2026-12-29"
     },
     {
       "key": "crypto",

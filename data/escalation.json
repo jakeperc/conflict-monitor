@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "The US struck a shipyard in Havana; Israel killed Hezbollah's military chief near Beirut; Ukraine says it hit two Russian missile plants; four more tankers were struck."
+      "currentLabel": "A drone attack killed an Indian seafarer in the Gulf and a Qatari gas carrier was struck in Hormuz; Russian drones killed seven in Ukraine; Cuba has not retaliated."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 75,
-      "currentLabel": "The US used force against Cuba, a Russian partner, and Moscow and Beijing condemned it; a US chip law aimed at China is due on 2 January."
+      "currentLabel": "Russia and China took the US strike on Cuba to the UN Security Council; Russia's spy service threatened Poland and Romania over German radars."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "Iran says nuclear work continues 'stronger than before' and rules out exporting uranium; Trump again threatened its Pickaxe Mountain site; no test was reported."
+      "currentLabel": "No test, deployment or change of alert was reported; Iran says its nuclear work continues, and North Korea said this month it has strengthened its nuclear posture."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "France called the US strike on Cuba illegal and Germany saw no sufficient evidence to justify it; Taiwan rejected Trump's wording; no ally was reported to have limited cooperation."
+      "currentLabel": "Britain cannot support the US strike on Cuba and Italy opposes a military solution; South Korea widened a naval mission near Hormuz; no ally was reported limiting US bases."
     }
   ]
 }

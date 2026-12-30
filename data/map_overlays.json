@@ -16,7 +16,7 @@
       "colorLit": "#8a9a5b",
       "kind": "war",
       "delay": 0,
-      "note": "Russia launched 169 drones overnight into 29 Dec, 129 of them jet-powered; seven people were killed in Barvinkove and Shostka on 28 Dec."
+      "note": "Russian ballistic missiles hit Kyiv early on 30 Dec, hours before a truce; strikes on Zaporizhzhia killed at least five on 29 Dec."
     },
     {
       "id": "ukraine-deepstrike",
@@ -33,7 +33,7 @@
       "kind": "strike",
       "delay": 1.1,
       "endLabel": "SMOLENSK",
-      "note": "Ukraine says it hit the Smolensk Aviation Plant overnight into 28 Dec and a missile-parts plant in Karachev the night before."
+      "note": "Ukrainian missiles reportedly hit the Khanskaya air base in Adygea overnight into 30 Dec, unconfirmed; Ukraine says it hit the Smolensk Aviation Plant, 28 Dec."
     },
     {
       "id": "houthi-yanbu",
@@ -66,7 +66,7 @@
       "colorLit": "#c1554d",
       "kind": "strike",
       "delay": 3.3,
-      "note": "UKMTO logged two more tankers struck in entries dated 28 Dec; the US says it destroyed an Iranian sea drone suspected of trying to lay mines that day."
+      "note": "UKMTO logged a tanker struck while entering the Strait of Hormuz, 29 Dec; the US says it destroyed a suspected mine-laying sea drone, 28 Dec."
     },
     {
       "id": "israel-lebanon",
@@ -149,7 +149,7 @@
       "kind": "strike",
       "delay": 2.8,
       "endLabel": "ABHA",
-      "note": "UKMTO logged a tanker struck alongside the Jizan oil terminal, 20 Dec; the coalition says it intercepted a Houthi drone, 22 Dec."
+      "note": "UKMTO logged a tanker struck at the Jizan refinery, 29 Dec; the Houthis claim attacks on energy sites in Najran and Jazan the same day."
     },
     {
       "id": "iran-jordan",

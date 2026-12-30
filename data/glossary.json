@@ -1952,6 +1952,18 @@
       "expansion": "Pantsir",
       "definition": "A Russian short-range air-defence system that combines missiles and guns.",
       "category": "weapon"
+    },
+    {
+      "term": "ICBM",
+      "aliases": [
+        "ICBM",
+        "ICBMs",
+        "intercontinental ballistic missile",
+        "intercontinental ballistic missiles"
+      ],
+      "expansion": "Intercontinental ballistic missile",
+      "definition": "A long-range missile that can carry a nuclear warhead between continents.",
+      "category": "weapon"
     }
   ]
 }

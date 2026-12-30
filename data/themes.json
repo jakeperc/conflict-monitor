@@ -1,49 +1,26 @@
 {
   "stories": [
     {
-      "headline": "Russia's spy service threatens Poland and Romania over German missile-tracking radars",
+      "headline": "Reuters reports Iran is sending more arms and cash to Iraq's Kataib Hezbollah",
+      "arc": "iran",
+      "status": "reported",
+      "body": "Three people close to Tehran and a Western diplomat said the supplies include missile and drone parts, meant to keep the group from being disarmed. Prime Minister Ali al-Zaidi has met its leader and ordered a brigade of another Iran-backed group, al-Nujaba, to be broken up."
+    },
+    {
+      "headline": "Google says a hacker stole the code of two Gemini AI models",
+      "status": "reported",
+      "body": "The break-in on 24 and 25 December used an employee's credential to reach a test system. Google says no customer data was accessed and is working with the FBI. It has not said who was responsible."
+    },
+    {
+      "headline": "At least 69 detainees die in a week at a paramilitary prison in Sudan, doctors say",
+      "status": "reported",
+      "body": "The Sudan Doctors Network said the deaths came between 21 and 27 December during an outbreak of diarrhoea at Daqris prison near Nyala, run by the Rapid Support Forces. It called for an independent investigation."
+    },
+    {
+      "headline": "Finland buys anti-drone radar for about 80 million euros after missile incursion",
       "arc": "ukraine",
-      "status": "reported",
-      "body": "The Foreign Intelligence Service said on 28 December that both countries face 'inevitable negative consequences' if they host the radars, and that its first retaliatory strikes in a war with NATO would hit them. Germany is negotiating to place at least four there to detect Russian ballistic missiles, the Financial Times reported this month."
-    },
-    {
-      "headline": "South Korea's parliament widens its naval mission towards the Strait of Hormuz",
-      "arc": "iran",
-      "status": "reported",
-      "body": "Lawmakers voted 215 to 14 on 29 December to let the Cheonghae unit operate south of Oman until the end of 2027, with a patrol aircraft and unmanned mine-countermeasure equipment. Trump had pressed Seoul for months to contribute. A ruling-party lawmaker said it was 'absolutely not a back-door troop deployment'."
-    },
-    {
-      "headline": "Commander of the Yemeni government's Taiz operations is killed",
-      "arc": "iran",
-      "status": "reported",
-      "body": "Yemen's presidency announced the death of Maj. Gen. Hamdi Shukri on 28 December without saying how he died. The Houthis said they had targeted him in a 'precise' operation. Fighting around the besieged city has intensified."
-    },
-    {
-      "headline": "UN warns of wider war as thousands more flee fighting on Sudan's border with Ethiopia",
-      "status": "confirmed",
-      "body": "The UN's migration agency said another 3,550 people fled in two days. Secretary-General António Guterres called for an end to cross-border attacks. Sudan has recalled its ambassador to Ethiopia, which denies backing the paramilitary fighters."
-    },
-    {
-      "headline": "Lithuania charges five over supplies to Russia's military industry",
-      "arc": "ukraine",
-      "status": "reported",
-      "body": "Three Russians and two Lithuanians are in pretrial detention. Investigators say two companies were run as fronts on assignments from Russian intelligence and used intermediary firms in Hong Kong, China, Turkey, Thailand and the UAE."
-    },
-    {
-      "headline": "US emergency oil stocks fall to their lowest on record",
-      "status": "reported",
-      "body": "The Strategic Petroleum Reserve held 255.7 million barrels last week, the least in records going back to 1982, Energy Department data show. Iraq has begun trucking some crude through Syria to avoid the Gulf."
-    },
-    {
-      "headline": "Hezbollah rebuilt with weapons looted from Syrian bases, New York Times finds",
-      "arc": "iran",
-      "status": "reported",
-      "body": "The paper says the group collected heavy weapons after Bashar al-Assad's fall in 2024 and recruited former members of his security forces. Hezbollah's media office called the accounts 'baseless allegations'."
-    },
-    {
-      "headline": "Saddam Haftar takes command of eastern Libya's army from his father",
       "status": "reported"
     }
   ],
-  "since_last_visit_brief": "Britain refused to back the US strike on Cuba; Putin admitted a Russian missile entered Finland; a drone attack killed an Indian sailor in the Gulf."
+  "since_last_visit_brief": "Russian missiles hit Kyiv hours before a truce; the Houthis threatened seven Saudi ports; Kim Jong Un announced two more long-range missile units."
 }

@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "A drone attack killed an Indian seafarer in the Gulf and a Qatari gas carrier was struck in Hormuz; Russian drones killed seven in Ukraine; Cuba has not retaliated."
+      "currentLabel": "Russian ballistic missiles hit Kyiv hours before a truce; the Houthis claimed attacks on Saudi energy sites and a tanker was struck at Jizan."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 75,
-      "currentLabel": "Russia and China took the US strike on Cuba to the UN Security Council; Russia's spy service threatened Poland and Romania over German radars."
+      "currentLabel": "Russia and China condemned the US strike on Cuba at the UN Security Council; neither was reported to have offered Havana military help."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "No test, deployment or change of alert was reported; Iran says its nuclear work continues, and North Korea said this month it has strengthened its nuclear posture."
+      "currentLabel": "Kim Jong Un said two more intercontinental missile units will be ready from January; no launch, deployment or change of alert has been independently confirmed."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Britain cannot support the US strike on Cuba and Italy opposes a military solution; South Korea widened a naval mission near Hormuz; no ally was reported limiting US bases."
+      "currentLabel": "France and Britain criticised the US over Cuba at the UN; Poland accused Moscow of trying to split NATO; no ally was reported limiting US bases."
     }
   ]
 }

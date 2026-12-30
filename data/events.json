@@ -82212,6 +82212,40 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-24-bangladesh-signed-an-agreement-on-24",
+    "event_date": "2026-12-24",
+    "source_time": null,
+    "headline": "Bangladesh signed an agreement on 24 December to buy China's J-10CE fighter jets, its military announced, becoming the third foreign buyer after Pakistan and Uzbekistan.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Defense News",
+        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "china",
+      "bangladesh",
+      "arms-sales"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ],
+    "historical_backfill": true
+  },
+  {
     "id": "2026-12-25-ukmto-said-a-third-party-reported",
     "event_date": "2026-12-25",
     "source_time": null,
@@ -86251,6 +86285,38 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-28-saudi-air-strikes-on-the-houthiheld",
+    "event_date": "2026-12-28",
+    "source_time": null,
+    "headline": "Saudi air strikes on the Houthi-held Red Sea port of Mokha killed at least 35 people on 28 December, the Houthi-run health ministry said. The New York Times could not verify the account but authenticated video of bodies on the shore; the Saudi-led coalition said it was reviewing the paper's questions.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "yemen",
+      "mokha",
+      "saudi",
+      "casualties",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-29-britain-cannot-support-the-us-strike",
     "event_date": "2026-12-29",
     "source_time": null,
@@ -86384,6 +86450,261 @@
     "lenses": [
       "bilateral-us-china",
       "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-29-russia-fired-ballistic-missiles-and-drones",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Russia fired ballistic missiles and drones at Kyiv and other cities early on 30 December, Kyiv time, less than a day before the New Year truce. One person was killed in Brovary and four people were injured, officials said; Kryvyi Rih lost power, trapping 223 miners underground. Kyiv had warned that about 70 missiles were ready.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+        "published_date": "2026-12-29"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/94194",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 4,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "missiles",
+      "kyiv",
+      "energy",
+      "truce"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-polish-prime-minister-donald-tusk-said",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Polish Prime Minister Donald Tusk said on 29 December that investigators had confirmed 'unequivocally' that the drone that crashed in Poland over Christmas was Russian, rejecting Putin's denial. He accused Moscow of trying to divide NATO by apologising to Finland but not to Poland.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
+        "published_date": "2026-12-29"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "gray-zone",
+      "poland",
+      "nato",
+      "airspace"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-29-the-houthis-said-on-29-december",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "The Houthis said on 29 December they attacked energy storage sites in Najran and Jazan, an Aramco pumping station east of Yanbu and Abha airport in Saudi Arabia, and told shipping to leave seven Saudi Red Sea ports at once, warning they would become a 'theatre of military operations'. Saudi authorities did not immediately confirm the attacks.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/un-urges-no-further-cuba-strikes-houthis-say-launched-strikes",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 4,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "houthis",
+      "saudi",
+      "aramco",
+      "ports",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-ukmto-said-a-tanker-was-struck",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "UKMTO said a tanker was struck by an unknown projectile at the Jizan refinery in Saudi Arabia, in an entry dated 29 December; its crew were reported safe. No attacker was named.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-29"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "shipping",
+      "ukmto",
+      "saudi",
+      "jizan"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-the-us-was-widely-criticised-at",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "The US was widely criticised at an emergency UN Security Council meeting on Cuba on 29 December, which ended without formal action. Russia and China condemned the strike, France 'deplored' it and Britain said it could not support it; Colombia and Argentina backed Washington. Ambassador Mike Waltz said Cuba would not be allowed to become 'the Houthis of the Caribbean'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+        "published_date": "2026-12-29"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+        "published_date": "2026-12-29"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+        "published_date": "2026-12-29"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/",
+        "published_date": "2026-12-29"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/us-takes-heat-un-security-council-over-strikes-cuba",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "secondary-flashpoints",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "cuba",
+      "un",
+      "security-council"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion",
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-29-kim-jong-un-said-on-29",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Kim Jong Un said on 29 December that two new missile units with mobile intercontinental ballistic missiles will be combat-ready from January. State media reported the speech; the units have not been independently confirmed. He called the US strike on Cuba a crossed 'red line' but said he keeps 'good feelings' toward Trump.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261230001152315",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "north-korea",
+      "icbm",
+      "nuclear",
+      "posture"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
     ]
   },
   {
@@ -86656,5 +86977,575 @@
     "lenses": [
       "allies-cohesion"
     ]
+  },
+  {
+    "id": "2026-12-29-russian-strikes-on-the-city-of",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Russian strikes on the city of Zaporizhzhia killed at least five people on 29 December, its regional governor said: three in a morning attack and two at a dormitory later in the day.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+        "published_date": "2026-12-29"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "zaporizhzhia",
+      "casualties"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-kyiv-suspended-most-of-its-electric",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Kyiv suspended most of its electric public transport on 29 December because of damage to the power system, and many residents had no electricity for up to 21 hours a day. The energy ministry counted more than 100 targeted Russian attacks on energy sites in a week.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/kyiv-halts-most-electric-public-transport-services-as-russian-strikes-strain-power-supply/",
+        "published_date": "2026-12-29"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "energy",
+      "kyiv",
+      "blackout"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-ukrainian-missiles-reportedly-struck-the-khanskaya",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Ukrainian missiles reportedly struck the Khanskaya military air base in Russia's Adygea region overnight into 30 December, local time, about 300 km from Ukraine's border. The report rests on monitoring channels and video; neither side had confirmed it.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-southern-russian-air-base/",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "deep-strike",
+      "air-base",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-finland-is-buying-an-antidrone-radar",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Finland is buying an anti-drone radar system for about 80 million euros from the Dutch company Robin Radar, its defence minister said on 29 December, six days after its jets shot down a Russian cruise missile.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "finland",
+      "air-defence",
+      "nato"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-29-ukmto-logged-another-tanker-struck-by",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "UKMTO logged another tanker struck by a projectile while entering the Strait of Hormuz and a projectile that exploded beside a tanker 42 nautical miles south of Al Faw, Iraq, both on 29 December. A late report added a tanker hit and set on fire in the strait in an entry dated 28 December. No casualties were reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-29"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "shipping",
+      "ukmto",
+      "hormuz",
+      "iraq"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-iran-warned-south-korea-on-29",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Iran warned South Korea on 29 December that it 'will be held responsible' for widening its naval mission towards the Strait of Hormuz; foreign ministry spokesman Esmaeil Baghaei said the decision violates international law.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "south-korea",
+      "iran",
+      "hormuz",
+      "threat"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-29-iraqs-prime-minister-ali-alzaidi-met",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Iraq's Prime Minister Ali al-Zaidi met the leader of Kataib Hezbollah, the group said on 29 December, reporting 'positive outcomes'. State media the same day published his order to break up a brigade of another Iran-backed group, al-Nujaba, and fold it into government-approved forces.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/un-urges-no-further-cuba-strikes-houthis-say-launched-strikes",
+        "published_date": "2026-12-29"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/iraq-pm-orders-dismantling-iran-backed-brigade",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "iraq",
+      "kataib-hezbollah",
+      "militias"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-iran-has-increased-supplies-of-cash",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Iran has increased supplies of cash and arms, including missile and drone components, to Iraq's Kataib Hezbollah to counter Baghdad's effort to disarm it, Reuters reported on 29 December, citing three people close to Tehran and a Western diplomat. Iraq's government and the group could not be reached for comment.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/iran-boosts-arms-iraqi-ally-facing-government-pressure",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "iraq",
+      "kataib-hezbollah",
+      "arms-smuggling"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-trump-said-on-29-december-that",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Trump said on 29 December that Secretary of State Marco Rubio is having 'extremely good talks' with Cuban figures on a daily basis. Cuba's foreign minister had denied a day earlier that any talks were taking place.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+        "published_date": "2026-12-29"
+      },
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/trump-cuba-talks-strikes/",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/world/cuba-defiant-as-trump-threatens-more-us-attacks-3018114",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-house-democrats-hope-to-vote-as",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "House Democrats hope to vote as early as Tuesday, 5 January on a joint resolution to halt US military action in Cuba, incoming Foreign Affairs chairman Gregory Meeks said on 29 December. He expects a veto, which would take a two-thirds majority to override.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "congress",
+      "war-powers"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-putin-expressed-firm-solidarity-with-cuba",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Putin expressed 'firm solidarity' with Cuba in a call with President Miguel Díaz-Canel, the Kremlin said on 29 December. Its account mentioned no military help.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/29/putin-voices-solidarity-with-cuba-in-call-with-president-diaz-canel-a812637",
+        "published_date": "2026-12-29"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "russia"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-29-trump-was-briefed-in-2025-on",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Trump was briefed in 2025 on Israeli intelligence alleging that Iran had delivered drones to Cuba and that his Mar-a-Lago home was a possible target, Reuters reported on 29 December. US intelligence has not corroborated the deliveries, two sources said.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612309680",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "cuba",
+      "iran",
+      "drones",
+      "intelligence",
+      "disclosure"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-all-eu-members-except-slovakia-backed",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "All EU members except Slovakia backed a statement of concern over the military action against Cuba that did not name the United States. Slovakia refused, saying the text should have called Washington the violator of international law.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/94177",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "eu",
+      "slovakia"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-29-two-loaded-gas-tankers-turned-away",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Two loaded gas tankers turned away from the Florida Straits after the US strike on Cuba, ship-tracking data showed on 29 December, which Reuters called a possible sign of safety concerns. The other route adds about 500 nautical miles to Europe; six gas carriers kept to the usual lane.",
+    "body": "",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/two-lng-tankers-divert-away-from-florida-straits-after-u-s-strikes-on-cuba/",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "markets-risk-transmission",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "shipping",
+      "lng",
+      "cuba",
+      "energy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-china-keeps-expanding-its-nuclear-arsenal",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "China keeps expanding its nuclear arsenal but added few warheads in 2025, the Pentagon said in its annual report, released on 30 December Asian time. It puts the stockpile in the 600s, with slower production than in earlier years, and says the reason is unclear.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "china",
+      "nuclear",
+      "pentagon"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-29-google-said-on-29-december-that",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Google said on 29 December that a hacker stole the code of two of its Gemini AI models on 24 and 25 December by exploiting an employee's credential. It is working with the FBI and has not said who was responsible.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "cyber-infrastructure"
+    ],
+    "tags": [
+      "cyber",
+      "ai",
+      "theft"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-at-least-69-detainees-died-in",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "At least 69 detainees died in a week at a prison run by Sudan's Rapid Support Forces near Nyala during an outbreak of diarrhoea, the Sudan Doctors Network said; it called for an independent investigation.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says",
+        "published_date": "2026-12-29"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "sudan",
+      "rsf",
+      "detention"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
   }
 ]

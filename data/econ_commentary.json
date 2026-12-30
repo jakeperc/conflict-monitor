@@ -23,10 +23,10 @@
     },
     {
       "key": "gold",
-      "title": "Gold: Falls After Havana Strike as Investors Choose Dollars",
+      "title": "Gold: Heads for Worst Year Since 2013 as Dollar Strengthens",
       "color": "danger",
-      "body": "Gold trades at {GOLD}. It fell, not rose, after the US strike on Havana on 28 December: February futures opened at $3,659.70 an ounce and were at $3,598.70 by 9:52 a.m. New York time (Yahoo Finance). The dollar gained the same morning as investors moved into cash rather than havens (24/7 Wall St. via Yahoo Finance). The Federal Reserve raised its rate this month, to a range of 4% to 4.25% (TheStreet via Yahoo Finance). Inference, not a sourced finding: higher rates, which make gold costlier to hold, are outweighing war risk.",
-      "updated_at": "2026-12-28"
+      "body": "Gold is at {GOLD}. It fell more than 1 percent on 29 December and was heading for a fourth monthly decline and its steepest annual loss since 2013, down more than 17 percent in 2026 (Investing.com, via Yahoo Finance). The report credits a stronger dollar, which reached a 22-month high on 29 December, high Treasury yields and expectations of further Federal Reserve rate increases. It does not link the move to the fighting in Ukraine or the Gulf. Investors were waiting for the minutes of the Fed's latest meeting.",
+      "updated_at": "2026-12-29"
     }
   ]
 }

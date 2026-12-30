@@ -146,21 +146,13 @@ const WW3_SERIES = window.__DATA__.ww3_series || [];
 // Peak/floor read the plotted trajectory (current, audited values), not the
 // legacy per-build sparkline, which keeps values later re-scored.
 const WW3_SERIES_VALUES = WW3_SERIES.length ? WW3_SERIES.map(p => p.v) : WW3_HISTORY;
-// Overview sparkline window: the trailing 30 days of WW3_SERIES. When the
-// series has no point exactly on the window's first day, the last real point
-// before it is included at its own date (never moved or invented), so the
-// window can start a few days earlier than 30. WW3_WINDOW_START is the date
-// of the first plotted point.
-const WW3_WINDOW_DAYS = 30;
-const ww3Window = (() => {
-  const s = new Date(NOW.getFullYear(), NOW.getMonth(), NOW.getDate() - WW3_WINDOW_DAYS);
-  const startIso = `${s.getFullYear()}-${String(s.getMonth() + 1).padStart(2, "0")}-${String(s.getDate()).padStart(2, "0")}`;
-  const sorted = WW3_SERIES.filter(p => p && p.d && Number.isFinite(p.v)).slice().sort((a, b) => a.d.localeCompare(b.d));
-  const inWin = sorted.filter(p => p.d >= startIso);
-  const before = sorted.filter(p => p.d < startIso).pop();
-  return before && (!inWin.length || inWin[0].d > startIso) ? [before, ...inWin] : inWin;
+// Overview chart scale: zoomed to 40-70, where the index has stayed, so its moves are readable.
+// It widens in tens if a value ever falls outside, so the line can never leave the chart.
+const WW3_AXIS = (() => {
+  const lo = Math.min(40, Math.floor(Math.min(...WW3_SERIES_VALUES) / 10) * 10);
+  const hi = Math.max(70, Math.ceil(Math.max(...WW3_SERIES_VALUES) / 10) * 10);
+  return Array.from({ length: (hi - lo) / 10 + 1 }, (_, i) => lo + i * 10);
 })();
-const WW3_WINDOW_START = ww3Window.length ? new Date(`${ww3Window[0].d}T00:00:00`) : WAR_START;
 const BRENT_SERIES = window.__DATA__.brent_series || [];
 const GAS_NAT_SERIES = window.__DATA__.gas_nat_series || [];
 const HORMUZ_SERIES = window.__DATA__.hormuz_series || [];
@@ -234,8 +226,10 @@ const M = ({ children, style, ...p }) => (
   <span style={{ fontFamily: SANS, fontVariantNumeric: "tabular-nums", ...style }} {...p}>{children}</span>
 );
 
-const Card = ({ children, style, danger, amber, info, className = "", ...p }) => (
-  <div className={`card ${className}`.trim()} style={{
+// `tone` colours the whole surface (see .card-tone in styles.css). It is how a card shows which
+// arc, actor or severity it belongs to; no card carries a coloured edge.
+const Card = ({ children, style, danger, amber, info, tone, className = "", ...p }) => (
+  <div className={`card ${tone ? "card-tone " : ""}${className}`.trim()} style={tone ? { "--tone": tone, padding: 20, ...style } : {
     // For default cards, leave bg undefined so the .card CSS rule picks up `background: var(--card-bg)`
     // (CSS class rules re-resolve var() on theme change; inline var() refs do not in Chrome).
     background: danger ? alpha(DANGER, .055) : amber ? alpha(AMBER, .05)  : info ? alpha(BLUE, .05)  : undefined,
@@ -497,6 +491,15 @@ function EventSeriesChart({
     return { p, i, x: xy[i][0], y: xy[i][1], clr, labeled: !!p.t, now: !!p.now, hollow: unscored };
   }).filter(Boolean);
 
+  // Daily series put dots closer together than a dot is wide, and their dark outlines then merge
+  // into a black band over the line. Draw only dots that have clear space: today first, then the
+  // start, labelled days, and the rest. Every day stays readable on hover or touch.
+  const dotGap = mini ? 9 : 11;
+  const shownDots = [];
+  dots.map((d) => ({ d, rank: d.now ? 0 : d.i === 0 ? 1 : d.labeled ? 2 : 3 }))
+    .sort((a, b) => a.rank - b.rank || b.d.i - a.d.i)
+    .forEach(({ d }) => { if (shownDots.every((o) => Math.hypot(o.x - d.x, o.y - d.y) >= dotGap)) shownDots.push(d); });
+
   const onMove = (e) => {
     const svg = svgRef.current;
     if (!svg) return;
@@ -545,7 +548,7 @@ function EventSeriesChart({
         ))}
         <path d={areaPath} fill={`url(#${fillId})`} />
         <path d={linePath} fill="none" stroke={color} strokeWidth={mini ? "1.75" : "2.25"} strokeLinejoin="round" strokeLinecap="round" />
-        {dots.map((d) => (
+        {shownDots.map((d) => (
           <g key={d.i}>
             {d.now && (
               <circle cx={d.x} cy={d.y} r={mini ? "6" : "9"} fill="none" stroke={d.clr} strokeWidth="1.5" opacity=".55">
@@ -964,7 +967,7 @@ function CountryBottomSheet({ country, onClose, onNavigate }) {
           {d.chess && (
             <section>
               <Eyebrow mb={6} color={d.chess.color}>Current Move</Eyebrow>
-              <Card style={{ borderLeft: `3px solid ${d.chess.color}`, padding: 14 }}>
+              <Card tone={d.chess.color} style={{ padding: 14 }}>
                 <div style={{ fontSize: 12, color: TEXT_BODY, lineHeight: 1.6 }}>{d.chess.details || d.chess.move}</div>
               </Card>
             </section>
@@ -1413,7 +1416,7 @@ function CountryDrawer({ country, onClose, onNavigate }) {
           {d.chess && (
             <section>
               <Eyebrow mb={8} color={d.chess.color}>Current Move</Eyebrow>
-              <Card style={{ borderLeft:`3px solid ${d.chess.color}`, padding:16 }}>
+              <Card tone={d.chess.color} style={{ padding:16 }}>
                 <Eyebrow mb={4}>Objective</Eyebrow>
                 <div style={{ fontSize:13, color:TEXT_BODY, lineHeight:1.6, marginBottom:12 }}>{d.chess.goal}</div>
                 <Eyebrow mb={4} color={d.chess.color}>Move</Eyebrow>
@@ -2515,36 +2518,31 @@ const AXIS_HELP = {
 function LeadCard({ lead, label, accent, accentText, arc, analysisArc = arc, openCountry, showFull, setShowFull, setTab, openFeed, dominant = false, wide = false, delay = 950 }) {
   const at = accentText || accent; // text-safe accent — use for text/labels; fills/borders use accent
   return (
-    <Card className="choreographed lead-card" style={{ animationDelay:`${delay}ms`, borderLeft:`3px solid ${accent}`, padding:"22px 26px", display:"flex", flexDirection:"column", gridColumn: wide ? "1 / -1" : undefined }}>
-      <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", marginBottom:14, flexWrap:"wrap", gap:8 }}>
-        <div style={{ display:"flex", alignItems:"center", gap:10, flexWrap:"wrap", rowGap:6 }}>
-          <span style={{ width:7, height:7, borderRadius:"50%", background:accent, animation:"ping 1.6s ease infinite", boxShadow:`0 0 0 2px ${alpha(accent, .13)}, 0 0 8px ${alpha(accent, .53)}` }} />
-          <M style={{ fontSize:FS.xs, color:at, letterSpacing:".18em", fontWeight:700, textTransform:"uppercase" }}>{label}</M>
-          {dominant && <span style={{ fontSize:FS.xs, fontWeight:700, letterSpacing:".1em", textTransform:"uppercase", color:at, background:alpha(accent, .12), border:`1px solid ${alpha(accent, .3)}`, padding:"2px 8px", borderRadius:999, lineHeight:1.2 }}>Today's lead</span>}
-          <StoryStatus status={lead.status} />
-        </div>
-        <M style={{ fontSize:11, color:TEXT_DIM, letterSpacing:".06em", fontVariantNumeric:"tabular-nums" }}>{lead.updated_at || "—"}</M>
+    <Card tone={accent} className="choreographed lead-card" style={{ animationDelay:`${delay}ms`, padding:"24px 26px 22px", display:"flex", flexDirection:"column", gridColumn: wide ? "1 / -1" : undefined }}>
+      <div className="lead-card-head">
+        <span className="lead-card-arc" style={{ "--arc-text": at }}>{label}{dominant && <span className="lead-card-dominant">Today's lead</span>}</span>
+        <StoryStatus status={lead.status} />
       </div>
-      <div className="display" style={{ fontSize:22, fontWeight:600, color:TEXT_HI, lineHeight:1.2, letterSpacing:"-.018em", marginBottom:14, fontVariationSettings:"'opsz' 22" }}>
+      <div className="display lead-card-title">
         {lead.title}
       </div>
       {/* bottom_line RETIRED 2026-08-26 (operator decision): it duplicated the summary in an
           editorial register. Collapsed view = plain title + factual summary; depth lives in
           the Read Full Briefing expand (facts/changed/watch) and the Analysis bodies. */}
-      <div className="lead-card-summary" style={{ fontSize:14.5, color:TEXT_HI, lineHeight:1.6, marginBottom:14, fontWeight:450 }}>
+      <div className="lead-card-summary" style={{ fontSize:14.5, color:TEXT_HI, lineHeight:1.6, marginBottom:20, fontWeight:450 }}>
         {linkifyText(lead.summary, openCountry)}
       </div>
-      <button
-        onClick={() => setShowFull(v => !v)}
-        className="pressable tap-ext"
-        style={{
-          background:"none", border:"none", padding:0,
-          color:at, fontSize:12, fontWeight:600, letterSpacing:".04em", cursor:"pointer",
-          display:"inline-flex", alignItems:"center", gap:6,
-          alignSelf:"flex-start", marginTop:"auto",
-        }}
-        aria-expanded={showFull}
-      >{showFull ? "− Hide full briefing" : "+ Read full briefing"}</button>
+      <div className="lead-card-foot">
+        <button
+          onClick={() => setShowFull(v => !v)}
+          className="lead-card-toggle pressable"
+          aria-expanded={showFull}
+        >
+          {showFull ? "Hide full briefing" : "Read full briefing"}
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M3 5l4 4 4-4" /></svg>
+        </button>
+        <M className="lead-card-time">{lead.updated_at || "—"}</M>
+      </div>
       {showFull && (
         <div style={{ marginTop:14, paddingTop:14, borderTop:`1px solid ${BORDER}` }}>
           {Array.isArray(lead.lenses) && lead.lenses.length > 0 && (() => {
@@ -2701,22 +2699,15 @@ function TrackRecordCard({ setTab }) {
   return (
     <RevealOnView delay={60}>
       <Card style={{ padding:"18px 20px" }}>
-        <div style={{ display:"flex", alignItems:"baseline", gap:10, marginBottom:6, flexWrap:"wrap" }}>
-          <Eyebrow mb={0} color={BLUE}>Track Record · Scored Forecasts</Eyebrow>
-        </div>
-        <div style={{ fontSize:13, color:TEXT_MID, lineHeight:1.5, marginBottom:14, maxWidth:640 }}>
+        <div className="display" style={{ fontSize:20, fontWeight:600, color:TEXT_HI, letterSpacing:"-.018em", lineHeight:1.25, marginBottom:6 }}>Track record of scored forecasts</div>
+        <div style={{ fontSize:14, color:TEXT_BODY, lineHeight:1.5, marginBottom:24, maxWidth:640 }}>
           Unlike the index above, these are dated yes-or-no predictions, each scored against what actually happened.
         </div>
         <TrackRecordScores cal={cal} compact />
         <button
           onClick={() => setTab && setTab("outlook")}
-          className="pressable tap-ext"
-          style={{
-            marginTop:14, background:"none", border:"none", padding:0,
-            color:BLUE, fontSize:12, fontWeight:600, letterSpacing:".04em", cursor:"pointer",
-            display:"inline-flex", alignItems:"center", gap:6,
-          }}
-        >See every resolved forecast →</button>
+          className="track-all pressable"
+        >See every resolved forecast</button>
       </Card>
     </RevealOnView>
   );
@@ -2891,6 +2882,25 @@ const WEEK_EVENTS = !WEEK_START ? [] : (window.__DATA__.events || [])
     || (Number(b.timeline_visibility) - Number(a.timeline_visibility))
     || b.event_date.localeCompare(a.event_date))
   .slice(0, WEEK_MAX);
+// The month's biggest events: the 30 days ending on the board's date. Every event rated 4 or 5 is
+// eligible; below that, only each day's top one, because dozens tie at 3 and the last few days
+// would otherwise fill the list. Ties go to the event more outlets carried, then the newest.
+const MONTH_MAX = 15;
+const MONTH_START = (() => {
+  const d = new Date(`${WEEK_END}T00:00:00Z`);
+  if (isNaN(d)) return "";
+  d.setUTCDate(d.getUTCDate() - 29);
+  return d.toISOString().slice(0, 10);
+})();
+const outletCount = (e) => new Set((e.sources || []).map(x => x.name)).size;
+const MONTH_EVENTS = !MONTH_START ? [] : (window.__DATA__.events || [])
+  .filter(e => e.event_date >= MONTH_START && e.event_date <= WEEK_END && !e.is_chapter_divider)
+  .sort((a, b) => (b.severity - a.severity)
+    || (Number(b.timeline_visibility) - Number(a.timeline_visibility))
+    || (outletCount(b) - outletCount(a))
+    || b.event_date.localeCompare(a.event_date))
+  .filter((e, i, all) => e.severity >= 4 || all.findIndex(x => x.event_date === e.event_date) === i)
+  .slice(0, MONTH_MAX);
 const THEATER_ACCENT = { "iran-hormuz": IRAN, "russia-ukraine-war": UKRAINE_WAR, "us-brics-rivalry": BRICS };
 const shortDay = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", { month:"short", day:"numeric", timeZone:"UTC" });
 
@@ -2968,7 +2978,11 @@ function FrontPage({ stories, cards, openCountry, setTab, openFeed }) {
   // Cards sit in pairs. Opening a briefing gives both cards of its row the full width, so a long
   // briefing is readable and leaves no empty column beside it.
   const rowOpen = (i) => [i, i ^ 1].some(j => cards[j] && full[cards[j].id]);
-  const weekly = span === "week";
+  // The two ranked spans; "today" is the hand-written brief list and has no entry.
+  const ranked = {
+    week:  { events: WEEK_EVENTS,  title: "Biggest events this week",         start: WEEK_START,  tie: "", empty: "No events logged in the last seven days." },
+    month: { events: MONTH_EVENTS, title: "Biggest events, last 30 days", start: MONTH_START, tie: " Below a rating of 4, only the top event of each day is listed, so the list covers the whole month. Ties go to the event more outlets carried, then the newest.", empty: "No events logged in the last 30 days." },
+  }[span];
   return (
     <div style={{ display:"flex", flexDirection:"column", gap:18 }}>
       <div className="lead-cards-compact" style={{ display:"grid", gridTemplateColumns:"repeat(2, minmax(0, 1fr))", gap:14 }}>
@@ -2987,35 +3001,23 @@ function FrontPage({ stories, cards, openCountry, setTab, openFeed }) {
         ))}
       </div>
 
-      {(briefs.length > 0 || WEEK_EVENTS.length > 0) && (
+      {(briefs.length > 0 || MONTH_EVENTS.length > 0) && (
         <RevealOnView delay={80}>
         <Card style={{ padding:"18px 20px 8px" }}>
           <div style={{ display:"flex", alignItems:"center", gap:10, flexWrap:"wrap", marginBottom:6 }}>
-            <Eyebrow mb={0} color={AMBER}>{weekly ? "Biggest events this week" : "Also today"}</Eyebrow>
-            {weekly && <InfoTip>{`The ${WEEK_EVENTS.length} highest-rated events dated ${shortDay(WEEK_START)} to ${shortDay(WEEK_END)}, ranked by the severity the board gave each one when it was logged. That rating is an editorial judgement.`}</InfoTip>}
-            <div role="group" aria-label="Time span" style={{ marginLeft:"auto", display:"flex", gap:6 }}>
-              {[["today", "Today"], ["week", "Weekly"]].map(([k, name]) => (
-                <button
-                  key={k}
-                  onClick={() => setSpan(k)}
-                  aria-pressed={span === k}
-                  className="pressable tap-ext"
-                  style={{
-                    fontSize:12, fontWeight:600, letterSpacing:".04em", cursor:"pointer",
-                    color: span === k ? AMBER : TEXT_BODY,
-                    background: span === k ? alpha(AMBER, .12) : RAISE_1,
-                    border:`1px solid ${span === k ? alpha(AMBER, .4) : BORDER}`,
-                    borderRadius:999, padding:"6px 14px",
-                  }}
-                >{name}</button>
+            <div className="display" style={{ fontSize:20, fontWeight:600, color:TEXT_HI, letterSpacing:"-.018em", lineHeight:1.25 }}>{ranked ? ranked.title : "Also today"}</div>
+            {ranked && <InfoTip>{`The ${ranked.events.length} highest-rated events dated ${shortDay(ranked.start)} to ${shortDay(WEEK_END)}, ranked by the severity the board gave each one when it was logged. That rating is an editorial judgement.${ranked.tie}`}</InfoTip>}
+            <div role="group" aria-label="Time span" className="span-seg">
+              {[["today", "Today"], ["week", "Weekly"], ["month", "Monthly"]].map(([k, name]) => (
+                <button key={k} onClick={() => setSpan(k)} aria-pressed={span === k}>{name}</button>
               ))}
             </div>
           </div>
-          {weekly
-            ? WEEK_EVENTS.map((ev, i) => <WeekRow key={ev.id} ev={ev} first={i === 0} openCountry={openCountry} />)
+          {ranked
+            ? ranked.events.map((ev, i) => <WeekRow key={ev.id} ev={ev} first={i === 0} openCountry={openCountry} />)
             : briefs.map((s, i) => <TodayRow key={s.headline} s={s} first={i === 0} openCountry={openCountry} />)}
-          {(weekly ? WEEK_EVENTS : briefs).length === 0 && (
-            <div style={{ fontSize:13, color:TEXT_MID, padding:"11px 0" }}>{weekly ? "No events logged in the last seven days." : "Nothing beyond the cards above today."}</div>
+          {(ranked ? ranked.events : briefs).length === 0 && (
+            <div style={{ fontSize:13, color:TEXT_MID, padding:"11px 0" }}>{ranked ? ranked.empty : "Nothing beyond the cards above today."}</div>
           )}
         </Card>
         </RevealOnView>
@@ -3081,7 +3083,7 @@ function OverviewTab({ mkt, gas, ww3, openCountry, setTab, openFeed }) {
 
   return (
     <div style={{ display:"flex", flexDirection:"column", gap:18 }}>
-      {/* The news first: four cards, then "Also today" with its weekly tab. */}
+      {/* The news first: four cards, then "Also today" with its weekly and monthly tabs. */}
       <FrontPage stories={STORIES} cards={leadCards} openCountry={openCountry} setTab={setTab} openFeed={openFeed} />
 
       {/* Escalation Index — WW3 trajectory chart; secondary KPIs sit underneath */}
@@ -3144,30 +3146,25 @@ function OverviewTab({ mkt, gas, ww3, openCountry, setTab, openFeed }) {
               </span>
             </div>
           </div>
-          {/* 30-day sparkline — the recent trend only. The full annotated
-              trajectory since Feb 28 lives on the Globe's replay timeline. */}
-          <div style={{ display:"flex", justifyContent:"space-between", alignItems:"baseline", gap:10, fontSize:11, color:TEXT_DIM, fontFamily:SANS, marginBottom:2 }}>
-            <span style={{ letterSpacing:".08em", textTransform:"uppercase", fontWeight:600 }}>Last 30 days</span>
-            <span style={{ fontVariantNumeric:"tabular-nums" }}>since {WW3_WINDOW_START.toLocaleDateString("en-US", { month:"short", day:"numeric" })}</span>
-          </div>
-          <div style={{ position:"relative" }}>
+          {/* Full trajectory since the first day of Epic Fury (Feb 28). Drag or hover for any day;
+              the Globe replays the same series on the map. */}
+          <div style={{ position:"relative", marginTop:6 }}>
             <EventSeriesChart
-              series={ww3Window}
-              start={WW3_WINDOW_START}
-              variant="mini"
+              series={WW3_SERIES}
               color={ww3Color}
-              height={56}
-              unit=""
+              height={isMobileOv ? 190 : 220}
+              yMin={WW3_AXIS[0]} yMax={WW3_AXIS[WW3_AXIS.length - 1]}
+              gridYs={WW3_AXIS}
               format={(v) => `${Math.round(v)}`}
             />
           </div>
           <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", gap:10, flexWrap:"wrap", fontSize:11, color:TEXT_DIM, marginTop:6, lineHeight:1.4, fontFamily:SANS }}>
-            <span>Day {conflictDay} · Operation Epic Fury</span>
+            <span>Operation Epic Fury, day {conflictDay}</span>
             <button
               onClick={() => setTab && setTab("globe")}
               className="pressable tap-ext"
               style={{ background:"none", border:"none", padding:0, color:BLUE, fontSize:12, fontWeight:600, letterSpacing:".02em", cursor:"pointer", fontFamily:SANS }}
-            >Full trajectory since Feb 28 on the Globe →</button>
+            >Replay it on the Globe</button>
           </div>
         </div>
         {/* Secondary KPIs: Hormuz / Brent / US Gas / US Diesel / Cincinnati */}
@@ -3218,7 +3215,7 @@ function OverviewTab({ mkt, gas, ww3, openCountry, setTab, openFeed }) {
                 live={gas?.national != null ? { v: gas.national, label: gasAgeLabel(gas, "national") || "live" } : null} />
             </div>}
             footer={gas?.national != null
-              ? (<><span style={{ color:AMBER, fontWeight:600 }}>+{(((gas.national-3.42)/3.42)*100).toFixed(0)}%</span> <span style={{ color:TEXT_DIM }}>since Feb 28{gasAgeLabel(gas, "national") ? ` · ${gasAgeLabel(gas, "national")}` : ""}</span></>)
+              ? (<><span style={{ color: gas.national >= 3.42 ? AMBER : GREEN, fontWeight:600 }}>{gas.national >= 3.42 ? "+" : ""}{(((gas.national-3.42)/3.42)*100).toFixed(0)}%</span> <span style={{ color:TEXT_DIM }}>since Feb 28{gasAgeLabel(gas, "national") ? ` · ${gasAgeLabel(gas, "national")}` : ""}</span></>)
               : (<span style={{ color:TEXT_DIM }}>awaiting AAA…</span>)}
             small
             border
@@ -3861,7 +3858,7 @@ function GasTab({ gas }) {
           {natLoaded ? `$${gas.national.toFixed(3)}` : <PriceSkeleton w={180} h={70} radius={8} />}
         </div>
         <div style={{ fontSize:14, color:DANGER, marginTop:14, fontWeight:500, fontVariantNumeric:"tabular-nums" }}>
-          {natLoaded ? `↑ +${increase}% since Feb 28 baseline ($3.42)` : "Loading AAA data…"}
+          {natLoaded ? `${increase >= 0 ? "↑ +" : "↓ "}${increase}% since Feb 28 baseline ($3.42)` : "Loading AAA data…"}
         </div>
         <div style={{ fontSize:12, color:TEXT_DIM, marginTop:10 }}>Source: AAA{natLoaded ? ` · ${gasAgeLabel(gas, "national")}` : ""}</div>
       </Card>
@@ -3978,7 +3975,7 @@ function MarketsTab({ mkt }) {
         })}
       </div>
       {ECON_COMMENTARY.map(c => (
-        <Card key={c.key || c.title} style={{ borderLeft:`3px solid ${ECON_COLOR[c.color] || BLUE}` }}>
+        <Card key={c.key || c.title} tone={ECON_COLOR[c.color] || BLUE}>
           <div style={{ display:"flex", alignItems:"center", justifyContent:"space-between", gap:10, marginBottom:10, flexWrap:"wrap" }}>
             <div style={{ fontSize:16, fontWeight:600, color:ECON_COLOR[c.color] || TEXT_HI, letterSpacing:"-.005em" }}>{c.title}</div>
             <div style={{ display:"flex", alignItems:"center", gap:4, flexShrink:0 }}>
@@ -5038,8 +5035,10 @@ function TimelineList({ severities, country, arcs, statuses, openCountry, priorV
     }, duration);
   }, [revealState.revealing, revealState.pending, revealState.completed, filtered, reduce]);
 
-  // Scroll-based progress rail (right side). rAF-coalesced + direct DOM write
+  // Scroll progress rail (right side), pinned to the screen. rAF-coalesced + direct DOM write
   // so we don't trigger a React re-render of the entire timeline per scroll frame.
+  // Progress counts events, not pixels: off-screen rows are only estimated in height
+  // (content-visibility), so a pixel total changes while scrolling and the bar would jump.
   const railRef = useRef(null);
   const fillRef = useRef(null);
   useEffect(() => {
@@ -5049,12 +5048,25 @@ function TimelineList({ severities, country, arcs, statuses, openCountry, priorV
       const el = railRef.current;
       const fill = fillRef.current;
       if (!el || !fill) return;
-      const r = el.getBoundingClientRect();
-      const vh = window.innerHeight || 800;
-      const total = r.height - vh * 0.5;
-      const passed = -r.top + vh * 0.25;
-      const p = Math.max(0, Math.min(1, total > 0 ? passed / total : 0));
-      fill.style.height = Math.max(2, p * 100) + "%";
+      const rows = el.querySelectorAll(".tl-event-row");
+      const n = rows.length;
+      if (!n) { fill.style.clipPath = "inset(0 0 100% 0)"; return; }
+      // Position of a screen height in the list, as "events passed" (3.5 = halfway through the 4th).
+      const at = (y) => {
+        let lo = 0, hi = n;
+        while (lo < hi) {
+          const mid = (lo + hi) >> 1;
+          if (rows[mid].getBoundingClientRect().bottom <= y) lo = mid + 1; else hi = mid;
+        }
+        if (lo >= n) return n;
+        const b = rows[lo].getBoundingClientRect();
+        return lo + Math.max(0, Math.min(1, (y - b.top) / Math.max(1, b.height)));
+      };
+      const track = fill.parentElement.getBoundingClientRect();
+      const above = at(track.top), below = n - at(track.bottom);
+      // 0 with nothing scrolled past, 1 with nothing left below.
+      const p = above + below > 0 ? above / (above + below) : 1;
+      fill.style.clipPath = `inset(0 0 ${((1 - p) * 100).toFixed(2)}% 0 round 2px)`;
     }
     function onScroll() {
       if (rafId) return;
@@ -5068,7 +5080,7 @@ function TimelineList({ severities, country, arcs, statuses, openCountry, priorV
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
     };
-  }, [filtered.length]);
+  }, [renderItems.length]);
 
   // Group visible events by month. Chapter headers render once per date — guard
   // against the prior bug where a chapter was inserted before EVERY event sharing
@@ -5098,14 +5110,9 @@ function TimelineList({ severities, country, arcs, statuses, openCountry, priorV
       <div className="tl-spine" style={{ position:"absolute", left:108, top:6, bottom:6, width:1, background:`linear-gradient(180deg, ${alpha(DANGER, .40)} 0%, ${alpha(AMBER, .33)} 35%, ${BORDER} 90%)` }} />
 
       {/* Progress rail (right side) */}
-      <div aria-hidden="true" style={{ position:"absolute", right:0, top:6, bottom:6, width:3, borderRadius:3, background:RAISE_1, overflow:"hidden" }}>
-        <div ref={fillRef} style={{ position:"absolute", left:0, right:0, top:0, height:"2%", background:`linear-gradient(180deg, ${DANGER} 0%, ${AMBER} 60%, ${GREEN} 100%)`, borderRadius:3 }} />
-        {/* Severity dot ticks */}
-        {renderItems.slice(0, 60).map((ev, i) => {
-          const top = (i / Math.max(1, renderItems.length - 1)) * 100;
-          return <span key={i} style={{ position:"absolute", right:-2, top:`${top}%`, width:7, height:1.5, background:sevColor(ev.sev), opacity:.7, borderRadius:1 }} />;
-        })}
-      </div>
+      {filtered.length > 0 && (
+        <div aria-hidden="true" className="tl-progress"><div><div ref={fillRef} /></div></div>
+      )}
 
       {filtered.length === 0 && (
         <div style={{ padding:"32px 22px", textAlign:"center", fontSize:13, color:TEXT_MID }}>No events match the current filters.</div>
@@ -5149,8 +5156,7 @@ function TimelineList({ severities, country, arcs, statuses, openCountry, priorV
           const ch = TIMELINE_CHAPTERS[item.ev.isoDate];
           const col = sevColor(item.ev.sev);
           return (
-            <div key={item.key} className="tl-chapter" style={{ position:"relative", margin:"24px 0 16px", padding:"18px 22px 18px 122px", borderRadius:14, overflow:"hidden", background:`linear-gradient(115deg, ${alpha(col, .13)} 0%, transparent 60%), conic-gradient(from 200deg at 0% 50%, ${alpha(col, .10)}, transparent 120deg)`, border:`1px solid ${alpha(col, .23)}` }}>
-              <div style={{ position:"absolute", left:0, top:0, bottom:0, width:4, background:`linear-gradient(180deg, ${col}, ${alpha(col, .33)})` }} />
+            <div key={item.key} className="tl-chapter" style={{ position:"relative", margin:"24px 0 16px", padding:"18px 22px 18px 122px", borderRadius:14, overflow:"hidden", background:`color-mix(in oklab, ${col} 10%, ${SURFACE})` }}>
               <div style={{ display:"flex", alignItems:"baseline", gap:14, flexWrap:"wrap" }}>
                 <M style={{ fontSize:11, color:col, letterSpacing:".22em", fontWeight:700, textTransform:"uppercase" }}>{ch.label}</M>
                 <M style={{ fontSize:11, color:TEXT_DIM, letterSpacing:".06em", fontVariantNumeric:"tabular-nums" }}>{item.ev.date}, {String(item.ev.isoDate || "").slice(0, 4)}</M>
@@ -5279,107 +5285,83 @@ function FeedTab({ news, wires, openCountry, initialView, initialCountry, initia
 
   const sources = Array.from(new Set(news.map(n => (n.s || "").toUpperCase()))).filter(Boolean).sort();
   const SEV_OPTIONS = ["extreme","critical","high"];
+  const [showFilters, setShowFilters] = useState(false);
   const toggleSev = s => setSeverities(prev => prev.includes(s) ? prev.filter(x => x !== s) : [...prev, s]);
+
+  const SEV_TONE = { extreme:DANGER, critical:CRITICAL, high:AMBER };
+  const groups = [
+    { name:"Arc",    opts:ARC_FILTERS,    on:arcs,     toggle:toggleArc },
+    { name:"Status", opts:STATUS_FILTERS, on:statuses, toggle:toggleStatus },
+    ...(view === "timeline" ? [{ name:"Severity", opts:SEV_OPTIONS.map(k => ({ key:k, label:k[0].toUpperCase() + k.slice(1), color:SEV_TONE[k] })), on:severities, toggle:toggleSev }] : []),
+  ];
+  // Every filter narrowing the current view, each with its own off switch.
+  const active = groups.flatMap(g => g.opts.filter(o => g.on.includes(o.key)).map(o => ({ key:`${g.name}-${o.key}`, label:o.label, color:o.color, off:() => g.toggle(o.key) })))
+    .concat(view === "news" && source !== "ALL" ? [{ key:"source", label:source, color:BLUE, off:() => setSource("ALL") }] : [])
+    .concat(view === "timeline" && country ? [{ key:"country", label:country, color:DANGER, off:() => setCountry(null) }] : []);
 
   return (
     <div style={{ display:"flex", flexDirection:"column", gap:16 }}>
-      <Card style={{ padding:14 }}>
-        <div style={{ display:"flex", alignItems:"center", gap:10, marginBottom:12, flexWrap:"wrap" }}>
-          <FilterChip active={view === "news"}     onClick={() => setView("news")}     color={BLUE}>News (24h) · {newsCountForSeverity(WW3_PCT)}</FilterChip>
-          <FilterChip active={view === "timeline"} onClick={() => setView("timeline")} color={BLUE}>Full Timeline</FilterChip>
-          <span className="feed-filter-divider" style={{ width:1, height:18, background:BORDER, margin:"0 4px" }} />
-          {/* display:contents keeps the desktop single flow; on phones each group becomes one
-              horizontally scrollable row (styles.css .feed-filter-group). */}
-          <div className="feed-filter-group" style={{ display:"contents" }}>
-            <span style={{ fontSize:FS.xs, color:TEXT_DIM, letterSpacing:".1em", textTransform:"uppercase", fontWeight:600, marginRight:2 }}>Arc</span>
-            {ARC_FILTERS.map(a => (
-              <FilterChip key={a.key} active={arcs.includes(a.key)} onClick={() => toggleArc(a.key)} color={a.color}>{a.label}</FilterChip>
-            ))}
-            {arcs.length > 0 && (
-              <button onClick={() => setArcs([])} style={{ background:"none", border:"none", color:TEXT_MID, fontSize:11, cursor:"pointer", marginLeft:4 }}>clear</button>
-            )}
+      <div className="ff">
+        <div className="ff-bar">
+          <div role="group" aria-label="Feed view" className="span-seg ff-view">
+            <button onClick={() => setView("news")} aria-pressed={view === "news"}>News (24h) <span className="ff-n">{newsCountForSeverity(WW3_PCT)}</span></button>
+            <button onClick={() => setView("timeline")} aria-pressed={view === "timeline"}>Full timeline</button>
           </div>
-          <span className="feed-filter-divider" style={{ width:1, height:18, background:BORDER, margin:"0 4px" }} />
-          <div className="feed-filter-group" style={{ display:"contents" }}>
-            <span style={{ fontSize:FS.xs, color:TEXT_DIM, letterSpacing:".1em", textTransform:"uppercase", fontWeight:600, marginRight:2 }}>Status</span>
-            {STATUS_FILTERS.map(sf => (
-              <FilterChip key={sf.key} active={statuses.includes(sf.key)} onClick={() => toggleStatus(sf.key)} color={sf.color}>{sf.label}</FilterChip>
-            ))}
-            {statuses.length > 0 && (
-              <button onClick={() => setStatuses([])} style={{ background:"none", border:"none", color:TEXT_MID, fontSize:11, cursor:"pointer", marginLeft:4 }}>clear</button>
-            )}
-          </div>
-          <div style={{ flex:1 }} />
-          {country && (
-            <button
-              onClick={() => setCountry(null)}
-              className="filter-chip"
-              style={{
-                fontFamily:SANS, fontSize:11, fontWeight:600, letterSpacing:".06em",
-                color:"#fff", background:DANGER, border:`1px solid ${DANGER}`,
-                padding:"5px 11px", borderRadius:999, cursor:"pointer", textTransform:"uppercase",
-              }}
-            >Country: {country} ×</button>
-          )}
+          <button className="ff-toggle" aria-expanded={showFilters} aria-controls="feed-filters" onClick={() => setShowFilters(v => !v)}>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" aria-hidden="true"><path d="M2 4.5h12M4.5 8h7M7 11.5h2" /></svg>
+            Filter{active.length > 0 && <span className="ff-count">{active.length}</span>}
+          </button>
         </div>
 
         {view === "news" && (
-          <div style={{ display:"flex", flexDirection:"column", gap:10 }}>
-            <div style={{ display:"flex", alignItems:"center", gap:10, flexWrap:"wrap" }}>
-              <input
-                type="search"
-                value={query}
-                onChange={e => setQuery(e.target.value)}
-                placeholder="Search headlines or sources…"
-                style={{
-                  flex:1, minWidth:180,
-                  fontFamily:SANS, fontSize:13,
-                  color:TEXT_HI, background:RAISE_1,
-                  border:`1px solid ${BORDER}`, borderRadius:8,
-                  padding:"8px 12px", outline:"none",
-                }}
-              />
-              <select
-                value={source}
-                onChange={e => setSource(e.target.value)}
-                style={{
-                  fontFamily:SANS, fontSize:12, fontWeight:600, letterSpacing:".04em",
-                  color:TEXT_BODY, background:RAISE_1,
-                  border:`1px solid ${BORDER}`, borderRadius:8,
-                  padding:"7px 10px", cursor:"pointer", outline:"none",
-                }}
-              >
-                <option value="ALL">All sources</option>
-                {sources.map(s => <option key={s} value={s}>{s}</option>)}
-              </select>
-            </div>
-          </div>
+          <input
+            type="search" className="ff-field" value={query} onChange={e => setQuery(e.target.value)}
+            placeholder="Search headlines or sources…" aria-label="Search headlines or sources"
+          />
         )}
 
-        {view === "timeline" && (
-          <div className="feed-filter-group" style={{ display:"flex", alignItems:"center", gap:8, flexWrap:"wrap" }}>
-            <span style={{ fontSize:FS.xs, color:TEXT_DIM, letterSpacing:".1em", textTransform:"uppercase", fontWeight:600, marginRight:4 }}>Severity</span>
-            {SEV_OPTIONS.map(s => (
-              <FilterChip
-                key={s}
-                active={severities.includes(s)}
-                onClick={() => toggleSev(s)}
-                color={({ extreme:DANGER, critical:CRITICAL, high:AMBER })[s]}
-              >{s}</FilterChip>
+        {showFilters && (
+          <div id="feed-filters" className="ff-panel">
+            {groups.map(g => (
+              <div key={g.name} role="group" aria-label={g.name}>
+                <div className="ff-name">{g.name}</div>
+                <div className="ff-opts">
+                  {g.opts.map(o => (
+                    <button key={o.key} aria-pressed={g.on.includes(o.key)} onClick={() => g.toggle(o.key)} style={{ "--opt": o.color }}>{o.label}</button>
+                  ))}
+                </div>
+              </div>
             ))}
-            {severities.length > 0 && (
-              <button onClick={() => setSeverities([])} style={{ background:"none", border:"none", color:TEXT_MID, fontSize:11, cursor:"pointer", marginLeft:6 }}>clear</button>
+            {view === "news" && (
+              <div>
+                <div className="ff-name">Source</div>
+                <select className="ff-field" value={source} onChange={e => setSource(e.target.value)} aria-label="Source">
+                  <option value="ALL">All sources</option>
+                  {sources.map(s => <option key={s} value={s}>{s}</option>)}
+                </select>
+              </div>
             )}
           </div>
         )}
-      </Card>
+
+        {/* With the panel closed, what is filtered stays in view and comes off with one tap. */}
+        {active.length > 0 && (!showFilters || country) && (
+          <div className="ff-active">
+            {active.map(a => (
+              <button key={a.key} onClick={a.off} aria-label={`Remove filter: ${a.label}`} style={{ "--opt": a.color }}>{a.label}<span aria-hidden="true">×</span></button>
+            ))}
+            {active.length > 1 && <button className="ff-clear" onClick={() => active.forEach(a => a.off())}>Clear all</button>}
+          </div>
+        )}
+      </div>
 
       {view === "news" && <LiveWiresCard wires={wires} />}
       {view === "news" && <NewsList news={news} query={query} source={source} arcs={arcs} statuses={statuses} openCountry={openCountry} />}
       {view === "timeline" && (
         <Card style={{ padding:"18px 22px" }}>
-          <div style={{ fontSize:11, color:TEXT_DIM, letterSpacing:".12em", fontWeight:600, textTransform:"uppercase", marginBottom:14 }}>
-            Conflict Timeline · Feb 28 – Present · Most Recent First
+          <div className="feed-title">
+            <span className="display">Conflict timeline</span>
+            <span>Feb 28 to present, most recent first</span>
           </div>
           <TimelineList severities={severities} country={country} arcs={arcs} statuses={statuses} openCountry={openCountry} priorVisit={priorVisit} />
         </Card>
@@ -5403,7 +5385,8 @@ function RiskList({ openCountry, sortBy }) {
           <Card
             key={c.name}
             className="card-hover"
-            style={{ padding:18, cursor: clickable ? "pointer" : "default", borderLeft:`3px solid ${alignCol}` }}
+            tone={alignCol}
+            style={{ padding:18, cursor: clickable ? "pointer" : "default" }}
             onClick={clickable ? () => openCountry && openCountry(c.name) : undefined}
           >
             <div style={{ display:"flex", alignItems:"center", gap:16, marginBottom:12 }}>
@@ -5459,7 +5442,8 @@ function ActorsTab({ openCountry }) {
             <Card
               key={p.name}
               className="card-hover"
-              style={{ borderLeft:`3px solid ${p.color}`, cursor: clickable ? "pointer" : "default", padding:"18px 20px" }}
+              tone={p.color}
+              style={{ cursor: clickable ? "pointer" : "default", padding:"18px 20px" }}
               onClick={clickable ? () => openCountry && openCountry(key) : undefined}
             >
               {/* Wraps the day / as-of / stale block under the name when both don't fit (phones),
@@ -5511,7 +5495,8 @@ function ActorsTab({ openCountry }) {
             <Card
               key={t.name}
               className="card-hover"
-              style={{ borderLeft:`3px solid ${t.color}`, cursor: clickable ? "pointer" : "default", padding:"18px 20px" }}
+              tone={t.color}
+              style={{ cursor: clickable ? "pointer" : "default", padding:"18px 20px" }}
               onClick={clickable ? () => openCountry && openCountry(t.name) : undefined}
             >
               <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", gap:12, marginBottom:16 }}>
@@ -5649,7 +5634,7 @@ function AICard({ c }) {
   // Fallback: a card with no summary keeps the old always-on body.
   const showBody = expanded || !hasSummary;
   return (
-    <Card style={{ borderLeft:`3px solid ${c.color}` }}>
+    <Card tone={c.color}>
       <div style={{ display:"flex", alignItems:"center", gap:10, marginBottom:8, flexWrap:"wrap" }}>
         <span style={{ fontSize:18 }}>{c.icon}</span>
         <M style={{ fontSize:FS.xs, color:c.color, letterSpacing:".14em", fontWeight:600, textTransform:"uppercase" }}>{c.lens}</M>
@@ -5788,47 +5773,50 @@ function TrackRecordScores({ cal, compact = false }) {
     { k:"lifetime", label:"Whole life",   v:cal.brier_lifetime, tip:"Each forecast scored on every probability it carried, weighted by the number of days each one stood." },
     { k:"settled",  label:"Final call",   v:cal.brier,          tip:"Each forecast scored on the last probability published before it resolved. Updates made close to the deadline are easier, so this is the most flattering of the three." },
   ];
-  const big = compact ? 24 : 30;
+  const rows = scores.concat(cal.brier_baseline == null ? [] : [{ k:"base", label:"Base-rate guess", v:cal.brier_baseline, base:true }]);
+  const top = Math.max(0.01, ...rows.map(x => x.v || 0));
   return (
-    <div style={{ display:"flex", flexDirection:"column", gap: compact ? 12 : 16 }}>
-      <div style={{ display:"flex", gap: compact ? 22 : 30, flexWrap:"wrap" }}>
+    <div className={`track${compact ? " track-compact" : ""}`}>
+      <div className="track-calls">
+        {hitPct != null && (
+          <div>
+            <div className="track-line">
+              <M className="display track-big">{hitPct}%</M>
+              <span className="track-cap">final call on the right side of 50%
+                <InfoTip>{hits} of {scored.length}. A forecast counts as right when its final probability was 50% or more and the event happened, or under 50% and it did not.{naivePct != null && <> Always answering "{naiveWord}" would have scored {naivePct}%, so this figure says little on its own; the Brier scores beside it are the real test.</>}</InfoTip>
+              </span>
+            </div>
+            <div className="track-meter" aria-hidden="true">
+              <div style={{ width:`${hitPct}%` }} />
+              {naivePct != null && <i style={{ left:`${naivePct}%` }} />}
+            </div>
+            {naivePct != null && <div className="track-naive"><span style={{ marginLeft:`${naivePct}%` }}>always "{naiveWord}": {naivePct}%</span></div>}
+          </div>
+        )}
         <div>
-          <M className="display" style={{ fontSize:big, fontWeight:600, color:TEXT_HI, letterSpacing:"-.025em", lineHeight:1 }}>{cal.total_resolved}</M>
-          <div style={{ fontSize:11, color:TEXT_DIM, marginTop:5 }}>forecasts resolved</div>
+          <div className="track-line">
+            <M className="display track-big">{cal.total_resolved}</M>
+            <span className="track-cap">forecasts resolved</span>
+          </div>
           {cal.unconfirmed_count > 0 && (
-            <div title="These closed without the confirmation their question required, and with no evidence they did not happen. They are not counted in any score." style={{ fontSize:11, color:TEXT_DIM, marginTop:3 }}>
+            <div className="track-note" title="These closed without the confirmation their question required, and with no evidence they did not happen. They are not counted in any score.">
               + {cal.unconfirmed_count} could not be confirmed, not scored
             </div>
           )}
         </div>
-        {hitPct != null && (
-          <div>
-            <M className="display" style={{ fontSize:big, fontWeight:600, color:TEXT_HI, letterSpacing:"-.025em", lineHeight:1 }}>{hitPct}%</M>
-            <div style={{ fontSize:11, color:TEXT_DIM, marginTop:5, display:"flex", alignItems:"center" }}>
-              final call on the right side of 50%
-              <InfoTip>{hits} of {scored.length}. A forecast counts as right when its final probability was 50% or more and the event happened, or under 50% and it did not.{naivePct != null && <> Always answering "{naiveWord}" would have scored {naivePct}%, so this figure says little on its own; the Brier scores beside it are the real test.</>}</InfoTip>
-            </div>
-            {naivePct != null && <div style={{ fontSize:11, color:TEXT_DIM, marginTop:2 }}>always "{naiveWord}": {naivePct}%</div>}
-          </div>
-        )}
       </div>
-      <div>
-        <div style={{ fontSize:11, color:TEXT_MID, marginBottom:8, display:"flex", alignItems:"center" }}>
-          Brier score · lower is better
-          <InfoTip>The mean squared gap between each probability and what happened (1 if it happened, 0 if not). Always guessing 50% scores 0.25. Always guessing the base rate ({base == null ? "—" : `${Math.round(base * 100)}%`} of these events happened) scores {f2(cal.brier_baseline)}; a score below that shows skill.</InfoTip>
+      <div className="track-brier">
+        <div className="track-brier-head">
+          <span>Brier score<InfoTip>The mean squared gap between each probability and what happened (1 if it happened, 0 if not). Always guessing 50% scores 0.25. Always guessing the base rate ({base == null ? "—" : `${Math.round(base * 100)}%`} of these events happened) scores {f2(cal.brier_baseline)}; a score below that shows skill.</InfoTip></span>
+          <span>lower is better</span>
         </div>
-        <div style={{ display:"flex", gap: compact ? 18 : 26, flexWrap:"wrap", alignItems:"flex-end" }}>
-          {scores.map(s => (
-            <div key={s.k}>
-              <M className="display" style={{ fontSize: compact ? 20 : 24, fontWeight:600, color:bColor(s.v), letterSpacing:"-.02em", lineHeight:1 }}>{f2(s.v)}</M>
-              <div style={{ fontSize:11, color:TEXT_DIM, marginTop:5, display:"flex", alignItems:"center" }}>{s.label}<InfoTip>{s.tip}</InfoTip></div>
-            </div>
-          ))}
-          <div style={{ paddingLeft: compact ? 12 : 16, borderLeft:`1px solid ${BORDER}` }}>
-            <M className="display" style={{ fontSize: compact ? 20 : 24, fontWeight:600, color:TEXT_MID, letterSpacing:"-.02em", lineHeight:1 }}>{f2(cal.brier_baseline)}</M>
-            <div style={{ fontSize:11, color:TEXT_DIM, marginTop:5 }}>base-rate guess</div>
+        {rows.map(x => (
+          <div key={x.k} className="track-row">
+            <span className="track-row-label">{x.label}{x.tip && <InfoTip>{x.tip}</InfoTip>}</span>
+            <div className="track-bar" aria-hidden="true"><div style={{ width:`${((x.v || 0) / top) * 100}%`, background: x.base ? TEXT_DIM : bColor(x.v) }} /></div>
+            <M className="track-row-value" style={{ color: x.base ? TEXT_BODY : bColor(x.v) }}>{f2(x.v)}</M>
           </div>
-        </div>
+        ))}
       </div>
     </div>
   );
@@ -5915,7 +5903,7 @@ function IndicatorRow({ ind, openCountry }) {
   const thr = typeof ind.threshold === "number" ? ind.threshold : null;
   const hasDetail = !!(thr != null || ind.watch_window_end || ind.latest_evidence || ind.theater);
   return (
-    <Card className={hasDetail ? "card-hover" : undefined} style={{ padding:"10px 14px", borderLeft:`3px solid ${alpha(col,.55)}` }}>
+    <Card tone={col} className={`card-tone-row${hasDetail ? " card-hover" : ""}`} style={{ padding:"10px 14px" }}>
       <div onClick={hasDetail ? () => setOpen(v=>!v) : undefined} style={{ display:"flex", alignItems:"center", gap:10, cursor: hasDetail ? "pointer" : "default" }}>
         <M style={{ fontSize:FS.xs, fontWeight:700, letterSpacing:".1em", textTransform:"uppercase", color:col, flexShrink:0, minWidth:46 }}>{esc ? "Esc" : "De-esc"}</M>
         <div className={`row-title${open ? " is-open" : ""}`} style={{ flex:1, minWidth:0, fontSize:12.5, color:TEXT_HI, fontWeight:500, lineHeight:1.45, ...(open ? {} : { whiteSpace:"nowrap", overflow:"hidden", textOverflow:"ellipsis" }) }}>{linkifyText(ind.indicator, openCountry)}</div>
@@ -5950,7 +5938,7 @@ function GapRow({ g, openCountry }) {
   const pri = GAP_PRI[g.priority] || { c:TEXT_MID, label:g.priority };
   const hasDetail = !!(g.why_it_matters || g.collection_status || g.theater);
   return (
-    <Card className={hasDetail ? "card-hover" : undefined} style={{ padding:"10px 14px", borderLeft:`3px solid ${alpha(pri.c,.55)}` }}>
+    <Card tone={pri.c} className={`card-tone-row${hasDetail ? " card-hover" : ""}`} style={{ padding:"10px 14px" }}>
       <div onClick={hasDetail ? () => setOpen(v=>!v) : undefined} style={{ display:"flex", alignItems:"center", gap:10, cursor: hasDetail ? "pointer" : "default" }}>
         <M style={{ fontSize:FS.xs, fontWeight:700, letterSpacing:".1em", textTransform:"uppercase", color:pri.c, flexShrink:0, minWidth:64 }}>{pri.label}</M>
         <div className={`row-title${open ? " is-open" : ""}`} style={{ flex:1, minWidth:0, fontSize:12.5, color:TEXT_HI, fontWeight:500, lineHeight:1.45, ...(open ? {} : { whiteSpace:"nowrap", overflow:"hidden", textOverflow:"ellipsis" }) }}>{linkifyText(g.question, openCountry)}</div>
@@ -6849,7 +6837,7 @@ function BriefingMode({ active, onClose, ww3, mkt, gas, conflictDay }) {
         </div>
         <div style={{ display:"grid", gridTemplateColumns:"1fr 1fr", gap:14 }}>
           {theaters.map(t => (
-            <div key={t.name} style={{ padding:"18px 22px", borderRadius:14, background:RAISE_1, borderLeft:`4px solid ${t.color}`, border:`1px solid ${BORDER}` }}>
+            <div key={t.name} style={{ padding:"18px 22px", borderRadius:14, background:RAISE_1, border:`1px solid ${BORDER}` }}>
               <div style={{ display:"flex", alignItems:"center", gap:14, marginBottom:8 }}>
                 <span style={{ fontSize:32, lineHeight:1 }}>{t.flag}</span>
                 <span className="display" style={{ fontSize:22, fontWeight:600, color:TEXT_HI, letterSpacing:"-.01em" }}>{t.name}</span>
@@ -6902,7 +6890,7 @@ function BriefingMode({ active, onClose, ww3, mkt, gas, conflictDay }) {
         <Eyebrow mb={14} color={TEXT_MID}>Geopolitical Chessboard · Top 6 Players</Eyebrow>
         <div style={{ display:"grid", gridTemplateColumns:"1fr 1fr", gap:14 }}>
           {topPlayers.map(p => (
-            <div key={p.name} style={{ padding:"16px 20px", borderRadius:14, background:RAISE_1, borderLeft:`4px solid ${p.color}`, border:`1px solid ${BORDER}` }}>
+            <div key={p.name} style={{ padding:"16px 20px", borderRadius:14, background:RAISE_1, border:`1px solid ${BORDER}` }}>
               <div style={{ display:"flex", alignItems:"center", gap:12, marginBottom:10 }}>
                 <span style={{ fontSize:24, lineHeight:1 }}>{p.flag}</span>
                 <span className="display" style={{ fontSize:17, fontWeight:600, color:TEXT_HI, letterSpacing:"-.01em" }}>{p.name}</span>
@@ -6943,7 +6931,7 @@ function BriefingMode({ active, onClose, ww3, mkt, gas, conflictDay }) {
           {gas?.national != null ? (
             <>
               <div className="display" style={{ fontSize:46, fontWeight:600, color:AMBER, lineHeight:1, letterSpacing:"-.03em", fontVariantNumeric:"tabular-nums" }}>${gas.national.toFixed(3)}</div>
-              <div style={{ fontSize:13, color:DANGER, marginTop:8, fontWeight:500 }}>↑ +{(((gas.national-3.42)/3.42)*100).toFixed(0)}% since Feb 28 baseline ($3.42)</div>
+              <div style={{ fontSize:13, color:DANGER, marginTop:8, fontWeight:500 }}>{gas.national >= 3.42 ? "↑ +" : "↓ "}{(((gas.national-3.42)/3.42)*100).toFixed(0)}% since Feb 28 baseline ($3.42)</div>
               {gas?.diesel != null && (
                 <div style={{ fontSize:13, color:TEXT_BODY, marginTop:10, fontVariantNumeric:"tabular-nums" }}>
                   Diesel (national avg) <span style={{ color:AMBER, fontWeight:600 }}>${gas.diesel.toFixed(3)}</span>

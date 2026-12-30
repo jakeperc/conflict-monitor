@@ -4248,26 +4248,13 @@
   }
   var OUTLOOK_NOTE = "Named, dated, falsifiable calls \u2014 scored against what actually happened.";
   function AICard({ c }) {
+    const narrow = useIsMobile(389);
     const [expanded, setExpanded] = useState(false);
     const confColor = c.confidence === "HIGH" ? GREEN : c.confidence === "MODERATE" ? AMBER : DANGER;
     const hasBody = !!(c.body && c.body.trim());
     const hasSummary = !!(c.summary && c.summary.trim());
     const showBody = expanded || !hasSummary;
-    return /* @__PURE__ */ React.createElement(Card, { tone: c.color }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, marginBottom: 8, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: 18 } }, c.icon), /* @__PURE__ */ React.createElement(M, { style: { fontSize: FS.xs, color: c.color, letterSpacing: ".14em", fontWeight: 600, textTransform: "uppercase" } }, c.lens), c.updated_at && /* @__PURE__ */ React.createElement(M, { style: { fontSize: FS.xs, color: TEXT_DIM, fontVariantNumeric: "tabular-nums" } }, c.updated_at), c.confidence && /* @__PURE__ */ React.createElement("span", { style: {
-      display: "inline-flex",
-      alignItems: "center",
-      gap: 6,
-      fontSize: FS.xs,
-      fontWeight: 600,
-      letterSpacing: ".12em",
-      textTransform: "uppercase",
-      color: confColor,
-      padding: "2px 9px",
-      borderRadius: 999,
-      background: alpha(confColor, 0.1),
-      border: `1px solid ${alpha(confColor, 0.28)}`,
-      marginLeft: "auto"
-    } }, /* @__PURE__ */ React.createElement("span", { style: { width: 5, height: 5, borderRadius: "50%", background: confColor } }), c.confidence, " confidence", c.confidenceNote && /* @__PURE__ */ React.createElement(InfoTip, null, c.confidenceNote))), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 18, fontWeight: 600, color: TEXT_HI, marginBottom: 14, letterSpacing: "-.01em", lineHeight: 1.3 } }, c.title), hasSummary && /* @__PURE__ */ React.createElement("div", { style: { fontSize: 14.5, color: TEXT_HI, lineHeight: 1.65, fontWeight: 450 } }, linkifyText(c.summary)), hasBody && hasSummary && /* @__PURE__ */ React.createElement(
+    return /* @__PURE__ */ React.createElement(Card, { tone: c.color }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, marginBottom: 8, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: 18 } }, c.icon), /* @__PURE__ */ React.createElement(M, { style: { fontSize: FS.xs, color: c.color, letterSpacing: ".14em", fontWeight: 600, textTransform: "uppercase" } }, c.lens), c.updated_at && /* @__PURE__ */ React.createElement(M, { style: { fontSize: FS.xs, color: TEXT_DIM, fontVariantNumeric: "tabular-nums" } }, c.updated_at)), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 18, fontWeight: 600, color: TEXT_HI, marginBottom: 14, letterSpacing: "-.01em", lineHeight: 1.3 } }, c.title), hasSummary && /* @__PURE__ */ React.createElement("div", { style: { fontSize: 14.5, color: TEXT_HI, lineHeight: 1.65, fontWeight: 450 } }, linkifyText(c.summary)), (hasBody && hasSummary || c.confidence) && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", flexWrap: "wrap", gap: "8px 10px", marginTop: 12 } }, hasBody && hasSummary && /* @__PURE__ */ React.createElement(
       "button",
       {
         onClick: () => setExpanded((v) => !v),
@@ -4276,7 +4263,6 @@
           background: "none",
           border: "none",
           padding: 0,
-          marginTop: 12,
           color: c.color,
           fontSize: 12,
           fontWeight: 600,
@@ -4284,12 +4270,26 @@
           cursor: "pointer",
           display: "inline-flex",
           alignItems: "center",
-          gap: 6,
-          alignSelf: "flex-start"
+          gap: 6
         }
       },
       expanded ? "\u2212 Hide full analysis" : "+ Read full analysis"
-    ), hasBody && showBody && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 14, marginTop: hasSummary ? 14 : 0, paddingTop: hasSummary ? 14 : 0, borderTop: hasSummary ? `1px solid ${BORDER}` : "none" } }, c.body.split("\n\n").map((para, i) => {
+    ), c.confidence && /* @__PURE__ */ React.createElement("span", { style: {
+      display: "inline-flex",
+      alignItems: "center",
+      gap: 6,
+      whiteSpace: "nowrap",
+      fontSize: FS.xs,
+      fontWeight: 600,
+      letterSpacing: narrow ? 0 : ".06em",
+      textTransform: "uppercase",
+      color: confColor,
+      padding: narrow ? "2px 7px" : "2px 9px",
+      borderRadius: 999,
+      background: alpha(confColor, 0.1),
+      border: `1px solid ${alpha(confColor, 0.28)}`,
+      marginLeft: "auto"
+    } }, /* @__PURE__ */ React.createElement("span", { style: { width: 5, height: 5, borderRadius: "50%", background: confColor } }), c.confidence, " confidence", c.confidenceNote && /* @__PURE__ */ React.createElement("span", { style: { display: "inline-flex", textTransform: "none", letterSpacing: "normal" } }, /* @__PURE__ */ React.createElement(InfoTip, { side: "top" }, c.confidenceNote)))), hasBody && showBody && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 14, marginTop: hasSummary ? 14 : 0, paddingTop: hasSummary ? 14 : 0, borderTop: hasSummary ? `1px solid ${BORDER}` : "none" } }, c.body.split("\n\n").map((para, i) => {
       const [head, ...rest] = para.split(": ");
       if (rest.length && head === head.toUpperCase() && head.length < 30) {
         return /* @__PURE__ */ React.createElement("div", { key: i }, /* @__PURE__ */ React.createElement(M, { style: { fontSize: 11, color: c.color, fontWeight: 600, letterSpacing: ".12em", display: "block", marginBottom: 6, textTransform: "uppercase" } }, head), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 14, color: TEXT_BODY, lineHeight: 1.7 } }, linkifyText(rest.join(": "))));

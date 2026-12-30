@@ -1127,16 +1127,17 @@ function greatCircle(a, b, n = 64) {
 // Live/Scenario badge — distinguishes real-API data from editorial scenario data.
 const SourceBadge = ({ kind, label }) => {
   const live = kind === "live";
+  const color = live ? GREEN : kind === "partial" ? AMBER : kind === "saved" ? TEXT_MID : VIOLET;
   return (
     <span style={{
       display:"inline-flex", alignItems:"center", gap:5,
       fontFamily:SANS, fontSize:FS.xs, fontWeight:600, letterSpacing:".1em", textTransform:"uppercase",
-      color: live ? GREEN : VIOLET,
-      background: live ? alpha(GREEN, .10) : alpha(VIOLET, .12),
-      border: `1px solid ${live ? alpha(GREEN, .32) : alpha(VIOLET, .32)}`,
+      color,
+      background: alpha(color, live ? .10 : .12),
+      border: `1px solid ${alpha(color, .32)}`,
       padding:"2px 7px", borderRadius:999, lineHeight:1.2,
     }}>
-      <span style={{ width:5, height:5, borderRadius:"50%", background: live ? GREEN : VIOLET }} />
+      <span style={{ width:5, height:5, borderRadius:"50%", background: color }} />
       {label || (live ? "Live" : "Scenario")}
     </span>
   );
@@ -5544,6 +5545,17 @@ function ActorsTab({ openCountry }) {
   );
 }
 
+// Badge for the Markets heading, read from the four tiles MarketsTab shows below it, by the
+// same rule that puts an age on a tile (mktIsOld), so the two can never disagree.
+const MARKET_TILES = ["SPX", "BRENT", "GOLD", "BTC"];
+function MarketsBadge({ mkt }) {
+  const loaded = MARKET_TILES.filter(k => mkt?.[k]?.loaded);
+  if (!loaded.length) return null;
+  const fresh = loaded.filter(k => !mktIsOld(mkt[k])).length;
+  if (fresh === MARKET_TILES.length) return <SourceBadge kind="live" />;
+  return fresh ? <SourceBadge kind="partial" label="Partly live" /> : <SourceBadge kind="saved" label="Saved prices" />;
+}
+
 function EconomyTab({ mkt, gas, openCountry }) {
   return (
     <div style={{ display:"flex", flexDirection:"column", gap:18 }}>
@@ -5554,7 +5566,7 @@ function EconomyTab({ mkt, gas, openCountry }) {
       <GasTab gas={gas} />
       <div style={{ display:"flex", alignItems:"center", gap:10, paddingLeft:2, marginTop:8 }}>
         <div style={{ fontSize:11, color:TEXT_DIM, letterSpacing:".12em", fontWeight:600, textTransform:"uppercase" }}>Markets</div>
-        <SourceBadge kind="live" />
+        <MarketsBadge mkt={mkt} />
       </div>
       <MarketsTab mkt={mkt} />
     </div>

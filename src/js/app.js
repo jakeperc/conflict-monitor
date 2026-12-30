@@ -1948,7 +1948,10 @@ function MarketBar({ mkt, ww3, tick = 0 }) {
                   ) : (
                     <>
                       <M style={{ fontSize:14, fontWeight:600, color: ch.hi || TEXT_HI, letterSpacing:"-.005em" }}>{ch.v}</M>
-                      {ch.c !== null && (
+                      {/* An old price shows its age in place of a change that no longer applies. */}
+                      {ch.sym && mktIsOld(mkt[ch.sym]) ? (
+                        <M style={{ fontSize:11, fontWeight:500, color:AMBER, whiteSpace:"nowrap" }}>{mktAgeLabel(mkt[ch.sym])}</M>
+                      ) : ch.c !== null && (
                         <M style={{ fontSize:11, fontWeight:500, color: ch.c >= 0 ? GREEN : DANGER }}>
                           {fmt.signedPct(ch.c)}
                         </M>
@@ -3186,7 +3189,7 @@ function OverviewTab({ mkt, gas, ww3, openCountry, setTab, openFeed }) {
           />
           <KpiCell
             label="Brent"
-            badge={<PriceSourceBadge live={!mkt.BRENT.fromCache} dated={!!mkt.BRENT.dated} />}
+            badge={<PriceSourceBadge live={!mktIsOld(mkt.BRENT)} dated={!!mkt.BRENT.dated} />}
             info="Brent crude oil front-month futures. Primary: Yahoo Finance (BZ=F). Fallback: Stooq daily close. Pre-war baseline: $74.21. Bid-ask reflects geopolitical risk premium + Saudi surge capacity. If both fail, the last-known-good cached price is shown with a freshness label."
             value={fmt.money(mkt.BRENT.price)}
             valueColor={AMBER}
@@ -3205,7 +3208,7 @@ function OverviewTab({ mkt, gas, ww3, openCountry, setTab, openFeed }) {
           <KpiCell
             label="US Gas Avg"
             badge={<PriceSourceBadge live={gasIsLive(gas, "national")} dated={gas?.at?.national?.src === "build"} />}
-            info="US national average for regular unleaded. Source: AAA national average (live via CORS proxy). Pre-war baseline: $3.42. Δ reflects refined product passthrough from Brent/WTI."
+            info="US national average for regular unleaded. Source: AAA national average, captured daily and dated. Pre-war baseline: $3.42. Δ reflects refined product passthrough from Brent/WTI."
             value={gas?.national != null ? fmt.money(gas.national, 3) : null}
             loading={gas?.national == null}
             valueColor={AMBER}
@@ -3938,7 +3941,8 @@ function interpolatePrices(body, mkt) {
   };
   return body.replace(/\{(SPX|DOW|NDX|BRENT|WTI|GOLD|BTC|ETH)\}/g, (_, sym) => {
     const price = mkt && mkt[sym] ? mkt[sym].price : null;
-    return (price != null && FMT[sym]) ? FMT[sym](price) : "—";
+    if (price == null || !FMT[sym]) return "—";
+    return FMT[sym](price) + (mktIsOld(mkt[sym]) ? ` (${mktAgeLabel(mkt[sym])})` : "");
   });
 }
 
@@ -3969,6 +3973,7 @@ function MarketsTab({ mkt }) {
                 ) : (
                   <span style={{ color:TEXT_DIM, fontStyle:"italic", fontSize:11 }}>awaiting live feed…</span>
                 )}
+                {live && mktIsOld(mkt[s.sym]) && <span style={{ color:AMBER }}> · {mktAgeLabel(mkt[s.sym])}</span>}
               </div>
             </Card>
           );
@@ -6235,10 +6240,14 @@ function gasAgeLabel(gas, field = "national") {
 const gasIsLive = (gas, field = "national") => gas?.at?.[field]?.src === "live";
 // The same for a market tile entry ({asOf} from a fetch or cache, {dated} from the build).
 function mktAgeLabel(e) {
-  if (e?.asOf) return staleness(e.asOf).label;
+  if (e?.asOf) return Date.now() - e.asOf >= 86_400_000 ? `as of ${fmtDay(easternDayOf(e.asOf))}` : staleness(e.asOf).label;
   if (e?.dated) return `as of ${fmtDay(e.dated)}`;
   return "";
 }
+// True when a price did not come from a recent live fetch: a dated value, a saved one
+// over a minute old, or one last received over 30 minutes ago (refreshes failing). A closing
+// price fetched after hours is not old in this sense: it is still the latest quote.
+const mktIsOld = (e) => !!e?.loaded && (!!e.dated || (!!e.fromCache && !(Date.now() - e.asOf < 60_000)) || (!!e.fetchedAt && Date.now() - e.fetchedAt > 1_800_000));
 // Source pill for a price tile: "Live" when fetched this session, otherwise
 // "Cached" (reader's last-known-good) or "Dated" (the build's dated close).
 function PriceSourceBadge({ live, dated }) {
@@ -6268,7 +6277,7 @@ const YF_TILE = { "^GSPC":"SPX", "^DJI":"DOW", "^IXIC":"NDX", "GC=F":"GOLD", "CL
 const STOOQ_MAP = { "^GSPC":"^spx", "^DJI":"^dji", "^IXIC":"^ndq", "GC=F":"gc.f", "CL=F":"cl.f", "BZ=F":"cb.f" };
 const YF_CHART = (s) => `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(s)}`;
 const YF_SPARK = (syms) => `https://query1.finance.yahoo.com/v8/finance/spark?symbols=${syms.map(encodeURIComponent).join(",")}&range=1d&interval=5m`;
-// Free CORS proxies, used for Yahoo and AAA (neither sends CORS headers). corsproxy.io
+// Free CORS proxies, used for Yahoo (which sends no CORS headers). corsproxy.io
 // was dropped in Nov 2026: it now answers every keyless request with HTTP 403
 // ("keyless_legacy_url"), and as the head of the chain it cost every fetch a wasted
 // round trip. allorigins' /get endpoint wraps the page in JSON ({contents}); `unwrap`
@@ -6277,7 +6286,12 @@ const YF_SPARK = (syms) => `https://query1.finance.yahoo.com/v8/finance/spark?sy
 // first requester, so a page cached for another site is rejected by the browser.
 // `_o` keys its cache to this site's origin.
 const PROXY_ORIGIN_KEY = (() => { try { return "&_o=" + encodeURIComponent(location.host || "local"); } catch { return ""; } })();
+// The r.jina.ai bridge leads: it answered all six symbols in under a second when the
+// other two were down. It may serve a cached copy, so ask for one at most a minute
+// old; the quote's own timestamp dates the price either way.
 const CORS_PROXIES = [
+  { id: "jina",           make: (u) => "https://r.jina.ai/" + u,
+    headers: { "X-Return-Format": "text", "X-Cache-Tolerance": "60" } },
   { id: "allorigins-raw", make: (u) => "https://api.allorigins.win/raw?url=" + encodeURIComponent(u) + PROXY_ORIGIN_KEY },
   { id: "codetabs",       make: (u) => "https://api.codetabs.com/v1/proxy/?quest=" + encodeURIComponent(u) },
   { id: "allorigins-get", make: (u) => "https://api.allorigins.win/get?url=" + encodeURIComponent(u) + PROXY_ORIGIN_KEY,
@@ -6295,7 +6309,7 @@ const PROXY_TIMEOUT_MS = 9000;
 const PROXY_HEDGE_MS = 1500;
 // Remember the proxy that last answered, so the next fetch (and the next visit) tries
 // it first instead of re-discovering which ones are up.
-const PROXY_PREF_KEY = "ww3dash.proxyPref.v1";
+const PROXY_PREF_KEY = "ww3dash.proxyPref.v2";
 let proxyPref = (() => { try { return localStorage.getItem(PROXY_PREF_KEY); } catch { return null; } })();
 function rememberProxy(id) {
   if (proxyPref === id) return;
@@ -6347,7 +6361,7 @@ function tryProxies(target, parse, startAt = 0) {
       if (launched < order.length) hedgeTimer = setTimeout(launch, PROXY_HEDGE_MS);
       const killer = setTimeout(() => ac.abort(), PROXY_TIMEOUT_MS);
       (async () => {
-        const r = await fetch(p.make(target), { signal: ac.signal });
+        const r = await fetch(p.make(target), { signal: ac.signal, headers: p.headers });
         if (!r.ok) throw new Error(p.id + " HTTP " + r.status);
         const parsed = await parse(p.unwrap ? await p.unwrap(r) : r);
         if (parsed == null) throw new Error(p.id + ": page did not parse");
@@ -6367,6 +6381,13 @@ function tryProxies(target, parse, startAt = 0) {
   });
 }
 
+// Yahoo's own time for a quote, in ms: what dates the price. Null when missing or
+// implausible (the caller then falls back to the fetch time).
+function quoteMs(sec) {
+  const ms = Number(sec) * 1000;
+  return ms > 0 && ms <= Date.now() + 60_000 ? ms : null;
+}
+
 // Batched spark fetch — ALL symbols in one proxied request. Tolerates both spark
 // response shapes (flat-keyed object, and the {spark:{result:[...]}} wrapper). Returns
 // an array of legacy-shape quotes for whatever symbols it could read, else throws.
@@ -6374,24 +6395,26 @@ async function fetchYahooSpark() {
   return tryProxies(YF_SPARK(YF_SYMBOLS), async (r) => {
     const json = await r.json();
     const out = [];
-    const add = (sym, price, prev) => {
+    const add = (sym, price, prev, ts) => {
       if (!sym || !(price > 0)) return;
       const chgPct = prev > 0 ? ((price - prev) / prev) * 100 : null;   // null → "—" (#16)
-      out.push({ symbol: sym, regularMarketPrice: price, regularMarketChangePercent: chgPct });
+      out.push({ symbol: sym, regularMarketPrice: price, regularMarketChangePercent: chgPct, _quoteAt: quoteMs(ts) });
     };
     if (json && json.spark && Array.isArray(json.spark.result)) {
       for (const res of json.spark.result) {
         const meta = res?.response?.[0]?.meta;
-        if (meta) add(res.symbol, meta.regularMarketPrice, meta.chartPreviousClose ?? meta.previousClose);
+        if (meta) add(res.symbol, meta.regularMarketPrice, meta.chartPreviousClose ?? meta.previousClose, meta.regularMarketTime);
       }
     } else if (json && typeof json === "object") {
       for (const sym of YF_SYMBOLS) {
         const res = json[sym];
         if (!res) continue;
-        const closes = Array.isArray(res.close) ? res.close.filter(x => x != null) : [];
-        const price = res.regularMarketPrice != null ? res.regularMarketPrice
-                    : (closes.length ? closes[closes.length - 1] : null);
-        add(sym, price, res.chartPreviousClose ?? res.previousClose);
+        const closes = Array.isArray(res.close) ? res.close : [];
+        let last = closes.length - 1;
+        while (last >= 0 && closes[last] == null) last--;
+        const useMeta = res.regularMarketPrice != null;
+        add(sym, useMeta ? res.regularMarketPrice : closes[last], res.chartPreviousClose ?? res.previousClose,
+          useMeta ? res.regularMarketTime : res.timestamp?.[last]);
       }
     }
     return out.length ? out : null;
@@ -6412,6 +6435,7 @@ async function fetchYahooSymbol(sym, startAt = 0) {
       symbol: sym,
       regularMarketPrice: meta.regularMarketPrice,
       regularMarketChangePercent: chgPct,
+      _quoteAt: quoteMs(meta.regularMarketTime),
     };
   }, startAt);
 }
@@ -6600,10 +6624,11 @@ async function fetchUpdate(setMkt, setGas, setWw3, setBreaking, setWires, setRef
       // Require a real numeric price before marking the tile live — a malformed-but-200
       // body (e.g. {bitcoin:{},ethereum:{}}) must stay a skeleton, not show "—" as live.
       if (!Number.isFinite(btc) || !Number.isFinite(eth)) return false;
+      const now = Date.now();
       setMkt(prev => ({
         ...prev,
-        BTC: { price: btc, chg: numOrNull(cg.bitcoin.usd_24h_change),  loaded: true },
-        ETH: { price: eth, chg: numOrNull(cg.ethereum.usd_24h_change), loaded: true },
+        BTC: { price: btc, chg: numOrNull(cg.bitcoin.usd_24h_change),  loaded: true, asOf: now, fetchedAt: now },
+        ETH: { price: eth, chg: numOrNull(cg.ethereum.usd_24h_change), loaded: true, asOf: now, fetchedAt: now },
       }));
       return true;
     })
@@ -6628,7 +6653,7 @@ async function fetchUpdate(setMkt, setGas, setWw3, setBreaking, setWires, setRef
     // live at", and stamping a dated close with now would turn it into a fake live price.
     for (const q of valid) {
       if (q._fromCache || q._dated) continue;
-      cachePatch[YF_TILE[q.symbol]] = { price: q.regularMarketPrice, chg: numOrNull(q.regularMarketChangePercent), asOf: now };
+      cachePatch[YF_TILE[q.symbol]] = { price: q.regularMarketPrice, chg: numOrNull(q.regularMarketChangePercent), asOf: q._quoteAt ?? now };
     }
     if (Object.keys(cachePatch).length) priceCache.write(cachePatch);
     setMkt(prev => {
@@ -6644,17 +6669,22 @@ async function fetchUpdate(setMkt, setGas, setWw3, setBreaking, setWires, setRef
           n[tile] = { price: q.regularMarketPrice, chg: null, loaded: true, dated: q._dated, fromCache: true };
           continue;
         }
+        const asOf = q._fromCache ? (q._asOf ?? now) : (q._quoteAt ?? now);
+        // A relay can answer with an old copy: never step back from a newer live quote.
+        if (!q._fromCache && prev[tile]?.loaded && !prev[tile].fromCache && prev[tile].asOf > asOf) continue;
         n[tile] = {
           price: q.regularMarketPrice,
           chg: numOrNull(q.regularMarketChangePercent),
           loaded: true,
-          asOf: q._fromCache ? (q._asOf ?? now) : now,
+          asOf,                                   // when the price was quoted
+          fetchedAt: q._fromCache ? null : now,   // when this page last received it
           fromCache: !!q._fromCache,
         };
       }
       return n;
     });
-    marketsOK = true;
+    // Saved or dated prices keep the tiles filled but are not a live market source.
+    if (valid.some(q => !q._fromCache && !q._dated)) marketsOK = true;
   };
   const marketsP = fetchYahooMarkets(applyQuotes)
     .catch(() => {})
@@ -6915,10 +6945,10 @@ function BriefingMode({ active, onClose, ww3, mkt, gas, conflictDay }) {
         <Eyebrow mb={14} color={TEXT_MID}>Markets · Live Snapshot</Eyebrow>
         <div style={{ display:"grid", gridTemplateColumns:"repeat(4, 1fr)", gap:14, marginBottom:18 }}>
           {[
-            { l:"S&P 500", v: mkt.SPX.price   != null ? fmt.num(Math.round(mkt.SPX.price))           : null, c:mkt.SPX.chg },
-            { l:"BRENT",   v: mkt.BRENT.price != null ? fmt.money(mkt.BRENT.price)                    : null, c:mkt.BRENT.chg },
-            { l:"GOLD",    v: mkt.GOLD.price  != null ? `$${fmt.compact(Math.round(mkt.GOLD.price))}` : null, c:mkt.GOLD.chg },
-            { l:"BTC",     v: mkt.BTC.price   != null ? `$${fmt.compact(Math.round(mkt.BTC.price))}`  : null, c:mkt.BTC.chg },
+            { l:"S&P 500", sym:"SPX", v: mkt.SPX.price   != null ? fmt.num(Math.round(mkt.SPX.price))           : null, c:mkt.SPX.chg },
+            { l:"BRENT",   sym:"BRENT", v: mkt.BRENT.price != null ? fmt.money(mkt.BRENT.price)                    : null, c:mkt.BRENT.chg },
+            { l:"GOLD",    sym:"GOLD", v: mkt.GOLD.price  != null ? `$${fmt.compact(Math.round(mkt.GOLD.price))}` : null, c:mkt.GOLD.chg },
+            { l:"BTC",     sym:"BTC", v: mkt.BTC.price   != null ? `$${fmt.compact(Math.round(mkt.BTC.price))}`  : null, c:mkt.BTC.chg },
           ].map(s => (
             <div key={s.l} style={{ padding:"22px 22px", background:RAISE_1, border:`1px solid ${BORDER}`, borderRadius:14 }}>
               <Eyebrow mb={10}>{s.l}</Eyebrow>
@@ -6928,7 +6958,8 @@ function BriefingMode({ active, onClose, ww3, mkt, gas, conflictDay }) {
                 <PriceSkeleton w={120} h={28} radius={6} />
               )}
               <div style={{ fontSize:13, marginTop:8, fontWeight:600, color: (s.c ?? 0) >= 0 ? GREEN : DANGER }}>
-                {s.c != null ? `${fmt.arrow(s.c)} ${fmt.signedPct(s.c)}` : "awaiting live…"}
+                {s.c != null ? `${fmt.arrow(s.c)} ${fmt.signedPct(s.c)}` : s.v != null ? "—" : "awaiting live…"}
+                {mktIsOld(mkt[s.sym]) && <span style={{ color:AMBER }}> · {mktAgeLabel(mkt[s.sym])}</span>}
               </div>
             </div>
           ))}

@@ -5627,6 +5627,7 @@ const OUTLOOK_NOTE = "Named, dated, falsifiable calls — scored against what ac
 // briefing (body) expands on demand. Keeps the scannable read up top and the
 // depth one click away.
 function AICard({ c }) {
+  const narrow = useIsMobile(389); // small phones: tighter badge, so the footer stays on one line
   const [expanded, setExpanded] = useState(false);
   const confColor = c.confidence === "HIGH" ? GREEN : c.confidence === "MODERATE" ? AMBER : DANGER;
   const hasBody = !!(c.body && c.body.trim());
@@ -5641,35 +5642,41 @@ function AICard({ c }) {
         {c.updated_at && (
           <M style={{ fontSize:FS.xs, color:TEXT_DIM, fontVariantNumeric:"tabular-nums" }}>{c.updated_at}</M>
         )}
-        {c.confidence && (
-          <span style={{
-            display:"inline-flex", alignItems:"center", gap:6,
-            fontSize:FS.xs, fontWeight:600, letterSpacing:".12em", textTransform:"uppercase",
-            color: confColor, padding:"2px 9px", borderRadius:999,
-            background: alpha(confColor, .10), border:`1px solid ${alpha(confColor, .28)}`,
-            marginLeft:"auto",
-          }}>
-            <span style={{ width:5, height:5, borderRadius:"50%", background:confColor }} />
-            {c.confidence} confidence
-            {c.confidenceNote && <InfoTip>{c.confidenceNote}</InfoTip>}
-          </span>
-        )}
       </div>
       <div style={{ fontSize:18, fontWeight:600, color:TEXT_HI, marginBottom:14, letterSpacing:"-.01em", lineHeight:1.3 }}>{c.title}</div>
       {/* bottom_line RETIRED 2026-08-26 (operator decision) — see LeadCard note. */}
       {hasSummary && (
         <div style={{ fontSize:14.5, color:TEXT_HI, lineHeight:1.65, fontWeight:450 }}>{linkifyText(c.summary)}</div>
       )}
-      {hasBody && hasSummary && (
-        <button
-          onClick={() => setExpanded(v => !v)}
-          className="pressable"
-          style={{
-            background:"none", border:"none", padding:0, marginTop:12,
-            color:c.color, fontSize:12, fontWeight:600, letterSpacing:".04em", cursor:"pointer",
-            display:"inline-flex", alignItems:"center", gap:6, alignSelf:"flex-start",
-          }}
-        >{expanded ? "− Hide full analysis" : "+ Read full analysis"}</button>
+      {/* Card footer: the expand control on the left, the confidence level on the right. */}
+      {((hasBody && hasSummary) || c.confidence) && (
+        <div style={{ display:"flex", alignItems:"center", flexWrap:"wrap", gap:"8px 10px", marginTop:12 }}>
+          {hasBody && hasSummary && (
+            <button
+              onClick={() => setExpanded(v => !v)}
+              className="pressable"
+              style={{
+                background:"none", border:"none", padding:0,
+                color:c.color, fontSize:12, fontWeight:600, letterSpacing:".04em", cursor:"pointer",
+                display:"inline-flex", alignItems:"center", gap:6,
+              }}
+            >{expanded ? "− Hide full analysis" : "+ Read full analysis"}</button>
+          )}
+          {c.confidence && (
+            <span style={{
+              display:"inline-flex", alignItems:"center", gap:6, whiteSpace:"nowrap",
+              fontSize:FS.xs, fontWeight:600, letterSpacing: narrow ? 0 : ".06em", textTransform:"uppercase",
+              color: confColor, padding: narrow ? "2px 7px" : "2px 9px", borderRadius:999,
+              background: alpha(confColor, .10), border:`1px solid ${alpha(confColor, .28)}`,
+              marginLeft:"auto",
+            }}>
+              <span style={{ width:5, height:5, borderRadius:"50%", background:confColor }} />
+              {c.confidence} confidence
+              {/* The tip must not inherit the badge capitals: they turned its "i" into "I". */}
+              {c.confidenceNote && <span style={{ display:"inline-flex", textTransform:"none", letterSpacing:"normal" }}><InfoTip side="top">{c.confidenceNote}</InfoTip></span>}
+            </span>
+          )}
+        </div>
       )}
       {hasBody && showBody && (
         <div style={{ display:"flex", flexDirection:"column", gap:14, marginTop: hasSummary ? 14 : 0, paddingTop: hasSummary ? 14 : 0, borderTop: hasSummary ? `1px solid ${BORDER}` : "none" }}>

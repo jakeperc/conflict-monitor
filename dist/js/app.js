@@ -1552,7 +1552,7 @@
       const isLoading = ch.v == null;
       const rotateClass = rotate && !reduce ? "brkr" : "choreographed";
       const animDelay = rotate ? "0ms" : `${280 + i * 45}ms`;
-      return /* @__PURE__ */ React.createElement(React.Fragment, { key: rotate ? `${tickKey}-${ch.l}` : ch.l }, /* @__PURE__ */ React.createElement("div", { className: rotateClass, style: { animationDelay: animDelay, display: "flex", flexDirection: "column", justifyContent: "center", padding: isMobile ? "0 4px" : isTablet ? "0 12px" : "0 10px", flex: isMobile ? "1 1 0" : void 0, flexShrink: rotate ? 0 : 1, minWidth: isMobile ? 0 : isTablet ? 70 : 0, overflow: isMobile ? "hidden" : void 0 } }, /* @__PURE__ */ React.createElement("span", { style: { fontFamily: SANS, fontSize: FS.xs, fontWeight: 600, color: TEXT_DIM, letterSpacing: ".10em", marginBottom: 3, textTransform: "uppercase" } }, ch.l), /* @__PURE__ */ React.createElement("div", { className: recent ? "value-pulse" : "", style: { display: "flex", alignItems: "baseline", gap: 6, padding: "1px 4px", margin: "-1px -4px", minHeight: 18 } }, isLoading ? /* @__PURE__ */ React.createElement(PriceSkeleton, { w: 58, h: 14 }) : /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement(M, { style: { fontSize: 14, fontWeight: 600, color: ch.hi || TEXT_HI, letterSpacing: "-.005em" } }, ch.v), ch.c !== null && /* @__PURE__ */ React.createElement(M, { style: { fontSize: 11, fontWeight: 500, color: ch.c >= 0 ? GREEN : DANGER } }, fmt.signedPct(ch.c))))), i < visibleChips.length - 1 && /* @__PURE__ */ React.createElement("div", { style: { width: 1, height: 24, background: RAISE_2, flexShrink: 0 } }));
+      return /* @__PURE__ */ React.createElement(React.Fragment, { key: rotate ? `${tickKey}-${ch.l}` : ch.l }, /* @__PURE__ */ React.createElement("div", { className: rotateClass, style: { animationDelay: animDelay, display: "flex", flexDirection: "column", justifyContent: "center", padding: isMobile ? "0 4px" : isTablet ? "0 12px" : "0 10px", flex: isMobile ? "1 1 0" : void 0, flexShrink: rotate ? 0 : 1, minWidth: isMobile ? 0 : isTablet ? 70 : 0, overflow: isMobile ? "hidden" : void 0 } }, /* @__PURE__ */ React.createElement("span", { style: { fontFamily: SANS, fontSize: FS.xs, fontWeight: 600, color: TEXT_DIM, letterSpacing: ".10em", marginBottom: 3, textTransform: "uppercase" } }, ch.l), /* @__PURE__ */ React.createElement("div", { className: recent ? "value-pulse" : "", style: { display: "flex", alignItems: "baseline", gap: 6, padding: "1px 4px", margin: "-1px -4px", minHeight: 18 } }, isLoading ? /* @__PURE__ */ React.createElement(PriceSkeleton, { w: 58, h: 14 }) : /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement(M, { style: { fontSize: 14, fontWeight: 600, color: ch.hi || TEXT_HI, letterSpacing: "-.005em" } }, ch.v), ch.sym && mktIsOld(mkt[ch.sym]) ? /* @__PURE__ */ React.createElement(M, { style: { fontSize: 11, fontWeight: 500, color: AMBER, whiteSpace: "nowrap" } }, mktAgeLabel(mkt[ch.sym])) : ch.c !== null && /* @__PURE__ */ React.createElement(M, { style: { fontSize: 11, fontWeight: 500, color: ch.c >= 0 ? GREEN : DANGER } }, fmt.signedPct(ch.c))))), i < visibleChips.length - 1 && /* @__PURE__ */ React.createElement("div", { style: { width: 1, height: 24, background: RAISE_2, flexShrink: 0 } }));
     })));
   }
   function BreakingTicker({ headlines, tick = 0, onClick }) {
@@ -2632,7 +2632,7 @@
       KpiCell,
       {
         label: "Brent",
-        badge: /* @__PURE__ */ React.createElement(PriceSourceBadge, { live: !mkt.BRENT.fromCache, dated: !!mkt.BRENT.dated }),
+        badge: /* @__PURE__ */ React.createElement(PriceSourceBadge, { live: !mktIsOld(mkt.BRENT), dated: !!mkt.BRENT.dated }),
         info: "Brent crude oil front-month futures. Primary: Yahoo Finance (BZ=F). Fallback: Stooq daily close. Pre-war baseline: $74.21. Bid-ask reflects geopolitical risk premium + Saudi surge capacity. If both fail, the last-known-good cached price is shown with a freshness label.",
         value: fmt.money(mkt.BRENT.price),
         valueColor: AMBER,
@@ -2657,7 +2657,7 @@
       {
         label: "US Gas Avg",
         badge: /* @__PURE__ */ React.createElement(PriceSourceBadge, { live: gasIsLive(gas, "national"), dated: gas?.at?.national?.src === "build" }),
-        info: "US national average for regular unleaded. Source: AAA national average (live via CORS proxy). Pre-war baseline: $3.42. \u0394 reflects refined product passthrough from Brent/WTI.",
+        info: "US national average for regular unleaded. Source: AAA national average, captured daily and dated. Pre-war baseline: $3.42. \u0394 reflects refined product passthrough from Brent/WTI.",
         value: gas?.national != null ? fmt.money(gas.national, 3) : null,
         loading: gas?.national == null,
         valueColor: AMBER,
@@ -3088,7 +3088,8 @@
     };
     return body.replace(/\{(SPX|DOW|NDX|BRENT|WTI|GOLD|BTC|ETH)\}/g, (_, sym) => {
       const price = mkt && mkt[sym] ? mkt[sym].price : null;
-      return price != null && FMT[sym] ? FMT[sym](price) : "\u2014";
+      if (price == null || !FMT[sym]) return "\u2014";
+      return FMT[sym](price) + (mktIsOld(mkt[sym]) ? ` (${mktAgeLabel(mkt[sym])})` : "");
     });
   }
   function MarketsTab({ mkt }) {
@@ -3099,7 +3100,7 @@
       { l: "BTC", sym: "BTC", v: mkt.BTC.price != null ? `$${fmt.compact(Math.round(mkt.BTC.price))}` : null, c: mkt.BTC.chg }
     ].map((s) => {
       const live = isLive(mkt, s.sym);
-      return /* @__PURE__ */ React.createElement(Card, { key: s.l, style: { padding: 18 } }, /* @__PURE__ */ React.createElement(Eyebrow, { mb: 10 }, s.l), live ? /* @__PURE__ */ React.createElement("div", { className: "display", style: { fontSize: 24, fontWeight: 600, color: TEXT_HI, letterSpacing: "-.02em", fontVariantNumeric: "tabular-nums", fontVariationSettings: "'opsz' 24", lineHeight: 1 } }, s.v) : /* @__PURE__ */ React.createElement(PriceSkeleton, { w: 100, h: 22, radius: 6 }), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 12, marginTop: 8, fontWeight: 500, fontVariantNumeric: "tabular-nums", fontFamily: SANS, minHeight: 14 } }, live ? s.c == null ? /* @__PURE__ */ React.createElement("span", { style: { color: TEXT_DIM } }, "\u2014") : /* @__PURE__ */ React.createElement("span", { style: { color: s.c >= 0 ? GREEN : DANGER } }, fmt.arrow(s.c), " ", fmt.signedPct(s.c)) : /* @__PURE__ */ React.createElement("span", { style: { color: TEXT_DIM, fontStyle: "italic", fontSize: 11 } }, "awaiting live feed\u2026")));
+      return /* @__PURE__ */ React.createElement(Card, { key: s.l, style: { padding: 18 } }, /* @__PURE__ */ React.createElement(Eyebrow, { mb: 10 }, s.l), live ? /* @__PURE__ */ React.createElement("div", { className: "display", style: { fontSize: 24, fontWeight: 600, color: TEXT_HI, letterSpacing: "-.02em", fontVariantNumeric: "tabular-nums", fontVariationSettings: "'opsz' 24", lineHeight: 1 } }, s.v) : /* @__PURE__ */ React.createElement(PriceSkeleton, { w: 100, h: 22, radius: 6 }), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 12, marginTop: 8, fontWeight: 500, fontVariantNumeric: "tabular-nums", fontFamily: SANS, minHeight: 14 } }, live ? s.c == null ? /* @__PURE__ */ React.createElement("span", { style: { color: TEXT_DIM } }, "\u2014") : /* @__PURE__ */ React.createElement("span", { style: { color: s.c >= 0 ? GREEN : DANGER } }, fmt.arrow(s.c), " ", fmt.signedPct(s.c)) : /* @__PURE__ */ React.createElement("span", { style: { color: TEXT_DIM, fontStyle: "italic", fontSize: 11 } }, "awaiting live feed\u2026"), live && mktIsOld(mkt[s.sym]) && /* @__PURE__ */ React.createElement("span", { style: { color: AMBER } }, " \xB7 ", mktAgeLabel(mkt[s.sym]))));
     })), ECON_COMMENTARY.map((c) => /* @__PURE__ */ React.createElement(Card, { key: c.key || c.title, tone: ECON_COLOR[c.color] || BLUE }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, marginBottom: 10, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: 16, fontWeight: 600, color: ECON_COLOR[c.color] || TEXT_HI, letterSpacing: "-.005em" } }, c.title), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 4, flexShrink: 0 } }, /* @__PURE__ */ React.createElement(M, { style: { fontSize: FS.xs, color: TEXT_DIM } }, c.updated_at), /* @__PURE__ */ React.createElement(StaleChip, { asOf: c.updated_at }))), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 14, color: TEXT_BODY, lineHeight: 1.7 } }, interpolatePrices(c.body, mkt)))));
   }
   var THEATERS = THEATERS_DATA;
@@ -4554,10 +4555,11 @@
   }
   var gasIsLive = (gas, field = "national") => gas?.at?.[field]?.src === "live";
   function mktAgeLabel(e) {
-    if (e?.asOf) return staleness(e.asOf).label;
+    if (e?.asOf) return Date.now() - e.asOf >= 864e5 ? `as of ${fmtDay(easternDayOf(e.asOf))}` : staleness(e.asOf).label;
     if (e?.dated) return `as of ${fmtDay(e.dated)}`;
     return "";
   }
+  var mktIsOld = (e) => !!e?.loaded && (!!e.dated || !!e.fromCache && !(Date.now() - e.asOf < 6e4) || !!e.fetchedAt && Date.now() - e.fetchedAt > 18e5);
   function PriceSourceBadge({ live, dated }) {
     return live ? /* @__PURE__ */ React.createElement(SourceBadge, { kind: "live" }) : /* @__PURE__ */ React.createElement(SourceBadge, { kind: "cached", label: dated ? "Dated" : "Cached" });
   }
@@ -4574,6 +4576,11 @@
     }
   })();
   var CORS_PROXIES = [
+    {
+      id: "jina",
+      make: (u) => "https://r.jina.ai/" + u,
+      headers: { "X-Return-Format": "text", "X-Cache-Tolerance": "60" }
+    },
     { id: "allorigins-raw", make: (u) => "https://api.allorigins.win/raw?url=" + encodeURIComponent(u) + PROXY_ORIGIN_KEY },
     { id: "codetabs", make: (u) => "https://api.codetabs.com/v1/proxy/?quest=" + encodeURIComponent(u) },
     {
@@ -4588,7 +4595,7 @@
   ];
   var PROXY_TIMEOUT_MS = 9e3;
   var PROXY_HEDGE_MS = 1500;
-  var PROXY_PREF_KEY = "ww3dash.proxyPref.v1";
+  var PROXY_PREF_KEY = "ww3dash.proxyPref.v2";
   var proxyPref = (() => {
     try {
       return localStorage.getItem(PROXY_PREF_KEY);
@@ -4645,7 +4652,7 @@
         if (launched < order.length) hedgeTimer = setTimeout(launch, PROXY_HEDGE_MS);
         const killer = setTimeout(() => ac.abort(), PROXY_TIMEOUT_MS);
         (async () => {
-          const r = await fetch(p.make(target), { signal: ac.signal });
+          const r = await fetch(p.make(target), { signal: ac.signal, headers: p.headers });
           if (!r.ok) throw new Error(p.id + " HTTP " + r.status);
           const parsed = await parse(p.unwrap ? await p.unwrap(r) : r);
           if (parsed == null) throw new Error(p.id + ": page did not parse");
@@ -4673,27 +4680,38 @@
       launch();
     });
   }
+  function quoteMs(sec) {
+    const ms = Number(sec) * 1e3;
+    return ms > 0 && ms <= Date.now() + 6e4 ? ms : null;
+  }
   async function fetchYahooSpark() {
     return tryProxies(YF_SPARK(YF_SYMBOLS), async (r) => {
       const json = await r.json();
       const out = [];
-      const add = (sym, price, prev) => {
+      const add = (sym, price, prev, ts) => {
         if (!sym || !(price > 0)) return;
         const chgPct = prev > 0 ? (price - prev) / prev * 100 : null;
-        out.push({ symbol: sym, regularMarketPrice: price, regularMarketChangePercent: chgPct });
+        out.push({ symbol: sym, regularMarketPrice: price, regularMarketChangePercent: chgPct, _quoteAt: quoteMs(ts) });
       };
       if (json && json.spark && Array.isArray(json.spark.result)) {
         for (const res of json.spark.result) {
           const meta = res?.response?.[0]?.meta;
-          if (meta) add(res.symbol, meta.regularMarketPrice, meta.chartPreviousClose ?? meta.previousClose);
+          if (meta) add(res.symbol, meta.regularMarketPrice, meta.chartPreviousClose ?? meta.previousClose, meta.regularMarketTime);
         }
       } else if (json && typeof json === "object") {
         for (const sym of YF_SYMBOLS) {
           const res = json[sym];
           if (!res) continue;
-          const closes = Array.isArray(res.close) ? res.close.filter((x) => x != null) : [];
-          const price = res.regularMarketPrice != null ? res.regularMarketPrice : closes.length ? closes[closes.length - 1] : null;
-          add(sym, price, res.chartPreviousClose ?? res.previousClose);
+          const closes = Array.isArray(res.close) ? res.close : [];
+          let last = closes.length - 1;
+          while (last >= 0 && closes[last] == null) last--;
+          const useMeta = res.regularMarketPrice != null;
+          add(
+            sym,
+            useMeta ? res.regularMarketPrice : closes[last],
+            res.chartPreviousClose ?? res.previousClose,
+            useMeta ? res.regularMarketTime : res.timestamp?.[last]
+          );
         }
       }
       return out.length ? out : null;
@@ -4709,7 +4727,8 @@
       return {
         symbol: sym,
         regularMarketPrice: meta.regularMarketPrice,
-        regularMarketChangePercent: chgPct
+        regularMarketChangePercent: chgPct,
+        _quoteAt: quoteMs(meta.regularMarketTime)
       };
     }, startAt);
   }
@@ -4848,10 +4867,11 @@
     const cryptoP = fetchWithTimeout("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum&vs_currencies=usd&include_24hr_change=true").then((r) => r.ok ? r.json() : Promise.reject("CoinGecko " + r.status)).then((cg) => {
       const btc = cg?.bitcoin?.usd, eth = cg?.ethereum?.usd;
       if (!Number.isFinite(btc) || !Number.isFinite(eth)) return false;
+      const now = Date.now();
       setMkt((prev) => ({
         ...prev,
-        BTC: { price: btc, chg: numOrNull(cg.bitcoin.usd_24h_change), loaded: true },
-        ETH: { price: eth, chg: numOrNull(cg.ethereum.usd_24h_change), loaded: true }
+        BTC: { price: btc, chg: numOrNull(cg.bitcoin.usd_24h_change), loaded: true, asOf: now, fetchedAt: now },
+        ETH: { price: eth, chg: numOrNull(cg.ethereum.usd_24h_change), loaded: true, asOf: now, fetchedAt: now }
       }));
       return true;
     }).catch(() => false).then((ok) => {
@@ -4866,7 +4886,7 @@
       const cachePatch = {};
       for (const q of valid) {
         if (q._fromCache || q._dated) continue;
-        cachePatch[YF_TILE[q.symbol]] = { price: q.regularMarketPrice, chg: numOrNull(q.regularMarketChangePercent), asOf: now };
+        cachePatch[YF_TILE[q.symbol]] = { price: q.regularMarketPrice, chg: numOrNull(q.regularMarketChangePercent), asOf: q._quoteAt ?? now };
       }
       if (Object.keys(cachePatch).length) priceCache.write(cachePatch);
       setMkt((prev) => {
@@ -4880,17 +4900,22 @@
             n[tile] = { price: q.regularMarketPrice, chg: null, loaded: true, dated: q._dated, fromCache: true };
             continue;
           }
+          const asOf = q._fromCache ? q._asOf ?? now : q._quoteAt ?? now;
+          if (!q._fromCache && prev[tile]?.loaded && !prev[tile].fromCache && prev[tile].asOf > asOf) continue;
           n[tile] = {
             price: q.regularMarketPrice,
             chg: numOrNull(q.regularMarketChangePercent),
             loaded: true,
-            asOf: q._fromCache ? q._asOf ?? now : now,
+            asOf,
+            // when the price was quoted
+            fetchedAt: q._fromCache ? null : now,
+            // when this page last received it
             fromCache: !!q._fromCache
           };
         }
         return n;
       });
-      marketsOK = true;
+      if (valid.some((q) => !q._fromCache && !q._dated)) marketsOK = true;
     };
     const marketsP = fetchYahooMarkets(applyQuotes).catch(() => {
     }).then(() => {
@@ -5032,11 +5057,11 @@
       () => /* @__PURE__ */ React.createElement("div", { style: { maxWidth: 1020, width: "100%" } }, /* @__PURE__ */ React.createElement(Eyebrow, { mb: 14, color: TEXT_MID }, "Geopolitical Chessboard \xB7 Top 6 Players"), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 14 } }, topPlayers.map((p) => /* @__PURE__ */ React.createElement("div", { key: p.name, style: { padding: "16px 20px", borderRadius: 14, background: RAISE_1, border: `1px solid ${BORDER}` } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 12, marginBottom: 10 } }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: 24, lineHeight: 1 } }, p.flag), /* @__PURE__ */ React.createElement("span", { className: "display", style: { fontSize: 17, fontWeight: 600, color: TEXT_HI, letterSpacing: "-.01em" } }, p.name)), /* @__PURE__ */ React.createElement(Eyebrow, { mb: 4, color: p.color }, "Move"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 13, color: TEXT_BODY, lineHeight: 1.55 } }, p.move))))),
       // 7. Markets
       () => /* @__PURE__ */ React.createElement("div", { style: { maxWidth: 960, width: "100%" } }, /* @__PURE__ */ React.createElement(Eyebrow, { mb: 14, color: TEXT_MID }, "Markets \xB7 Live Snapshot"), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 14, marginBottom: 18 } }, [
-        { l: "S&P 500", v: mkt.SPX.price != null ? fmt.num(Math.round(mkt.SPX.price)) : null, c: mkt.SPX.chg },
-        { l: "BRENT", v: mkt.BRENT.price != null ? fmt.money(mkt.BRENT.price) : null, c: mkt.BRENT.chg },
-        { l: "GOLD", v: mkt.GOLD.price != null ? `$${fmt.compact(Math.round(mkt.GOLD.price))}` : null, c: mkt.GOLD.chg },
-        { l: "BTC", v: mkt.BTC.price != null ? `$${fmt.compact(Math.round(mkt.BTC.price))}` : null, c: mkt.BTC.chg }
-      ].map((s) => /* @__PURE__ */ React.createElement("div", { key: s.l, style: { padding: "22px 22px", background: RAISE_1, border: `1px solid ${BORDER}`, borderRadius: 14 } }, /* @__PURE__ */ React.createElement(Eyebrow, { mb: 10 }, s.l), s.v != null ? /* @__PURE__ */ React.createElement("div", { className: "display", style: { fontSize: 30, fontWeight: 600, color: TEXT_HI, letterSpacing: "-.025em", fontVariantNumeric: "tabular-nums", fontVariationSettings: "'opsz' 30", lineHeight: 1 } }, s.v) : /* @__PURE__ */ React.createElement(PriceSkeleton, { w: 120, h: 28, radius: 6 }), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 13, marginTop: 8, fontWeight: 600, color: (s.c ?? 0) >= 0 ? GREEN : DANGER } }, s.c != null ? `${fmt.arrow(s.c)} ${fmt.signedPct(s.c)}` : "awaiting live\u2026")))), /* @__PURE__ */ React.createElement("div", { style: { padding: "22px 26px", background: `linear-gradient(135deg, ${alpha(AMBER, 0.06)}, transparent 60%)`, border: `1px solid ${alpha(AMBER, 0.28)}`, borderRadius: 14 } }, /* @__PURE__ */ React.createElement(Eyebrow, { mb: 10, color: AMBER }, "US National Gas Avg"), gas?.national != null ? /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { className: "display", style: { fontSize: 46, fontWeight: 600, color: AMBER, lineHeight: 1, letterSpacing: "-.03em", fontVariantNumeric: "tabular-nums" } }, "$", gas.national.toFixed(3)), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 13, color: DANGER, marginTop: 8, fontWeight: 500 } }, gas.national >= 3.42 ? "\u2191 +" : "\u2193 ", ((gas.national - 3.42) / 3.42 * 100).toFixed(0), "% since Feb 28 baseline ($3.42)"), gas?.diesel != null && /* @__PURE__ */ React.createElement("div", { style: { fontSize: 13, color: TEXT_BODY, marginTop: 10, fontVariantNumeric: "tabular-nums" } }, "Diesel (national avg) ", /* @__PURE__ */ React.createElement("span", { style: { color: AMBER, fontWeight: 600 } }, "$", gas.diesel.toFixed(3)))) : /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement(PriceSkeleton, { w: 180, h: 42, radius: 6 }), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 13, color: TEXT_DIM, marginTop: 8 } }, "awaiting AAA live feed\u2026")))),
+        { l: "S&P 500", sym: "SPX", v: mkt.SPX.price != null ? fmt.num(Math.round(mkt.SPX.price)) : null, c: mkt.SPX.chg },
+        { l: "BRENT", sym: "BRENT", v: mkt.BRENT.price != null ? fmt.money(mkt.BRENT.price) : null, c: mkt.BRENT.chg },
+        { l: "GOLD", sym: "GOLD", v: mkt.GOLD.price != null ? `$${fmt.compact(Math.round(mkt.GOLD.price))}` : null, c: mkt.GOLD.chg },
+        { l: "BTC", sym: "BTC", v: mkt.BTC.price != null ? `$${fmt.compact(Math.round(mkt.BTC.price))}` : null, c: mkt.BTC.chg }
+      ].map((s) => /* @__PURE__ */ React.createElement("div", { key: s.l, style: { padding: "22px 22px", background: RAISE_1, border: `1px solid ${BORDER}`, borderRadius: 14 } }, /* @__PURE__ */ React.createElement(Eyebrow, { mb: 10 }, s.l), s.v != null ? /* @__PURE__ */ React.createElement("div", { className: "display", style: { fontSize: 30, fontWeight: 600, color: TEXT_HI, letterSpacing: "-.025em", fontVariantNumeric: "tabular-nums", fontVariationSettings: "'opsz' 30", lineHeight: 1 } }, s.v) : /* @__PURE__ */ React.createElement(PriceSkeleton, { w: 120, h: 28, radius: 6 }), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 13, marginTop: 8, fontWeight: 600, color: (s.c ?? 0) >= 0 ? GREEN : DANGER } }, s.c != null ? `${fmt.arrow(s.c)} ${fmt.signedPct(s.c)}` : s.v != null ? "\u2014" : "awaiting live\u2026", mktIsOld(mkt[s.sym]) && /* @__PURE__ */ React.createElement("span", { style: { color: AMBER } }, " \xB7 ", mktAgeLabel(mkt[s.sym])))))), /* @__PURE__ */ React.createElement("div", { style: { padding: "22px 26px", background: `linear-gradient(135deg, ${alpha(AMBER, 0.06)}, transparent 60%)`, border: `1px solid ${alpha(AMBER, 0.28)}`, borderRadius: 14 } }, /* @__PURE__ */ React.createElement(Eyebrow, { mb: 10, color: AMBER }, "US National Gas Avg"), gas?.national != null ? /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { className: "display", style: { fontSize: 46, fontWeight: 600, color: AMBER, lineHeight: 1, letterSpacing: "-.03em", fontVariantNumeric: "tabular-nums" } }, "$", gas.national.toFixed(3)), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 13, color: DANGER, marginTop: 8, fontWeight: 500 } }, gas.national >= 3.42 ? "\u2191 +" : "\u2193 ", ((gas.national - 3.42) / 3.42 * 100).toFixed(0), "% since Feb 28 baseline ($3.42)"), gas?.diesel != null && /* @__PURE__ */ React.createElement("div", { style: { fontSize: 13, color: TEXT_BODY, marginTop: 10, fontVariantNumeric: "tabular-nums" } }, "Diesel (national avg) ", /* @__PURE__ */ React.createElement("span", { style: { color: AMBER, fontWeight: 600 } }, "$", gas.diesel.toFixed(3)))) : /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement(PriceSkeleton, { w: 180, h: 42, radius: 6 }), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 13, color: TEXT_DIM, marginTop: 8 } }, "awaiting AAA live feed\u2026")))),
       // 8. Scenario Matrix
       () => /* @__PURE__ */ React.createElement("div", { style: { maxWidth: 1020, width: "100%" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 12, marginBottom: 14 } }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: 18 } }, scenarioCard.icon), /* @__PURE__ */ React.createElement(Eyebrow, { mb: 0, color: scenarioCard.color }, scenarioCard.lens)), /* @__PURE__ */ React.createElement("div", { className: "display", style: { fontSize: 28, fontWeight: 600, color: TEXT_HI, marginBottom: 22, letterSpacing: "-.015em", fontVariationSettings: "'opsz' 28", lineHeight: 1.25 } }, scenarioCard.title), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 14, maxHeight: "58vh", overflowY: "auto", paddingRight: 8 } }, scenarioCard.body.split("\n\n").map((para, i) => {
         const [head, ...rest] = para.split(": ");

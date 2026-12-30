@@ -1,16 +1,16 @@
 {
   "dashboard_title": "Global Conflict Monitor",
   "war_start": "2026-02-28T00:00:00",
-  "now": "2026-12-29T23:27:00-05:00",
+  "now": "2026-12-30T10:53:00-05:00",
   "ww3_pct": 68,
-  "ww3_now_label": "Dec 29 · Missiles hit Kyiv; Houthis threaten Saudi ports",
-  "base_last_update": "12/29/2026 · 23:27 EST",
-  "last_built": "2026-12-30T15:25:51.070Z",
+  "ww3_now_label": "Dec 30 · 55 missiles hit Ukraine before New Year truce",
+  "base_last_update": "12/30/2026 · 10:53 EST",
+  "last_built": "2026-12-30T15:54:53.659Z",
   "version": "2.0.0",
   "notes": "Generated from index.html via scripts/extract-data.js. Future automations edit data/ files only.",
   "hormuz_status": {
     "label": "CONTESTED",
-    "note": "UKMTO logged a tanker struck while entering the strait on 29 Dec and a late report of another set on fire in an entry dated 28 Dec. No attacker was named; no casualties were reported.",
-    "as_of": "2026-12-29"
+    "note": "UKMTO logged a vehicle carrier hit and on fire off Fujairah on 30 Dec, and a tanker struck while entering the strait on 29 Dec. No attacker was named.",
+    "as_of": "2026-12-30"
   }
 }

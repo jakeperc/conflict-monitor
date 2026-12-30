@@ -1,26 +1,33 @@
 {
   "stories": [
     {
-      "headline": "Reuters reports Iran is sending more arms and cash to Iraq's Kataib Hezbollah",
-      "arc": "iran",
+      "headline": "North Korea stole a record 7 billion dollars in crypto in 2026, Seoul's intelligence service says",
+      "arc": "brics",
       "status": "reported",
-      "body": "Three people close to Tehran and a Western diplomat said the supplies include missile and drone parts, meant to keep the group from being disarmed. Prime Minister Ali al-Zaidi has met its leader and ordered a brigade of another Iran-backed group, al-Nujaba, to be broken up."
+      "body": "About 6.3 billion dollars of it came from one theft at the exchange Binance in October, which the FBI blamed on North Korea-affiliated hackers. South Korea says hacking is a key way for the North to get around sanctions. Pyongyang denies the thefts."
     },
     {
-      "headline": "Google says a hacker stole the code of two Gemini AI models",
-      "status": "reported",
-      "body": "The break-in on 24 and 25 December used an employee's credential to reach a test system. Google says no customer data was accessed and is working with the FBI. It has not said who was responsible."
-    },
-    {
-      "headline": "At least 69 detainees die in a week at a paramilitary prison in Sudan, doctors say",
-      "status": "reported",
-      "body": "The Sudan Doctors Network said the deaths came between 21 and 27 December during an outbreak of diarrhoea at Daqris prison near Nyala, run by the Rapid Support Forces. It called for an independent investigation."
-    },
-    {
-      "headline": "Finland buys anti-drone radar for about 80 million euros after missile incursion",
+      "headline": "Russian Arctic gas tankers idle off Norway as an EU import ban nears",
       "arc": "ukraine",
-      "status": "reported"
+      "status": "reported",
+      "body": "Six of the 14 icebreaking tankers that serve the Yamal plant were waiting there on 29 December, a German environmental group said. The EU bought about 80 percent of the plant's exports in the first 11 months of 2026. The ban takes full effect on 1 January."
+    },
+    {
+      "headline": "Wall Street Journal: Kremlin officials threatened Musk's satellites before Starlink was slowed in Ukraine",
+      "arc": "ukraine",
+      "status": "claimed",
+      "body": "The paper cites former Russian officials. SpaceX limited Starlink speeds in Ukraine in October and says Kyiv broke its terms of use. Both the Kremlin and SpaceX deny that the limits followed threats."
+    },
+    {
+      "headline": "Bishop says 34 abducted churchgoers were found beheaded in northern Mozambique",
+      "status": "claimed",
+      "body": "Gunmen seized worshippers from three churches in Niassa province on 20 December, the bishop of Lichinga told the BBC. More than 1,800 people have fled. The defence ministry condemned the attack without giving a toll."
+    },
+    {
+      "headline": "Kyrgyzstan closes 96 companies over sanctions evasion after EU crypto ban",
+      "status": "reported",
+      "body": "Another 60 are under review and two banks closed the accounts of 381 firms. Ukraine's sanctions commissioner says the country had been a hub for a Russian payment network."
     }
   ],
-  "since_last_visit_brief": "Russian missiles hit Kyiv hours before a truce; the Houthis threatened seven Saudi ports; Kim Jong Un announced two more long-range missile units."
+  "since_last_visit_brief": "Russia fired 55 missiles at Ukraine, then exchanged prisoners before a truce; Turkey gave up its Russian air defences; Israel struck northern Lebanon."
 }

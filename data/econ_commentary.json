@@ -16,17 +16,17 @@
     },
     {
       "key": "crypto",
-      "title": "Crypto: Bitcoin Slips With Gold After Havana Strike",
+      "title": "Crypto: Bitcoin Steadies as Bond Yields Pass 5 Percent",
       "color": "violet",
-      "body": "Bitcoin trades at {BTC} and Ether at {ETH}. Bitcoin fell to $47,751 on 28 December after the US strike on Havana, then recovered to $48,531 by noon New York time (Decrypt). Gold fell too, so Bitcoin behaved like a risky asset, not a haven (24/7 Wall St. via Yahoo Finance). The strike may not be the only cause: reports also cite new US limits on AI chip sales to China and year-end tax selling. Separately, the EU's 22nd Russia sanctions package, in effect since 17 December, bars EU dealings with crypto platforms based in Kyrgyzstan (Kyiv Independent, The Moscow Times).",
-      "updated_at": "2026-12-28"
+      "body": "Bitcoin trades at {BTC} and Ether at {ETH}. Bitcoin recovered part of its losses in Asian trading on 30 December after touching $47,709 (Investing.com, via Yahoo Finance). The report blames higher US bond yields, with the 10-year rate near 5.10 percent, and money leaving Bitcoin funds, about 1.56 billion dollars in December. It says worry that the Cuba strike could grow into a longer conflict added to the caution. Separately, South Korea says North Korea stole a record 7 billion dollars in cryptocurrency in 2026 (Al Jazeera).",
+      "updated_at": "2026-12-30"
     },
     {
       "key": "gold",
-      "title": "Gold: Heads for Worst Year Since 2013 as Dollar Strengthens",
+      "title": "Gold: Second Daily Drop as Markets Expect a January Rate Rise",
       "color": "danger",
-      "body": "Gold is at {GOLD}. It fell more than 1 percent on 29 December and was heading for a fourth monthly decline and its steepest annual loss since 2013, down more than 17 percent in 2026 (Investing.com, via Yahoo Finance). The report credits a stronger dollar, which reached a 22-month high on 29 December, high Treasury yields and expectations of further Federal Reserve rate increases. It does not link the move to the fighting in Ukraine or the Gulf. Investors were waiting for the minutes of the Fed's latest meeting.",
-      "updated_at": "2026-12-29"
+      "body": "Gold is at {GOLD}. Futures opened 1.4 percent lower on 30 December for a second day running, with the dollar near its highest level of 2026 and markets putting the chance of a Federal Reserve rate increase in January at 85 percent (Yahoo Finance). Gold has opened lower every day this week, since the US strike on Cuba, so it is not acting as a haven. The minutes of the Fed's December meeting were due later on 30 December.",
+      "updated_at": "2026-12-30"
     }
   ]
 }

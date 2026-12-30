@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Russian ballistic missiles hit Kyiv hours before a truce; the Houthis claimed attacks on Saudi energy sites and a tanker was struck at Jizan."
+      "currentLabel": "Russia fired 55 missiles at Ukraine before a truce; a ship was set on fire off Fujairah and Israel struck near Tripoli in northern Lebanon."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 75,
-      "currentLabel": "Russia and China condemned the US strike on Cuba at the UN Security Council; neither was reported to have offered Havana military help."
+      "currentLabel": "Trump promises 'a free Cuba' while Havana denies any talks; China warned against force. No second strike and no Russian or Chinese military help was reported."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "Kim Jong Un said two more intercontinental missile units will be ready from January; no launch, deployment or change of alert has been independently confirmed."
+      "currentLabel": "North Korea says two more intercontinental missile units will be ready from January; no launch, deployment or change of alert has been independently confirmed."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "France and Britain criticised the US over Cuba at the UN; Poland accused Moscow of trying to split NATO; no ally was reported limiting US bases."
+      "currentLabel": "Germany joined France and Britain in questioning the legality of the Cuba strike; Turkey gave up its Russian S-400s; no ally was reported limiting US bases."
     }
   ]
 }

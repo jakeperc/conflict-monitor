@@ -86453,52 +86453,6 @@
     ]
   },
   {
-    "id": "2026-12-29-russia-fired-ballistic-missiles-and-drones",
-    "event_date": "2026-12-29",
-    "source_time": null,
-    "headline": "Russia fired ballistic missiles and drones at Kyiv and other cities early on 30 December, Kyiv time, less than a day before the New Year truce. One person was killed in Brovary and four people were injured, officials said; Kryvyi Rih lost power, trapping 223 miners underground. Kyiv had warned that about 70 missiles were ready.",
-    "body": "",
-    "sources": [
-      {
-        "name": "Kyiv Independent",
-        "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
-        "published_date": "2026-12-29"
-      },
-      {
-        "name": "France 24",
-        "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
-        "published_date": "2026-12-30"
-      },
-      {
-        "name": "Kyiv Post",
-        "url": "https://www.kyivpost.com/post/94194",
-        "published_date": "2026-12-30"
-      },
-      {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
-        "published_date": "2026-12-29"
-      }
-    ],
-    "severity": 4,
-    "confidence": "high",
-    "status": "reported",
-    "theaters": [
-      "russia-ukraine-war"
-    ],
-    "tags": [
-      "missiles",
-      "kyiv",
-      "energy",
-      "truce"
-    ],
-    "feed_visibility": true,
-    "timeline_visibility": true,
-    "chapter_label": null,
-    "chapter_kicker": null,
-    "is_chapter_divider": false
-  },
-  {
     "id": "2026-12-29-polish-prime-minister-donald-tusk-said",
     "event_date": "2026-12-29",
     "source_time": null,
@@ -86706,6 +86660,62 @@
     "lenses": [
       "crink"
     ]
+  },
+  {
+    "id": "2026-12-29-russia-fired-ballistic-missiles-and-drones",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Russia fired ballistic missiles at Kyiv early on 30 December, Kyiv time, opening an attack that ran into the morning. One person was killed in Boryspil, east of the capital, and four were injured in Kyiv, officials said. A blackout in Kryvyi Rih trapped 223 miners underground; all had been freed by noon.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+        "published_date": "2026-12-29"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/94194",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
+        "published_date": "2026-12-29"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "missiles",
+      "kyiv",
+      "energy",
+      "truce"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
   },
   {
     "id": "2026-12-29-chinas-foreign-minister-wang-yi-condemned",
@@ -87541,6 +87551,1044 @@
       "sudan",
       "rsf",
       "detention"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-senior-kremlin-officials-warned-elon-musk",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Senior Kremlin officials warned Elon Musk before October that SpaceX satellites could become 'legitimate targets' if Ukraine used them to guide strikes, the Wall Street Journal reported on 29 December, citing former Russian officials. SpaceX capped Starlink speeds in Ukraine that month. The Kremlin and SpaceX deny the caps followed Russian threats.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/94210",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "cyber-infrastructure"
+    ],
+    "tags": [
+      "starlink",
+      "gray-zone",
+      "space",
+      "disclosure"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-ukraines-defence-ministry-said-on-29",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Ukraine's defence ministry said on 29 December that a home-built ballistic missile, already used in combat, will go into mass production in 2027 to strike missile factories and launch sites inside Russia. It did not name the weapon or its range.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/94249",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ballistic-missile",
+      "arms-production",
+      "deep-strike"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-a-ukrainian-court-sentenced-a-man",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "A Ukrainian court sentenced a man to 15 years in prison for trying to direct Russian strikes on military sites in Rivne, about 150 km from Poland, Ukraine's security service said on 29 December. It said he worked for Russian military intelligence.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/court-sentences-man-to-15-years-in-prison-for-attempting-to-coordinate-russian-strikes-on-military-targets-in-rivne/",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "espionage",
+      "gray-zone",
+      "gru"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-ukmto-said-eight-armed-people-believed",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "UKMTO said eight armed people believed to be pirates boarded and seized a fishing dhow off Durdura, Somalia, in a late report dated 29 December. It warned that a wider pirate group may be active in the area.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "piracy",
+      "somalia",
+      "ukmto"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-trump-and-latin-american-allies-signed",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Trump and Latin American allies signed a joint declaration on 29 December recognising US security concerns about Cuba's military capabilities, after he told them 'we're going to have a free Cuba'. The White House did not confirm who signed.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/cuba-rejects-us-drone-claims-iran-reports-hormuz-tanker-attacks",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "latin-america",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-29-north-korea-stole-a-record-7",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "North Korea stole a record 7 billion dollars in cryptocurrency in 2026, South Korea's intelligence service said on 29 December, including the October theft from Binance that the FBI blamed on North Korea-affiliated hackers. Pyongyang denies it.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "cyber-infrastructure",
+      "sanctions-financial-warfare",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "north-korea",
+      "crypto",
+      "cyber",
+      "sanctions-evasion",
+      "gray-zone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-29-chinas-military-advanced-its-options-for",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "China's military advanced its options for invading Taiwan during 2025 and practised keeping US forces away, the Pentagon said in its annual report. It said live ballistic-missile firing near the island came closer than at any time since 1996.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026-taiwan/",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "china",
+      "taiwan",
+      "pentagon",
+      "posture"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-29-kim-jong-un-called-japan-northeast",
+    "event_date": "2026-12-29",
+    "source_time": null,
+    "headline": "Kim Jong Un called Japan Northeast Asia's 'most serious security threat' in the same speech in which he announced new missile units, state media reported.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/north-korea-kim-speech-japan/",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "north-korea",
+      "japan",
+      "rhetoric"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-30-ukraines-air-force-counted-55-missiles",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Ukraine's Air Force counted 55 missiles and about 350 drones fired by Russia between the evening of 29 December and late morning on 30 December, hours before the New Year truce. It said 15 missiles got through. Local authorities counted eight people killed and at least 56 injured in a day of attacks, and at least nine regions had major power cuts.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/94225",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 4,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "missiles",
+      "energy",
+      "truce",
+      "air-force"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-russia-and-ukraine-exchanged-350-prisoners",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Russia and Ukraine exchanged 350 prisoners of war each on 30 December at the Belarus border, the first half of a 700-for-700 swap brokered by the United States. The second half is due on 31 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "prisoners",
+      "exchange",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-trump-and-putin-spoke-by-phone",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Trump and Putin spoke by phone, both sides said on 30 December. Trump said he has 'the strong feeling' Putin would like to end the war in Ukraine; Kremlin aide Yuri Ushakov said Putin gave his view of the US strike on Havana. The Kremlin had said a day earlier that no call was planned.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-in-phone-call-as-pow-exchange-continues-a812644",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "trump",
+      "putin",
+      "diplomacy",
+      "cuba"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-30-ukmto-said-a-vehicle-carrier-was",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "UKMTO said a vehicle carrier was hit by an unknown projectile 5 nautical miles east of Fujairah, in the United Arab Emirates, on 30 December, causing a fire on board. The report came from a third party; no attacker was named.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/cuba-rejects-us-drone-claims-iran-reports-hormuz-tanker-attacks",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "shipping",
+      "ukmto",
+      "uae",
+      "fujairah"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-israel-struck-a-bus-near-the",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Israel struck a bus near the northern Lebanese city of Tripoli on 30 December, its first attack in the north since a US-brokered framework agreement in June. The Israeli military said the bus carried weapons for Hezbollah. There was no immediate word on casualties.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/israeli-army-strikes-bus-tripoli-northern-lebanon",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "lebanon",
+      "israel",
+      "hezbollah",
+      "tripoli"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-germany-said-on-30-december-that",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Germany said on 30 December that it sees no basis in international law for the US strike on Cuba, joining France and Britain among NATO allies that have criticised the attack.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "cuba",
+      "germany",
+      "nato",
+      "international-law"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-30-turkey-said-on-30-december-that",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Turkey said on 30 December that its Russian-made S-400 air defence systems 'have departed our country' and that it had written to the Pentagon, a step towards buying US F-35 fighters. It did not say where they went; US officials must still certify the removal.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Breaking Defense",
+        "url": "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Military Times",
+        "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "turkey",
+      "s-400",
+      "f-35",
+      "nato",
+      "russia"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-30-a-ukrainian-attack-on-the-russian",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "A Ukrainian attack on the Russian border town of Lgov killed 10 people and injured 27 on 30 December, the Kursk region's governor said, naming a grocery store and a police station as the places hit. Ukraine did not comment.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "kursk",
+      "casualties"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-a-ukrainian-national-guard-regiment-said",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "A Ukrainian National Guard regiment said on 30 December that it had retaken three villages on the Russian border in Kharkiv region, Hoptivka, Alisivka and Vysoka Yaruha, and more than 7 square kilometres of land. The claim rests on the unit's own account and video.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/latin-american-volunteers-retake-three-kharkiv-oblast-border-villages-regiment-says/",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "kharkiv",
+      "ground-war",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-irans-revolutionary-guards-said-two-oil",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Iran's Revolutionary Guards said two oil tankers caught fire in the Strait of Hormuz and accused them of 'smuggling oil through fake and unauthorised' routes. UKMTO's log showed no matching entry when read.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/cuba-rejects-us-drone-claims-iran-reports-hormuz-tanker-attacks",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "irgc",
+      "hormuz",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-iraq-said-on-30-december-that",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Iraq said on 30 December that brigades linked to the Iran-backed groups Kataib Hezbollah and al-Nujaba had been integrated into a state-run force and that all weapons would be under state control before 30 June 2027. Kataib Hezbollah did not say it would disarm.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612309543",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "iraq",
+      "kataib-hezbollah",
+      "militias"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-iranian-state-media-blamed-israel-on",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Iranian state media blamed Israel on 30 December for the car bombing that killed two men west of Tehran on 20 December and named the second victim, Ali Asghar Abhari, as a scientist; earlier reports had called him a driver. Israel has not confirmed any role.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/israel-behind-assassination-scientist-near-tehran-iran-media",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612300646",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "targeted-killing",
+      "gray-zone",
+      "iran",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-a-houthi-ballistic-missile-hit-a",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "A Houthi ballistic missile hit a residential area of the Yemeni city of Taiz on 30 December, Yemeni officials said; a local office counted 10 civilians wounded, five of them children. The figures could not be independently verified.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/houthi-missile-strike-kills-and-wounds-civilians-yemens-taiz",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "yemen",
+      "taiz",
+      "houthis",
+      "casualties"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-a-saudi-air-strike-on-a",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "A Saudi air strike on a vehicle killed 12 people in Yemen's Al Dhale province on 30 December, the Houthi-run health ministry said. Saudi Arabia had not immediately commented.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/cuba-rejects-us-drone-claims-iran-reports-hormuz-tanker-attacks",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "yemen",
+      "saudi",
+      "casualties",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-un-peacekeepers-in-lebanon-will-begin",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "UN peacekeepers in Lebanon will begin withdrawing on 1 January after their main mandate expires on 31 December, ending nearly five decades in the south. The drawdown runs through 2027; the Security Council has set 31 March as the deadline for deciding what follows.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/unifil-begin-lebanon-withdrawal-after-nearly-five-decades",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "unifil",
+      "lebanon",
+      "un"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-president-miguel-dazcanel-said-on-30",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "President Miguel Díaz-Canel said on 30 December that the drones shown by Washington 'at no point pose a threat' to the United States and that Cuba would not 'kneel before the empire'. Cuban officials continue to deny any talks, contradicting Trump.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+        "published_date": "2026-12-30"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/cuba-rejects-us-drone-claims-iran-reports-hormuz-tanker-attacks",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "diaz-canel",
+      "drones",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-chinas-foreign-ministry-warned-on-30",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "China's foreign ministry warned on 30 December that 'the abuse of force will only open a Pandora's box' and urged the United States to return to talks with Cuba.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "china",
+      "cuba"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-30-ships-serving-russias-yamal-gas-plant",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Ships serving Russia's Yamal gas plant are idling off Norway days before an EU import ban takes full effect on 1 January, a German environmental group said: six of its 14 icebreaking tankers were waiting there on 29 December. The EU took about 80 percent of the plant's exports in the first 11 months of 2026.",
+    "body": "",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "markets-risk-transmission",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "lng",
+      "eu",
+      "russia",
+      "arctic",
+      "sanctions"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-kyrgyzstan-said-it-has-shut-down",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Kyrgyzstan said it has shut down 96 companies over sanctions evasion and is reviewing 60 more, weeks after the EU banned dealings with its crypto sector. Two banks closed the accounts of 381 firms.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/after-eus-unprecedented-crypto-ban-kyrgyzstan-shuts-down-96-companies-amid-russia-sanctions-evasion-concerns/",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare"
+    ],
+    "tags": [
+      "kyrgyzstan",
+      "sanctions",
+      "crypto",
+      "russia"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-russia-raised-import-tariffs-on-coffee",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Russia raised import tariffs on coffee, seafood and sweets from countries it calls 'unfriendly', some to 35 percent, in a decree published on 30 December that runs to the end of 2027.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/30/russia-hikes-tariffs-on-coffee-seafood-and-sweets-from-unfriendly-countries-a812643",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare"
+    ],
+    "tags": [
+      "russia",
+      "tariffs",
+      "economic-coercion"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-the-website-of-frances-national-assembly",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "The website of France's National Assembly was defaced and taken offline by a hack overnight into 30 December. No data leak was confirmed and no state was blamed.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "cyber-infrastructure"
+    ],
+    "tags": [
+      "france",
+      "cyber"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-gunmen-abducted-worshippers-from-three-churches",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Gunmen abducted worshippers from three churches in northern Mozambique on 20 December and 34 have since been found beheaded, a Catholic bishop told the BBC in a report on 30 December. The defence ministry condemned the attack but gave no death toll.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+        "published_date": "2026-12-30"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "mozambique",
+      "insurgency",
+      "disclosure"
     ],
     "feed_visibility": true,
     "timeline_visibility": false,

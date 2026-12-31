@@ -332,6 +332,194 @@
           "note": "First version."
         }
       ]
+    },
+    {
+      "id": "cyber-disruption",
+      "label": "Cyber · Four states, four uses",
+      "arc": "cross-cutting",
+      "title": "Cyberattacks have moved from stealing secrets to stopping things",
+      "summary": "State hackers were once feared mainly as spies. In 2026 attackers spoiled food in hundreds of French supermarkets, halted factories and stole billions from a crypto exchange. Russia, China, Iran and North Korea each use cyber for a different purpose. Governments now name attackers more often, but many of the year's worst breaches still have no named culprit.",
+      "published": "2026-12-31",
+      "revised": "2026-12-31",
+      "confidence": "MODERATE",
+      "confidence_note": "Blame for a cyberattack usually rests on government findings whose evidence is not public, and the accused states deny it. Where no government has named an attacker, this piece says so.",
+      "sections": [
+        {
+          "heading": "The short version",
+          "paragraphs": [
+            "Spying has not stopped, but disruption has joined it. Britain's security minister says states are increasingly willing to launch attacks outside of war. Judgement: the aim is usually pressure, not destruction. An attack that costs money and confidence is unlikely to bring a military reply."
+          ]
+        },
+        {
+          "heading": "Four states, four uses",
+          "paragraphs": [
+            "Russia disrupts. US prosecutors charged its military intelligence officers over blackouts in Ukraine and the NotPetya attack of 2017, which cost three victims alone nearly 1 billion dollars. Britain blames Russia's FSB for an attack on its energy sector in June 2026.",
+            "China waits. In 2024 US agencies said Chinese hackers had entered energy, water, transport and communications networks, apparently to be ready to disrupt them in a crisis.",
+            "Iran hits soft targets. France blames the Revolutionary Guards for raising fridge temperatures in hundreds of supermarkets in October. Tehran denies it.",
+            "North Korea steals. The FBI blames it for the theft of about 6.3 billion dollars from the exchange Binance."
+          ]
+        },
+        {
+          "heading": "Why ordinary targets",
+          "paragraphs": [
+            "Everyday services are easier to break into than armies, and people notice when they fail. This summer more than 30 water systems in Minnesota and nine in Michigan reported attacks, though the water stayed safe. In December the battery maker LG Energy Solution halted plants worldwide. No government has blamed a state for either."
+          ]
+        },
+        {
+          "heading": "What naming the attacker does",
+          "paragraphs": [
+            "France took less than a month to blame Iran, and EU sanctions followed in December. A panel convened by the think tank RUSI found that sanctions make attacks slower, riskier and more expensive, but do not stop them. They work best against the companies and payment services that hackers rely on."
+          ]
+        },
+        {
+          "heading": "What is changing",
+          "paragraphs": [
+            "Officials say artificial intelligence is making attacks easier. Canada says AI-enabled tools were used in a breach of up to 125,000 foreign ministry documents. France's prime minister says AI now allows attacks on an industrial scale."
+          ]
+        },
+        {
+          "heading": "What cuts against this",
+          "paragraphs": [
+            "Much of the record is unproven. No attacker has been named for the breaches in Canada or at the US Air Force's main cloud platform. Officials can also overstate: in August the US Justice Department corrected a statement that had listed the Senate and the Federal Reserve as victims of Chinese hackers. They were targets."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "when": "Dec 2015",
+          "basis": "source",
+          "text": "Attacks on Ukraine's power grid begin."
+        },
+        {
+          "when": "Jun 2017",
+          "basis": "source",
+          "text": "NotPetya spreads worldwide."
+        },
+        {
+          "when": "Feb 2022",
+          "basis": "source",
+          "text": "A satellite network serving Ukraine is hacked."
+        },
+        {
+          "when": "Feb 2024",
+          "basis": "source",
+          "text": "The US warns of Chinese access to its infrastructure."
+        },
+        {
+          "when": "Oct 2026",
+          "basis": "source",
+          "text": "French supermarkets and Binance are hit."
+        },
+        {
+          "when": "Dec 2026",
+          "basis": "source",
+          "text": "Britain sanctions an FSB unit. The EU sanctions Iranians."
+        }
+      ],
+      "change_triggers": [
+        "A cyberattack causes deaths or a lasting blackout in a NATO country.",
+        "A government answers a cyberattack with military force.",
+        "A state uses hidden access to disrupt US infrastructure during a crisis."
+      ],
+      "sources": [
+        {
+          "name": "US Justice Department",
+          "title": "Six Russian officers charged",
+          "url": "https://www.justice.gov/archives/opa/pr/six-russian-gru-officers-charged-connection-worldwide-deployment-destructive-malware-and",
+          "date": "2020-10-19"
+        },
+        {
+          "name": "Just Security",
+          "title": "The Viasat satellite hack",
+          "url": "https://www.justsecurity.org/83021/acidrain-malware-and-viasat-network-downtime-in-ukraine-assessing-the-cyber-war-threat/",
+          "date": "2022-09-12"
+        },
+        {
+          "name": "US agencies, via TSA",
+          "title": "Chinese access to US infrastructure",
+          "url": "https://www.tsa.gov/news/press/releases/2024/02/07/us-and-international-partners-publish-cybersecurity-advisory-peoples",
+          "date": "2024-02-07"
+        },
+        {
+          "name": "Help Net Security",
+          "title": "RUSI on whether cyber sanctions work",
+          "url": "https://www.helpnetsecurity.com/2025/10/29/sanctions-wont-stop-cyberattacks-but-they-can-still-bite/",
+          "date": "2025-10-29"
+        },
+        {
+          "name": "Fortune",
+          "title": "Attacks on US water systems",
+          "url": "https://fortune.com/2026/08/01/iranian-cyberattacks-michigan-minnesota-hackers-water-systems-fbi/",
+          "date": "2026-08-01"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "US corrects its account of Chinese hacking",
+          "url": "https://www.aljazeera.com/news/2026/8/29/us-revises-statements-suggesting-chinese-hackers-attacked-agencies",
+          "date": "2026-08-29"
+        },
+        {
+          "name": "France 24",
+          "title": "France blames Iran for the supermarket attacks",
+          "url": "https://www.france24.com/en/france/20261110-france-vows-tough-response-to-freezer-cyberattack-blamed-on-iran",
+          "date": "2026-11-10"
+        },
+        {
+          "name": "Military Times",
+          "title": "US Air Force cloud platform breached",
+          "url": "https://www.militarytimes.com/news/your-military/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
+          "date": "2026-11-27"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Canada's foreign ministry breach",
+          "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "Yonhap",
+          "title": "LG Energy Solution halts production",
+          "url": "https://en.yna.co.kr/view/AEN20261207004053320",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Britain on Iran and attacks outside war",
+          "url": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Kyiv Independent",
+          "title": "Britain sanctions an FSB cyber unit",
+          "url": "https://kyivindependent.com/uk-sanctions-russian-fsb-linked-cyber-unit-over-attacks-on-its-energy-sector/",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Iran rejects the accusations; EU sanctions",
+          "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "North Korea and the Binance theft",
+          "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "France 24",
+          "title": "France's prime minister on AI-driven attacks",
+          "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+          "date": "2026-12-30"
+        }
+      ],
+      "revisions": [
+        {
+          "date": "2026-12-31",
+          "reason": "first-version",
+          "note": "First version."
+        }
+      ]
     }
   ]
 }

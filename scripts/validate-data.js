@@ -203,6 +203,10 @@ if (fs.existsSync(path.join(DATA, 'long_views.json'))) {
       if (revs[revs.length - 1].date !== v.revised) {
         err('long_views.json', `${at}: revised (${v.revised}) must equal the date of the last revisions[] entry; log why the view changed`);
       }
+      // A long view is long in time span, not in words: it stays close to the daily cards.
+      const words = [...(v.sections || []).flatMap((s) => [s.heading, ...(s.paragraphs || [])]), ...(v.timeline || []).map((t) => `${t.when} ${t.text}`), ...(v.change_triggers || [])]
+        .join(' ').trim().split(/\s+/).length;
+      if (words > 500) err('long_views.json', `${at}: ${words} words; the text, timeline and triggers together must stay within 500`);
       const urls = (v.sources || []).map((s) => s.url);
       if (new Set(urls).size !== urls.length) err('long_views.json', `${at}: duplicate source url`);
     });

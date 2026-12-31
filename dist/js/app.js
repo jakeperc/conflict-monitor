@@ -107,6 +107,7 @@
   var CHESS_PLAYERS = window.__DATA__.chess_players;
   var TIMELINE = window.__DATA__.timeline;
   var AI_CARDS = window.__DATA__.ai_cards;
+  var LONG_VIEWS = window.__DATA__.long_views || [];
   var WW3_HISTORY = window.__DATA__.ww3_history;
   var HORMUZ_HISTORY = window.__DATA__.hormuz_history;
   var BRENT_HISTORY = window.__DATA__.brent_history;
@@ -835,6 +836,7 @@
   }
   var SourceBadge = ({ kind, label }) => {
     const live = kind === "live";
+    const color = live ? GREEN : kind === "partial" ? AMBER : kind === "saved" ? TEXT_MID : VIOLET;
     return /* @__PURE__ */ React.createElement("span", { style: {
       display: "inline-flex",
       alignItems: "center",
@@ -844,13 +846,13 @@
       fontWeight: 600,
       letterSpacing: ".1em",
       textTransform: "uppercase",
-      color: live ? GREEN : VIOLET,
-      background: live ? alpha(GREEN, 0.1) : alpha(VIOLET, 0.12),
-      border: `1px solid ${live ? alpha(GREEN, 0.32) : alpha(VIOLET, 0.32)}`,
+      color,
+      background: alpha(color, live ? 0.1 : 0.12),
+      border: `1px solid ${alpha(color, 0.32)}`,
       padding: "2px 7px",
       borderRadius: 999,
       lineHeight: 1.2
-    } }, /* @__PURE__ */ React.createElement("span", { style: { width: 5, height: 5, borderRadius: "50%", background: live ? GREEN : VIOLET } }), label || (live ? "Live" : "Scenario"));
+    } }, /* @__PURE__ */ React.createElement("span", { style: { width: 5, height: 5, borderRadius: "50%", background: color } }), label || (live ? "Live" : "Scenario"));
   };
   var SEV_GLYPH = { EXTREME: "\u25B2", CRITICAL: "\u25C6", HIGH: "\u25A0", ELEVATED: "\u25CF", MODERATE: "\u25CB", LOW: "\xB7" };
   var SEV_COLOR = { EXTREME: DANGER, CRITICAL, HIGH: AMBER, ELEVATED, MODERATE: BLUE, LOW: GREEN };
@@ -4198,8 +4200,16 @@
       );
     })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, marginBottom: 12, paddingLeft: 2, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: 11, color: TEXT_DIM, letterSpacing: ".12em", fontWeight: 600, textTransform: "uppercase" } }, "Per-Country Risk Index"), /* @__PURE__ */ React.createElement(SourceBadge, { kind: "scenario" }), /* @__PURE__ */ React.createElement(InfoTip, null, 'A 0-100 rating of how deeply each country is caught up in the current conflicts \u2014 how much of a threat it poses, or how exposed it is. This is a comparative rating, not a probability: a country at 70 is not "70% likely" to do anything. It is a different measure from the WW3 percentage at the top of the Overview page, which is a genuine probability estimate.'), /* @__PURE__ */ React.createElement("div", { style: { flex: 1 } }), /* @__PURE__ */ React.createElement("span", { style: { fontSize: FS.xs, color: TEXT_DIM, letterSpacing: ".1em", textTransform: "uppercase", fontWeight: 600 } }, "Sort"), /* @__PURE__ */ React.createElement(FilterChip, { active: sortBy === "risk", onClick: () => setSortBy("risk"), color: BLUE }, "Risk score"), /* @__PURE__ */ React.createElement(FilterChip, { active: sortBy === "name", onClick: () => setSortBy("name"), color: BLUE }, "Name")), /* @__PURE__ */ React.createElement(RiskList, { openCountry, sortBy })));
   }
+  var MARKET_TILES = ["SPX", "BRENT", "GOLD", "BTC"];
+  function MarketsBadge({ mkt }) {
+    const loaded = MARKET_TILES.filter((k) => mkt?.[k]?.loaded);
+    if (!loaded.length) return null;
+    const fresh = loaded.filter((k) => !mktIsOld(mkt[k])).length;
+    if (fresh === MARKET_TILES.length) return /* @__PURE__ */ React.createElement(SourceBadge, { kind: "live" });
+    return fresh ? /* @__PURE__ */ React.createElement(SourceBadge, { kind: "partial", label: "Partly live" }) : /* @__PURE__ */ React.createElement(SourceBadge, { kind: "saved", label: "Saved prices" });
+  }
   function EconomyTab({ mkt, gas, openCountry }) {
-    return /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 18 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, paddingLeft: 2 } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: 11, color: TEXT_DIM, letterSpacing: ".12em", fontWeight: 600, textTransform: "uppercase" } }, "Gas & Diesel Prices"), /* @__PURE__ */ React.createElement(SourceBadge, { kind: "scenario", label: "AAA \xB7 scenario" })), /* @__PURE__ */ React.createElement(GasTab, { gas }), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, paddingLeft: 2, marginTop: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: 11, color: TEXT_DIM, letterSpacing: ".12em", fontWeight: 600, textTransform: "uppercase" } }, "Markets"), /* @__PURE__ */ React.createElement(SourceBadge, { kind: "live" })), /* @__PURE__ */ React.createElement(MarketsTab, { mkt }));
+    return /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 18 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, paddingLeft: 2 } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: 11, color: TEXT_DIM, letterSpacing: ".12em", fontWeight: 600, textTransform: "uppercase" } }, "Gas & Diesel Prices"), /* @__PURE__ */ React.createElement(SourceBadge, { kind: "scenario", label: "AAA \xB7 scenario" })), /* @__PURE__ */ React.createElement(GasTab, { gas }), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, paddingLeft: 2, marginTop: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: 11, color: TEXT_DIM, letterSpacing: ".12em", fontWeight: 600, textTransform: "uppercase" } }, "Markets"), /* @__PURE__ */ React.createElement(MarketsBadge, { mkt })), /* @__PURE__ */ React.createElement(MarketsTab, { mkt }));
   }
   function AITab({ targetArc = null, onConsumeTarget } = {}) {
     const parseUpdatedAt = (s) => {
@@ -4213,6 +4223,7 @@
       return t > acc.t ? { t, label: c.updated_at } : acc;
     }, { t: -1, label: "\u2014" });
     const cardRefs = useRef({});
+    const longViewRef = useRef(null);
     useEffect(() => {
       if (!targetArc) return;
       const hit = AI_CARDS.find((c) => c.arc === targetArc);
@@ -4235,7 +4246,16 @@
       }, 70);
       return () => clearTimeout(t);
     }, [targetArc]);
-    return /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 16 } }, /* @__PURE__ */ React.createElement("div", { className: "ai-head", style: { display: "flex", alignItems: "center", flexWrap: "wrap", gap: 12, rowGap: 6, padding: "14px 18px", background: alpha(VIOLET, 0.08), border: `1px solid ${alpha(VIOLET, 0.22)}`, borderRadius: 12 } }, /* @__PURE__ */ React.createElement("span", { style: { width: 8, height: 8, borderRadius: "50%", background: VIOLET, animation: "ping 1.5s ease infinite", flexShrink: 0 } }), /* @__PURE__ */ React.createElement(M, { style: { fontSize: 12, color: VIOLET, letterSpacing: ".06em", fontWeight: 600 } }, "AI Strategic Analysis \xB7 Claude Opus 5.6 \xB7 ", /* @__PURE__ */ React.createElement("span", { style: { whiteSpace: "nowrap" } }, "Extra-high effort")), /* @__PURE__ */ React.createElement("span", { className: "ai-head-divider", style: { width: 1, height: 14, background: alpha(VIOLET, 0.25) } }), /* @__PURE__ */ React.createElement(M, { className: "ai-head-arcs", style: { fontSize: 12, color: TEXT_BODY, fontWeight: 500 } }, "Epic Fury \xB7 US-BRICS Rivalry \xB7 Russia-Ukraine"), /* @__PURE__ */ React.createElement(M, { className: "ai-head-latest", style: { fontSize: 11, color: TEXT_DIM, marginLeft: "auto", fontVariantNumeric: "tabular-nums" } }, "Latest card: ", latest.label)), AI_CARDS.map((c) => /* @__PURE__ */ React.createElement(
+    return /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 16 } }, /* @__PURE__ */ React.createElement("div", { className: "ai-head", style: { display: "flex", alignItems: "center", flexWrap: "wrap", gap: 12, rowGap: 6, padding: "14px 18px", background: alpha(VIOLET, 0.08), border: `1px solid ${alpha(VIOLET, 0.22)}`, borderRadius: 12 } }, /* @__PURE__ */ React.createElement("span", { style: { width: 8, height: 8, borderRadius: "50%", background: VIOLET, animation: "ping 1.5s ease infinite", flexShrink: 0 } }), /* @__PURE__ */ React.createElement(M, { style: { fontSize: 12, color: VIOLET, letterSpacing: ".06em", fontWeight: 600 } }, "AI Strategic Analysis \xB7 Claude Opus 5.6 \xB7 ", /* @__PURE__ */ React.createElement("span", { style: { whiteSpace: "nowrap" } }, "Extra-high effort")), /* @__PURE__ */ React.createElement("span", { className: "ai-head-divider", style: { width: 1, height: 14, background: alpha(VIOLET, 0.25) } }), /* @__PURE__ */ React.createElement(M, { className: "ai-head-arcs", style: { fontSize: 12, color: TEXT_BODY, fontWeight: 500 } }, "Epic Fury \xB7 US-BRICS Rivalry \xB7 Russia-Ukraine"), /* @__PURE__ */ React.createElement(M, { className: "ai-head-latest", style: { fontSize: 11, color: TEXT_DIM, marginLeft: "auto", fontVariantNumeric: "tabular-nums" } }, "Latest card: ", latest.label)), LONG_VIEWS.length > 0 && /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        onClick: () => longViewRef.current && longViewRef.current.scrollIntoView({ behavior: "smooth", block: "start" }),
+        className: "pressable",
+        style: { background: "none", border: "none", padding: "6px 2px", margin: "-6px 0", textAlign: "left", color: TEXT_BODY, fontSize: 13.5, lineHeight: 1.5, cursor: "pointer" }
+      },
+      "The cards below cover the last few days. For the bigger picture, ",
+      /* @__PURE__ */ React.createElement("span", { style: { color: BLUE, fontWeight: 600 } }, "go to the long view \u2193")
+    ), AI_CARDS.map((c) => /* @__PURE__ */ React.createElement(
       "div",
       {
         key: c.lens,
@@ -4245,7 +4265,29 @@
         style: { borderRadius: 14, scrollMarginTop: 80, transition: "box-shadow .35s ease" }
       },
       /* @__PURE__ */ React.createElement(AICard, { c })
-    )));
+    )), LONG_VIEWS.length > 0 && /* @__PURE__ */ React.createElement("section", { ref: longViewRef, "aria-labelledby": "long-view-heading", style: { display: "flex", flexDirection: "column", gap: 16, marginTop: 14, scrollMarginTop: 80 } }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h2", { id: "long-view-heading", style: { margin: 0, fontSize: 20, fontWeight: 600, color: TEXT_HI, letterSpacing: "-.01em" } }, "Long view"), /* @__PURE__ */ React.createElement("p", { style: { margin: "4px 0 0", fontSize: 13.5, color: TEXT_DIM, lineHeight: 1.6 } }, "How a contest got here and where it is heading. These are not daily updates: they change only when something major happens or a trend turns.")), LONG_VIEWS.map((v) => /* @__PURE__ */ React.createElement(LongViewCard, { key: v.id, v }))));
+  }
+  var fmtLongDate = (iso) => {
+    const d = /* @__PURE__ */ new Date(`${iso}T00:00:00`);
+    return isNaN(d.getTime()) ? iso : d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+  };
+  function LongViewCard({ v }) {
+    const [open, setOpen] = useState(false);
+    const narrow = useIsMobile(560);
+    const lastChange = v.revisions[v.revisions.length - 1];
+    const h3 = { margin: "0 0 8px", fontSize: 16, fontWeight: 600, color: TEXT_HI, letterSpacing: "-.005em", lineHeight: 1.35 };
+    const para = { margin: "0 0 10px", fontSize: 14.5, color: TEXT_BODY, lineHeight: 1.7 };
+    const hasBackground = v.timeline.some((t) => t.basis === "background");
+    return /* @__PURE__ */ React.createElement(Card, { tone: BLUE }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "baseline", flexWrap: "wrap", gap: "4px 10px", marginBottom: 8 } }, /* @__PURE__ */ React.createElement(M, { style: { fontSize: FS.sm, color: BLUE, fontWeight: 600 } }, v.label), /* @__PURE__ */ React.createElement(M, { style: { fontSize: FS.sm, color: TEXT_DIM } }, v.revised === v.published ? `Written ${fmtLongDate(v.published)}` : `Written ${fmtLongDate(v.published)}, revised ${fmtLongDate(v.revised)}`)), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 20, fontWeight: 600, color: TEXT_HI, marginBottom: 12, letterSpacing: "-.01em", lineHeight: 1.3 } }, v.title), /* @__PURE__ */ React.createElement("div", { style: { fontSize: 14.5, color: TEXT_HI, lineHeight: 1.65, fontWeight: 450, maxWidth: "72ch" } }, linkifyText(v.summary)), /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        onClick: () => setOpen((o) => !o),
+        "aria-expanded": open,
+        className: "pressable",
+        style: { background: "none", border: "none", padding: "10px 0", marginTop: 4, color: BLUE, fontSize: 13, fontWeight: 600, cursor: "pointer" }
+      },
+      open ? "\u2212 Hide the long view" : "+ Read the long view"
+    ), open && /* @__PURE__ */ React.createElement("div", { style: { borderTop: `1px solid ${BORDER}`, marginTop: 6, paddingTop: 18, display: "flex", flexDirection: "column", gap: 20, maxWidth: "72ch" } }, v.sections.map((s) => /* @__PURE__ */ React.createElement("section", { key: s.heading }, /* @__PURE__ */ React.createElement("h3", { style: h3 }, s.heading), s.paragraphs.map((p, i) => /* @__PURE__ */ React.createElement("p", { key: i, style: para }, linkifyText(p))))), /* @__PURE__ */ React.createElement("section", null, /* @__PURE__ */ React.createElement("h3", { style: h3 }, "Timeline"), /* @__PURE__ */ React.createElement("ol", { style: { listStyle: "none", margin: 0, padding: 0 } }, v.timeline.map((t, i) => /* @__PURE__ */ React.createElement("li", { key: i, style: { display: "grid", gridTemplateColumns: narrow ? "1fr" : "128px 1fr", gap: narrow ? 2 : 14, padding: "9px 0", borderTop: i ? `1px solid ${BORDER}` : "none" } }, /* @__PURE__ */ React.createElement(M, { style: { fontSize: 13.5, fontWeight: 600, color: TEXT_HI } }, t.when), /* @__PURE__ */ React.createElement("span", { style: { fontSize: 14, color: TEXT_BODY, lineHeight: 1.6 } }, t.text, t.basis === "background" && /* @__PURE__ */ React.createElement("span", { style: { color: TEXT_DIM } }, " (Background)")))))), /* @__PURE__ */ React.createElement("section", null, /* @__PURE__ */ React.createElement("h3", { style: h3 }, "What would change this view"), /* @__PURE__ */ React.createElement("ul", { style: { margin: 0, paddingLeft: 20 } }, v.change_triggers.map((t, i) => /* @__PURE__ */ React.createElement("li", { key: i, style: { ...para, marginBottom: 6 } }, t)))), /* @__PURE__ */ React.createElement("section", null, /* @__PURE__ */ React.createElement("h3", { style: h3 }, "Sources and method"), /* @__PURE__ */ React.createElement("p", { style: para }, /* @__PURE__ */ React.createElement("strong", { style: { color: TEXT_HI, fontWeight: 600 } }, v.confidence.charAt(0) + v.confidence.slice(1).toLowerCase(), " confidence."), " ", v.confidence_note), hasBackground && /* @__PURE__ */ React.createElement("p", { style: para }, "Points marked Background come from the AI analyst's general knowledge of events before May 2026, when this board began its daily record. They were not checked against a source page."), /* @__PURE__ */ React.createElement("ul", { style: { margin: 0, paddingLeft: 20 } }, v.sources.map((s) => /* @__PURE__ */ React.createElement("li", { key: s.url, style: { fontSize: 13.5, color: TEXT_BODY, lineHeight: 1.6, marginBottom: 5, overflowWrap: "anywhere" } }, /* @__PURE__ */ React.createElement("a", { href: s.url, target: "_blank", rel: "noopener noreferrer", style: { color: BLUE } }, s.name, ": ", s.title), " ", /* @__PURE__ */ React.createElement("span", { style: { color: TEXT_DIM } }, "(", fmtLongDate(s.date), ")")))), v.revisions.length > 1 && /* @__PURE__ */ React.createElement("p", { style: { ...para, margin: "12px 0 0" } }, "Last change, ", fmtLongDate(lastChange.date), ": ", lastChange.note))));
   }
   var OUTLOOK_NOTE = "Named, dated, falsifiable calls \u2014 scored against what actually happened.";
   function AICard({ c }) {

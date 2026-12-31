@@ -27,7 +27,7 @@ const rootCount = (html.match(/<div id="root">/g) || []).length;
 if (rootCount !== 1) err(`expected exactly one <div id="root"> mount, found ${rootCount}`);
 
 // 1b. Prerendered crawler content must be present inside #root
-const rootBlock = html.match(/<div id="root">([\s\S]*?)<script src="js\/app\.js"/);
+const rootBlock = html.match(/<div id="root">([\s\S]*?)<script src="js\/app\.js[?"]/);
 if (!rootBlock || !rootBlock[1].includes('data-prerendered="true"')) {
   err('prerendered content missing from <div id="root"> — crawlers will not see dashboard content');
 }
@@ -72,13 +72,22 @@ for (const lib of ['react.production.min.js', 'react-dom@18', 'topojson-client@3
 }
 
 // 4. External CSS link
-if (!/<link[^>]+href="css\/styles\.css"/i.test(html)) {
+if (!/<link[^>]+href="css\/styles\.css[?"]/i.test(html)) {
   err('missing <link rel="stylesheet" href="css/styles.css">');
 }
 
 // 5. app.js <script src=> tag
-if (!/<script[^>]+src="js\/app\.js"/i.test(html)) {
+if (!/<script[^>]+src="js\/app\.js[?"]/i.test(html)) {
   err('missing <script src="js/app.js"></script>');
+}
+
+// 5b. Both carry the hash of the file they point at, so an update is never paired with a
+// browser's saved copy of the old one.
+for (const rel of ['js/app.js', 'css/styles.css']) {
+  const f = path.join(DIST, rel);
+  if (!fs.existsSync(f)) continue; // reported below
+  const want = require('node:crypto').createHash('sha256').update(fs.readFileSync(f)).digest('hex').slice(0, 12);
+  if (!html.includes(`"${rel}?v=${want}"`)) err(`dist/index.html does not load ${rel} with this build's version ${want}`);
 }
 
 // 6. Early-theme inline script (regression guard)

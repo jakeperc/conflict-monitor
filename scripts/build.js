@@ -1000,8 +1000,17 @@ for (const f of fs.readdirSync(DATA)) {
 // ---------------------------------------------------------------------------
 // Write dist/index.html
 // ---------------------------------------------------------------------------
-fs.writeFileSync(path.join(DIST, 'index.html'), html);
-log(`wrote dist/index.html (${html.length} bytes)`);
+// app.js and styles.css carry a content hash (?v=), like globe.js: the host lets browsers reuse a
+// saved copy for 10 minutes, so without it a returning visitor gets a new page with the old script.
+const distHash = (rel) => require('node:crypto').createHash('sha256')
+  .update(fs.readFileSync(path.join(DIST, rel))).digest('hex').slice(0, 12);
+const page = [['src', 'js/app.js'], ['href', 'css/styles.css']].reduce((out, [attr, rel]) => {
+  const plain = `${attr}="${rel}"`;
+  if (out.split(plain).length !== 2) throw new Error(`src/index.template.html must reference ${plain} exactly once`);
+  return out.replace(plain, `${attr}="${rel}?v=${distHash(rel)}"`);
+}, html);
+fs.writeFileSync(path.join(DIST, 'index.html'), page);
+log(`wrote dist/index.html (${page.length} bytes)`);
 
 // ---------------------------------------------------------------------------
 // robots.txt and sitemap.xml (SEO/LLM discoverability)

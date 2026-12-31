@@ -5,7 +5,7 @@ A dashboard by Jake Percy that follows three conflict arcs:
 - the Russia-Ukraine war;
 - US-BRICS rivalry, read through four lenses: bilateral US-China, the BRICS bloc, the China-Russia-Iran-North Korea alignment, and allied cohesion.
 
-It has six tabs: Overview, Feed, Actors, Economy, Analysis and Outlook.
+It has seven tabs: Overview, Globe, Feed, Actors, Economy, Analysis and Outlook. Each has its own address (for example `/#analysis`).
 
 **Live:** https://conflict-monitor.jakepercy.com/ · **Author:** [Jake Percy](https://jakepercy.com) · **Method:** [`methodology.md`](https://conflict-monitor.jakepercy.com/methodology.md)
 

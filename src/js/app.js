@@ -2346,6 +2346,13 @@ function BottomTabBar({ tab, setTab }) {
   );
 }
 
+// Country names are found ignoring case, so "BEIJING" in a headline still links. This check then
+// drops ordinary words that only look like one: "plan" is not PLAN (China's navy), "house" is not
+// the House. A name never starts in lower case, and a short acronym must match exactly.
+const isCountryName = (matched, alias) =>
+  !(/^[a-z]/.test(matched) && /^[A-Z]/.test(alias)) &&
+  !(/^[A-Z]{2,4}$/.test(alias.trim()) && matched !== alias);
+
 // Render text with country names converted to clickable spans (drawer trigger).
 function linkifyCountries(text, openCountry) {
   if (!text || !openCountry) return text;
@@ -2362,7 +2369,7 @@ function linkifyCountries(text, openCountry) {
   while ((m = re.exec(text)) !== null) {
     if (m.index > last) out.push(text.slice(last, m.index));
     const matched = m[0];
-    const found = allAliases.find(a => a.alias.toLowerCase() === matched.toLowerCase());
+    const found = allAliases.find(a => a.alias.toLowerCase() === matched.toLowerCase() && isCountryName(matched, a.alias));
     if (found) {
       out.push(
         <span
@@ -2414,7 +2421,7 @@ const COUNTRY_MATCHER = (() => {
   const escaped = aliases.map(a => a.alias.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
   const re = new RegExp(`\\b(${escaped.join("|")})\\b`, "gi");
   const byAlias = new Map();
-  for (const a of aliases) { const k = a.alias.toLowerCase(); if (!byAlias.has(k)) byAlias.set(k, a.country); }
+  for (const a of aliases) { const k = a.alias.toLowerCase(); if (!byAlias.has(k)) byAlias.set(k, a); }
   return { re, byAlias };
 })();
 
@@ -2491,7 +2498,8 @@ function linkifyText(text, openCountry, linkedCountries) {
   let last = 0, m;
   while ((m = re.exec(scrubbed)) !== null) {
     const matched = m[0];
-    const country = byAlias.get(matched.toLowerCase());
+    const hit = byAlias.get(matched.toLowerCase());
+    const country = hit && isCountryName(matched, hit.alias) ? hit.country : null;
     if (m.index > last) pushGlossary(scrubbed.slice(last, m.index));
     if (country && !(linkedCountries && linkedCountries.has(country))) {
       if (linkedCountries) linkedCountries.add(country);
@@ -5637,7 +5645,7 @@ function AITab({ targetArc = null, onConsumeTarget, openCountry } = {}) {
           onClick={() => longViewRef.current && longViewRef.current.scrollIntoView({ behavior:"smooth", block:"start" })}
           className="pressable"
           style={{ background:"none", border:"none", padding:"6px 2px", margin:"-6px 0", textAlign:"left", color:TEXT_BODY, fontSize:13.5, lineHeight:1.5, cursor:"pointer" }}
-        >The cards below cover the last few days. For the bigger picture, <span style={{ color:BLUE, fontWeight:600 }}>go to the long view ↓</span></button>
+        >The cards below cover the last few days. For the bigger picture, <span style={{ color:BLUE, fontWeight:600 }}>go to the long view{LONG_VIEWS.length > 1 ? "s" : ""} ↓</span></button>
       )}
       {AI_CARDS.map(c => (
         <div
@@ -5668,7 +5676,10 @@ const fmtLongDate = (iso) => {
 
 // One long view: title and summary by default; the full piece, its timeline, the events that
 // would change it and its sources open on demand.
+// Same arc colours as the daily cards above.
+const LONG_VIEW_TONE = { "iran-hormuz":"var(--c-iran)", "us-brics-rivalry":BLUE, "russia-ukraine-war":UKRAINE_WAR, "cross-cutting":GREEN };
 function LongViewCard({ v, openCountry }) {
+  const tone = LONG_VIEW_TONE[v.arc] || BLUE;
   // Countries open the country drawer, but these pieces name the same few many times over:
   // link each one once in the summary and once in the opened text.
   const inSummary = new Set(), inText = new Set();
@@ -5679,9 +5690,9 @@ function LongViewCard({ v, openCountry }) {
   const para = { margin:"0 0 10px", fontSize:14.5, color:TEXT_BODY, lineHeight:1.7 };
   const hasBackground = v.timeline.some(t => t.basis === "background");
   return (
-    <Card tone={BLUE}>
+    <Card tone={tone}>
       <div style={{ display:"flex", alignItems:"baseline", flexWrap:"wrap", gap:"4px 10px", marginBottom:8 }}>
-        <M style={{ fontSize:FS.sm, color:BLUE, fontWeight:600 }}>{v.label}</M>
+        <M style={{ fontSize:FS.sm, color:tone, fontWeight:600 }}>{v.label}</M>
         <M style={{ fontSize:FS.sm, color:TEXT_DIM }}>
           {v.revised === v.published ? `Written ${fmtLongDate(v.published)}` : `Written ${fmtLongDate(v.published)}, revised ${fmtLongDate(v.revised)}`}
         </M>
@@ -5692,7 +5703,7 @@ function LongViewCard({ v, openCountry }) {
         onClick={() => setOpen(o => !o)}
         aria-expanded={open}
         className="pressable"
-        style={{ background:"none", border:"none", padding:"10px 0", marginTop:4, color:BLUE, fontSize:13, fontWeight:600, cursor:"pointer" }}
+        style={{ background:"none", border:"none", padding:"10px 0", marginTop:4, color:tone, fontSize:13, fontWeight:600, cursor:"pointer" }}
       >{open ? "− Hide the long view" : "+ Read the long view"}</button>
       {open && (
         <div style={{ borderTop:`1px solid ${BORDER}`, marginTop:6, paddingTop:18, display:"flex", flexDirection:"column", gap:20 }}>

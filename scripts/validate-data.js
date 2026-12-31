@@ -181,6 +181,34 @@ if (fs.existsSync(path.join(DATA, 'glossary.json'))) {
   if (glossary !== null) validate(glossary, loadSchema('glossary.schema.json'), 'glossary.json');
 }
 
+// Long views (optional file): long-horizon analysis that the daily run never edits. Every
+// change must be explained, so the revision log has to agree with the dates on the page.
+if (fs.existsSync(path.join(DATA, 'long_views.json'))) {
+  const lv = loadJson('long_views.json');
+  if (lv !== null) {
+    validate(lv, loadSchema('long_view.schema.json'), 'long_views.json');
+    const ids = new Set();
+    (Array.isArray(lv.views) ? lv.views : []).forEach((v, i) => {
+      const at = `views[${i}]`;
+      if (ids.has(v.id)) err('long_views.json', `${at}: duplicate id "${v.id}"`);
+      ids.add(v.id);
+      const revs = Array.isArray(v.revisions) ? v.revisions : [];
+      if (!revs.length) return;
+      if (revs[0].reason !== 'first-version' || revs[0].date !== v.published) {
+        err('long_views.json', `${at}: revisions[0] must be the first version, dated the same as published`);
+      }
+      if (revs.some((r, j) => j > 0 && (r.date < revs[j - 1].date || r.reason === 'first-version'))) {
+        err('long_views.json', `${at}: revisions must run oldest to newest, with one first version`);
+      }
+      if (revs[revs.length - 1].date !== v.revised) {
+        err('long_views.json', `${at}: revised (${v.revised}) must equal the date of the last revisions[] entry; log why the view changed`);
+      }
+      const urls = (v.sources || []).map((s) => s.url);
+      if (new Set(urls).size !== urls.length) err('long_views.json', `${at}: duplicate source url`);
+    });
+  }
+}
+
 // ---------------------------------------------------------------------------
 // Cross-field rules: events.json
 // ---------------------------------------------------------------------------

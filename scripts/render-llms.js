@@ -218,7 +218,7 @@ module.exports = { renderLlms, SITE_URL, METHOD_EXT };
 // `node scripts/render-llms.js` prints llms.txt from data/ without building.
 if (require.main === module) {
   const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8'));
-  const INTERNAL = new Set(['forecasts.json', 'indicators.json', 'intel_gaps.json', 'event_first_seen.json', 'escalation_history.json']);
+  const INTERNAL = new Set(['long_views.json', 'forecasts.json', 'indicators.json', 'intel_gaps.json', 'event_first_seen.json', 'escalation_history.json']);
   const out = renderLlms({
     meta: read('meta.json'),
     escalation: read('escalation.json'),

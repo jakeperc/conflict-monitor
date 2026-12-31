@@ -127,6 +127,8 @@ const CHESS_PLAYERS = window.__DATA__.chess_players;
 const TIMELINE = window.__DATA__.timeline;
 
 const AI_CARDS = window.__DATA__.ai_cards;
+// Long-horizon analysis (data/long_views.json). Not part of the daily update.
+const LONG_VIEWS = window.__DATA__.long_views || [];
 
 // LEGACY undated arrays — FROZEN as of 2026-07-22 (kept for old-payload fallback
 // only; nothing appends to them anymore). The rendered charts use the dated
@@ -5595,6 +5597,7 @@ function AITab({ targetArc = null, onConsumeTarget } = {}) {
   // The Overview lead card's "Full analysis" link lands on the arc's first card. The sourced
   // events behind it live on the Feed (the lead card's "Sourced events" link), not here (#17).
   const cardRefs = useRef({});
+  const longViewRef = useRef(null);
   useEffect(() => {
     if (!targetArc) return;
     const hit = AI_CARDS.find(c => c.arc === targetArc);
@@ -5625,6 +5628,13 @@ function AITab({ targetArc = null, onConsumeTarget } = {}) {
         <M className="ai-head-arcs" style={{ fontSize:12, color:TEXT_BODY, fontWeight:500 }}>Epic Fury · US-BRICS Rivalry · Russia-Ukraine</M>
         <M className="ai-head-latest" style={{ fontSize:11, color:TEXT_DIM, marginLeft:"auto", fontVariantNumeric:"tabular-nums" }}>Latest card: {latest.label}</M>
       </div>
+      {LONG_VIEWS.length > 0 && (
+        <button
+          onClick={() => longViewRef.current && longViewRef.current.scrollIntoView({ behavior:"smooth", block:"start" })}
+          className="pressable"
+          style={{ background:"none", border:"none", padding:"6px 2px", margin:"-6px 0", textAlign:"left", color:TEXT_BODY, fontSize:13.5, lineHeight:1.5, cursor:"pointer" }}
+        >The cards below cover the last few days. For the bigger picture, <span style={{ color:BLUE, fontWeight:600 }}>go to the long view ↓</span></button>
+      )}
       {AI_CARDS.map(c => (
         <div
           key={c.lens}
@@ -5634,7 +5644,92 @@ function AITab({ targetArc = null, onConsumeTarget } = {}) {
           <AICard c={c} />
         </div>
       ))}
+      {LONG_VIEWS.length > 0 && (
+        <section ref={longViewRef} aria-labelledby="long-view-heading" style={{ display:"flex", flexDirection:"column", gap:16, marginTop:14, scrollMarginTop:80 }}>
+          <div>
+            <h2 id="long-view-heading" style={{ margin:0, fontSize:20, fontWeight:600, color:TEXT_HI, letterSpacing:"-.01em" }}>Long view</h2>
+            <p style={{ margin:"4px 0 0", fontSize:13.5, color:TEXT_DIM, lineHeight:1.6 }}>How a contest got here and where it is heading. These are not daily updates: they change only when something major happens or a trend turns.</p>
+          </div>
+          {LONG_VIEWS.map(v => <LongViewCard key={v.id} v={v} />)}
+        </section>
+      )}
     </div>
+  );
+}
+
+const fmtLongDate = (iso) => {
+  const d = new Date(`${iso}T00:00:00`);
+  return isNaN(d.getTime()) ? iso : d.toLocaleDateString("en-GB", { day:"numeric", month:"long", year:"numeric" });
+};
+
+// One long view: title and summary by default; the full piece, its timeline, the events that
+// would change it and its sources open on demand.
+function LongViewCard({ v }) {
+  const [open, setOpen] = useState(false);
+  const narrow = useIsMobile(560);
+  const lastChange = v.revisions[v.revisions.length - 1];
+  const h3 = { margin:"0 0 8px", fontSize:16, fontWeight:600, color:TEXT_HI, letterSpacing:"-.005em", lineHeight:1.35 };
+  const para = { margin:"0 0 10px", fontSize:14.5, color:TEXT_BODY, lineHeight:1.7 };
+  const hasBackground = v.timeline.some(t => t.basis === "background");
+  return (
+    <Card tone={BLUE}>
+      <div style={{ display:"flex", alignItems:"baseline", flexWrap:"wrap", gap:"4px 10px", marginBottom:8 }}>
+        <M style={{ fontSize:FS.sm, color:BLUE, fontWeight:600 }}>{v.label}</M>
+        <M style={{ fontSize:FS.sm, color:TEXT_DIM }}>
+          {v.revised === v.published ? `Written ${fmtLongDate(v.published)}` : `Written ${fmtLongDate(v.published)}, revised ${fmtLongDate(v.revised)}`}
+        </M>
+      </div>
+      <div style={{ fontSize:20, fontWeight:600, color:TEXT_HI, marginBottom:12, letterSpacing:"-.01em", lineHeight:1.3 }}>{v.title}</div>
+      <div style={{ fontSize:14.5, color:TEXT_HI, lineHeight:1.65, fontWeight:450, maxWidth:"72ch" }}>{linkifyText(v.summary)}</div>
+      <button
+        onClick={() => setOpen(o => !o)}
+        aria-expanded={open}
+        className="pressable"
+        style={{ background:"none", border:"none", padding:"10px 0", marginTop:4, color:BLUE, fontSize:13, fontWeight:600, cursor:"pointer" }}
+      >{open ? "− Hide the long view" : "+ Read the long view"}</button>
+      {open && (
+        <div style={{ borderTop:`1px solid ${BORDER}`, marginTop:6, paddingTop:18, display:"flex", flexDirection:"column", gap:20, maxWidth:"72ch" }}>
+          {v.sections.map(s => (
+            <section key={s.heading}>
+              <h3 style={h3}>{s.heading}</h3>
+              {s.paragraphs.map((p, i) => <p key={i} style={para}>{linkifyText(p)}</p>)}
+            </section>
+          ))}
+          <section>
+            <h3 style={h3}>Timeline</h3>
+            <ol style={{ listStyle:"none", margin:0, padding:0 }}>
+              {v.timeline.map((t, i) => (
+                <li key={i} style={{ display:"grid", gridTemplateColumns: narrow ? "1fr" : "128px 1fr", gap: narrow ? 2 : 14, padding:"9px 0", borderTop: i ? `1px solid ${BORDER}` : "none" }}>
+                  <M style={{ fontSize:13.5, fontWeight:600, color:TEXT_HI }}>{t.when}</M>
+                  <span style={{ fontSize:14, color:TEXT_BODY, lineHeight:1.6 }}>
+                    {t.text}{t.basis === "background" && <span style={{ color:TEXT_DIM }}> (Background)</span>}
+                  </span>
+                </li>
+              ))}
+            </ol>
+          </section>
+          <section>
+            <h3 style={h3}>What would change this view</h3>
+            <ul style={{ margin:0, paddingLeft:20 }}>
+              {v.change_triggers.map((t, i) => <li key={i} style={{ ...para, marginBottom:6 }}>{t}</li>)}
+            </ul>
+          </section>
+          <section>
+            <h3 style={h3}>Sources and method</h3>
+            <p style={para}><strong style={{ color:TEXT_HI, fontWeight:600 }}>{v.confidence.charAt(0) + v.confidence.slice(1).toLowerCase()} confidence.</strong> {v.confidence_note}</p>
+            {hasBackground && <p style={para}>Points marked Background come from the AI analyst's general knowledge of events before May 2026, when this board began its daily record. They were not checked against a source page.</p>}
+            <ul style={{ margin:0, paddingLeft:20 }}>
+              {v.sources.map(s => (
+                <li key={s.url} style={{ fontSize:13.5, color:TEXT_BODY, lineHeight:1.6, marginBottom:5, overflowWrap:"anywhere" }}>
+                  <a href={s.url} target="_blank" rel="noopener noreferrer" style={{ color:BLUE }}>{s.name}: {s.title}</a> <span style={{ color:TEXT_DIM }}>({fmtLongDate(s.date)})</span>
+                </li>
+              ))}
+            </ul>
+            {v.revisions.length > 1 && <p style={{ ...para, margin:"12px 0 0" }}>Last change, {fmtLongDate(lastChange.date)}: {lastChange.note}</p>}
+          </section>
+        </div>
+      )}
+    </Card>
   );
 }
 

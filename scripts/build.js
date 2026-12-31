@@ -98,6 +98,10 @@ const mapOverlays    = fs.existsSync(path.join(DATA, 'map_overlays.json')) ? rea
 // Allied political calendar + leadership register (optional file, added 2026-09-02).
 const politicalCalendar = fs.existsSync(path.join(DATA, 'political_calendar.json')) ? readJson('political_calendar.json') : null;
 
+// Long views: long-horizon analysis under the daily cards on the Analysis tab (optional file).
+// The daily run never edits it; see schemas/long_view.schema.json.
+const longViews = fs.existsSync(path.join(DATA, 'long_views.json')) ? readJson('long_views.json') : { views: [] };
+
 // Load known_outlets to derive the tier-3 state-media set for runtime badging in the Feed tab.
 const knownOutlets = JSON.parse(fs.readFileSync(path.join(ROOT, 'schemas', 'known_outlets.json'), 'utf8'));
 const tier3StateOutlets = (knownOutlets.outlets || [])
@@ -844,6 +848,7 @@ const payload = {
   timeline,
   timeline_chapters,
   ai_cards: ai_cards.cards,
+  long_views: longViews.views || [],
   iran_lead: ai_cards.iran_lead,
   brics_lead: ai_cards.brics_lead,
   ukraine_lead: ai_cards.ukraine_lead,
@@ -983,7 +988,9 @@ log('copying styles.css and data/');
 fs.mkdirSync(path.join(DIST, 'css'), { recursive: true });
 fs.copyFileSync(path.join(SRC, 'css', 'styles.css'), path.join(DIST, 'css', 'styles.css'));
 fs.mkdirSync(path.join(DIST, 'data'), { recursive: true });
-const INTERNAL_DATA = new Set(['forecasts.json', 'indicators.json', 'intel_gaps.json', 'event_first_seen.json', 'escalation_history.json']);
+// long_views.json is public in the repo and rendered on the page, but gets no dist/data copy:
+// that folder is what the daily publish may change, and the long views are not daily content.
+const INTERNAL_DATA = new Set(['long_views.json', 'forecasts.json', 'indicators.json', 'intel_gaps.json', 'event_first_seen.json', 'escalation_history.json']);
 for (const f of fs.readdirSync(DATA)) {
   if (f.endsWith('.json') && !INTERNAL_DATA.has(f)) {
     fs.copyFileSync(path.join(DATA, f), path.join(DIST, 'data', f));

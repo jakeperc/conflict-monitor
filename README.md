@@ -44,7 +44,7 @@ dist/       build output, deployed as-is (never edit by hand)
 
 ## Long views
 
-`data/long_views.json` holds the long-horizon pieces under the daily cards on the Analysis tab. The daily pipeline never edits it: the publish script refuses a run that does. A piece changes only by pull request, when one of its listed triggers fires, something major happens, a trend turns, or a fact needs correcting. Each change adds a dated entry to `revisions`.
+`data/long_views.json` holds the long-horizon pieces under the daily cards on the Analysis tab. The daily pipeline never edits it: the publish script refuses a run that does. A piece changes only by pull request, when one of its listed triggers fires, something major happens, a trend turns, or a fact needs correcting. Each change adds a dated entry to `revisions`; wording and length edits are logged as `edit`. A piece stays within 500 words, close to the daily cards.
 
 ## How the data is held to account
 

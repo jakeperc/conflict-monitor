@@ -2454,7 +2454,9 @@ function GlossaryTerm({ word, entry }) {
 // Superset of linkifyCountries: scrub codes, then wrap country names (clickable)
 // and glossary terms (tooltip). Glossary runs only on the residual non-country
 // text, so it can never wrap inside a country link. First glossary hit per call.
-function linkifyText(text, openCountry) {
+// `linkedCountries` (a Set, optional) links each country at its first mention only: pass the
+// same Set to every call that belongs to one piece of text.
+function linkifyText(text, openCountry, linkedCountries) {
   const scrubbed = scrubCodes(text);
   if (!scrubbed) return scrubbed;
   const out = [];
@@ -2490,7 +2492,8 @@ function linkifyText(text, openCountry) {
     const matched = m[0];
     const country = byAlias.get(matched.toLowerCase());
     if (m.index > last) pushGlossary(scrubbed.slice(last, m.index));
-    if (country) {
+    if (country && !(linkedCountries && linkedCountries.has(country))) {
+      if (linkedCountries) linkedCountries.add(country);
       out.push(
         <span
           key={`c-${keyi++}`}
@@ -5575,7 +5578,7 @@ function EconomyTab({ mkt, gas, openCountry }) {
   );
 }
 
-function AITab({ targetArc = null, onConsumeTarget } = {}) {
+function AITab({ targetArc = null, onConsumeTarget, openCountry } = {}) {
   // Latest updated_at across cards = most recently refreshed card.
   // Format: "MM/DD/YYYY · HH:MM TZ"; we sort by parsed date only (time/TZ is informational).
   const parseUpdatedAt = (s) => {
@@ -5650,7 +5653,7 @@ function AITab({ targetArc = null, onConsumeTarget } = {}) {
             <h2 id="long-view-heading" style={{ margin:0, fontSize:20, fontWeight:600, color:TEXT_HI, letterSpacing:"-.01em" }}>Long view</h2>
             <p style={{ margin:"4px 0 0", fontSize:13.5, color:TEXT_DIM, lineHeight:1.6 }}>How a contest got here and where it is heading. These are not daily updates: they change only when something major happens or a trend turns.</p>
           </div>
-          {LONG_VIEWS.map(v => <LongViewCard key={v.id} v={v} />)}
+          {LONG_VIEWS.map(v => <LongViewCard key={v.id} v={v} openCountry={openCountry} />)}
         </section>
       )}
     </div>
@@ -5664,7 +5667,10 @@ const fmtLongDate = (iso) => {
 
 // One long view: title and summary by default; the full piece, its timeline, the events that
 // would change it and its sources open on demand.
-function LongViewCard({ v }) {
+function LongViewCard({ v, openCountry }) {
+  // Countries open the country drawer, but these pieces name the same few many times over:
+  // link each one once in the summary and once in the opened text.
+  const inSummary = new Set(), inText = new Set();
   const [open, setOpen] = useState(false);
   const narrow = useIsMobile(560);
   const lastChange = v.revisions[v.revisions.length - 1];
@@ -5680,7 +5686,7 @@ function LongViewCard({ v }) {
         </M>
       </div>
       <div style={{ fontSize:20, fontWeight:600, color:TEXT_HI, marginBottom:12, letterSpacing:"-.01em", lineHeight:1.3 }}>{v.title}</div>
-      <div style={{ fontSize:14.5, color:TEXT_HI, lineHeight:1.65, fontWeight:450, maxWidth:"72ch" }}>{linkifyText(v.summary)}</div>
+      <div style={{ fontSize:14.5, color:TEXT_HI, lineHeight:1.65, fontWeight:450 }}>{linkifyText(v.summary, openCountry, inSummary)}</div>
       <button
         onClick={() => setOpen(o => !o)}
         aria-expanded={open}
@@ -5688,11 +5694,11 @@ function LongViewCard({ v }) {
         style={{ background:"none", border:"none", padding:"10px 0", marginTop:4, color:BLUE, fontSize:13, fontWeight:600, cursor:"pointer" }}
       >{open ? "− Hide the long view" : "+ Read the long view"}</button>
       {open && (
-        <div style={{ borderTop:`1px solid ${BORDER}`, marginTop:6, paddingTop:18, display:"flex", flexDirection:"column", gap:20, maxWidth:"72ch" }}>
+        <div style={{ borderTop:`1px solid ${BORDER}`, marginTop:6, paddingTop:18, display:"flex", flexDirection:"column", gap:20 }}>
           {v.sections.map(s => (
             <section key={s.heading}>
               <h3 style={h3}>{s.heading}</h3>
-              {s.paragraphs.map((p, i) => <p key={i} style={para}>{linkifyText(p)}</p>)}
+              {s.paragraphs.map((p, i) => <p key={i} style={para}>{linkifyText(p, openCountry, inText)}</p>)}
             </section>
           ))}
           <section>
@@ -5718,9 +5724,9 @@ function LongViewCard({ v }) {
             <h3 style={h3}>Sources and method</h3>
             <p style={para}><strong style={{ color:TEXT_HI, fontWeight:600 }}>{v.confidence.charAt(0) + v.confidence.slice(1).toLowerCase()} confidence.</strong> {v.confidence_note}</p>
             {hasBackground && <p style={para}>Points marked Background come from the AI analyst's general knowledge of events before May 2026, when this board began its daily record. They were not checked against a source page.</p>}
-            <ul style={{ margin:0, paddingLeft:20 }}>
+            <ul style={{ listStyle:"none", margin:0, padding:0, display:"grid", gridTemplateColumns:"repeat(auto-fit, minmax(min(100%, 340px), 1fr))", gap:"6px 28px" }}>
               {v.sources.map(s => (
-                <li key={s.url} style={{ fontSize:13.5, color:TEXT_BODY, lineHeight:1.6, marginBottom:5, overflowWrap:"anywhere" }}>
+                <li key={s.url} style={{ fontSize:13.5, color:TEXT_BODY, lineHeight:1.6, overflowWrap:"anywhere" }}>
                   <a href={s.url} target="_blank" rel="noopener noreferrer" style={{ color:BLUE }}>{s.name}: {s.title}</a> <span style={{ color:TEXT_DIM }}>({fmtLongDate(s.date)})</span>
                 </li>
               ))}
@@ -7520,7 +7526,7 @@ function App() {
       case "feed":     return <FeedTab news={news} wires={wires} openCountry={openCountry} initialCountry={feedNav.country} initialView={feedNav.view} initialArc={feedNav.arc} onConsumeArc={() => setFeedNav(n => ({ ...n, arc:null }))} priorVisit={priorVisit} />;
       case "actors":   return <ActorsTab openCountry={openCountry} />;
       case "economy":  return <EconomyTab mkt={mktLive} gas={gasLive} openCountry={openCountry} />;
-      case "analysis": return <AITab targetArc={analysisTarget} onConsumeTarget={() => setAnalysisTarget(null)} />;
+      case "analysis": return <AITab targetArc={analysisTarget} onConsumeTarget={() => setAnalysisTarget(null)} openCountry={openCountry} />;
       case "outlook":  return <OutlookTab openCountry={openCountry} />;
       default:         return null;
     }

@@ -41,18 +41,18 @@
         {
           "k": "KIA",
           "value": "4",
-          "secondary": "at least 23 dead, 11 of them hostile deaths (CBS, 28 Dec)",
+          "secondary": "25 dead (Pentagon, 30 Dec) · 11 of them hostile deaths (CBS, 28 Dec)",
           "basis": "identified",
-          "as_of": "2026-12-28",
-          "note": "Four deaths are individually named and incident-verified, so the value stays at that count. CBS reports at least 23 US service members killed since the war began, 11 classified as hostile deaths."
+          "as_of": "2026-12-30",
+          "note": "Four deaths are individually named and incident-verified, so the value stays at that count. The Washington Post, cited by Iran International, puts the Pentagon's total at 25; CBS classed 11 as hostile deaths."
         },
         {
           "k": "WIA",
-          "value": "871",
+          "value": "888",
           "basis": "reported-aggregate",
-          "as_of": "2026-12-28",
-          "note": "Wounded in action since the Iran war began, reported by CBS News on 28 December. The Pentagon database was not read directly.",
-          "secondary": "865 on 29 Oct (Stars and Stripes)"
+          "as_of": "2026-12-30",
+          "note": "Wounded since the Iran war began, a Pentagon figure reported by the Washington Post and cited by Iran International on 30 December. The Pentagon database was not read directly.",
+          "secondary": "871 on 28 Dec (CBS)"
         }
       ]
     },

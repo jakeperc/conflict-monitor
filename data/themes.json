@@ -1,33 +1,42 @@
 {
   "stories": [
     {
-      "headline": "North Korea stole a record 7 billion dollars in crypto in 2026, Seoul's intelligence service says",
-      "arc": "brics",
+      "headline": "Drones kill an Al Jazeera cameraman and two other civilians at a hotel in eastern Sudan",
+      "status": "confirmed",
+      "body": "Several drones hit the hotel in Gadarif early on 31 December and 18 people were wounded, a doctors' group said. Sudan says they were launched from Ethiopia. A day earlier Britain said the paramilitary offensive in the area had come from Ethiopian territory. Ethiopia denies supporting the attackers."
+    },
+    {
+      "headline": "Russia plans to send up to 4,000 more troops to Kaliningrad, NATO general says",
       "status": "reported",
-      "body": "About 6.3 billion dollars of it came from one theft at the exchange Binance in October, which the FBI blamed on North Korea-affiliated hackers. South Korea says hacking is a key way for the North to get around sanctions. Pyongyang denies the thefts."
+      "body": "Lt Gen Remigijus Baltrenas expects that to bring the force in the Baltic exclave back to about 10,000; it had fallen by half since 2022. He says it would not significantly change the military balance and that Russia's shorter-range nuclear weapons there are unchanged."
     },
     {
-      "headline": "Russian Arctic gas tankers idle off Norway as an EU import ban nears",
-      "arc": "ukraine",
+      "headline": "Middle East oil exports reach a wartime high in December despite attacks on tankers",
+      "arc": "iran",
       "status": "reported",
-      "body": "Six of the 14 icebreaking tankers that serve the Yamal plant were waiting there on 29 December, a German environmental group said. The EU bought about 80 percent of the plant's exports in the first 11 months of 2026. The ban takes full effect on 1 January."
+      "body": "Exports of crude and fuel averaged 23.8 million barrels a day, Kpler data show. Shipping firms have moved cargo transfers from Fujairah to Sohar, and now towards Muscat and India. At least seven crew members were killed during the month."
     },
     {
-      "headline": "Wall Street Journal: Kremlin officials threatened Musk's satellites before Starlink was slowed in Ukraine",
-      "arc": "ukraine",
-      "status": "claimed",
-      "body": "The paper cites former Russian officials. SpaceX limited Starlink speeds in Ukraine in October and says Kyiv broke its terms of use. Both the Kremlin and SpaceX deny that the limits followed threats."
-    },
-    {
-      "headline": "Bishop says 34 abducted churchgoers were found beheaded in northern Mozambique",
-      "status": "claimed",
-      "body": "Gunmen seized worshippers from three churches in Niassa province on 20 December, the bishop of Lichinga told the BBC. More than 1,800 people have fled. The defence ministry condemned the attack without giving a toll."
-    },
-    {
-      "headline": "Kyrgyzstan closes 96 companies over sanctions evasion after EU crypto ban",
+      "headline": "Trump orders a 15 percent tariff on refined copper from 1 January",
       "status": "reported",
-      "body": "Another 60 are under review and two banks closed the accounts of 381 firms. Ukraine's sanctions commissioner says the country had been a hub for a Russian payment network."
+      "body": "It is due to double to 30 percent after a year. The White House cites national security. Copper on the Shanghai exchange rose by nearly 9 percent the next morning."
+    },
+    {
+      "headline": "Trump bans money transfers from the United States to Somalia, with some exemptions",
+      "status": "confirmed",
+      "body": "He says some of the money reaches al-Shabab but gave no specific evidence. Aid, official business and licensed trade are exempt. Somalis received 3.13 billion dollars from relatives abroad in 2025, about 24 percent of the country's economy."
+    },
+    {
+      "headline": "Yemen asks China to help stop weapons parts reaching the Houthis",
+      "arc": "iran",
+      "status": "reported",
+      "body": "Yemeni authorities have intercepted two shipments from China suspected of carrying missile components, reports say. Beijing denies that Chinese companies have supplied the group. The UN Security Council is due to decide on tighter limits by 11 January."
+    },
+    {
+      "headline": "Cambodia detains a North Korean over a 1.2-billion-dollar cryptocurrency fraud case",
+      "status": "reported",
+      "body": "A Phnom Penh court said the charges are online fraud and money laundering. It comes days after South Korea put North Korea's 2026 cryptocurrency thefts at a record 7 billion dollars; no link between the two was reported."
     }
   ],
-  "since_last_visit_brief": "Russia fired 55 missiles at Ukraine, then exchanged prisoners before a truce; Turkey gave up its Russian air defences; Israel struck northern Lebanon."
+  "since_last_visit_brief": "Trump is weighing new strikes on Iran but has not decided; the New Year truce in Ukraine held overnight; the US banned Chinese cars by law."
 }

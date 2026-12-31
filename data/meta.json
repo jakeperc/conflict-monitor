@@ -1,16 +1,16 @@
 {
   "dashboard_title": "Global Conflict Monitor",
   "war_start": "2026-02-28T00:00:00",
-  "now": "2026-12-30T10:53:00-05:00",
+  "now": "2026-12-31T04:30:00-05:00",
   "ww3_pct": 68,
-  "ww3_now_label": "Dec 30 · 55 missiles fired at Ukraine before truce",
-  "base_last_update": "12/30/2026 · 10:53 EST",
-  "last_built": "2026-12-31T05:13:32.456Z",
+  "ww3_now_label": "Dec 31 · Trump weighs Iran strikes; Ukraine truce holds overnight",
+  "base_last_update": "12/31/2026 · 04:30 EST",
+  "last_built": "2026-12-31T09:33:31.200Z",
   "version": "2.0.0",
   "notes": "Generated from index.html via scripts/extract-data.js. Future automations edit data/ files only.",
   "hormuz_status": {
     "label": "CONTESTED",
-    "note": "UKMTO logged a vehicle carrier hit and on fire off Fujairah on 30 Dec, and a tanker struck while entering the strait on 29 Dec. No attacker was named.",
-    "as_of": "2026-12-30"
+    "note": "Iran's army says 13 ships hit mines in two nights; UKMTO's log shows no match for the latest seven. Its newest entry is the vehicle carrier hit off Fujairah on 30 Dec.",
+    "as_of": "2026-12-31"
   }
 }

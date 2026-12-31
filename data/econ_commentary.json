@@ -2,31 +2,31 @@
   "cards": [
     {
       "key": "equities",
-      "title": "Equities: Shares Slip After Havana Strike and Chip-Curb Decision",
+      "title": "Equities: Shares Fall for a Third Day as Fed Signals More Rate Rises",
       "color": "blue",
-      "body": "The S&P 500 stands at {SPX} and the Nasdaq at {NDX}. US shares opened lower on 28 December after the strike on Havana and Trump's post on the chip bill: about ten minutes into trading the S&P 500 was down 0.6 percent and the Nasdaq 0.9 percent (The New Arab). Trump will let the AI-chip export curbs on China become law without signing them, due on 2 January (France 24). In Seoul the KOSPI fell 2.05 percent, with Samsung Electronics down 2.72 percent and SK hynix 3.74 percent, as investors weighed the curbs (Yonhap). The dollar gained after the strike was announced (Bloomberg, via gCaptain).",
-      "updated_at": "2026-12-28"
+      "body": "The S&P 500 stands at {SPX} and the Nasdaq at {NDX}. US shares fell for a third session on 30 December, with the S&P 500 down 0.84 percent and the Dow down 0.98 percent; energy stocks were the only sector to gain (The Motley Fool, via Yahoo Finance). Minutes of the Federal Reserve's December meeting say almost all policymakers expect further rate rises to be appropriate, and most said high energy prices were still adding to inflation (Federal Reserve). The report also cites the coming limits on chip exports and rising geopolitical tension.",
+      "updated_at": "2026-12-31"
     },
     {
       "key": "oil",
-      "title": "Oil: Tanker Attacks Support Prices as US Reserves Hit Record Low",
+      "title": "Oil: Prices Jump on Reports of Possible US Strikes on Iran",
       "color": "amber",
-      "body": "Brent is at {BRENT} and WTI at {WTI}. Prices rose in early trading on 29 December after more ships were struck in the Strait of Hormuz and Iran refused talks that exclude the US blockade; Brent had settled 0.7 percent lower the day before (Reuters, via Arab News). The US Strategic Petroleum Reserve fell to 255.7 million barrels last week, the lowest in records going back to 1982. Iraq has sent a second cargo of crude through Syria to avoid the Gulf, but it takes more than 5,000 truckloads to fill one mid-sized tanker (Bloomberg, via gCaptain). Iran's foreign minister acknowledged problems exporting oil under the blockade (Al Jazeera).",
-      "updated_at": "2026-12-29"
+      "body": "Brent is at {BRENT} and WTI at {WTI}. Prices rose by 4 to 5 percent on 31 December after US outlets reported that Trump is weighing new strikes on Iran, with thin holiday trading adding to the move (Al Jazeera; Reuters, in Arab News). A day earlier prices had fallen on rising US stockpiles. Supply is holding up: the Middle East exported 23.8 million barrels a day of crude and fuel in December, the most since the war began, partly through pipelines that avoid the Strait of Hormuz (Kpler, through Bloomberg and gCaptain). One analyst warns that a US strike could bring stronger Iranian attacks on the ship-to-ship transfers that keep that oil moving.",
+      "updated_at": "2026-12-31"
     },
     {
       "key": "crypto",
-      "title": "Crypto: Bitcoin Steadies as Bond Yields Pass 5 Percent",
+      "title": "Crypto: Bitcoin Rallies on Progress Towards a Security Upgrade",
       "color": "violet",
-      "body": "Bitcoin trades at {BTC} and Ether at {ETH}. Bitcoin recovered part of its losses in Asian trading on 30 December after touching $47,709 (Investing.com, via Yahoo Finance). The report blames higher US bond yields, with the 10-year rate near 5.10 percent, and money leaving Bitcoin funds, about 1.56 billion dollars in December. It says worry that the Cuba strike could grow into a longer conflict added to the caution. Separately, South Korea says North Korea stole a record 7 billion dollars in cryptocurrency in 2026 (Al Jazeera).",
-      "updated_at": "2026-12-30"
+      "body": "Bitcoin trades at {BTC} and Ether at {ETH}. Bitcoin rose as much as 5.8 percent in Asian trading on 31 December as developers moved closer to agreement on protecting the network from quantum computers (Investing.com, via Yahoo Finance). It is still on course to lose about 42 percent in 2026, and US Bitcoin funds have seen 7.34 billion dollars withdrawn this year. The report does not credit the Iran news. In Cambodia, a North Korean was detained in a fraud case involving 1.2 billion dollars in cryptocurrency (Reuters, in the South China Morning Post).",
+      "updated_at": "2026-12-31"
     },
     {
       "key": "gold",
-      "title": "Gold: Second Daily Drop as Markets Expect a January Rate Rise",
+      "title": "Gold: Set for Its Biggest Annual Fall Since 2013",
       "color": "danger",
-      "body": "Gold is at {GOLD}. Futures opened 1.4 percent lower on 30 December for a second day running, with the dollar near its highest level of 2026 and markets putting the chance of a Federal Reserve rate increase in January at 85 percent (Yahoo Finance). Gold has opened lower every day this week, since the US strike on Cuba, so it is not acting as a haven. The minutes of the Fed's December meeting were due later on 30 December.",
-      "updated_at": "2026-12-30"
+      "body": "Gold is at {GOLD}. It rose in Asian trading on 31 December after three days of losses but is heading for a fourth monthly fall and its biggest annual drop since 2013 (Investing.com, via Yahoo Finance). The report links the fall to US interest rates, which the Federal Reserve raised twice in 2026, and to a strong dollar. It says the Iran war added to the pressure by pushing up energy prices and inflation, and that investors looking for safety preferred the dollar to gold.",
+      "updated_at": "2026-12-31"
     }
   ]
 }

@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Russia fired 55 missiles at Ukraine before a truce; a ship was set on fire off Fujairah and Israel struck near Tripoli in northern Lebanon."
+      "currentLabel": "Trump is weighing new strikes on Iran but has not decided; a truce quieted Ukraine overnight; drones killed three civilians in eastern Sudan."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 75,
-      "currentLabel": "Trump promises 'a free Cuba' while Havana denies any talks; China warned against force. No second strike and no Russian or Chinese military help was reported."
+      "currentLabel": "The US bans Chinese cars by law and Cuba admits contact with Washington; no second strike and no Russian or Chinese military help for Cuba was reported."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "North Korea says two more intercontinental missile units will be ready from January; no launch, deployment or change of alert has been independently confirmed."
+      "currentLabel": "The Washington Post reports progress at Iran's Pickaxe Mountain site; North Korea's claim of two new long-range missile units has no outside confirmation."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Germany joined France and Britain in questioning the legality of the Cuba strike; Turkey gave up its Russian S-400s; no ally was reported limiting US bases."
+      "currentLabel": "No ally was reported limiting US bases over Cuba or Iran; Washington welcomed Turkey's removal of its Russian air defences."
     }
   ]
 }

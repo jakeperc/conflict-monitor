@@ -1993,6 +1993,7 @@ function BreakingTicker({ headlines, tick = 0, onClick }) {
 }
 
 const TABS = ["overview","globe","feed","actors","economy","analysis","outlook"];
+const tabFromHash = () => { const t = location.hash.slice(1).toLowerCase(); return TABS.includes(t) ? t : null; };
 const TAB_LABELS = { overview:"Overview", globe:"Globe", feed:"Feed", actors:"Actors", economy:"Economy", analysis:"Analysis", outlook:"Outlook" };
 const TAB_HINTS = { overview:"Situation report", globe:"3D theater + replay", feed:"News + timeline", actors:"Players, map & coalitions", economy:"Markets + gas", analysis:"AI strategy", outlook:"Forecasts + track record" };
 
@@ -7351,7 +7352,8 @@ function App() {
   const [breaking, setBreaking]         = useState(INIT_BREAKING);
   const [news]                         = useState(INIT_NEWS);
   const [wires, setWires]               = useState(null);
-  const [tab, setTabRaw]                = useState("overview");
+  // The tab lives in the address (#analysis), so a refresh stays put and a tab can be linked to.
+  const [tab, setTabRaw]                = useState(() => tabFromHash() || "overview");
   const [refreshing, setRefreshing]     = useState(false);
   const [refreshCount, setRefreshCount] = useState(0);
   const [refreshErr, setRefreshErr]     = useState(null);
@@ -7431,6 +7433,19 @@ function App() {
       }
     }));
   }, [tab]); // tab in deps so we capture the correct outgoing tab
+
+  // Keep the address in step with the tab, whatever changed it (click, swipe, key, deep link).
+  // replaceState: switching tabs adds nothing to the browser's back history. Overview has no hash.
+  useEffect(() => {
+    const hash = tab === "overview" ? "" : `#${tab}`;
+    if (location.hash !== hash) history.replaceState(null, "", `${location.pathname}${location.search}${hash}`);
+  }, [tab]);
+  // A link to another tab, or an address edited by hand, while the page is already open.
+  useEffect(() => {
+    const onHash = () => setTab(tabFromHash() || "overview");
+    window.addEventListener("hashchange", onHash);
+    return () => window.removeEventListener("hashchange", onHash);
+  }, [setTab]);
 
   const openCountry = useCallback((c) => setDrawerCountry(c), []);
   const closeDrawer = useCallback(() => setDrawerCountry(null), []);

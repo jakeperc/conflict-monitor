@@ -169,6 +169,25 @@ function renderPillar(lead, pillarId) {
     </article>`;
 }
 
+// Long views: the Analysis tab's long-horizon pieces, in full.
+function renderLongViews(views) {
+  if (!Array.isArray(views) || views.length === 0) return '';
+  const items = views.map((v) => `
+      <article id="long-view-${escapeAttr(v.id)}">
+        <h3>${cleanText(v.title)}</h3>
+        <p class="kicker">${escapeHtml(v.label)} · Written ${escapeHtml(v.published)}, last revised ${escapeHtml(v.revised)}</p>
+        <p>${cleanText(v.summary)}</p>
+        ${v.sections.map((s) => `<h4>${cleanText(s.heading)}</h4>${s.paragraphs.map((p) => `<p>${cleanText(p)}</p>`).join('')}`).join('\n        ')}
+        <h4>Timeline</h4><ul>${v.timeline.map((t) => `<li>${escapeHtml(t.when)}: ${cleanText(t.text)}${t.basis === 'background' ? ' (background, not checked against a source page)' : ''}</li>`).join('')}</ul>
+        <h4>What would change this view</h4><ul>${v.change_triggers.map((t) => `<li>${cleanText(t)}</li>`).join('')}</ul>
+        <h4>Sources</h4><ul>${v.sources.map((s) => `<li><a href="${escapeAttr(s.url)}">${escapeHtml(s.name)}: ${escapeHtml(s.title)}</a> (${escapeHtml(s.date)})</li>`).join('')}</ul>
+      </article>`).join('');
+  return `
+    <section id="long-views">
+      <h2>Long view</h2>${items}
+    </section>`;
+}
+
 function renderEscalation(meta, axes, ladder) {
   if (!Array.isArray(ladder) || ladder.length === 0) return '';
   const pct = Number.isFinite(meta.ww3_pct) ? meta.ww3_pct : null;
@@ -317,6 +336,7 @@ function renderStaticContent(payload) {
     ${pillars}
     ${renderStories(payload.stories)}
     ${renderKeyDevelopments(payload.key_devs, [...(payload.stories || []), ...cardTitles])}
+    ${renderLongViews(payload.long_views)}
     ${renderEscalation(meta, payload.escalation_axes, payload.escalation_ladder)}
     ${renderOutlook(payload.outlook)}
     ${renderMarketsSnapshot(payload)}

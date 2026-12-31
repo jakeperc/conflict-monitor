@@ -38,9 +38,13 @@ npm run build    # writes dist/ only
 src/        index template, stylesheet, React app (src/js/app.js), llms and methodology templates
 scripts/    build, validators, sort, market-close update, static prerender
 schemas/    JSON schemas and the known-outlets register used by the validators
-data/       the editorial source of truth (14 public files; events.json is the largest)
+data/       the editorial source of truth (15 public files; events.json is the largest)
 dist/       build output, deployed as-is (never edit by hand)
 ```
+
+## Long views
+
+`data/long_views.json` holds the long-horizon pieces under the daily cards on the Analysis tab. The daily pipeline never edits it: the publish script refuses a run that does. A piece changes only by pull request, when one of its listed triggers fires, something major happens, a trend turns, or a fact needs correcting. Each change adds a dated entry to `revisions`.
 
 ## How the data is held to account
 

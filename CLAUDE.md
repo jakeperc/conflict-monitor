@@ -29,6 +29,7 @@ The full daily update is `/conflict-update` (local only): backup → plan → cr
 - **The timestamp follows the data:** never bump `updated_at` or "as of" without ingesting new information.
 - **Fact, inference and unknown stay visibly separate.** Label the verification level and cite sources.
 - **Overview is the summary, Analysis is the depth.** Overview stays scannable; long-form lives on Analysis.
+- **Long views are not daily content.** Never edit `data/long_views.json` in a pipeline run (the publish refuses it). Change a view only when a listed trigger fires, something major happens, a trend turns or a fact is wrong; do it on a branch, add a dated `revisions` entry with the reason, and open a pull request.
 - **Arc framing follows the live `theaters-registry.md` set:** three arcs, Iran/Epic Fury, US-BRICS and Russia-Ukraine. Do not revert to the obsolete two-pillar framing.
 
 ## Fixes: issue first, then a pull request

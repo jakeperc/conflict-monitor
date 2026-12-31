@@ -1,0 +1,80 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Long views",
+  "description": "Long-horizon analysis on the Analysis tab. Not part of the daily update: the file is outside the publish allowlist, so an automated run that edits it is refused. A view changes only by pull request, with a dated entry in revisions[] whose reason is one of the listed kinds.",
+  "type": "object",
+  "required": ["views"],
+  "properties": {
+    "views": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "arc", "title", "summary", "published", "revised", "confidence", "confidence_note", "sections", "timeline", "change_triggers", "sources", "revisions"],
+        "properties": {
+          "id":              { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "label":           { "type": "string", "minLength": 1, "maxLength": 40 },
+          "arc":             { "type": "string", "enum": ["iran-hormuz", "us-brics-rivalry", "russia-ukraine-war", "cross-cutting"] },
+          "title":           { "type": "string", "minLength": 1, "maxLength": 110 },
+          "summary":         { "type": "string", "minLength": 1, "maxLength": 420 },
+          "published":       { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "revised":         { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "confidence":      { "type": "string", "enum": ["HIGH", "MODERATE", "LOW"] },
+          "confidence_note": { "type": "string", "minLength": 1 },
+          "sections": {
+            "type": "array",
+            "minItems": 3,
+            "items": {
+              "type": "object",
+              "required": ["heading", "paragraphs"],
+              "properties": {
+                "heading":    { "type": "string", "minLength": 1 },
+                "paragraphs": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } }
+              }
+            }
+          },
+          "timeline": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["when", "basis", "text"],
+              "properties": {
+                "when":  { "type": "string", "minLength": 1 },
+                "basis": { "type": "string", "enum": ["source", "background"] },
+                "text":  { "type": "string", "minLength": 1 }
+              }
+            }
+          },
+          "change_triggers": { "type": "array", "minItems": 3, "items": { "type": "string", "minLength": 1 } },
+          "sources": {
+            "type": "array",
+            "minItems": 3,
+            "items": {
+              "type": "object",
+              "required": ["name", "title", "url", "date"],
+              "properties": {
+                "name":  { "type": "string", "minLength": 1 },
+                "title": { "type": "string", "minLength": 1 },
+                "url":   { "type": "string", "pattern": "^https://" },
+                "date":  { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+              }
+            }
+          },
+          "revisions": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["date", "reason", "note"],
+              "properties": {
+                "date":   { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+                "reason": { "type": "string", "enum": ["first-version", "trigger-fired", "major-event", "trend-shift", "correction"] },
+                "note":   { "type": "string", "minLength": 1 }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

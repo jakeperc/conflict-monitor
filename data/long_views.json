@@ -1,0 +1,118 @@
+{
+  "views": [
+    {
+      "id": "crink-money",
+      "label": "US vs CRINK · Money",
+      "arc": "us-brics-rivalry",
+      "title": "Sanctioned states built a way around the dollar, not a rival to it",
+      "summary": "Since 2022 Russia, Iran and North Korea have learned to move money without Western banks. The yuan was the first answer, and it faltered. Shadow banks, a rouble token and stolen crypto filled part of the gap. The result keeps trade moving, but it is costly and still depends on China's tolerance.",
+      "published": "2026-12-30",
+      "revised": "2026-12-30",
+      "confidence": "MODERATE",
+      "confidence_note": "The dated events and figures come from the source pages listed below, or from this board's own Feed, which cites its sources. The scale of hidden trade is not directly observable: the largest numbers come from the networks themselves, from governments with a stake, or from firms that trace blockchains.",
+      "sections": [
+        {
+          "heading": "The short version",
+          "paragraphs": [
+            "China, Russia, Iran and North Korea are often described as one bloc, called CRINK. Their money tells a less tidy story. Three of them are shut out of much of the Western banking system. The fourth, China, is tied into it and has far more to lose. Most of what follows comes from that difference.",
+            "Judgement: what they have built is plumbing, not a currency. It lets sanctioned trade continue at a higher price. There is little sign that it has drawn in countries that were not already pushed out of the dollar system."
+          ]
+        },
+        {
+          "heading": "The first answer: the yuan",
+          "paragraphs": [
+            "Background: Russia's central bank reserves in the West were frozen within days of the 2022 invasion.",
+            "Moscow turned to the yuan at speed. China's currency grew to nearly half of Russia's foreign trade, became the most traded currency on Moscow's foreign exchange market and overtook the dollar in bank deposits (Bloomberg).",
+            "Then it reversed. In June 2024 Washington widened the grounds for sanctioning foreign banks that deal with Russia, and China's largest lenders stopped dealing with Russian counterparties. By November 2026 the yuan's share of payments for Russian exports stood at 22 percent, half its mid-2024 peak. In trade with Asia, Russia now receives roubles for 69 percent of its exports (Bloomberg, citing Russian central bank data).",
+            "Inference: the threat did most of the work. Trade between the two countries kept growing while the banks stepped back, which suggests that politics was not the obstacle. Access to dollars was."
+          ]
+        },
+        {
+          "heading": "The second answer: shadow banks and a token",
+          "paragraphs": [
+            "The gap was filled by middlemen. The best documented is A7, a payments network that the US Treasury says is owned by a sanctioned Moldovan businessman and a sanctioned Russian bank. A7 claimed to have moved more than 7.5 trillion roubles by January 2026, about 91.5 billion dollars, or roughly 13 percent of Russia's foreign trade transactions in 2025.",
+            "That is the network's own claim. US investigators documented a smaller sum: more than 17 billion dollars through its sub-agents between January 2025 and June 2026. Neither figure measures the whole: one is an advertisement, the other is only what could be traced.",
+            "A7 also has a rouble-backed token, A7A5, issued by a company in Kyrgyzstan. Chainalysis counted more than 93.3 billion dollars in transactions in its first year. Turnover is not trade, since the same token can change hands many times."
+          ]
+        },
+        {
+          "heading": "The third answer: theft",
+          "paragraphs": [
+            "Russia and Iran use crypto to pay for things. North Korea uses it as income. UN experts were investigating 58 suspected attacks between 2017 and 2023, worth about 3 billion dollars, when a Russian veto in March 2024 ended their mandate (Associated Press).",
+            "The sums then grew. The FBI blamed North Korea for the theft of about 1.5 billion dollars from the exchange Bybit in February 2025. Chainalysis put the total since its records began at about 6.75 billion dollars by the end of that year. South Korea's intelligence service says the North took 7 billion dollars in 2026 alone, most of it in one theft from Binance in October.",
+            "Those are two different counters, so they show scale rather than a growth rate. Stolen is not the same as spent: Binance said about 3 billion dollars of the assets had been frozen. Pyongyang denies the thefts."
+          ]
+        },
+        {
+          "heading": "Where the strands meet",
+          "paragraphs": [
+            "In October 2026 the US Treasury described A7 as serving more than Russia. It said one A7 sub-agent and its sister company received nearly 140 million dollars from entities involved in Iranian sanctions evasion. It also linked the network to Nobitex, Iran's largest crypto exchange, and to transactions related to North Korean hacks.",
+            "This is the strongest evidence on this board that the three share infrastructure. It is one government's account, and it shows shared middlemen, not a joint plan."
+          ]
+        },
+        {
+          "heading": "China is the anchor and the limit",
+          "paragraphs": [
+            "China had taken up to 90 percent of Iran's oil exports since the war began in late February 2026, yet that oil is only about 2 percent of China's energy mix. Its large state refiners stay away and leave the trade to small independent ones with few links to dollar finance. Under the US blockade, Iranian exports through Hormuz fell from about 1.85 million barrels a day in March and April to 240,000 in August (Al Jazeera, citing Kpler). Beijing opposes the pressure on Iran, but analysts expect it to do little more than object.",
+            "China is building its own channels. The digital currency platform mBridge had processed about 55.5 billion dollars by the start of 2026, some 95 percent of it in digital yuan (Reuters, via The Block). It is growing fast and is still small.",
+            "The wider picture is slow. The dollar made up 56.70 percent of the world's reserves in mid-2026, and the renminbi 2.11 percent. The dollar did slip that quarter, but the euro took most of the gain (IMF)."
+          ]
+        },
+        {
+          "heading": "What enforcement has done",
+          "paragraphs": [
+            "This board has recorded six sets of measures since June that named crypto firms or tokens: four by the United States, one by Canada and one by the European Union.",
+            "They raise the price. Paying a Chinese supplier now costs Russian companies 15 to 20 percent of the transaction on average, according to a freight firm quoted by Bloomberg. They also move the traffic. When US, German and Finnish authorities disrupted the Russian exchange Garantex in March 2025, its customers and funds were shifted to a successor, Grinex.",
+            "Inference: pressure works fastest on the country in the middle. Two weeks after the EU adopted a ban on dealings with Kyrgyzstan's crypto platforms, and before it took effect, Kyrgyzstan said it had closed 96 companies over sanctions evasion."
+          ]
+        },
+        {
+          "heading": "What cuts against this reading",
+          "paragraphs": [
+            "The yuan's retreat may be overstated. China's central bank governor says its share of world payments would be 6 to 7 percent if payments inside China's own system were counted.",
+            "Payment in roubles can be read as success, not failure. A country paid in its own currency depends less on anyone else's.",
+            "The crypto share is easy to exaggerate. Chainalysis puts illicit activity below 1 percent of all crypto volume, and says its count of illicit flows is a lower bound."
+          ]
+        }
+      ],
+      "timeline": [
+        { "when": "2018", "basis": "background", "text": "The US leaves the Iran nuclear deal and Iran's banks lose access to SWIFT. Iran turns to discounted oil sales through small Chinese refiners." },
+        { "when": "Feb 2022", "basis": "background", "text": "Western governments freeze Russia's central bank reserves within days of the invasion." },
+        { "when": "Mar 2024", "basis": "source", "text": "Russia vetoes the UN panel that monitored sanctions on North Korea." },
+        { "when": "Jun 2024", "basis": "source", "text": "The US widens secondary sanctions. China's largest banks stop dealing with Russian counterparties." },
+        { "when": "Feb 2025", "basis": "source", "text": "About 1.5 billion dollars is stolen from Bybit. The FBI blames North Korea." },
+        { "when": "Mar 2025", "basis": "source", "text": "Garantex is disrupted by US, German and Finnish authorities. Its customers move to Grinex and are repaid in the A7A5 token." },
+        { "when": "Aug to Oct 2025", "basis": "source", "text": "The US, then the EU, sanction the A7A5 network." },
+        { "when": "Jun 2026", "basis": "source", "text": "The US sanctions Nobitex and three other Iranian crypto exchanges." },
+        { "when": "Oct 2026", "basis": "source", "text": "The US names the whole A7 network a criminal organisation. Weeks later about 6.3 billion dollars is stolen from Binance." },
+        { "when": "Dec 2026", "basis": "source", "text": "The EU adopts a ban on dealings with Kyrgyz crypto platforms, effective 7 January. Kyrgyzstan closes 96 companies." }
+      ],
+      "change_triggers": [
+        "Washington sanctions a major Chinese bank over trade with Russia or Iran.",
+        "The yuan's share of payments for Russian exports climbs back above a third, or falls below a tenth.",
+        "A settlement in Ukraine or with Iran lifts banking or oil sanctions.",
+        "The renminbi passes 3 percent of world reserves, or the dollar falls below 55 percent.",
+        "Evidence appears of a payment system that Russia, Iran and North Korea run together, rather than middlemen they share."
+      ],
+      "sources": [
+        { "name": "Bloomberg, via The Edge Malaysia", "title": "Russia's push to replace dollar with China's yuan collapses", "url": "https://theedgemalaysia.com/node/825261", "date": "2026-11-11" },
+        { "name": "US Treasury", "title": "Action against the A7 network", "url": "https://home.treasury.gov/news/press-releases/sb0644", "date": "2026-10-01" },
+        { "name": "US Treasury", "title": "Sanctions on Garantex, Grinex and the A7A5 issuer", "url": "https://home.treasury.gov/news/press-releases/sb0225", "date": "2025-08-14" },
+        { "name": "The Block", "title": "Chainalysis on state-linked crypto activity in 2025", "url": "https://www.theblock.co/news/regulation/2026-01-08-crypto-crime-150-billion-usd-2025-state-actors-scale-onchain-chainalysis-384753", "date": "2026-01-08" },
+        { "name": "The Korea Herald", "title": "Chainalysis on North Korean theft in 2025", "url": "https://www.koreaherald.com/article/10640814", "date": "2025-12-21" },
+        { "name": "FBI", "title": "North Korea responsible for the Bybit theft", "url": "https://www.ic3.gov/PSA/2025/psa250226", "date": "2025-02-26" },
+        { "name": "Al Jazeera", "title": "Seoul's estimate of North Korean theft in 2026", "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says", "date": "2026-12-30" },
+        { "name": "The New Arab", "title": "The Binance theft and frozen assets", "url": "https://www.newarab.com/news/crypto-platform-binance-confirms-complex-63-billion-hack", "date": "2026-10-30" },
+        { "name": "Associated Press, via PBS", "title": "Russian veto ends the UN panel on North Korea", "url": "https://www.pbs.org/newshour/politics/russian-veto-effectively-ends-the-un-panel-that-monitors-north-korea-nuclear-sanctions", "date": "2024-03-28" },
+        { "name": "Al Jazeera", "title": "China's support for Iran shows its limits", "url": "https://www.aljazeera.com/economy/2026/9/3/chinas-support-for-iran-shows-its-limits-as-us-ramps-up-pressure-on-tehran", "date": "2026-09-03" },
+        { "name": "The Block, citing Reuters", "title": "mBridge transaction volume", "url": "https://www.theblock.co/news/ecosystems/2026-01-17-china-led-cross-border-cbdc-platform-mbridge-surges-past-55-billion-in-transaction-volume-reuters-386057", "date": "2026-01-17" },
+        { "name": "IMF", "title": "Currency composition of reserves, second quarter of 2026", "url": "https://data.imf.org/en/news/imf-data-brief-september-30", "date": "2026-09-30" },
+        { "name": "The Moscow Times", "title": "The EU's 22nd sanctions package", "url": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551", "date": "2026-12-17" },
+        { "name": "Kyiv Independent", "title": "Kyrgyzstan shuts down 96 companies", "url": "https://kyivindependent.com/after-eus-unprecedented-crypto-ban-kyrgyzstan-shuts-down-96-companies-amid-russia-sanctions-evasion-concerns/", "date": "2026-12-30" }
+      ],
+      "revisions": [
+        { "date": "2026-12-30", "reason": "first-version", "note": "First version." }
+      ]
+    }
+  ]
+}

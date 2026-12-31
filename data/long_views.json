@@ -150,6 +150,188 @@
           "note": "Shortened to the length of the daily analyses. No finding changed."
         }
       ]
+    },
+    {
+      "id": "russia-ukraine-attrition",
+      "label": "Russia-Ukraine · War of attrition",
+      "arc": "russia-ukraine-war",
+      "title": "The front has stalled, so each side is trying to break the other at home",
+      "summary": "Russia's advance slowed to a crawl in 2026, and neither army can break through. The war has moved behind the lines. Russia strikes cities and power plants; Ukraine strikes refineries. Civilians are paying for it: more were killed or injured in the first eight months of 2026 than in all of 2025.",
+      "published": "2026-12-31",
+      "revised": "2026-12-31",
+      "confidence": "MODERATE",
+      "confidence_note": "Territory, losses and refinery damage are estimates. Analysts' counts of Russia's net gain in 2026 run from 83 to about 605 square kilometres. Claims by either side about the other are labelled as claims. UN figures count only verified cases, so the real toll is higher.",
+      "sections": [
+        {
+          "heading": "The short version",
+          "paragraphs": [
+            "The invasion began as an attempt to take a country and became a contest over who can absorb more damage. Russia holds about a fifth of Ukraine. In the three years to January 2026 it added 1.3 percent (DeepState). Judgement: neither side can win at the front for now, so each is trying to make the other's home front give way first."
+          ]
+        },
+        {
+          "heading": "How the front froze",
+          "paragraphs": [
+            "In 2022 Russia was thrown back from Kyiv, then lost much of the Kharkiv region and the city of Kherson. Ukraine's 2023 counteroffensive changed little. Russia ground forward after that, and more than half of its three-year gain came in 2025.",
+            "In 2026 that all but stopped. Russia's net gain was 562 square kilometres in eleven months, against 4,232 the year before (Black Bird Group, cited by Reuters). Putin claims more than 8,100."
+          ]
+        },
+        {
+          "heading": "The war behind the lines",
+          "paragraphs": [
+            "Russia aims at cities and power. The UN verified 15,280 civilians killed or injured from January to August. Last winter's strikes left the grid short of 5 to 6 gigawatts (Kyiv Post).",
+            "Ukraine aims at fuel. By May its drones had taken about 32 percent of Russian oil refining offline, by Novaya Gazeta Europe's count. In June Moscow acknowledged for the first time that the attacks were causing shortages (RFE/RL)."
+          ]
+        },
+        {
+          "heading": "Who can last longer",
+          "paragraphs": [
+            "Ukraine's General Staff claims 68,104 Russian troops killed or badly wounded in November, a monthly record. Russia's budget deficit reached 2 percent of GDP by then, above plan. That is strain, not collapse.",
+            "Ukraine depends on others. Europe replaced most of the American aid that ended in 2025, but it still relies on US-made weapons such as Patriot (Kiel Institute)."
+          ]
+        },
+        {
+          "heading": "Why talks have not ended it",
+          "paragraphs": [
+            "The dispute is still land. Moscow insists on the parts of Donetsk and Luhansk its army has failed to take. Prisoner swaps and holiday truces succeed because they leave that question alone. On 28 December Russia's foreign minister ruled out a permanent ceasefire."
+          ]
+        },
+        {
+          "heading": "What cuts against this",
+          "paragraphs": [
+            "Stalemates can end quickly, as Kharkiv showed in 2022. Ukraine says its counterattacks retook 875 square kilometres this year and promises more in 2027."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "when": "Apr 2022",
+          "basis": "source",
+          "text": "Russia is driven back from Kyiv."
+        },
+        {
+          "when": "Nov 2022",
+          "basis": "source",
+          "text": "Ukraine retakes the city of Kherson."
+        },
+        {
+          "when": "Late 2023",
+          "basis": "source",
+          "text": "Ukraine's second counteroffensive ends with little change."
+        },
+        {
+          "when": "Aug 2024",
+          "basis": "source",
+          "text": "Ukraine enters Russia's Kursk region. Moscow says it is out by April 2025."
+        },
+        {
+          "when": "Aug 2025",
+          "basis": "source",
+          "text": "Trump and Putin meet in Alaska."
+        },
+        {
+          "when": "Dec 2026",
+          "basis": "source",
+          "text": "Three short holiday truces are agreed."
+        }
+      ],
+      "change_triggers": [
+        "A permanent ceasefire or a signed settlement.",
+        "Either side gains more than 1,000 square kilometres within three months.",
+        "Deliveries of US air-defence missiles stop, or Russia orders a new general mobilisation."
+      ],
+      "sources": [
+        {
+          "name": "Associated Press, via PBS",
+          "title": "A timeline of territorial shifts",
+          "url": "https://www.pbs.org/newshour/world/a-timeline-of-territorial-shifts-during-russias-war-on-ukraine",
+          "date": "2025-08-18"
+        },
+        {
+          "name": "Ukrainska Pravda",
+          "title": "DeepState on Russia's gains in 2025",
+          "url": "https://www.pravda.com.ua/eng/news/2026/01/01/8014292/",
+          "date": "2026-01-01"
+        },
+        {
+          "name": "UNN",
+          "title": "Analysts on Russia's gains in 2026",
+          "url": "https://unn.ua/en/news/the-russian-advance-has-slowed-sharply-russias-territorial-gains-in-ukraine-in-2026-fell-by-86percent",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Putin's claims and the independent counts",
+          "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Ukrainska Pravda",
+          "title": "UN civilian toll, January to August 2026",
+          "url": "https://www.pravda.com.ua/eng/news/2026/10/04/8056350/",
+          "date": "2026-10-04"
+        },
+        {
+          "name": "UN in Ukraine",
+          "title": "Civilian toll in 2025",
+          "url": "https://ukraine.un.org/en/308241-2025-deadliest-year-civilians-ukraine-2022-un-human-rights-monitors-find",
+          "date": "2026-01-12"
+        },
+        {
+          "name": "Kyiv Post",
+          "title": "The power grid after last winter",
+          "url": "https://www.kyivpost.com/analysis/72279",
+          "date": "2026-03-21"
+        },
+        {
+          "name": "Novaya Gazeta Europe",
+          "title": "Refining capacity knocked out",
+          "url": "https://novayagazeta.eu/en/articles/2026/05/21/ukrainian-drones-knock-out-nearly-a-third-of-russias-oil-refining-capacity-en-news",
+          "date": "2026-05-21"
+        },
+        {
+          "name": "RFE/RL",
+          "title": "Russia's fuel shortage",
+          "url": "https://www.rferl.org/a/russia-fuel-crunch-ukraine-refineries-strikes/33778225.html",
+          "date": "2026-06-13"
+        },
+        {
+          "name": "Interfax",
+          "title": "Russia's budget deficit to November 2026",
+          "url": "https://interfax.com/newsroom/top-stories/120309/",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Kiel Institute",
+          "title": "Ukraine Support Tracker, August 2026",
+          "url": "https://nachrichten.idw-online.de/2026/08/13/ukraine-support-tracker-europe-leads-on-aid-us-weapons-remain-key",
+          "date": "2026-08-13"
+        },
+        {
+          "name": "Kiel Institute",
+          "title": "Aid after four years of war",
+          "url": "https://nachrichten.idw-online.de/2026/02/11/ukraine-support-after-4-years-of-war-europe-steps-up",
+          "date": "2026-02-11"
+        },
+        {
+          "name": "Kyiv Independent",
+          "title": "US envoys and the state of the talks",
+          "url": "https://kyivindependent.com/exclusive-trumps-envoys-warn-russia-that-time-is-running-out-to-secure-a-deal-on-ukraine/",
+          "date": "2026-11-18"
+        },
+        {
+          "name": "The Moscow Times",
+          "title": "Lavrov rules out a permanent ceasefire",
+          "url": "https://www.themoscowtimes.com/2026/12/28/russia-wont-agree-to-permanent-ceasefire-lavrov-tells-tass-a812624",
+          "date": "2026-12-28"
+        }
+      ],
+      "revisions": [
+        {
+          "date": "2026-12-31",
+          "reason": "first-version",
+          "note": "First version."
+        }
+      ]
     }
   ]
 }

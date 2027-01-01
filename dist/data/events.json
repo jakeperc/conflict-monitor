@@ -64731,6 +64731,38 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-04-bahrain-blocked-publication-of-a-un",
+    "event_date": "2026-12-04",
+    "source_time": null,
+    "headline": "Bahrain blocked publication of a UN expert report that names the United Arab Emirates as a supporter of Sudan's Rapid Support Forces, for the second time, reports citing UN and diplomatic sources said on 4 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/bahrain-blocks-un-report-uae-support-rsf",
+        "published_date": "2026-12-05"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "bahrain",
+      "uae",
+      "sudan",
+      "un"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "historical_backfill": true
+  },
+  {
     "source_time": null,
     "body": "",
     "feed_visibility": true,
@@ -87726,7 +87758,7 @@
     "id": "2026-12-29-ukmto-said-eight-armed-people-believed",
     "event_date": "2026-12-29",
     "source_time": null,
-    "headline": "UKMTO said eight armed people believed to be pirates boarded and seized a fishing dhow off Durdura, Somalia, in a late report dated 29 December. It warned that a wider pirate group may be active in the area.",
+    "headline": "UKMTO said eight armed people believed to be pirates boarded and seized a fishing dhow off Durdura, Somalia, in a late report dated 29 December. It warned that a wider pirate group may be active in the area, and later confirmed that the dhow has been released.",
     "body": "",
     "sources": [
       {
@@ -88066,7 +88098,7 @@
     "id": "2026-12-30-russia-and-ukraine-exchanged-350-prisoners",
     "event_date": "2026-12-30",
     "source_time": null,
-    "headline": "Russia and Ukraine exchanged 350 prisoners of war each on 30 December at the Belarus border, the first half of a 700-for-700 swap brokered by the United States. The second half is due on 31 December.",
+    "headline": "Russia and Ukraine exchanged 350 prisoners of war each on 30 December at the Belarus border, the first half of a 700-for-700 swap brokered by the United States. The second half followed on 31 December.",
     "body": "",
     "sources": [
       {
@@ -88519,6 +88551,73 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-30-the-zaporizhzhia-nuclear-plant-lost-all",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "The Zaporizhzhia nuclear plant lost all outside power twice on 30 December and ran on emergency diesel generators each time, the IAEA said; the plant has now lost outside power 31 times in the war. A drone also hit a bus in a nearby village, killing one of its employees.",
+    "body": "",
+    "sources": [
+      {
+        "name": "IAEA",
+        "url": "https://www.iaea.org/newscenter/pressreleases/update-382-iaea-director-general-statement-on-situation-in-ukraine-0",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 4,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "nuclear",
+      "zaporizhzhia",
+      "iaea",
+      "energy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-ethiopia-accused-sudans-army-on-30",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Ethiopia accused Sudan's army on 30 December of killing scores of civilians by shelling the Ethiopian border town of Metema three days earlier, and of drone attacks in the district. Sudan called the charge baseless, and it could not be independently verified. A satellite image taken two days after the alleged shelling showed few new burned buildings, all on the Sudanese side.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/31/ethiopia-sudan-metema-shelling/",
+        "published_date": "2026-12-31"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/sudan-denies-ethiopian-charge-killing-civilians-shelling-border-town",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 4,
+    "confidence": "medium",
+    "status": "disputed",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "sudan",
+      "ethiopia",
+      "metema",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-30-a-ukrainian-national-guard-regiment-said",
     "event_date": "2026-12-30",
     "source_time": null,
@@ -88960,13 +89059,18 @@
     "id": "2026-12-30-gunmen-abducted-worshippers-from-three-churches",
     "event_date": "2026-12-30",
     "source_time": null,
-    "headline": "Gunmen abducted worshippers from three churches in northern Mozambique on 20 December and 34 have since been found beheaded, a Catholic bishop told the BBC in a report on 30 December. The defence ministry condemned the attack but gave no death toll.",
+    "headline": "Gunmen abducted worshippers from three churches in northern Mozambique on 20 December and 34 have since been found beheaded, a Catholic bishop told the BBC in a report on 30 December. Islamic State's branch in Mozambique has claimed responsibility, the New York Times reported. The defence ministry condemned the attack but gave no death toll.",
     "body": "",
     "sources": [
       {
         "name": "BBC",
         "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
         "published_date": "2026-12-30"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
+        "published_date": "2026-12-31"
       }
     ],
     "severity": 2,
@@ -89383,12 +89487,17 @@
     "id": "2026-12-30-a-un-committee-asked-cuba-to",
     "event_date": "2026-12-30",
     "source_time": null,
-    "headline": "A UN committee asked Cuba to take immediate steps to find opposition leader Manuel Cuesta Morúa, who was detained after the US strike and is held incommunicado, a rights group said on 30 December. Another group has recorded seven new detentions.",
+    "headline": "A UN committee asked Cuba on 30 December to take immediate steps to find opposition leader Manuel Cuesta Morúa, who was detained after the US strike and held incommunicado, a rights group said; he was moved to house arrest later that day. Another group has recorded seven new detentions.",
     "body": "",
     "sources": [
       {
         "name": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention",
+        "published_date": "2026-12-31"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says",
         "published_date": "2026-12-31"
       }
     ],
@@ -89433,6 +89542,142 @@
       "ethiopia",
       "uk",
       "rsf"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-iranian-state-television-showed-on-30",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Iranian state television showed on 30 December what it called a new image of Supreme Leader Mojtaba Khamenei, who has not been seen in public since he took office in March. It did not say when or where it was taken, and social media users said it looked AI-made.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/iran-airs-first-image-mojtaba-khamenei-he-took-office",
+        "published_date": "2026-12-31"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612319498",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iran",
+      "khamenei"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-iraqs-alnujaba-movement-accepted-on-30",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Iraq's al-Nujaba movement accepted on 30 December that two of its units will be placed under state command, but said it will remain 'an integral part' of the 'axis of resistance' led by Iran.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/iraqs-nujaba-accepts-pmf-integration-vows-loyalty-iran",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "iraq",
+      "nujaba",
+      "militias"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-30-russia-has-begun-restoring-abandoned-airfields",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Russia has begun restoring abandoned airfields less than 200 km from Estonia's border, Estonian Defence Minister Martin Herem said on 30 December. He said such sites can be made ready to launch long-range drones in less than a month. He named no airfield in the report.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russia-moves-to-restore-world-war-ii-era-airfields-near-estonian-border-minister-says/",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "gray-zone",
+      "estonia",
+      "posture",
+      "drones",
+      "nato"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-30-cuba-released-opposition-leader-manuel-cuesta",
+    "event_date": "2026-12-30",
+    "source_time": null,
+    "headline": "Cuba released opposition leader Manuel Cuesta Morúa on 30 December after 57 hours in detention but put him under house arrest without visitors, his organisation said. He is accused of incitement to commit a crime.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says",
+        "published_date": "2026-12-31"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/cuba-places-opposition-activist-under-house-arrest-after-strike",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "human-rights",
+      "detention"
     ],
     "feed_visibility": true,
     "timeline_visibility": false,
@@ -89554,6 +89799,415 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2026-12-31-trump-said-on-31-december-there",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Trump said on 31 December there was 'nothing imminent' planned against Iran, a day after discussing strikes with his security team, but accused Tehran of 'misbehaving'. He told Axios: 'We haven't made a decision.'",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3018466",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612311011",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 4,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "trump",
+      "us-iran",
+      "strikes"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-irans-president-masoud-pezeshkian-said-on",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Iran's President Masoud Pezeshkian said on 31 December that the blockade has cut off oil sales: 'We used to sell 1.75 million barrels of oil a day. Now we no longer do.' He said Iran also cannot import petrol. The US Treasury said a day earlier that no crude has been loaded onto ships there since 25 August.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612315202",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "sanctions-financial-warfare",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "iran",
+      "oil",
+      "blockade",
+      "economy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-the-saudiled-coalition-said-on-31",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "The Saudi-led coalition said on 31 December that its navy had removed 26 drifting mines it says the Houthis laid along shipping routes in the southern Red Sea. Yemen's government said four Houthi mines had washed ashore on an island off the port of Midi.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/yemens-houthis-mining-red-sea-saudi-led-coalition-says",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "mines",
+      "houthis",
+      "red-sea",
+      "shipping",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-a-grenade-thrown-at-lebanese-soldiers",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "A grenade thrown at Lebanese soldiers reopening a road in Beirut injured at least 16 of them on 31 December, two critically, local media reported, as Hezbollah supporters again blocked roads over moves to disarm the group. The report did not say who threw it.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/hezbollah-blocks-beirut-roads-grenade-injures-16-soldiers",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "lebanon",
+      "hezbollah",
+      "protest",
+      "army"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-israels-defence-minister-avigdor-liberman-said",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Israel's Defence Minister Avigdor Liberman said on 31 December that the US-backed Board of Peace has until 15 April to disarm Hamas in Gaza; after that 'we will have a free hand'. The board has not publicly set a deadline.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/israel-issues-ultimatum-board-peace-disarm-hamas",
+        "published_date": "2026-12-31"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "gaza",
+      "hamas",
+      "israel",
+      "board-of-peace",
+      "deadline"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-russia-and-ukraine-each-freed-another",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Russia and Ukraine each freed another 350 prisoners of war on 31 December, completing the largest exchange of the war: 1,702 people a side since 15 December. Ukraine's human rights commissioner says a swap of 500 each is tentatively planned for 7 January.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+        "published_date": "2026-12-31"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/",
+        "published_date": "2026-12-31"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/94316",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "prisoners",
+      "exchange",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-dr-congos-government-and-a-rebel",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "DR Congo's government and a rebel alliance that includes the Rwanda-backed M23 agreed a one-month humanitarian pause in fighting in the east on 31 December. Qatar, the United States, the African Union and the UN were among the brokers.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "dr-congo",
+      "m23",
+      "ceasefire",
+      "qatar"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-trump-told-the-attorney-general-on",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Trump told the attorney general on 31 December to determine whether the Communist Control Act of 1954 can be used against people and organisations involved with Cuba's government. The memorandum named no targets.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "trump",
+      "law"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-cubas-president-miguel-dazcanel-called-for",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Cuba's President Miguel Díaz-Canel called for 'respectful, serious and responsible dialogue' with the United States on 31 December, as anti-aircraft guns stood in central Havana. Trump said 'all options' were still on the table and that he expects the Castro family to leave.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana",
+        "published_date": "2026-12-31"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+        "published_date": "2026-12-31"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "diaz-canel",
+      "diplomacy",
+      "posture"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-trump-signed-a-proclamation-on-31",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Trump signed a proclamation on 31 December raising US tariffs on Canadian cars and core car parts from 25 to 35 percent, due to take effect in about a week. Prime Minister Mark Carney called them 'entirely unjustified' and said that, if they are implemented, Canada 'will not hesitate to take appropriate actions'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+        "published_date": "2026-12-31"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "canada",
+      "tariffs",
+      "economic-coercion",
+      "gray-zone",
+      "cars"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2026-12-31-xi-jinping-urged-more-people-in",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Xi Jinping urged more people in Taiwan to support 'reunification' with China in his New Year address on 31 December and gave no timeline. The tone was softer than a year earlier, when he called it 'unstoppable'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address",
+        "published_date": "2026-12-31"
+      },
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "china",
+      "taiwan",
+      "xi"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
     "id": "2026-12-31-irans-foreign-minister-abbas-araghchi-said",
     "event_date": "2026-12-31",
     "source_time": null,
@@ -89663,7 +90317,7 @@
     "id": "2026-12-31-oil-prices-rose-about-4-percent",
     "event_date": "2026-12-31",
     "source_time": null,
-    "headline": "Oil prices rose by 4 to 5 percent on 31 December after reports that Trump is weighing strikes on Iran. An analyst told Al Jazeera that thin holiday trading lets such headlines move prices quickly.",
+    "headline": "Brent crude closed 7.1 percent higher on 31 December and US crude 5.9 percent higher after reports that Trump is weighing strikes on Iran. An analyst told Al Jazeera that thin holiday trading lets such headlines move prices quickly.",
     "body": "",
     "sources": [
       {
@@ -89679,6 +90333,11 @@
       {
         "name": "The New Arab",
         "url": "https://www.newarab.com/news/trump-mulls-new-iran-strikes-more-tankers-hit-hormuz",
+        "published_date": "2026-12-31"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612311011",
         "published_date": "2026-12-31"
       }
     ],
@@ -89704,7 +90363,7 @@
     "id": "2026-12-31-saudi-authorities-issued-a-danger-alert",
     "event_date": "2026-12-31",
     "source_time": null,
-    "headline": "Saudi authorities issued a danger alert in Riyadh on 31 December after the Houthis told people to leave the Al Majdoul Tower, and lifted it about 10 minutes later. The Saudi-led coalition said the Houthis had fired a projectile at a target in Jazan but gave no details.",
+    "headline": "Saudi authorities issued a danger alert in Riyadh early on 31 December after the Houthis told people to leave the Al Majdoul Tower, and lifted it about 10 minutes later. The Saudi-led coalition said it destroyed a ballistic missile fired towards the city, with no immediate reports of damage, and that a projectile was fired at a target in Jazan.",
     "body": "",
     "sources": [
       {
@@ -89716,10 +90375,20 @@
         "name": "The New Arab",
         "url": "https://www.newarab.com/news/trump-mulls-new-iran-strikes-more-tankers-hit-hormuz",
         "published_date": "2026-12-31"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/yemens-houthis-threaten-riyadh-tower-saudi-downs-missile",
+        "published_date": "2026-12-31"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/",
+        "published_date": "2026-12-31"
       }
     ],
     "severity": 3,
-    "confidence": "medium",
+    "confidence": "high",
     "status": "reported",
     "theaters": [
       "red-sea-shipping"
@@ -89740,7 +90409,7 @@
     "id": "2026-12-31-hezbollah-supporters-blocked-roads-around-lebanons",
     "event_date": "2026-12-31",
     "source_time": null,
-    "headline": "Hezbollah supporters blocked roads around Lebanon's central bank and government headquarters on 31 December in protest at moves to disarm the group. No clashes had been reported by early morning. Hezbollah leader Naim Qassem is expected to speak on 2 January.",
+    "headline": "Hezbollah supporters blocked roads around Lebanon's central bank and government headquarters on 31 December in protest at moves to disarm the group, and again blocked main junctions and the airport highway in the evening, when clashes broke out. Hezbollah leader Naim Qassem is expected to speak on 2 January.",
     "body": "",
     "sources": [
       {
@@ -89756,6 +90425,11 @@
       {
         "name": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
+        "published_date": "2026-12-31"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/hezbollah-blocks-beirut-roads-grenade-injures-16-soldiers",
         "published_date": "2026-12-31"
       }
     ],
@@ -89909,5 +90583,1108 @@
     "chapter_label": null,
     "chapter_kicker": null,
     "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-qatars-emir-and-trump-discussed-easing",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Qatar's emir and Trump discussed easing regional tensions by phone on 31 December, Doha said. Saudi Arabia's foreign minister held calls on reducing escalation with his counterparts from Qatar, Jordan and Egypt.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/saudi-arabia/saudi-fm-holds-calls-with-qatari-jordanian-and-egyptian-counterparts-3018459",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "qatar",
+      "saudi-arabia",
+      "jordan",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-twentytwo-ships-came-under-attack-in",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Twenty-two ships came under attack in the Strait of Hormuz in December, the Joint Maritime Information Center said in a year-end assessment. It sees a particularly high risk of further attacks on oil tankers leaving the Gulf, and traffic is still below 2025 levels.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612315202",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "shipping",
+      "hormuz",
+      "jmic"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-ukmto-said-a-tanker-reported-an",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "UKMTO said a tanker reported an explosion from an unknown projectile on its port side 9 nautical miles north of Sohar, Oman, in an entry dated 31 December. No casualties were reported and no attacker was named.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "shipping",
+      "ukmto",
+      "oman",
+      "sohar"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-satellite-images-from-december-show-iran",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Satellite images from December show Iran placing piles of earth near its Pickaxe Mountain nuclear site, possibly to stop aircraft landing troops, a US think tank said on 31 December. Analysts told the Washington Post that US strikes could block access for months but would probably not disable the site for good.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3018466",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202701014883",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "nuclear",
+      "pickaxe-mountain",
+      "satellite",
+      "disclosure"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-iranian-politician-hossein-marashi-filed-a",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Iranian politician Hossein Marashi filed a legal complaint on 31 December against the Guards-linked agency Tasnim, which claimed he secretly met US envoy Steve Witkoff in Turkey. He denies it, and no US or Turkish official has confirmed a meeting.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612316824",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iran",
+      "witkoff",
+      "diplomacy",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-plots-and-attacks-in-europe-attributed",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Plots and attacks in Europe attributed to Iran passed 30 in 2026, against nine in 2025 and 17 in 2024, Iran International reported from data of the International Institute for Strategic Studies. Researchers judged Tehran's involvement likely; it has not been proven in court in every case.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202612313104",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "gray-zone",
+      "iran",
+      "europe",
+      "plots",
+      "disclosure"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-one-of-two-lithuanian-women-detained",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "One of two Lithuanian women detained in Iran since October is on her way home, Lithuania's prime minister said on 31 December; talks on the release of the second continue.",
+    "body": "",
+    "sources": [
+      {
+        "name": "LRT",
+        "url": "https://www.lrt.lt/en/news-in-english/19/3161286/one-of-two-lithuanians-detained-in-iran-returning-home-prime-minister-says",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "lithuania",
+      "iran",
+      "detention"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-chinas-imports-of-liquefied-natural-gas",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "China's imports of liquefied natural gas are set to total about 61.4 million tons in 2026, the least since 2018, Bloomberg reported on 31 December, citing Kpler. High prices since the US-Iran war began have cut demand.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "markets-risk-transmission",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "china",
+      "lng",
+      "energy",
+      "kpler"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-a-russian-drone-hit-a-car",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "A Russian drone hit a car in Kharkiv on 31 December, during the truce, killing a 16-year-old boy and wounding two other people, prosecutors said.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/94306",
+        "published_date": "2026-12-31"
+      },
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "kharkiv",
+      "truce",
+      "casualties",
+      "drones"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-a-russian-icebreaking-gas-tanker-was",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "A Russian icebreaking gas tanker was approaching another ship off Morocco on 31 December for what would be the first known transfer of its kind of Yamal gas off Africa, gCaptain reported, hours before the EU ban took full effect.",
+    "body": "",
+    "sources": [
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "lng",
+      "russia",
+      "yamal",
+      "shipping"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-ukraine-has-retaken-nearly-300-square",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Ukraine has retaken nearly 300 square miles in the south-east in a ten-month operation it calls Whale, the New York Times reported on 31 December, citing the Institute for the Study of War. The land includes a sliver of the Donetsk region, which Moscow demands in full.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "counteroffensive",
+      "front-line",
+      "disclosure"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-ukraine-sent-about-300-soldiers-to",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Ukraine sent about 300 soldiers to Sudan to support the Rapid Support Forces, including during the siege of El-Fasher, the Wall Street Journal reported, citing Ukrainian personnel. They have since left. Kyiv did not respond to the paper, and the RSF said it had no information about it.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/ukrainian-forces-helped-sudans-rsf-capture-el-fasher-report",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints",
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ukraine",
+      "sudan",
+      "rsf",
+      "el-fasher",
+      "disclosure"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-niger-gave-mahamid-arabs-one-more",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Niger gave Mahamid Arabs one more week to leave the country on 31 December, at the request of Algeria's president. Tens of thousands have fled since Niger ordered their expulsion in November, accusing the community of supporting jihadists.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/niger-extends-deadline-expelled-mahamid-arabs-departure",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "niger",
+      "sahel",
+      "expulsion"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-fighters-with-armed-quadcopters-killed-18",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Fighters with armed quadcopters killed 18 Pakistani soldiers at a security post near Noshki in Balochistan, close to the Afghan border, the military said on 31 December. The Baloch Liberation Army claimed the attack. Five more soldiers died in raids in the north-west.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces",
+        "published_date": "2026-12-31"
+      },
+      {
+        "name": "DW",
+        "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "pakistan",
+      "balochistan",
+      "bla",
+      "drones"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-nigeria-recalled-its-un-ambassador-on",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Nigeria recalled its UN ambassador on 31 December and disowned remarks attributed to him against the US strike on Cuba, saying they were 'neither authorised nor sanctioned by the Government'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "nigeria",
+      "cuba",
+      "un",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-china-is-probably-building-an-ability",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "China is probably building an ability to fire its nuclear missiles on warning of an attack, before enemy warheads land, the Pentagon said in its yearly report to Congress, Military Times reported on 31 December. China has not publicly acknowledged this.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Military Times",
+        "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "china",
+      "nuclear",
+      "launch-on-warning",
+      "pentagon",
+      "disclosure"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-31-chinese-military-activity-around-taiwan-dropped",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Chinese military activity around Taiwan dropped in 2026, reversing the steady rise of recent years, the South China Morning Post reported on 31 December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/news/china/military/article/3379965/pla-activity-around-taiwan-dropped-2026-will-trend-continue-new-year",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "china",
+      "taiwan",
+      "pla"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2026-12-31-the-us-state-department-said-on",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "The US State Department said on 31 December it 'remains committed to the complete denuclearization of North Korea' and is open to dialogue without preconditions, after Kim Jong Un said he still has 'good feelings' toward Trump.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261231008200315",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "north-korea",
+      "us",
+      "nuclear",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
+  },
+  {
+    "id": "2026-12-31-israels-foreign-minister-called-the-countrys",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Israel's foreign minister called the country's ambassador to the United Arab Emirates, Yossi Shelley, home for consultations, Israeli media reported. They describe a loss of trust between the minister, Yair Lapid, and the envoy, whose conduct Emirati officials had complained about.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/israel-recalls-uae-ambassador-after-breakdown-trust",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "israel",
+      "uae",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2026-12-31-israeli-troops-raided-the-village-of",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "Israeli troops raided the village of Abdeen in Syria's Deraa province early on 31 December, injuring one civilian and taking two others away, a local journalist said. Damascus condemned the attack. Israel's government had said a day earlier it was ready for an 'initial dialogue' with Syria.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/israeli-forces-injure-civilian-abduct-two-others-syria",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "syria",
+      "israel",
+      "deraa"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-iran-says-it-will-host-the",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Iran says it will host the foreign ministers of Turkey, Pakistan, Egypt, Saudi Arabia and Qatar in Tehran for regional security talks; it gave no date. Axios reported the visit is planned for Sunday, 3 January.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3018466",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "iran",
+      "diplomacy",
+      "turkey",
+      "saudi-arabia",
+      "qatar",
+      "egypt",
+      "pakistan"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-ukraines-general-staff-said-russia-broke",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Ukraine's General Staff said Russia broke the New Year truce 5,726 times by the morning of 1 January, killing six civilians and injuring 15. On 31 December it had reported no missile strikes, aerial bombs or mass drone attacks that day. Moscow accuses Kyiv of 420 violations.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/94314",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-a812647",
+        "published_date": "2026-12-31"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/94306",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 4,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "truce",
+      "ceasefire",
+      "casualties"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-the-eus-ban-on-imports-of",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "The EU's ban on imports of Russian liquefied natural gas took effect on 1 January, closing Russia's largest market for the fuel. A campaign group values the 2026 trade at 11 billion euros. Hungary and Slovakia are challenging the wider law, which also phases out pipeline gas.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "gCaptain",
+        "url": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "russia-ukraine-war",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "lng",
+      "eu",
+      "russia",
+      "gas",
+      "sanctions"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-egypts-foreign-minister-badr-abdelatty-said",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Egypt's Foreign Minister Badr Abdelatty said a group of Egypt, Turkey, Saudi Arabia and Pakistan has 'an outline of how to proceed' on Iran and ideas for preventing new US-Iran fighting, to be announced shortly. The interview was held on 28 December and published on 1 January.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/egyptian-foreign-minister-we-are-open-to-security-coordination-with-syria-3018474",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "egypt",
+      "iran",
+      "diplomacy",
+      "mediation"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-irans-navy-said-two-more-oil",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Iran's navy said two more oil tankers exploded after hitting sea mines in a 'restricted' area east of the Strait of Hormuz early on 1 January. UKMTO's log showed no matching entry when it was read that morning.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 1,
+    "confidence": "low",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "hormuz",
+      "mines",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-israeli-attacks-killed-at-least-15",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Israeli attacks killed at least 15 people in Gaza overnight and on the morning of 1 January, Palestinian medical sources said. Seven were members of one family whose house in Gaza City was shelled shortly before midnight.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "gaza",
+      "israel",
+      "casualties"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-russia-gained-less-than-70-square",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Russia gained less than 70 square kilometres in Ukraine in 2026, its smallest yearly advance of the war, an AFP analysis of data from the Institute for the Study of War found. The New York Times puts the net gain at roughly 200 square miles.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "front-line",
+      "territory",
+      "isw"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-russia-fired-about-2700-missiles-at",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Russia fired about 2,700 missiles at Ukraine in 2026 and doubled its use of ballistic missiles to about 1,450, Ukrainian military analyst Serhii Misiura said in a yearly review. He counted more than 150 Ukrainian strikes on Russian refineries, about twice the 2025 number.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/94323",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/94322",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "ballistic-missile",
+      "refineries",
+      "deep-strike"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-both-sudans-army-and-the-rapid",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Both Sudan's army and the Rapid Support Forces claim control of the eastern city of Gadarif, Al Jazeera reported on 1 January. The UN says more than 150,000 people fled in December, and satellite analysis by Yale University found damage and fighting after reports of an attack launched from Ethiopia, which Ethiopia denies.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "sudan",
+      "ethiopia",
+      "rsf",
+      "gadarif",
+      "displacement"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-taiwans-president-lai-chingte-said-on",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Taiwan's President Lai Ching-te said on 1 January that relations with Washington remain 'strong and robust', pointing to a new US law to speed up arms sales. Trump had repeatedly described the island as part of China in December.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/taiwan-lai-us-trump-china/",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address",
+        "published_date": "2026-12-31"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "taiwan",
+      "lai",
+      "trump",
+      "arms-sales"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china",
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2027-01-01-kim-jong-un-called-a-test",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Kim Jong Un called a test of anti-aircraft missiles on 16 December a 'pivotal breakthrough' and said they intercepted ballistic missiles, state media reported on 1 January. South Korea had reported several missile launches that day. The result rests on the North's own account.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20270101001751315",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "north-korea",
+      "missile-defence",
+      "kim",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
+  },
+  {
+    "id": "2027-01-01-kim-jong-un-wrote-to-cubas",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Kim Jong Un wrote to Cuba's president that he hopes the country will 'firmly safeguard its sovereignty and security', state media reported on 1 January, days after the US strike on Havana.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20270101000300315",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "north-korea",
+      "cuba",
+      "kim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "crink"
+    ]
   }
 ]

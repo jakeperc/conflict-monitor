@@ -1,6 +1,6 @@
 {
   "_note": "World-map overlay content (arcs, hotspots, fills, labels). Created 2026-08-26 (operator-directed) to replace hardcoded overlays in src/js/app.js that had rotted to April-era facts (carrier positions, 'ceasefire on life support'). This file is EDITORIAL — the daily pipeline may update it like any other data/*.json: keep arcs to active kinetic engagements per the current board record, keep 'as_of' honest (bump only when content changes), never add a marker or arc that is not established on a dashboard surface. Coordinates are [lng, lat]. Colors are CSS vars or literal hex matching the app palette.",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "arcs": [
     {
       "id": "russia-ukraine",
@@ -16,7 +16,7 @@
       "colorLit": "#8a9a5b",
       "kind": "war",
       "delay": 0,
-      "note": "A 48-hour truce has held in the air since 23:01 Kyiv time on 30 Dec; Russia fired 55 missiles in the hours before it."
+      "note": "Ukraine counts six civilians killed during a truce that ends at 23:01 Kyiv time on 1 Jan; it reported no missile strikes on 31 Dec."
     },
     {
       "id": "ukraine-deepstrike",
@@ -66,7 +66,7 @@
       "colorLit": "#c1554d",
       "kind": "strike",
       "delay": 3.3,
-      "note": "Trump is weighing new strikes on Iran, 30 Dec; a vehicle carrier was hit and set on fire off Fujairah the same day (UKMTO)."
+      "note": "Trump says 'nothing imminent' is planned against Iran, 31 Dec; a tanker reported a projectile explosion off Sohar, Oman, the same day (UKMTO)."
     },
     {
       "id": "israel-lebanon",
@@ -82,7 +82,7 @@
       "colorLit": "#fb923c",
       "kind": "strike",
       "delay": 4.4,
-      "note": "Israel struck a bus near Tripoli, 30 Dec; Lebanon's army found no weapons on it. UN peacekeepers begin leaving on 1 Jan."
+      "note": "Israel struck a bus near Tripoli, 30 Dec; a grenade injured at least 16 Lebanese soldiers during protests in Beirut, 31 Dec."
     },
     {
       "id": "israel-gaza",
@@ -98,7 +98,7 @@
       "colorLit": "#c1554d",
       "kind": "tension",
       "delay": 5,
-      "note": "Israeli drone strikes killed three in Gaza, 11 Dec, hours after Eisenkot's government took office."
+      "note": "Israeli attacks killed at least 15 people in Gaza overnight into 1 Jan; Israel gives the Board of Peace until 15 April to disarm Hamas."
     },
     {
       "id": "sudan-kordofan",
@@ -239,7 +239,20 @@
       "kind": "strike",
       "delay": 2.5,
       "endLabel": "RIYADH",
-      "note": "Saudi Arabia issued a brief alert in Riyadh after a Houthi threat to a tower, 31 Dec; missile debris killed two women there on 26 Dec."
+      "note": "The Saudi-led coalition says it destroyed a Houthi missile fired at Riyadh, 31 Dec; missile debris killed two women there on 26 Dec."
+    },
+    {
+      "id": "sudan-ethiopia",
+      "kind": "tension",
+      "from": [
+        38.74,
+        9.03
+      ],
+      "to": [
+        35.38,
+        14.03
+      ],
+      "note": "Ethiopia says Sudan's army shelled its town of Metema on 27 Dec; Sudan says fighters attack it from Ethiopia. Each denies the other's charge."
     }
   ],
   "hotspots": [

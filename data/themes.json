@@ -1,42 +1,36 @@
 {
   "stories": [
     {
-      "headline": "Drones kill an Al Jazeera cameraman and two other civilians at a hotel in eastern Sudan",
+      "headline": "Trump raises US tariffs on Canadian cars to 35 percent; Carney calls the move 'entirely unjustified'",
       "status": "confirmed",
-      "body": "Several drones hit the hotel in Gadarif early on 31 December and 18 people were wounded, a doctors' group said. Sudan says they were launched from Ethiopia. A day earlier Britain said the paramilitary offensive in the area had come from Ethiopian territory. Ethiopia denies supporting the attackers."
+      "body": "The rate on cars and core parts rises from 25 percent in about a week. The White House cites national security and Canada's own tariffs on US cars. Trump says the two countries will 'probably make a deal'. Talks collapsed in August, when he threatened 50 percent. Prime Minister Mark Carney says Canada will respond if the tariffs are implemented."
     },
     {
-      "headline": "Russia plans to send up to 4,000 more troops to Kaliningrad, NATO general says",
+      "headline": "Trump orders a review of a 1954 anti-communist law for use against people involved with Cuba's government",
       "status": "reported",
-      "body": "Lt Gen Remigijus Baltrenas expects that to bring the force in the Baltic exclave back to about 10,000; it had fallen by half since 2022. He says it would not significantly change the military balance and that Russia's shorter-range nuclear weapons there are unchanged."
+      "body": "His memorandum names no targets. Trump says 'all options' are still open on Cuba and expects the Castro family to leave. President Miguel Díaz-Canel called for 'respectful, serious and responsible dialogue' while anti-aircraft guns stood in central Havana. Opposition leader Manuel Cuesta Morúa was moved from detention to house arrest."
     },
     {
-      "headline": "Middle East oil exports reach a wartime high in December despite attacks on tankers",
+      "headline": "EU ban on Russian liquefied natural gas takes effect, closing Moscow's largest market for the fuel",
+      "status": "reported",
+      "body": "A campaign group values the trade at 11 billion euros in 2026. Hungary and Slovakia, which rely on Russian pipeline gas, are challenging the wider phase-out law in court. A Russian gas tanker was seen approaching another ship off Morocco for what would be a first transfer of its kind there."
+    },
+    {
+      "headline": "DR Congo's government and M23 rebels' alliance agree a one-month pause in fighting in the east",
+      "status": "reported",
+      "body": "The pause is meant to let in aid, including to areas hit by the country's fastest-growing Ebola outbreak on record, and can be extended. Qatar, the United States, the African Union and the UN helped broker it. Earlier efforts to stop the fighting have failed."
+    },
+    {
+      "headline": "Fighters with armed drones kill 18 Pakistani soldiers near the Afghan border, the military says",
+      "status": "reported",
+      "body": "The Baloch Liberation Army claimed the attack near Noshki in Balochistan. Pakistan's president said the attackers had foreign sponsors. Islamabad accuses Afghanistan of sheltering such groups and India of backing them; both deny it. Five more soldiers died in raids in the north-west."
+    },
+    {
+      "headline": "Iran-linked plots in Europe passed 30 in 2026, more than in the two previous years combined",
       "arc": "iran",
       "status": "reported",
-      "body": "Exports of crude and fuel averaged 23.8 million barrels a day, Kpler data show. Shipping firms have moved cargo transfers from Fujairah to Sohar, and now towards Muscat and India. At least seven crew members were killed during the month."
-    },
-    {
-      "headline": "Trump orders a 15 percent tariff on refined copper from 1 January",
-      "status": "reported",
-      "body": "It is due to double to 30 percent after a year. The White House cites national security. Copper on the Shanghai exchange rose by nearly 9 percent the next morning."
-    },
-    {
-      "headline": "Trump bans money transfers from the United States to Somalia, with some exemptions",
-      "status": "confirmed",
-      "body": "He says some of the money reaches al-Shabab but gave no specific evidence. Aid, official business and licensed trade are exempt. Somalis received 3.13 billion dollars from relatives abroad in 2025, about 24 percent of the country's economy."
-    },
-    {
-      "headline": "Yemen asks China to help stop weapons parts reaching the Houthis",
-      "arc": "iran",
-      "status": "reported",
-      "body": "Yemeni authorities have intercepted two shipments from China suspected of carrying missile components, reports say. Beijing denies that Chinese companies have supplied the group. The UN Security Council is due to decide on tighter limits by 11 January."
-    },
-    {
-      "headline": "Cambodia detains a North Korean over a 1.2-billion-dollar cryptocurrency fraud case",
-      "status": "reported",
-      "body": "A Phnom Penh court said the charges are online fraud and money laundering. It comes days after South Korea put North Korea's 2026 cryptocurrency thefts at a record 7 billion dollars; no link between the two was reported."
+      "body": "Iran International counted them from data of the International Institute for Strategic Studies: 17 in 2024 and nine in 2025. Since the war began, most cases have been in Britain and the Netherlands, and Jewish communities have been the main target. Researchers judged Iran's role likely; not every case has been proven in court."
     }
   ],
-  "since_last_visit_brief": "Trump is weighing new strikes on Iran but has not decided; the New Year truce in Ukraine held overnight; the US banned Chinese cars by law."
+  "since_last_visit_brief": "Trump says no strike on Iran is imminent; Ukraine counts six civilians killed during the truce; the US is raising tariffs on Canadian cars to 35 percent."
 }

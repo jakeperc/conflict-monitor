@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "Trump is weighing new strikes on Iran but has not decided; a truce quieted Ukraine overnight; drones killed three civilians in eastern Sudan."
+      "currentLabel": "Trump says no strike on Iran is imminent; a truce in Ukraine halts missile strikes but not front-line attacks; Ethiopia accuses Sudan's army of shelling its town."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 75,
-      "currentLabel": "The US bans Chinese cars by law and Cuba admits contact with Washington; no second strike and no Russian or Chinese military help for Cuba was reported."
+      "currentLabel": "Trump keeps 'all options' open on Cuba, but no second US strike was reported; Xi uses a softer tone on Taiwan in his New Year address."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 60,
-      "currentLabel": "The Washington Post reports progress at Iran's Pickaxe Mountain site; North Korea's claim of two new long-range missile units has no outside confirmation."
+      "currentLabel": "The Pentagon says China is probably building a launch-on-warning nuclear ability; the Zaporizhzhia nuclear plant lost outside power twice in one day."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "No ally was reported limiting US bases over Cuba or Iran; Washington welcomed Turkey's removal of its Russian air defences."
+      "currentLabel": "Trump is raising tariffs on cars from Canada, a NATO ally; no ally was reported limiting US bases or joint operations."
     }
   ]
 }

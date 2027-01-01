@@ -1964,6 +1964,17 @@
       "expansion": "Intercontinental ballistic missile",
       "definition": "A long-range missile that can carry a nuclear warhead between continents.",
       "category": "weapon"
+    },
+    {
+      "term": "launch on warning",
+      "aliases": [
+        "launch on warning",
+        "launching on warning",
+        "launch-on-warning"
+      ],
+      "expansion": "Launch on warning",
+      "definition": "A nuclear policy of firing missiles as soon as sensors report an incoming attack, before enemy warheads land.",
+      "category": "nuclear"
     }
   ]
 }

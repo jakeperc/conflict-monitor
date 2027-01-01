@@ -1,7 +1,7 @@
 {
   "title": "Human Cost",
-  "scope_note": "Iran arc (Iran, Lebanon, US forces) and the Russia-Ukraine war. Iran and Lebanon are health-ministry totals with no military/civilian split. Ukraine civilians are UN-verified; Ukraine's military figure counts named dead and Russia's is a leaked-registry floor, so neither is a full toll.",
-  "updated_at": "2026-12-28",
+  "scope_note": "Iran arc (Iran, Lebanon, US forces) and the Russia-Ukraine war. Iran and Lebanon are official totals with no military/civilian split. Ukraine civilians are UN-verified; Ukraine's military figure counts named dead and Russia's is a leaked-registry floor, so neither is a full toll.",
+  "updated_at": "2027-01-01",
   "groups": [
     {
       "key": "iran",
@@ -10,11 +10,11 @@
       "rows": [
         {
           "k": "All deaths",
-          "value": "3,468",
+          "value": "3,519",
           "secondary": "26,500+ injured · UNICEF 31 Jul: 386 children killed, 2,117 injured",
           "basis": "reported-aggregate",
-          "as_of": "2026-06-10",
-          "note": "Attributed to the Foundation of Martyrs and Veterans Affairs, whose page did not retrieve again on 3 September. A UN country page did resolve, carrying a UNICEF figure of 31 July for children only — it does not supersede this total."
+          "as_of": "2026-06-23",
+          "note": "Iran's judiciary, citing the forensic medicine authority, on 23 June, with no time frame given (dpa). It replaces 3,468 from the veterans' foundation. The rights group Hengaw counted at least 7,650 dead in April."
         }
       ]
     },

@@ -6,9 +6,9 @@
       "risk": 82,
       "level": "EXTREME",
       "alignment": "adversary",
-      "note": "Says it is 'ready for war' as Trump weighs new strikes; its army claims 13 ships hit mines near Hormuz in two nights.",
-      "details": "Iran faces the prospect of a new US attack. Trump discussed strikes with his security team on 30 December without deciding (Axios, through Iran International). Foreign Minister Abbas Araghchi said the next day that Iran is 'ready for war, more ready than ever' and that any attack would endanger the whole region (Al Jazeera; Reuters).\n\nTehran refuses talks unless sanctions are lifted, the US naval blockade ends and war stops on all fronts. Classified US assessments say it still has more than 70 percent of its pre-war missiles and launchers and is rebuilding factories underground (Washington Post, through Iran International).\n\nIts forces keep claiming that ships hit mines near the Strait of Hormuz, most recently 13 in two nights; the British navy's shipping log shows no match, and experts told AFP they believe drones and missiles are used. Iran's ban on ships that call at Israeli ports is due to start on 1 January.",
-      "as_of": "2026-12-31"
+      "note": "Plans to host five regional foreign ministers for talks; its president says the US blockade has ended Iran's oil sales.",
+      "details": "Iran is looking for regional help to avoid a US attack. It says the foreign ministers of Turkey, Pakistan, Egypt, Saudi Arabia and Qatar will come to Tehran for security talks; Axios reports the visit is planned for 3 January (Al Jazeera). Trump says 'nothing imminent' is planned but has not ruled out strikes. Iran's army spokesman threatens an 'immediate and unlimited response' to any attack.\n\nThe economy is under heavy pressure. President Masoud Pezeshkian said on 31 December that Iran used to sell 1.75 million barrels of oil a day and now sells none, and that it cannot import petrol. The rial fell past three million to the dollar (Iran International). Tehran refuses talks unless the US naval blockade ends.\n\nIts navy keeps claiming that ships hit mines near Hormuz, most recently two tankers on 1 January; the British navy's shipping log shows no match. Satellite images show earth piled near the Pickaxe Mountain nuclear site, possibly to stop aircraft landing troops (Reuters). Classified US assessments say Iran still has more than 70 percent of its pre-war missiles and launchers (Washington Post, through Iran International).",
+      "as_of": "2027-01-01"
     },
     {
       "name": "Israel",
@@ -16,9 +16,9 @@
       "risk": 80,
       "level": "EXTREME",
       "alignment": "ally",
-      "note": "Has raised its military readiness in case the US attacks Iran; Lebanon's army disputes its reason for striking a bus near Tripoli.",
-      "details": "Israel is preparing for a US decision on Iran. It has gradually raised its military readiness over the past week after updates that Washington could launch a major attack, and its defence officials expect Tehran to treat it as a participant (New York Times, through Iran International).\n\nPrime Minister Gadi Eisenkot took office on 10 December with a minority government; Avigdor Liberman is defence minister and Yair Lapid foreign minister. Benjamin Netanyahu, now in opposition, is leading protests against him.\n\nIsrael keeps striking Hezbollah. It killed the group's military chief near Beirut on 26 December and hit a bus near Tripoli on 30 December. Lebanon's army said a first inspection found no weapons on board (Al Jazeera). Syria condemned Israeli incursions in Deraa and Quneitra. On 16 December Israeli artillery killed four Nepalese UN peacekeepers in southern Syria, which Israel called inadvertent (BBC).",
-      "as_of": "2026-12-31"
+      "note": "Gives the Board of Peace until 15 April to disarm Hamas; its attacks killed at least 15 people in Gaza around the new year.",
+      "details": "Israel has set a date on Gaza. Defence Minister Avigdor Liberman said on 31 December that if the US-backed Board of Peace has not disarmed Hamas by 15 April, 'we will have a free hand'. Medical sources counted at least 15 people killed in Israeli attacks overnight and on the morning of 1 January (Al Jazeera).\n\nIt is also preparing for a US decision on Iran. Liberman says Israel is 'preparing for every possibility' (Reuters), and its defence officials expect Tehran to treat it as a participant in any attack (New York Times, through Iran International).\n\nPrime Minister Gadi Eisenkot took office on 10 December with a minority government; Yair Lapid is foreign minister. Israel killed Hezbollah's military chief near Beirut on 26 December. Its troops raided a village in Syria's Deraa province on 31 December, a day after Eisenkot's office said it was ready for an 'initial dialogue' with Damascus (The New Arab). On 16 December Israeli artillery killed four Nepalese UN peacekeepers in southern Syria, which Israel called inadvertent (BBC).",
+      "as_of": "2027-01-01"
     },
     {
       "name": "Lebanon",
@@ -26,9 +26,9 @@
       "risk": 76,
       "level": "EXTREME",
       "alignment": "neutral",
-      "note": "Its army found no weapons on the bus Israel struck near Tripoli; the UN peacekeeping mandate ends on 31 December.",
-      "details": "Lebanon is caught between Israeli strikes and a domestic standoff. On 30 December Israel struck a Syrian-registered bus near the northern city of Tripoli and said it carried weapons for Hezbollah. The Lebanese army said a first inspection found none and detained two Syrians; no injuries were reported (Al Jazeera). On 26 December Israel killed Hezbollah's military commander, known as Abu Issa, south of Beirut. The health ministry counted at least 4,390 people killed in Israeli attacks from March to late December, without separating fighters from civilians (BBC).\n\nThe UN force's mandate expires on 31 December and its withdrawal runs through 2027. No replacement has been agreed.\n\nHezbollah supporters have protested since 1 December against moves to disarm the group. On 31 December they blocked roads around the central bank and government headquarters. Their leader Naim Qassem is expected to speak on 2 January (AFP).",
-      "as_of": "2026-12-31"
+      "note": "Local media say a grenade injured at least 16 soldiers during protests by Hezbollah supporters; UN peacekeepers are leaving with no successor agreed.",
+      "details": "Lebanon's army is caught between Hezbollah and outside pressure to disarm it. On 31 December a grenade was thrown at soldiers reopening a road in Beirut; local media said at least 16 were injured, two critically, and did not say who threw it. Hezbollah supporters had blocked roads around the central bank, main junctions and the airport highway (The New Arab). Their leader Naim Qassem is expected to speak on 2 January.\n\nThe UN force's mandate expired on 31 December and its withdrawal runs through 2027. Diplomats are discussing a multinational force south of the Litani River, but nothing is agreed.\n\nIsraeli strikes continue. On 30 December Israel hit a bus near Tripoli and said it carried weapons for Hezbollah; the Lebanese army found none. On 26 December it killed Hezbollah's military commander, known as Abu Issa. The health ministry counted at least 4,390 people killed in Israeli attacks from March to late December, without separating fighters from civilians (BBC).",
+      "as_of": "2027-01-01"
     },
     {
       "name": "USA",
@@ -36,9 +36,9 @@
       "risk": 64,
       "level": "HIGH",
       "alignment": "ally",
-      "note": "Trump is weighing new strikes on Iran, days after striking Cuba; he also signed a ban on Chinese cars until at least 2042.",
-      "details": "The United States is considering a return to major strikes on Iran. Trump met his security team on 30 December; no decision was reported, and advisers are divided (Axios, Wall Street Journal and New York Times, through Iran International). The naval blockade of Iran, resumed in July, continues. The Pentagon counts 25 service members dead in operations against Iran and 888 wounded (Washington Post, through Iran International).\n\nOn 28 December F-35s struck a naval shipyard in Havana. Trump told Congress the strike was 'limited, measured, planned'. US intelligence agencies have not found the Cuban missile programme he cited, people familiar with the findings said (Japan Times). Democrats take control of Congress on 3 January and plan a vote on Cuba.\n\nWashington has also banned Chinese vehicles by law and ordered a 15 percent tariff on refined copper. Its limits on AI-chip exports are due to become law on 2 January without Trump's signature.",
-      "as_of": "2026-12-31"
+      "note": "Trump says no strike on Iran is imminent, keeps 'all options' open on Cuba and raises tariffs on Canadian cars to 35 percent.",
+      "details": "The United States is holding back from new strikes on Iran for now. Trump said on 31 December there was 'nothing imminent' and told Axios no decision had been made. The naval blockade of Iran, resumed in July, continues. The Pentagon counts 25 service members dead in operations against Iran and 888 wounded (Washington Post, through Iran International).\n\nOn Cuba, where F-35s struck a naval shipyard in Havana on 28 December, Trump says 'all options' are still on the table. He told the attorney general to look at using a 1954 anti-communist law against people involved with Cuba's government (Al Jazeera). US intelligence agencies have not found the Cuban missile programme he cited, people familiar with the findings said (Japan Times). Democrats take control of Congress on 3 January and plan a vote on Cuba.\n\nIn trade, Washington has banned Chinese vehicles by law, put a 15 percent tariff on refined copper and decided to raise its tariff on Canadian cars from 25 to 35 percent. Its limits on AI-chip exports are due to become law on 2 January without Trump's signature.",
+      "as_of": "2027-01-01"
     },
     {
       "name": "China",
@@ -46,9 +46,9 @@
       "risk": 52,
       "level": "HIGH",
       "alignment": "adversary",
-      "note": "Objects to a US law banning its cars until at least 2042 but names no countermeasure; has published detailed rules for enforcing its anti-spying law.",
-      "details": "China is weighing its answer to a US law that tightens limits on AI chips and chip-making equipment. Its foreign ministry said on 28 December the act would disrupt the global semiconductor supply chain, and the commerce ministry said it had finished two investigations into US trade barriers, to be published 'at an appropriate time' (New York Times). The two governments extended their trade truce to 10 July on 23 December, which keeps rare-earth supplies flowing.\n\nBeijing called the US strike on Cuba a serious violation of international law and said it would 'firmly support' the island's sovereignty. After Trump described Taiwan's chips as made in China, it urged Washington to handle Taiwan 'with caution'. On the island, the governing DPP won 10 of 22 local races on 28 November.",
-      "as_of": "2026-12-31"
+      "note": "Xi asked Taiwanese to support 'reunification' in a softer New Year address; the Pentagon says China is probably building a launch-on-warning nuclear ability.",
+      "details": "China's public tone on Taiwan has softened. In his New Year address on 31 December Xi Jinping asked more people on the island to support 'reunification' and gave no timeline; a year earlier he called it 'unstoppable' (Al Jazeera). The South China Morning Post reports that Chinese military activity around Taiwan dropped in 2026.\n\nIts nuclear forces are changing. The Pentagon's yearly report says China 'probably made progress' towards an ability to fire missiles on warning of an attack (Military Times). China has not publicly acknowledged this.\n\nOn trade, Beijing objects to a US ban on its cars and to new limits on AI chips, due to become law on 2 January. Its commerce ministry says two findings on US trade barriers will be published 'at an appropriate time' (New York Times). The trade truce, extended on 23 December, runs to 10 July and keeps rare-earth supplies flowing. Beijing called the US strike on Cuba a serious violation of international law.",
+      "as_of": "2027-01-01"
     },
     {
       "name": "Taiwan",
@@ -56,9 +56,9 @@
       "risk": 57,
       "level": "CRITICAL",
       "alignment": "ally",
-      "note": "President Lai answered Trump's reported text calling the island China with 'Taiwan is Taiwan'; a US$14 billion arms sale remains frozen.",
+      "note": "President Lai calls ties with Washington 'strong and robust' after Trump described the island as part of China; a US$14 billion arms sale remains frozen.",
       "details": "Taiwan is adapting its defences to pressure from the east. On 8 December its army used drone strikes for the first time in its annual eastern defence drill, a live-fire exercise in Taitung County against a simulated amphibious landing (Focus Taiwan; SCMP), after Chinese coast guard 'law enforcement patrols' began east of the island on 30 November. On 4 December Trump said 'We'll make a decision' on the pending US$14 billion arms sale, with no timeline (Focus Taiwan).\n\nAt home, the governing DPP won 10 of 22 local races on 28 November while the KMT kept Taipei, and the opposition-controlled legislature's committee froze NT$21.5 billion of the defence budget on 3 December; President Lai said raising defence spending is a shared responsibility, not a provocation. Beijing hosted a KMT delegation on 30 November and repeated its 'reunification' line.",
-      "as_of": "2026-12-29"
+      "as_of": "2027-01-01"
     },
     {
       "name": "Russia",
@@ -66,9 +66,9 @@
       "risk": 78,
       "level": "SEVERE",
       "alignment": "adversary",
-      "note": "Observes a 48-hour truce in Ukraine; a NATO general says it plans to send up to 4,000 more troops to Kaliningrad.",
-      "details": "Russia is pairing talks with strikes. It fired 55 missiles at Ukraine before a truce that began late on 30 December. Putin told Trump by phone that day that he wants a full settlement, not a short ceasefire; the Kremlin says talks could resume in Abu Dhabi in January (Al Jazeera). It still demands that Ukraine leave the rest of the Donbas.\n\nUkraine is hitting back across the border. An attack on Lgov on 30 December killed 19 people, the Kursk governor said.\n\nNATO's Lt Gen Remigijus Baltrenas says Moscow plans to add 3,000 to 4,000 troops in Kaliningrad, restoring the force to about 10,000 (Kyiv Post). Satellite analysts say arms shipments from North Korea have nearly stopped (Bloomberg, through Kyiv Post). Russia's share of world arms exports fell to 6.8 percent in 2021-2025, the Pentagon says (Breaking Defense).",
-      "as_of": "2026-12-31"
+      "note": "Ukraine reports no Russian missile strikes on the truce's first full day but says other attacks have killed six civilians.",
+      "details": "Russia has paused one part of its campaign. Ukraine reported no missile strikes or mass drone attacks on 31 December, during a truce that ends at 23:01 Kyiv time on 1 January, but says other attacks killed six civilians. Moscow accuses Ukraine of 420 violations. Each side freed 1,702 prisoners between 15 and 31 December. The Kremlin says talks could resume in Abu Dhabi in January, and it still demands that Ukraine leave the rest of the Donbas.\n\nRussia gained less than 70 square kilometres in 2026, according to an AFP analysis of Institute for the Study of War data. It doubled its use of ballistic missiles to about 1,450, a Ukrainian analyst says (Kyiv Post). An EU ban on Russian liquefied gas took effect on 1 January, closing its largest market for the fuel (Kyiv Independent).\n\nOn NATO's border, Estonia's defence minister says Russia is restoring abandoned airfields less than 200 kilometres away. NATO's Lt Gen Remigijus Baltrenas says Moscow plans to add 3,000 to 4,000 troops in Kaliningrad (Kyiv Post). Satellite analysts say arms shipments from North Korea by sea have nearly stopped (Bloomberg, through Kyiv Post).",
+      "as_of": "2027-01-01"
     },
     {
       "name": "Saudi Arabia",
@@ -76,9 +76,9 @@
       "risk": 70,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "Issued a brief alert in Riyadh on 31 December after the Houthis told people to leave the Al Majdoul Tower.",
-      "details": "Saudi Arabia's war with the Houthis is reaching its oil outlets. On 29 December the group claimed attacks on energy storage in Najran and Jazan, an Aramco pumping station east of Yanbu and Abha airport, and told shipping to leave seven Red Sea ports including Jeddah and Yanbu. Saudi authorities did not immediately confirm the attacks. UKMTO logged a tanker struck by an unknown projectile at the Jizan refinery, with its crew safe (Al Jazeera).\n\nThe coalition said its jets had destroyed workshops for missile and drone parts in Yemen. The Houthi-run health ministry says Saudi strikes on the port of Mokha killed at least 35 people on 28 December; the New York Times could not verify the toll and the coalition said it was reviewing the paper's questions.\n\nEarlier in the month a projectile hit a terminal at Jazan port, killing a worker, and the coalition said a Houthi drone attacked a gas company in Jeddah, both on 20 December. Debris from an intercepted missile killed two women in Riyadh on 26 December.",
-      "as_of": "2026-12-31"
+      "note": "Says it destroyed a Houthi missile fired at Riyadh and removed 26 Houthi mines from the southern Red Sea.",
+      "details": "Saudi Arabia's war with the Houthis is reaching its capital, its ports and the sea routes. On 31 December the coalition said it had destroyed a ballistic missile fired at Riyadh and removed 26 drifting mines from the southern Red Sea (The New Arab). On 29 December the group claimed attacks on energy storage in Najran and Jazan, an Aramco pumping station east of Yanbu and Abha airport, and told shipping to leave seven Red Sea ports including Jeddah and Yanbu. UKMTO logged a tanker struck by an unknown projectile at the Jizan refinery, with its crew safe (Al Jazeera).\n\nThe coalition said its jets had destroyed workshops for missile and drone parts in Yemen. The Houthi-run health ministry says Saudi strikes on the port of Mokha killed at least 35 people on 28 December; the New York Times could not verify the toll and the coalition said it was reviewing the paper's questions.\n\nEarlier in the month a projectile hit a terminal at Jazan port, killing a worker, and the coalition said a Houthi drone attacked a gas company in Jeddah, both on 20 December. Debris from an intercepted missile killed two women in Riyadh on 26 December.",
+      "as_of": "2027-01-01"
     },
     {
       "name": "UAE",
@@ -86,9 +86,9 @@
       "risk": 58,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "A vehicle carrier was hit by a projectile and caught fire 5 nautical miles off Fujairah on 30 December; no attacker was named.",
-      "details": "On 10 December, the night Israel's new government was sworn in, UAE Foreign Minister Abdullah bin Zayed phoned Israel's new foreign minister Yair Lapid to congratulate him and invited him to visit; Lapid said he would do so soon (Times of Israel). Abu Dhabi received Iran's foreign minister on 8 December.\n\nTankers at anchor off its east coast have been hit: UKMTO logged attacks off Fujairah and Dibba on 4-5 December and off Khor Fakkan on 6 December, and India said its supertanker Desh Viraat was hit at the Fujairah anchorage on 5 December. No attacker has been named. On 24 December the foreign ministry condemned what it called a hostile Iranian attack on Qatar's gas carrier Al Shamal. On 28 December the Ocean Freedom, on which India says a drone attack killed one seafarer, was diverted to Khor Fakkan (Al Jazeera).\n\nOn 2 December the UAE withdrew from the four-country Sudan mediation group with the US, Saudi Arabia and Egypt.",
-      "as_of": "2026-12-30",
+      "note": "Israel has called home its ambassador, whose conduct Emirati officials had complained about; no attacker was named for the 30 December strike off Fujairah.",
+      "details": "On 10 December, the night Israel's new government was sworn in, UAE Foreign Minister Abdullah bin Zayed phoned Israel's new foreign minister Yair Lapid to congratulate him and invited him to visit. Lapid has since been to Abu Dhabi, without Israel's ambassador, whom he then called home; Israeli media report that Emirati leaders had asked for the envoy to be replaced (The New Arab). Abu Dhabi received Iran's foreign minister on 8 December.\n\nTankers at anchor off its east coast have been hit: UKMTO logged attacks off Fujairah and Dibba on 4-5 December and off Khor Fakkan on 6 December, and India said its supertanker Desh Viraat was hit at the Fujairah anchorage on 5 December. No attacker has been named. On 24 December the foreign ministry condemned what it called a hostile Iranian attack on Qatar's gas carrier Al Shamal. On 28 December the Ocean Freedom, on which India says a drone attack killed one seafarer, was diverted to Khor Fakkan (Al Jazeera).\n\nOn 2 December the UAE withdrew from the four-country Sudan mediation group with the US, Saudi Arabia and Egypt.",
+      "as_of": "2027-01-01",
       "stale_ok": false
     },
     {
@@ -97,9 +97,9 @@
       "risk": 36,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "Its gas carrier Bu Samra was struck in Hormuz on 28 December, the fourth such attack this month by Al Jazeera's count.",
-      "details": "Qatar's LNG fleet is now a repeated target. On 28 December its shipping company Nakilat said the carrier Bu Samra was struck by 'several unidentified objects' while crossing the Strait of Hormuz; the ship was damaged and no crew were hurt. Nakilat did not say who was responsible. Al Jazeera counts it as the fourth attack on a Qatari gas carrier in Gulf waters this month.\n\nDoha has blamed Iran for two of the others. It accused Iran on 8 December of attacking the Umm Salal, and on 23 December it condemned Iran for targeting the Al Shamal; on 25 December it sent formal letters of protest to the United Nations. No one was blamed for the 14 December strike on Al Kharsaah.\n\nQatar remains the main US-Iran channel. Bloomberg satellite analysis cited by gCaptain shows heat at nearly all operable Ras Laffan production units, the most since the March attack, while two damaged units need years of repair.",
-      "as_of": "2026-12-29",
+      "note": "Its emir discussed easing tensions with Trump on 31 December, and its foreign minister is expected in Tehran for talks.",
+      "details": "Qatar's LNG fleet is now a repeated target. On 28 December its shipping company Nakilat said the carrier Bu Samra was struck by 'several unidentified objects' while crossing the Strait of Hormuz; the ship was damaged and no crew were hurt. Nakilat did not say who was responsible. Al Jazeera counts it as the fourth attack on a Qatari gas carrier in Gulf waters this month.\n\nDoha has blamed Iran for two of the others. It accused Iran on 8 December of attacking the Umm Salal, and on 23 December it condemned Iran for targeting the Al Shamal; on 25 December it sent formal letters of protest to the United Nations. No one was blamed for the 14 December strike on Al Kharsaah.\n\nQatar remains the main US-Iran channel. Its emir spoke with Trump on 31 December about reducing tension and keeping sea routes open (BBC). Bloomberg satellite analysis cited by gCaptain shows heat at nearly all operable Ras Laffan production units, the most since the March attack, while two damaged units need years of repair.",
+      "as_of": "2027-01-01",
       "stale_ok": false
     },
     {
@@ -119,9 +119,9 @@
       "risk": 38,
       "level": "ELEVATED",
       "alignment": "adversary",
-      "note": "Its arms shipments to Russia by sea nearly stopped in 2026, satellite analysts say; Kyiv says Russia still fires its missiles.",
-      "details": "North Korea has put a date on its nuclear expansion. Kim Jong Un told the Supreme People's Assembly on 29 December that mobile and silo-based intercontinental missiles were deployed this year and that two newly organised strategic missile units will enter combat readiness from January, according to state media (Yonhap; New York Times). The units have not been independently confirmed, and the North has never tested such a missile on a full-range path.\n\nHe denounced the US strike on Cuba as a crossed 'red line' but said he has 'good feelings' toward Trump and sees no reason the two countries could not get along if Washington accepts the North's nuclear status and drops its hostile policy. He called South Korea the 'foremost target of vigilance and unconditional rejection' and said forces had been added against Japan.\n\nOn 23 December its foreign ministry repeated that sites in Japan hosting long-range weapons would be targets. South Korea's military reported the North's third missile launch day of the month on 16 December.",
-      "as_of": "2026-12-31"
+      "note": "Says its new anti-aircraft missiles intercepted ballistic missiles in a 16 December test; no outside party has confirmed it.",
+      "details": "North Korea has put a date on its nuclear expansion. Kim Jong Un told the Supreme People's Assembly on 29 December that mobile and silo-based intercontinental missiles were deployed this year and that two newly organised strategic missile units will enter combat readiness from January, according to state media (Yonhap; New York Times). The units have not been independently confirmed, and the North has never tested such a missile on a full-range path.\n\nHe denounced the US strike on Cuba as a crossed 'red line' but said he has 'good feelings' toward Trump and sees no reason the two countries could not get along if Washington accepts the North's nuclear status and drops its hostile policy. He called South Korea the 'foremost target of vigilance and unconditional rejection' and said forces had been added against Japan.\n\nOn 23 December its foreign ministry repeated that sites in Japan hosting long-range weapons would be targets. State media said on 1 January that missiles fired on 16 December were interceptors that hit ballistic missiles, which Kim called a 'pivotal breakthrough' (Yonhap).",
+      "as_of": "2027-01-01"
     },
     {
       "name": "Pakistan",
@@ -129,9 +129,9 @@
       "risk": 25,
       "level": "ELEVATED",
       "alignment": "neutral",
-      "note": "Afghanistan's foreign minister calls its demands 'unacceptable' but says talks go on; the Saudi cabinet approved a Gulf trade deal with Islamabad.",
-      "details": "Pakistan faces insurgency at home and a hostile border. A suicide bomber killed at least 27 people at a funeral in Khyber district on 24 December; police blamed the Pakistan Taliban, which denied it. Pakistan struck Paktika in Afghanistan on 23 December and says 19 fighters died; the UN counted at least eight civilian deaths. Afghan Foreign Minister Amir Khan Muttaqi told Al Jazeera on 27 December that Kabul has not left negotiations but that Pakistan's demands are 'unacceptable'; he welcomed mediation by Qatar, Turkey and Saudi Arabia.\n\nIn Balochistan, separatists killed 10 civilians and a soldier on the coastal highway on 15 December, the military said.\n\nTies with the Gulf are deepening. Pakistani forces are deployed in Saudi Arabia under the Mecca pact, and the Saudi cabinet has approved a draft free-trade agreement between the Gulf states and Pakistan (Arab News).",
-      "as_of": "2026-12-31"
+      "note": "Eighteen soldiers were killed at a post near the Afghan border, the military said on 31 December; its foreign minister is expected in Tehran.",
+      "details": "Pakistan faces insurgency at home and a hostile border. A suicide bomber killed at least 27 people at a funeral in Khyber district on 24 December; police blamed the Pakistan Taliban, which denied it. Pakistan struck Paktika in Afghanistan on 23 December and says 19 fighters died; the UN counted at least eight civilian deaths. Afghan Foreign Minister Amir Khan Muttaqi told Al Jazeera on 27 December that Kabul has not left negotiations but that Pakistan's demands are 'unacceptable'; he welcomed mediation by Qatar, Turkey and Saudi Arabia.\n\nIn Balochistan, fighters with armed quadcopters killed 18 soldiers at a post near Noshki, the military said on 31 December; the Baloch Liberation Army claimed the attack (Al Jazeera; DW). Islamabad says Kabul shelters such fighters and India backs them, which both deny.\n\nTies with the Gulf are deepening. Pakistani forces are deployed in Saudi Arabia under the Mecca pact, and the Saudi cabinet has approved a draft free-trade agreement between the Gulf states and Pakistan (Arab News).",
+      "as_of": "2027-01-01"
     },
     {
       "name": "Vatican",
@@ -172,20 +172,20 @@
       "risk": 18,
       "level": "MODERATE",
       "alignment": "neutral",
-      "note": "Its foreign minister made his first visit to Damascus since Assad's fall on 28 December as direct Cairo-Damascus flights resumed.",
-      "details": "Egypt is in the US-led Sudan mediation group with the United States and Saudi Arabia, after the UAE left it on 2 December; Secretary of State Rubio called on 9 December for an immediate 90-day ceasefire. On 15 December Egypt, Saudi Arabia, Qatar, Turkey, Kuwait, Oman, Pakistan and Somalia issued a joint statement of concern over escalating fighting in Blue Nile state and military build-ups on Sudan's eastern border, without committing to action (Al Jazeera). Cairo's foreign ministry earlier warned that escalation on that border could have serious consequences for the region.",
-      "as_of": "2026-12-28",
+      "note": "Says its group with Turkey, Saudi Arabia and Pakistan has an outline on Iran; its foreign minister is expected in Tehran.",
+      "details": "Egypt is taking a bigger part in efforts to stop new US-Iran fighting. Foreign Minister Badr Abdelatty said in an interview published on 1 January that a group of Egypt, Turkey, Saudi Arabia and Pakistan has 'an outline of how to proceed' and will announce it shortly; Egypt coordinates the group for six months from 1 January (Arab News). Iran says he is among five ministers expected in Tehran.\n\nOn Sudan, Cairo backs the army. Abdelatty accused Ethiopia of letting the Rapid Support Forces attack from its territory. Egypt is in the US-led mediation group with the United States and Saudi Arabia, after the United Arab Emirates left it on 2 December.\n\nHe visited Damascus on 28 December as direct flights resumed, and said Egypt is open to security coordination with Syria.",
+      "as_of": "2027-01-01",
       "stale_ok": false
     },
     {
       "name": "Ethiopia",
       "flag": "🇪🇹",
-      "risk": 15,
+      "risk": 20,
       "level": "MODERATE",
       "alignment": "neutral",
-      "note": "Britain says fighters attacked Sudan 'from Ethiopian territory'; Ethiopia denies supporting them.",
-      "details": "Ethiopia is under growing pressure over Sudan's war. On 30 December British Foreign Secretary Ed Miliband said the Rapid Support Forces' offensive into Gedaref state came 'from Ethiopian territory', despite a promise by Prime Minister Abiy Ahmed that no attack would be launched from there (AFP). Khartoum declared Ethiopia an 'aggressor state' on 27 December and says drones that hit a hotel in Gadarif on 31 December also came from Ethiopia. Addis Ababa denies supporting either side.\n\nIt is also building air power. Satellite images from 29 November show two Chinese-made Wing Loong III combat drones at an Ethiopian air base (Defense News). Ethiopian forces remain massed near Eritrea. Lawmakers approved a presidential system on 3 December, under which Abiy is to become president in April 2027.",
-      "as_of": "2026-12-31",
+      "note": "Accuses Sudan's army of killing scores of civilians by shelling its border town of Metema; Sudan calls the charge baseless.",
+      "details": "Ethiopia's quarrel with Sudan has become direct. Its foreign ministry said on 30 December that Sudan's army shelled the border town of Metema three days earlier, killing scores of civilians, and attacked the district with drones. It gave no casualty figures, and the claims could not be independently verified (The Defense Post). Sudan calls them baseless; a satellite image from two days later showed new damage only on the Sudanese side (Reuters, in The New Arab).\n\nKhartoum declared Ethiopia an 'aggressor state' on 27 December and recalled its ambassador, saying fighters of the Rapid Support Forces attack from Ethiopian soil. Britain and Egypt have backed that account; Ethiopia denies supporting the fighters. It also says Eritrean brigades and Tigrayan forces are operating inside Sudan near the border, which Sudan calls unsubstantiated.\n\nAt home, federal forces are fighting the Tigray People's Liberation Front and its allies. Lawmakers approved a presidential system on 3 December, under which Abiy Ahmed is to become president in April 2027. Satellite images from 29 November show two Chinese-made Wing Loong III combat drones at an Ethiopian air base (Defense News).",
+      "as_of": "2027-01-01",
       "stale_ok": false
     },
     {
@@ -214,9 +214,9 @@
       "risk": 55,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "Says drone attacks on 24 December were launched from Iraq; Kataib Hezbollah claimed them as an attack on a US base.",
-      "details": "Kuwait hosts US forces and is now under fire from two directions. Its foreign ministry said on 25 December that drone attacks the previous evening were launched from Iraq by 'armed factions, militias and groups', urged Baghdad to act and reserved Kuwait's right to self-defence; Kataib Hezbollah claimed 'an operation targeting a US base in Kuwait' in response to what it called American aggression on Iraq (Arab News). Saudi Arabia, Bahrain, the UAE, Jordan, Egypt, the GCC and the Arab League condemned the attacks.\n\nOn 22 December Iran's Revolutionary Guards said they fired missiles at the US Patriot site at Ali Al Salem air base; Kuwait condemned 'the repeated, illicit Iranian aggressions' and said any explosions were interceptions. On 27 November Kuwait summoned Iran's ambassador after a drone strike it blames on Iran killed two Italian technicians; Iran denies involvement.",
-      "as_of": "2026-12-26"
+      "note": "Blames drone attacks on 24 December on groups in Iraq, which says it has since put Kataib Hezbollah's brigades under state control.",
+      "details": "Kuwait hosts US forces and is now under fire from two directions. Its foreign ministry said on 25 December that drone attacks the previous evening were launched from Iraq by 'armed factions, militias and groups', urged Baghdad to act and reserved Kuwait's right to self-defence; Kataib Hezbollah claimed 'an operation targeting a US base in Kuwait' in response to what it called American aggression on Iraq (Arab News). Saudi Arabia, Bahrain, the UAE, Jordan, Egypt, the GCC and the Arab League condemned the attacks.\n\nOn 22 December Iran's Revolutionary Guards said they fired missiles at the US Patriot site at Ali Al Salem air base; Kuwait condemned 'the repeated, illicit Iranian aggressions' and said any explosions were interceptions. On 27 November Kuwait summoned Iran's ambassador after a drone strike it blames on Iran killed two Italian technicians; Iran denies involvement.\n\nIraq said on 30 December that brigades linked to the group had been integrated into a state-run force; the group did not say it would disarm (Al Jazeera).",
+      "as_of": "2026-12-30"
     },
     {
       "name": "Jordan",
@@ -234,10 +234,10 @@
       "risk": 46,
       "level": "HIGH",
       "alignment": "partner",
-      "note": "An Iranian attack on 21 November set fire to a civilian industrial site and injured two people, one critically, the Interior Ministry said.",
-      "details": "Bahrain hosts the US Navy's Fifth Fleet and has been attacked repeatedly since the war began in February. After a lull of several weeks, Iranian drones and missiles have targeted it again since 13 November. On 21 November its air defences intercepted several attacks, but one caused a fire at a civilian industrial facility, which the government did not name. The Interior Ministry first reported material damage only, then said on 22 November that two people were injured: a Bahraini citizen, in stable condition, and a Pakistani resident, in critical condition (Kurdistan24). Iran's Guard said it targeted US Patriot radars at two bases. The Gulf Cooperation Council and Jordan condemned the attack.",
-      "as_of": "2026-11-22",
-      "stale_ok": true
+      "note": "Hosts the US Fifth Fleet; no new strike on it was found since an Iranian attack injured two people on 21 November.",
+      "details": "Bahrain hosts the US Navy's Fifth Fleet and has been attacked repeatedly since the war began in February. The last strike found on the pages read was on 21 November, when an Iranian attack set fire to a civilian industrial site and injured a Bahraini citizen and a Pakistani resident (Kurdistan24). Iran's Guards said they had targeted US Patriot radars at two bases.\n\nManama works closely with Riyadh: their foreign ministers led a meeting of the Saudi-Bahraini Coordination Council on 31 December (Arab News). At the UN Security Council, where it holds a seat, Bahrain joined Britain, the US and Denmark on 3 December in condemning Iranian attacks on shipping. The same week it blocked publication of a UN expert report that names the United Arab Emirates as a supporter of Sudan's Rapid Support Forces, reports citing UN and diplomatic sources said (The New Arab).",
+      "as_of": "2026-12-31",
+      "stale_ok": false
     },
     {
       "name": "Libya",
@@ -296,9 +296,9 @@
       "risk": 40,
       "level": "ELEVATED",
       "alignment": "ally",
-      "note": "Joined Brazil and Mexico on 28 December in urging Washington to avoid further military action against Cuba.",
-      "details": "Canada is spreading its bets as US relations strain. On 13 December Prime Minister Carney and India's Modi concluded talks on a trade agreement that cuts or removes tariffs on about 95% of trade, and announced a joint security task force and a classified-information exchange; the deal is not yet signed (BBC).\n\nThe New York Times reported on 7 December that the Pentagon has drafted plans to drop Canadian forces from some US-led exercises; Defence Minister McGuinty called military ties 'business as usual', and NORAD is unaffected.\n\nOn 16 December CSIS director Dan Rogers said drive-by shootings targeting synagogues, Jewish businesses and the US consulate in Toronto 'bear the hallmarks of Iranian tradecraft' and that an individual working for Iran's intelligence ministry was stopped from alleged plans for lethal attacks; Prime Minister Carney said Canada would hold Iran to account (France 24). Canada joined Europe's Freyja interceptor project the same day (Politico).",
-      "as_of": "2026-12-29"
+      "note": "Faces a US tariff of 35 percent on its cars within about a week; Prime Minister Carney calls it 'entirely unjustified'.",
+      "details": "Canada's trade dispute with Washington has sharpened. On 31 December Trump raised the US tariff on Canadian cars and core parts from 25 to 35 percent, due to take effect in about a week. Prime Minister Mark Carney called it 'entirely unjustified' and a violation of the North American trade agreement, and said Canada 'will not hesitate to take appropriate actions' if it is implemented (BBC; Al Jazeera). Talks collapsed in August.\n\nOttawa is spreading its bets. On 13 December Carney and India's Modi concluded talks on a trade agreement covering about 95 percent of trade, not yet signed (BBC). On 28 December Canada, Brazil and Mexico urged Washington to avoid further military action against Cuba.\n\nDefence ties hold so far. The New York Times reported on 7 December that the Pentagon has drafted plans to drop Canadian forces from some US-led exercises; Canada's defence minister called military ties 'business as usual'. On 16 December its intelligence chief said an individual working for Iran was stopped from alleged plans for lethal attacks (France 24).",
+      "as_of": "2027-01-01"
     },
     {
       "name": "Syria",
@@ -338,9 +338,9 @@
       "risk": 74,
       "level": "EXTREME",
       "alignment": "partner",
-      "as_of": "2026-12-31",
-      "note": "Had a quiet first night under the New Year truce; says Russia fired North Korean ballistic missiles in the attack just before it.",
-      "details": "Ukraine is using a short truce to repair its power grid. The pause began at 23:01 Kyiv time on 30 December and ends at 23:01 on 1 January; a third is planned for Orthodox Christmas. In the hours before it, Russia fired 55 missiles and about 350 drones, and at least nine regions lost power.\n\nEach side freed 350 prisoners on 30 December, with 350 more due the next day and another exchange of 500 planned for about 7 January (Kyiv Independent). The Kremlin says talks could resume in Abu Dhabi in January. Zelensky doubts Moscow's intent and wants Washington to condemn the attacks on energy.\n\nInterceptors for ballistic missiles are short. Washington delayed Ukraine's NASAMS interceptors to January, citing a software glitch that Zelensky rejects. Romania approved about 60 million dollars for US weapons for Ukraine on 28 December (Kyiv Independent)."
+      "as_of": "2027-01-01",
+      "note": "Counts six civilians killed during the New Year truce but no missile strikes on its first full day; 1,702 prisoners have come home since mid-December.",
+      "details": "Ukraine is getting a partial rest. Its General Staff reported no missile strikes or mass drone attacks on 31 December but counted 5,726 violations by the next morning, with six civilians killed and 15 injured (Kyiv Post). The truce ends at 23:01 Kyiv time on 1 January; a third is planned for Orthodox Christmas.\n\nThe last 350 prisoners of a 1,702-each exchange came home on 31 December, and a swap of 500 each is tentatively planned for 7 January. The Russian-occupied Zaporizhzhia nuclear plant lost outside power twice on 30 December (IAEA). Before the truce at least nine regions had major power cuts.\n\nIts army ends 2026 stronger on the ground: it retook nearly 300 square miles in the south-east (New York Times). Interceptors for ballistic missiles remain short. The Wall Street Journal reports that Ukraine sent about 300 soldiers to help Sudan's Rapid Support Forces, including during the siege of El-Fasher; Kyiv did not respond to the paper (The New Arab)."
     },
     {
       "name": "France",
@@ -358,9 +358,9 @@
       "risk": 22,
       "level": "MODERATE",
       "alignment": "ally",
-      "as_of": "2026-12-23",
-      "note": "Ukraine's and Moldova's last EU accession clusters were opened on 18 December; Hungary and Slovakia had been the last holdouts.",
-      "details": "Under Péter Magyar, prime minister since May, Hungary has moved from the EU's most Russia-friendly government to one taking measures against Moscow: it designated Russia a threat in August and expelled ten Russian diplomatic staff in September. Magyar met Zelensky in Zakarpattia on 24 November and agreed gas and diesel supplies, new border crossings and about $22 million in humanitarian aid (Kyiv Independent).\n\nAccession talks have moved on. By 16 December Poland had dropped its objection, leaving Hungary and Slovakia as the last holdouts on the final clusters of Ukraine's membership talks; on 18 December the EU opened the last clusters for Ukraine and Moldova, so all six are open (Kyiv Independent). Euromaidan Press, citing sources, reported Budapest ties its consent to the EU budget and a €45 billion loan for Ukraine; Hungary has not confirmed that. Magyar still presses Kyiv on Hungarian-language schooling, and Hungary plans to be able to do without Russian gas by November 2027 (Euronews)."
+      "as_of": "2027-01-01",
+      "note": "Is challenging the EU law that phases out Russian gas in court, though its government has turned against Moscow on other issues.",
+      "details": "Under Péter Magyar, prime minister since May, Hungary has moved from the EU's most Russia-friendly government to one taking measures against Moscow: it designated Russia a threat in August and expelled ten Russian diplomatic staff in September. Magyar met Zelensky in Zakarpattia on 24 November and agreed gas and diesel supplies, new border crossings and about $22 million in humanitarian aid (Kyiv Independent).\n\nAccession talks have moved on. By 16 December Poland had dropped its objection, leaving Hungary and Slovakia as the last holdouts on the final clusters of Ukraine's membership talks; on 18 December the EU opened the last clusters for Ukraine and Moldova, so all six are open (Kyiv Independent). Euromaidan Press, citing sources, reported Budapest ties its consent to the EU budget and a €45 billion loan for Ukraine; Hungary has not confirmed that. Magyar still presses Kyiv on Hungarian-language schooling, and Hungary plans to be able to do without Russian gas by November 2027 (Euronews). It still depends heavily on Russian pipeline gas and, with Slovakia, has challenged the EU law that phases it out (Kyiv Independent, 1 January)."
     },
     {
       "name": "Poland",
@@ -388,9 +388,9 @@
       "risk": 40,
       "level": "ELEVATED",
       "alignment": "ally",
-      "note": "Prime Minister Michal says the US gave allies no official warning of its Cuba strike, which he says diverts attention from Ukraine.",
-      "details": "Estonia is rearming on Russia's border. On 15 December it unveiled a ten-year defence plan worth about €27 billion, adding an air-defence brigade and light fighters and modernising its CV90 vehicles (ERR News, Breaking Defense). Breaking Defense said ballistic-missile development is postponed for lack of resources; ERR said the plan lays the groundwork for long-range strike.\n\nIts security service says a group claiming two foiled arson attempts on drone maker Threod is backed by Russian services, and Estonia keeps its Russian road crossings shut.",
-      "as_of": "2026-12-28"
+      "note": "Its defence minister says Russia is restoring abandoned airfields less than 200 kilometres from the border that could launch drones.",
+      "details": "Estonia is rearming on Russia's border. On 15 December it unveiled a ten-year defence plan worth about €27 billion, adding an air-defence brigade and light fighters and modernising its CV90 vehicles (ERR News, Breaking Defense). Breaking Defense said ballistic-missile development is postponed for lack of resources; ERR said the plan lays the groundwork for long-range strike.\n\nIts security service says a group claiming two foiled arson attempts on drone maker Threod is backed by Russian services, and Estonia keeps its Russian road crossings shut.\n\nDefence Minister Martin Herem said on 30 December that Russia has begun restoring airfields from the Second World War less than 200 kilometres away, and that such a site can be made ready for long-range drones in under a month. He named no airfield in the report (Kyiv Independent).",
+      "as_of": "2027-01-01"
     },
     {
       "name": "Belgium",
@@ -418,9 +418,9 @@
       "risk": 62,
       "level": "HIGH",
       "alignment": "adversary",
-      "as_of": "2026-12-31",
-      "note": "Admits it has talked with Washington this week but says there are no negotiations; US agencies have not found the missiles Trump cited.",
-      "details": "Cuba is standing firm in public while keeping a line open. Deputy Foreign Minister Carlos Fernández de Cossío said on 30 December that the two governments had talked this week but that 'there are currently no negotiations or structured dialogue' (New York Times). Marco Rubio spoke by phone with Raúl Castro's grandson on the evening of the strike.\n\nUS F-35s struck a naval shipyard in the Port of Havana on 28 December, the first direct US strike since 1961. Trump said the site built drones and missiles. US intelligence agencies have not found a missile programme, people familiar with the findings said (Japan Times).\n\nHavana cut diplomatic relations and says US diplomats must leave. Germany, France and Britain have criticised the strike; Argentina and Colombia back it. Switzerland has offered to mediate. One rights group has recorded seven new detentions, including opposition leader Manuel Cuesta Morúa (Al Jazeera). A US fuel blockade has been in force since January."
+      "as_of": "2027-01-01",
+      "note": "Calls for 'respectful' dialogue while guarding Havana with anti-aircraft guns; Trump says 'all options' are still open.",
+      "details": "Cuba is offering talks while putting its defences on show. President Miguel Díaz-Canel called on 31 December for 'respectful, serious and responsible dialogue', while anti-aircraft guns and armoured vehicles stood in central Havana (France 24). Trump says 'all options' remain and expects the Castro family to leave (BBC). Deputy Foreign Minister Carlos Fernández de Cossío says the governments have talked but that 'there are currently no negotiations or structured dialogue' (New York Times).\n\nUS F-35s struck a naval shipyard in Havana on 28 December, the first direct US strike since 1961. US intelligence agencies have not found the missile programme Trump cited, people familiar with the findings said (Japan Times). Havana cut diplomatic relations and says US diplomats must leave. Trump says he is working to bring home Americans stranded there.\n\nInside Cuba, opposition leader Manuel Cuesta Morúa was moved from detention to house arrest on 30 December (Al Jazeera). North Korea's Kim Jong Un sent a letter of support. Nigeria recalled its UN ambassador over remarks against the US strike. A US fuel blockade has been in force since January."
     }
   ],
   "chess_players": [
@@ -428,17 +428,17 @@
       "name": "United States",
       "flag": "🇺🇸",
       "goal": "Reopen the Strait on American terms while the economic campaign does the rest of the work.",
-      "move": "Weighs strikes to push Iran back to talks while keeping the blockade, brokering a truce in Ukraine and delivering terms to Cuba.",
-      "as_of": "2026-12-31",
-      "details": "Washington is using force and the threat of force to win concessions. On Iran, one US official said new strikes would aim to get Tehran back to the negotiating table; some advisers doubt that would work (Iran International, citing Axios and the New York Times).\n\nOn Cuba, Marco Rubio has been sent to deliver US terms and spoke by phone with Raúl Castro's grandson on 28 December (New York Times). On Ukraine, US envoys brokered three holiday truces and are working on talks in Abu Dhabi in January (Al Jazeera). On China, Trump signed a car ban but refused to sign the chip-export act, which he will let become law.",
+      "move": "Holds back from new strikes on Iran for now, keeps up pressure on Cuba and turns tariffs on Canada.",
+      "as_of": "2027-01-01",
+      "details": "Washington is using force, the threat of force and tariffs to win concessions. On Iran it keeps the blockade and leaves the strike decision open; its letter of 5 December offered direct contact but no early relief (Iran International).\n\nOn Cuba, Trump expects the Castro family to leave the island and has ordered a review of a 1954 law against people involved with its government (Al Jazeera). On Ukraine, US envoys brokered three holiday truces and a prisoner exchange of 1,702 people a side, and say more swaps are being discussed (Kyiv Post).\n\nOn China, Trump signed a car ban but refused to sign the chip-export act, which he will let become law. On Canada, he says the two countries will 'probably make a deal' even as he raises car tariffs (BBC).",
       "color": "var(--c-blue)"
     },
     {
       "name": "China",
       "flag": "🇨🇳",
       "goal": "Keep buying Iranian oil and refuse the enforcement architecture, while raising maritime pressure on Taiwan without committing to a campaign.",
-      "move": "Holds back a specific answer to new US laws on cars and chips while widening its own anti-spying powers at home.",
-      "as_of": "2026-12-31",
+      "move": "Softens its public tone on Taiwan, improves early warning for its nuclear forces and names no answer yet to new US trade laws.",
+      "as_of": "2027-01-01",
       "details": "Beijing has room to choose its moment. It 'firmly opposes' the US ban on Chinese cars signed on 30 December but announced no measure in reply (BBC). The chip-export act is due to become law on 2 January; China's commerce ministry says two findings on US trade barriers will come out 'at an appropriate time' (New York Times). A trade economist told the BBC that limits on rare earths are the likely response. The trade truce runs to 10 July.\n\nOn Cuba, its support is verbal. Yemen has asked it to do more to stop weapons parts reaching the Houthis; Beijing denies that Chinese companies supply them (Arab News). Xi Jinping told Putin on 31 December that he wants to 'maintain close exchanges' in 2027 (France 24).",
       "color": "var(--c-brics)"
     },
@@ -455,8 +455,8 @@
       "name": "Israel",
       "flag": "🇮🇱",
       "goal": "Establish a permanent security posture in Lebanon, Syria and Gaza before any framework acquires enforcement, and absorb American objection without paying for it.",
-      "move": "Prepares for possible retaliation if Trump attacks Iran, and keeps up strikes on Hezbollah as UN peacekeepers begin to leave Lebanon.",
-      "as_of": "2026-12-31",
+      "move": "Sets a deadline for disarming Hamas, waits for Trump's decision on Iran and keeps up attacks in Gaza, Lebanon and Syria.",
+      "as_of": "2027-01-01",
       "details": "The Knesset approved Eisenkot's government 58-50 on 10 December, ending Netanyahu's term (Al Jazeera; Times of Israel). It depends on informal Arab and ultra-Orthodox support, which limits bold moves; Liberman holds defence and Lapid foreign affairs. Trump called to congratulate him, and Lapid says Israel and the UAE will meet. Strikes in Gaza continued on his first day, killing three. His coalition deal pledges to thwart a nuclear Iran; his predecessor's defence minister accused him of timing the government to derail a US-Israeli strike on Iran, which his party denied. Netanyahu is organising street protests against the government.\n\nOn 16 December Israeli artillery killed four Nepalese UN peacekeepers in southern Syria; Israel called the hit inadvertent and opened an investigation (BBC). The same day it advanced plans for over 3,000 settlement homes, its first under Eisenkot (Times of Israel). Eisenkot met Trump at Mar-a-Lago on 22 December; Trump said they had 'no immediate plan' for new action against Iran, and Eisenkot said regime change is not a realistic military objective (France 24; Al Jazeera).",
       "color": "var(--c-blue)"
     },
@@ -464,17 +464,17 @@
       "name": "Iran",
       "flag": "🇮🇷",
       "goal": "Convert control of the Strait into sanctions relief and compensation, with Washington moving first.",
-      "move": "Answers reports of new US strikes with threats to the whole region, while refusing talks that leave out the naval blockade.",
-      "as_of": "2026-12-31",
-      "details": "Iran's approach is to raise the price of an attack. Its foreign minister warned on 31 December that new US strikes would endanger the whole region. Before the war its leaders gave commanders in all 31 provinces the power to act independently and set up 'insurgency cells' that remain in place (New York Times).\n\nAt sea it says ships come to harm because they ignore its rules for the Strait of Hormuz. In talks it wants the blockade and sanctions lifted first, and says Washington's offer this month left both out.",
+      "move": "Invites five regional foreign ministers to Tehran to lower the risk of US strikes, while refusing direct talks under threat.",
+      "as_of": "2027-01-01",
+      "details": "Tehran is trying to use its neighbours as a channel and a shield. All five countries invited to its planned meeting have direct relations with Washington (Al Jazeera). It has not formally answered a US letter of 5 December that offered direct contact without early relief, and it has set seven conditions, including an end to the blockade and the release of frozen assets (Iran International).\n\nInside Iran, rivals are fighting over who would lead any talks. The Guards-linked agency Tasnim claimed that the politician Hossein Marashi secretly met US envoy Steve Witkoff; he denies it, and no US official has confirmed it.\n\nIf attacked, Iran relies on depth: before the war, commanders in all 31 provinces were given the power to act independently (New York Times).",
       "color": "var(--c-iran)"
     },
     {
       "name": "Russia",
       "flag": "🇷🇺",
       "goal": "Absorb strikes on export infrastructure without acknowledging damage, while keeping the war's economic pressure pointed at Ukraine through winter.",
-      "move": "Keeps to a short truce after striking Ukraine's grid, holds out for a full settlement on its terms and reinforces Kaliningrad.",
-      "as_of": "2026-12-31",
+      "move": "Keeps long-range strikes on hold during the truce, completes a large prisoner exchange and, Estonia says, restores old airfields near NATO's border.",
+      "as_of": "2027-01-01",
       "details": "Putin told the G20 on 14 December the war is not an 'invasion' (Al Jazeera). Russia's defence ministry set truces from 24 December (to 00:01 on 26 December), 31 December-2 January and 6-8 January. The first 500-for-500 stage of a 1,702-each exchange took place on 15 December, and a Russian missile attack on Kyiv killed at least seven that evening (Kyiv Post). Putin says the Sarmat ICBM is on combat duty. On 22 December Peskov called reports linking Russian military intelligence to Serbia's Prva Iskra explosion 'completely empty accusations' (The Moscow Times), and warned Armenia it must leave the Eurasian Economic Union if it votes to align with the EU.",
       "color": "var(--c-ukraine-war)"
     },
@@ -482,17 +482,17 @@
       "name": "Ukraine",
       "flag": "🇺🇦",
       "goal": "Convert deep strikes from claimed damage into measurable losses of Russian export revenue and launch capacity.",
-      "move": "Uses the truce to repair its grid, urges Washington to condemn Russia's attacks and rejects Trump's view that Putin wants peace.",
-      "as_of": "2026-12-31",
-      "details": "Kyiv pairs pressure with offers. Russia and Ukraine exchanged 500 prisoners each on 15 December and 502 each on 16 December in Belarus, with US envoys present; Trump says 1,400 more should be freed before year-end (Kyiv Post). Zelensky told Reuters he would step aside and not run again if Russia agreed to stop the war, called Trump's claim that he does not want peace 'nonsense', and ruled out Russia, Ukraine and Belarus as venues for a meeting with Putin; the Kremlin repeated its invitation to Moscow (Kyiv Independent; Kyiv Post). EU leaders backed opening the last clusters of its accession talks by year-end on 16 December.\n\nOn 11 December a car bomb in central Kyiv killed Brig Gen Serhiy Sirchenko and three others; Zelensky said the suspected organiser was identified. Ukraine says it hit the Perm gunpowder plant on 16 December, and it told the OSCE it found uranium in Russian missile debris, pending laboratory tests.",
+      "move": "Uses the truce to bring prisoners home and repair its grid; its commander says it retook more land in 2026 than in the three previous years.",
+      "as_of": "2027-01-01",
+      "details": "Kyiv pairs pressure with offers. It completed an exchange of 1,702 prisoners a side with Russia on 31 December and expects another on about 7 January (Kyiv Post). Commander-in-Chief Mykhailo Drapatyi says there is 'absolutely no reason' to sit down with the Russians now and that the goal is to regain territory (New York Times).\n\nZelensky has told Reuters he would step aside and not run again if Russia agreed to stop the war, and he rules out Russia, Ukraine and Belarus as venues for a meeting with Putin. He wants Washington to condemn attacks on energy. On 11 December a car bomb in central Kyiv killed Brig Gen Serhiy Sirchenko and three others; Zelensky said the suspected organiser was identified.\n\nFar from home, Ukraine used soldiers against Russian influence in Africa: the Wall Street Journal reports about 300 served in Sudan with the Rapid Support Forces before leaving (The New Arab).",
       "color": "#facc15"
     },
     {
       "name": "Pakistan",
       "flag": "🇵🇰",
       "goal": "Keep channels to both Washington and Tehran while making the Mecca pact a credible deterrent for Saudi Arabia.",
-      "move": "Presses Kabul to act against militants after strikes in Paktika, while Qatar, Turkey and Saudi Arabia try to mediate.",
-      "as_of": "2026-12-31",
+      "move": "Presses Kabul over militants after losing 18 soldiers near the border, and joins Egypt, Turkey and Saudi Arabia in seeking calm over Iran.",
+      "as_of": "2027-01-01",
       "color": "var(--c-amber)",
       "details": "On 15 December separatists attacked traffic on the coastal highway near Pasni, killing 10 civilians and a soldier, the military said; the BLF claimed an attack on navy and coastguard headquarters (Al Jazeera). Pakistan and Afghanistan exchanged cross-border strikes around 8 December after the Reko Diq mine attack. Pakistani forces are deployed in Saudi Arabia under the Mecca pact."
     },
@@ -509,8 +509,8 @@
       "name": "Saudi Arabia",
       "flag": "🇸🇦",
       "goal": "Impose costs on Iran's proxy network without owning the escalation rhetorically or opening a second front in Yemen.",
-      "move": "Strikes Houthi weapons sites in Yemen and has not confirmed the damage the group claims at its energy sites.",
-      "as_of": "2026-12-31",
+      "move": "Clears mines and shoots down Houthi missiles while its foreign minister works with Qatar, Egypt and Jordan to calm the Iran crisis.",
+      "as_of": "2027-01-01",
       "color": "var(--c-amber)",
       "details": "The coalition said it destroyed a Houthi cruise missile aimed at Riyadh on 16 December and a ballistic missile and six drones on 15 December, with no damage reported (Arab News). Saudi Arabia has not confirmed the Houthis' claimed 12 December hits on Jeddah port and a pipeline. Trump pressed Defence Minister Khalid bin Salman on normalising relations with Israel during the G20, and a senior US official says the nuclear deal will not be finalised without it (Euronews)."
     },
@@ -528,8 +528,8 @@
       "name": "Qatar",
       "flag": "🇶🇦",
       "goal": "Mediate the war toward a settlement without Al Udeid becoming a target.",
-      "move": "Protested to the UN on 25 December over Iran's targeting of its gas carrier Al Shamal; another of its carriers has since been hit.",
-      "as_of": "2026-12-29",
+      "move": "Keeps both channels open: its emir spoke with Trump on 31 December and its foreign minister is expected in Tehran.",
+      "as_of": "2027-01-01",
       "stale_ok": false,
       "color": "var(--text-mid)",
       "details": "Nakilat said on 15 December that Al Kharsaah was hit by an unidentified object while transiting Hormuz on 14 December, without injuries (Al Jazeera). Qatar has not assigned blame for that attack; it called the earlier Umm Salal attack a hostile act by Iran, and on 23 December condemned Iran for targeting Al Shamal (Iran International). Satellite analysis suggests Ras Laffan is restoring nearly all operable LNG units (gCaptain, citing Bloomberg). Qatar remains the main channel between Washington and Tehran."
@@ -548,11 +548,11 @@
       "name": "Hezbollah / Lebanon",
       "flag": "🇱🇧",
       "goal": "Survive the framework’s disarmament clause without a new war.",
-      "move": "Buried its military chief on 27 December, vowing to continue, and suspended its airport-road sit-in for the funeral.",
-      "as_of": "2026-12-28",
+      "move": "Its supporters block roads in Beirut to resist disarmament; its leader Naim Qassem is due to speak on 2 January.",
+      "as_of": "2027-01-01",
       "stale_ok": false,
       "color": "#e05050",
-      "details": "Hezbollah lost its second-ranking figure on 26 December. Israel killed Abu Issa, who had been military commander since 2025 and was rebuilding its forces, at Dawhat al-Hoss south of Beirut. At the funeral, executive council head Ali Damous said the killing 'opens a new phase' with 'dangerous consequences' beyond Lebanon (BBC). No military reply was reported by 28 December.\n\nThe group is also in a standoff with the state. Since 1 December its supporters have protested against the referral of a seized-explosives case to a top court and a March ban on its military activities, blocking the airport road and forcing airlines to cancel flights. It says the sit-in is suspended and that it will announce further action."
+      "details": "Hezbollah lost its second-ranking figure on 26 December. Israel killed Abu Issa, who had been military commander since 2025 and was rebuilding its forces, at Dawhat al-Hoss south of Beirut. At the funeral, executive council head Ali Damous said the killing 'opens a new phase' with 'dangerous consequences' beyond Lebanon (BBC). No military reply was found on the pages read by 1 January.\n\nThe group is also in a standoff with the state. Since 1 December its supporters have protested against the referral of a seized-explosives case to a top court and a March ban on its military activities, blocking the airport road and forcing airlines to cancel flights. On 31 December they blocked main junctions and the airport highway again, clashes broke out, and a grenade injured at least 16 soldiers; the report did not say who threw it (The New Arab)."
     },
     {
       "name": "North Korea",
@@ -577,8 +577,8 @@
       "name": "Kuwait",
       "flag": "🇰🇼",
       "goal": "Stay a basing partner without becoming a belligerent, while pressing Baghdad to stop attacks launched at its soil.",
-      "move": "Told Iraq to stop drone launches from its soil and reserved the right to self-defence after the 24 December attacks.",
-      "as_of": "2026-12-26",
+      "move": "Told Iraq to stop drone launches from its soil; Baghdad has since put Kataib Hezbollah's brigades under a state-run force.",
+      "as_of": "2026-12-30",
       "color": "var(--c-amber)",
       "details": "Kuwait's foreign ministry said on 25 December that the previous evening's drone attacks came from Iraq, carried out by 'armed factions, militias and groups', and urged the Iraqi government to stop its territory becoming 'a launchpad for hostile acts'; it acknowledged Prime Minister al-Zaidi's efforts to bring weapons under state control (Arab News). Kataib Hezbollah claimed the attack as a strike on a US base. Two days earlier Iran's Guards said they fired missiles at the US Patriot site at Ali Al Salem; Kuwait called those 'repeated, illicit Iranian aggressions'. It has announced no new diplomatic step against Iran or Iraq."
     },
@@ -587,19 +587,19 @@
       "flag": "🇯🇴",
       "color": "var(--c-amber)",
       "goal": "Stay inside the American security umbrella without becoming a recurring target of Iranian retaliation.",
-      "move": "Executed nine people convicted of terrorism on 20 December, including the three men behind the October church attack.",
+      "move": "Joined Saudi-led calls on reducing regional tension on 31 December, after executing nine people convicted of terrorism earlier in the month.",
       "details": "Jordan's play is to absorb shocks and publish facts. After gunmen killed nine at a church funeral in Karak on 23 October, an attack ISIS claimed, its air force struck sites in southern Syria, the State Security Court sentenced three men to death on 15 November, and parliament took up tougher anti-terrorism penalties on 25 November (Al Jazeera). It has handled Iranian missile episodes the same way, publishing counts without announcing measures against Iran.",
-      "as_of": "2026-12-20"
+      "as_of": "2026-12-31"
     },
     {
       "name": "Bahrain",
       "flag": "🇧🇭",
       "color": "var(--c-amber)",
       "goal": "Keep the Fifth Fleet’s home port out of the exchange while the war is fought from its neighbours’ soil.",
-      "move": "Joined Britain, the US and Denmark at the UN Security Council on 3 December in condemning Iranian attacks on shipping.",
+      "move": "Aligns with Riyadh and uses its UN Security Council seat against Iran; it also blocked a UN report critical of the UAE's role in Sudan.",
       "details": "Bahrain hosts the US Fifth Fleet and spent most of this war as the quietest of the exposed Gulf states. That changed in November: US forces downed two Guard drones aimed at Bahrain on 13 November, its air defences intercepted more on 15 and 18 November, and on 21 November an Iranian strike set fire to a civilian industrial facility in Sitra. The Guard said it hit US Patriot radars at the al-Riffa and Awali bases (Al Jazeera).\n\nManama has condemned the attacks and holds Iran responsible, but its options remain interception, statements and reliance on the US response.",
-      "as_of": "2026-12-03",
-      "stale_ok": true
+      "as_of": "2026-12-31",
+      "stale_ok": false
     },
     {
       "name": "South Korea",
@@ -635,63 +635,63 @@
       "name": "China",
       "start": "2026-05-14",
       "threat": 62,
-      "status": "A US law bans Chinese cars until at least 2042, and chip-export limits are due on 2 January; Beijing objects but has named no countermeasure.",
+      "status": "Xi used a softer tone on Taiwan in his New Year address; US chip-export limits are due on 2 January and Beijing has named no countermeasure.",
       "color": "#c97a1a",
-      "as_of": "2026-12-31"
+      "as_of": "2027-01-01"
     },
     {
       "flag": "🇹🇼",
       "name": "Taiwan",
       "start": "2026-05-14",
       "threat": 56,
-      "status": "Lai answered Trump's reported 'is China' text with 'Taiwan is Taiwan'; Japan scrambled fighters on 28 December over a suspected Chinese drone near Yonaguni.",
+      "status": "Xi urged 'reunification' in a softer tone; Lai says US ties remain 'strong and robust' after Trump described the island as part of China.",
       "color": "#22d3ee",
-      "as_of": "2026-12-29"
+      "as_of": "2027-01-01"
     },
     {
       "flag": "🇮🇷",
       "name": "Iran",
       "start": "2026-02-28",
       "threat": 88,
-      "status": "Trump is weighing new strikes; Iran says it is 'ready for war' and refuses talks unless the US naval blockade ends.",
+      "status": "Trump says no strike is imminent; Iran plans talks with five regional foreign ministers and says the US blockade has ended its oil sales.",
       "color": "var(--c-iran)",
-      "as_of": "2026-12-31"
+      "as_of": "2027-01-01"
     },
     {
       "flag": "🇱🇧",
       "name": "Lebanon",
       "start": "2026-03-02",
       "threat": 70,
-      "status": "Israel struck a bus near Tripoli; the army found no weapons on it. UN peacekeepers begin to withdraw on 1 January with no replacement agreed.",
+      "status": "Local media say a grenade injured at least 16 soldiers in Beirut on 31 December; the UN force is leaving with no replacement agreed.",
       "color": "#fb923c",
-      "as_of": "2026-12-31"
+      "as_of": "2027-01-01"
     },
     {
       "flag": "🇾🇪",
       "name": "Yemen",
       "start": "2026-02-28",
       "threat": 85,
-      "status": "A local office counts 60 wounded in a 30 December missile strike on Taiz; the Houthis deny firing ballistic missiles at the city.",
+      "status": "The Saudi-led coalition says it removed 26 Houthi mines from the southern Red Sea; fighting continues around the besieged city of Taiz.",
       "color": "#eab308",
-      "as_of": "2026-12-31"
+      "as_of": "2027-01-01"
     },
     {
       "flag": "🇺🇦",
       "name": "Ukraine",
       "start": "2022-02-24",
       "threat": 72,
-      "status": "The New Year truce held through its first night, the BBC reported; it ends at 23:01 Kyiv time on 1 January.",
+      "status": "Ukraine counts six civilians killed in a truce that ends at 23:01 Kyiv time on 1 January; it reported no missile strikes on 31 December.",
       "color": "#fb923c",
-      "as_of": "2026-12-31"
+      "as_of": "2027-01-01"
     },
     {
       "flag": "🇸🇩",
       "name": "Sudan",
       "start": "2023-04-15",
       "threat": 55,
-      "status": "Drones killed three civilians at a hotel in Gadarif on 31 December; Sudan says they came from Ethiopia, which denies backing the attackers.",
+      "status": "Ethiopia accuses Sudan's army of shelling its town of Metema, which Sudan denies; both the army and the RSF claim the city of Gadarif.",
       "color": "var(--text-mid)",
-      "as_of": "2026-12-31"
+      "as_of": "2027-01-01"
     }
   ],
   "country_keys": {

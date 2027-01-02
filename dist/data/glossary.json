@@ -1975,6 +1975,36 @@
       "expansion": "Launch on warning",
       "definition": "A nuclear policy of firing missiles as soon as sensors report an incoming attack, before enemy warheads land.",
       "category": "nuclear"
+    },
+    {
+      "term": "MOAB",
+      "aliases": [
+        "MOAB",
+        "GBU-43",
+        "Mother of All Bombs"
+      ],
+      "expansion": "Massive Ordnance Air Blast (GBU-43/B)",
+      "definition": "The most powerful non-nuclear bomb in the US arsenal. It is dropped from a transport plane and explodes above the ground, so it destroys a wide area but not deeply buried targets.",
+      "category": "weapon"
+    },
+    {
+      "term": "Fordow",
+      "aliases": [
+        "Fordow",
+        "Fordo"
+      ],
+      "expansion": "Fordow Fuel Enrichment Plant",
+      "definition": "An Iranian uranium enrichment site built deep inside a mountain. The US first bombed it in June 2025.",
+      "category": "nuclear"
+    },
+    {
+      "term": "Farsi Island",
+      "aliases": [
+        "Farsi Island"
+      ],
+      "expansion": "Farsi Island",
+      "definition": "A small Iranian island in the middle of the Persian Gulf, between Iran and Saudi Arabia, used by the Revolutionary Guards.",
+      "category": "place"
     }
   ]
 }

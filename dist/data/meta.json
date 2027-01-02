@@ -1,16 +1,16 @@
 {
   "dashboard_title": "Global Conflict Monitor",
   "war_start": "2026-02-28T00:00:00",
-  "now": "2027-01-01T04:34:00-05:00",
-  "ww3_pct": 68,
-  "ww3_now_label": "Jan 1 · Trump: no Iran strike imminent; Kyiv counts six truce deaths",
-  "base_last_update": "01/01/2027 · 04:34 EST",
-  "last_built": "2027-01-01T09:38:10.429Z",
+  "now": "2027-01-02T03:00:00-05:00",
+  "ww3_pct": 69,
+  "ww3_now_label": "Jan 2 · US, Israel resume major strikes on Iran; Khamenei's fate unknown",
+  "base_last_update": "01/02/2027 · 03:00 EST",
+  "last_built": "2027-01-02T08:03:32.873Z",
   "version": "2.0.0",
   "notes": "Generated from index.html via scripts/extract-data.js. Future automations edit data/ files only.",
   "hormuz_status": {
     "label": "CONTESTED",
-    "note": "UKMTO logged a projectile explosion on a tanker 9 nautical miles north of Sohar, Oman, on 31 Dec. Iran's navy says two more tankers hit mines on 1 Jan; the log shows no match.",
-    "as_of": "2027-01-01"
+    "note": "Iran's Guards threaten to strike any Gulf or Gulf of Oman terminal that loads tankers after 17:00 Tehran time on 2 Jan. UKMTO's log shows no new ship attack since the strikes began.",
+    "as_of": "2027-01-02"
   }
 }

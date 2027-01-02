@@ -1,36 +1,50 @@
 {
   "stories": [
     {
-      "headline": "Trump raises US tariffs on Canadian cars to 35 percent; Carney calls the move 'entirely unjustified'",
-      "status": "confirmed",
-      "body": "The rate on cars and core parts rises from 25 percent in about a week. The White House cites national security and Canada's own tariffs on US cars. Trump says the two countries will 'probably make a deal'. Talks collapsed in August, when he threatened 50 percent. Prime Minister Mark Carney says Canada will respond if the tariffs are implemented."
-    },
-    {
-      "headline": "Trump orders a review of a 1954 anti-communist law for use against people involved with Cuba's government",
-      "status": "reported",
-      "body": "His memorandum names no targets. Trump says 'all options' are still open on Cuba and expects the Castro family to leave. President Miguel Díaz-Canel called for 'respectful, serious and responsible dialogue' while anti-aircraft guns stood in central Havana. Opposition leader Manuel Cuesta Morúa was moved from detention to house arrest."
-    },
-    {
-      "headline": "EU ban on Russian liquefied natural gas takes effect, closing Moscow's largest market for the fuel",
-      "status": "reported",
-      "body": "A campaign group values the trade at 11 billion euros in 2026. Hungary and Slovakia, which rely on Russian pipeline gas, are challenging the wider phase-out law in court. A Russian gas tanker was seen approaching another ship off Morocco for what would be a first transfer of its kind there."
-    },
-    {
-      "headline": "DR Congo's government and M23 rebels' alliance agree a one-month pause in fighting in the east",
-      "status": "reported",
-      "body": "The pause is meant to let in aid, including to areas hit by the country's fastest-growing Ebola outbreak on record, and can be extended. Qatar, the United States, the African Union and the UN helped broker it. Earlier efforts to stop the fighting have failed."
-    },
-    {
-      "headline": "Fighters with armed drones kill 18 Pakistani soldiers near the Afghan border, the military says",
-      "status": "reported",
-      "body": "The Baloch Liberation Army claimed the attack near Noshki in Balochistan. Pakistan's president said the attackers had foreign sponsors. Islamabad accuses Afghanistan of sheltering such groups and India of backing them; both deny it. Five more soldiers died in raids in the north-west."
-    },
-    {
-      "headline": "Iran-linked plots in Europe passed 30 in 2026, more than in the two previous years combined",
+      "headline": "Democrats promise a vote within days to end the war with Iran as they take over Congress",
       "arc": "iran",
       "status": "reported",
-      "body": "Iran International counted them from data of the International Institute for Strategic Studies: 17 in 2024 and nine in 2025. Since the war began, most cases have been in Britain and the Netherlands, and Jewish communities have been the main target. Researchers judged Iran's role likely; not every case has been proven in court."
+      "body": "The new Congress meets on 3 January. House Democrats have published a resolution that would order the president to withdraw US forces from hostilities against Iran unless Congress approves them. Representative Ro Khanna plans to file articles of impeachment. Trump can veto the resolution, and an override needs a two-thirds majority. Leading Republicans in both chambers back the strikes."
+    },
+    {
+      "headline": "US says Iran was close to arming a missile with a chemical agent; the evidence is disputed",
+      "arc": "iran",
+      "status": "claimed",
+      "body": "The White House released one heavily blacked-out page that says Iran 'will likely have enough material to arm at least one missile' within weeks. Sources told CNN that US agencies had identified no imminent threat, and the incoming head of the House Intelligence Committee says he has seen no sign of one. Iran denies developing chemical weapons."
+    },
+    {
+      "headline": "Strikes in Iraq kill 10 militia fighters and two soldiers",
+      "arc": "iran",
+      "status": "reported",
+      "body": "The Popular Mobilisation Forces, an umbrella of mostly Shia armed groups that belongs to Iraq's military, says its headquarters in Baghdad's Green Zone was among the places hit. Iraq's army reported an air strike on a base near Rutba. Neither said who was responsible. Iraq closed its airspace for 24 hours."
+    },
+    {
+      "headline": "US pays out 475 million dollars in seized Iranian crypto to victims of Iranian-backed attacks",
+      "arc": "iran",
+      "status": "reported",
+      "body": "More than 1,300 Americans are being paid: wounded service members and contractors, and families of the dead. The money was held as the dollar-pegged stablecoin USDT in six wallets on the Tron network. Its issuer, Tether, froze the wallets, working with US authorities. In October a judge in New York ruled that they belonged to Iran's central bank."
+    },
+    {
+      "headline": "Oil is set to jump when trading resumes after the strikes on Iran",
+      "arc": "iran",
+      "status": "reported",
+      "body": "US crude futures rose nearly 8 percent in weekend trading on the platform IG. Brent had already gained 7.1 percent on 31 December, to 90.33 dollars a barrel, on reports that strikes were coming. About 11 million barrels a day passed through the Strait of Hormuz in the week to 29 December, against about 17 million before the war, according to Kpler."
+    },
+    {
+      "headline": "Ethiopian border town stands empty after heavy bombardment, residents say",
+      "status": "reported",
+      "body": "Residents of Metema told AFP that houses were bombed and people killed. Many fled to Kokit, about 16 kilometres away, which they say drones have also hit. Ethiopia blames Sudan's army, which denies shelling the town. Sudan's army chief says he has proof that attacks came from Ethiopia. Ethiopian Prime Minister Abiy Ahmed accuses Egypt of working against his country."
+    },
+    {
+      "headline": "US prepares for a possible second round of strikes on Cuba, newspaper reports",
+      "status": "reported",
+      "body": "The Pentagon is moving equipment into place in case Trump orders new strikes, the Wall Street Journal says, citing US officials. Cuba showed foreign media the site bombed on 28 December and said it had housed up to 30 aerial and 50 naval drones, all for defence."
+    },
+    {
+      "headline": "Israeli attacks kill 20 people in Gaza on New Year's Day, medical sources say",
+      "status": "reported",
+      "body": "Seven were members of one family whose home in Gaza City was shelled minutes after midnight. Israel's military said it had targeted more than five militants, among them a man it accuses of taking part in the October 2023 attack."
     }
   ],
-  "since_last_visit_brief": "Trump says no strike on Iran is imminent; Ukraine counts six civilians killed during the truce; the US is raising tariffs on Canadian cars to 35 percent."
+  "since_last_visit_brief": "The US and Israel have resumed major strikes on Iran; its supreme leader's fate is unknown, and Iran is firing on Israel and six Arab states."
 }

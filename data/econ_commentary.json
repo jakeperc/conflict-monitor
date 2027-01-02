@@ -2,24 +2,24 @@
   "cards": [
     {
       "key": "equities",
-      "title": "Equities: Wall Street Ends 2026 Lower on Oil and Tariff Worries",
+      "title": "Equities: Asian Markets Are Expected to Fall After the Strikes",
       "color": "blue",
-      "body": "The S&P 500 stands at {SPX} and the Nasdaq at {NDX}. On 31 December the S&P 500 fell 0.87 percent, the Nasdaq 0.96 percent and the Dow 0.88 percent, as oil jumped on reports of possible strikes on Iran (The Motley Fool, via Yahoo Finance). Airline shares dropped sharply on fuel costs, while copper miners rose after Trump's tariff on refined copper. The S&P 500 gained 6.1 percent over the year but fell in each of the last four months (Bloomberg).",
-      "updated_at": "2027-01-01"
+      "body": "The S&P 500 stands at {SPX} and the Nasdaq at {NDX}. Markets are closed until Monday. Analysts expect a selloff in Asia when they reopen and say the oil price will decide how deep and how long it is; the dollar is likely to gain as investors look for safety (Bloomberg). Wall Street had already ended the year lower. On 31 December the S&P 500 fell 0.87 percent as oil jumped on reports of possible strikes (The Motley Fool, via Yahoo Finance). The index gained 6.1 percent in 2026.",
+      "updated_at": "2027-01-02"
     },
     {
       "key": "oil",
-      "title": "Oil: Strike Reports End the Year With a Sharp Rise",
+      "title": "Oil: Strikes on Iran and a Tanker Ban Threaten Gulf Exports",
       "color": "amber",
-      "body": "Brent is at {BRENT} and WTI at {WTI}. Brent closed 7.1 percent higher on 31 December and US crude 5.9 percent higher, after reports that Trump was weighing strikes on Iran and after Houthi attacks on Saudi Arabia; thin holiday trading probably added to the move (Iran International). Trump later said nothing was imminent. Iran's president says the US blockade has ended his country's oil sales. In Europe, a ban on Russian liquefied gas took effect on 1 January, with EU gas storage 54.4 percent full on 30 December and falling slowly (GIE).",
-      "updated_at": "2027-01-01"
+      "body": "Brent is at {BRENT} and WTI at {WTI}. Regular trading is closed until Sunday night, but US crude rose nearly 8 percent in weekend trading on the platform IG after the strikes (Reuters, via France 24). Brent had settled at 90.33 dollars on 31 December. Iran's Guards threaten to strike any terminal in the Gulf or the Gulf of Oman that loads tankers after 17:00 Tehran time on 2 January. About 11 million barrels a day crossed the Strait of Hormuz in the week to 29 December, against about 17 million before the war (Kpler, via the New York Times). No attack on a Gulf oil site was found by early on 2 January.",
+      "updated_at": "2027-01-02"
     },
     {
       "key": "crypto",
-      "title": "Crypto: Bitcoin Slips Back as War Risk Lifts Oil and Yields",
+      "title": "Crypto: Bitcoin Falls After the Strikes as US Pays Out Seized Iranian Funds",
       "color": "violet",
-      "body": "Bitcoin trades at {BTC} and Ether at {ETH}. A rally on progress towards protecting Bitcoin from quantum computers faded on 31 December, and the price slipped back below 50,000 dollars. The Motley Fool, via Yahoo Finance, links the fall partly to reports of possible US strikes on Iran: they pushed up oil, revived inflation fears and added to expectations of higher US interest rates. Bitcoin lost more than 40 percent of its value in 2026.",
-      "updated_at": "2027-01-01"
+      "body": "Bitcoin trades at {BTC} and Ether at {ETH}. Crypto markets stay open at weekends, so they moved first: Bitcoin was down about 5 percent over 24 hours at 02:45 EST on 2 January (CoinGecko). Separately, US Central Command says nearly 475 million dollars in crypto seized from Iran in 2026 is being paid to more than 1,300 victims of Iranian-backed attacks. All of it was held as the stablecoin USDT in six wallets, which Tether froze, and a judge ruled it belonged to Iran's central bank (TheStreet, via Yahoo Finance). The case shows both sides of stablecoins: Iran could store dollars outside the banks, but the issuer could freeze them.",
+      "updated_at": "2027-01-02"
     },
     {
       "key": "gold",

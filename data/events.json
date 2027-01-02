@@ -90208,6 +90208,41 @@
     ]
   },
   {
+    "id": "2026-12-31-us-central-command-said-nearly-475",
+    "event_date": "2026-12-31",
+    "source_time": null,
+    "headline": "US Central Command said nearly 475 million dollars in cryptocurrency seized from Iran in 2026 is being paid to more than 1,300 Americans hurt or bereaved by Iranian-backed attacks. It was held as the stablecoin USDT in six wallets, which the issuer Tether froze; a US judge ruled that it belonged to Iran's central bank.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/1-300-american-families-getting-132521418.html",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "sanctions-financial-warfare",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "crypto",
+      "stablecoin",
+      "usdt",
+      "tether",
+      "central-bank-of-iran",
+      "centcom",
+      "asset-seizure"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2026-12-31-irans-foreign-minister-abbas-araghchi-said",
     "event_date": "2026-12-31",
     "source_time": null,
@@ -91366,6 +91401,269 @@
     "is_chapter_divider": false
   },
   {
+    "id": "2027-01-01-trump-told-the-new-york-times",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Trump told the New York Times after the strikes began that he no longer wants negotiations with Iran: 'We're not looking for a deal.' He said he wants 'victory' and that there is 'no time limit' on the operation.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 4,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "trump",
+      "war-aims",
+      "negotiations"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-trump-warned-that-irans-energy-sector",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Trump warned that Iran's energy sector, infrastructure and economy will be 'simultaneously obliterated' if it attacks energy sites in the region. He also said a strike on the Pickaxe Mountain nuclear site is 'highly likely'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Military Times",
+        "url": "https://www.militarytimes.com/news/your-military/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 4,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "trump",
+      "energy",
+      "threat",
+      "pickaxe-mountain"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-british-prime-minister-andy-burnham-pressed",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "British Prime Minister Andy Burnham pressed Trump to consider alternatives to military action in a call on the evening of the strikes. The BBC was told that British bases were not used. Britain had earlier withdrawn its embassy staff from Tehran.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202701018553",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "uk",
+      "burnham",
+      "bases"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2027-01-01-democrats-who-take-control-of-both",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Democrats, who take control of both chambers of Congress on 3 January, promised a vote within days on a binding resolution to end the war with Iran. Representative Ro Khanna plans to file articles of impeachment. Trump can veto the resolution, and an override needs a two-thirds majority.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "congress",
+      "war-powers",
+      "impeachment"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-chinas-commerce-ministry-promised-resolute-countermeasures",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "China's commerce ministry promised 'resolute countermeasures' against the US ban on Chinese vehicles, which it called 'extremely vile in nature'. It gave no details and said the steps would be announced 'in due course'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry",
+      "sanctions-financial-warfare"
+    ],
+    "tags": [
+      "china",
+      "trade",
+      "vehicles",
+      "countermeasures"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2027-01-01-the-ethiopian-border-town-of-metema",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "The Ethiopian border town of Metema is deserted after heavy bombardment this week, four residents told AFP. They said several houses were bombed and people were killed, and that fighters of the Rapid Support Forces were the only ones still moving there.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/ethiopians-flee-border-town-after-sudan-bombardments-residents",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 4,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "ethiopia",
+      "sudan",
+      "metema",
+      "displacement"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-a-saudi-air-strike-on-housing",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "A Saudi air strike on housing at a cement factory in Amran, north of Sanaa, killed 11 people and wounded 17, Houthi-run television said. Reuters verified where the video was filmed but not when. The Saudi government did not immediately comment.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/11-killed-saudi-airstrike-north-sanaa-houthi-media",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "yemen",
+      "saudi-arabia",
+      "houthi",
+      "amran"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
     "id": "2027-01-01-egypts-foreign-minister-badr-abdelatty-said",
     "event_date": "2027-01-01",
     "source_time": null,
@@ -91435,7 +91733,7 @@
     "id": "2027-01-01-israeli-attacks-killed-at-least-15",
     "event_date": "2027-01-01",
     "source_time": null,
-    "headline": "Israeli attacks killed at least 15 people in Gaza overnight and on the morning of 1 January, Palestinian medical sources said. Seven were members of one family whose house in Gaza City was shelled shortly before midnight.",
+    "headline": "Israeli attacks killed 20 people in Gaza on 1 January, medical sources said, among them seven members of one family in Gaza City. Israel's military said it had targeted more than five 'terrorists', including a man it accuses of taking part in the October 2023 attack.",
     "body": "",
     "sources": [
       {
@@ -91447,10 +91745,20 @@
         "name": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
         "published_date": "2027-01-01"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+        "published_date": "2027-01-01"
       }
     ],
     "severity": 3,
-    "confidence": "medium",
+    "confidence": "high",
     "status": "reported",
     "theaters": [
       "israel-lebanon-gaza"
@@ -91685,6 +91993,1485 @@
     "is_chapter_divider": false,
     "lenses": [
       "crink"
+    ]
+  },
+  {
+    "id": "2027-01-01-ukmto-logged-two-more-tanker-incidents",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "UKMTO logged two more tanker incidents just before the strikes: one hit by an unknown projectile in the Strait of Hormuz on 31 December, and one off Sohar, Oman, that reported a projectile landing nearby on 1 January. Its log showed no new ship attack after the strikes began when read at 02:33 EST on 2 January.",
+    "body": "",
+    "sources": [
+      {
+        "name": "UKMTO",
+        "url": "https://www.ukmto.org/maritime-security-alerts",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202701018553",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/uk-withdraws-iran-staff-amid-war-fears-israel-kills-20-gaza",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "shipping",
+      "ukmto",
+      "hormuz",
+      "sohar"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-saudi-crown-prince-mohammed-bin-salman",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Saudi Crown Prince Mohammed bin Salman tried to dissuade Trump from striking Iran in a call hours before the attack, and Qatar's emir had made the same appeal a day earlier, people briefed on the calls said.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Axios",
+        "url": "https://www.axios.com/2027/01/02/trump-iran-strikes-gulf-allies-retaliation",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "saudi-arabia",
+      "qatar",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2027-01-01-a-frenchiranian-man-ariobarzan-keykavoussi-has",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "A French-Iranian man, Ariobarzan Keykavoussi, has been sentenced to five years in prison in Iran over the January 2026 protests, a rights group said.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202701013113",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 1,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "france",
+      "detention",
+      "protests",
+      "disclosure"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-missile-alerts-sounded-in-kyiv-and",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Missile alerts sounded in Kyiv and other parts of Ukraine within minutes of the New Year truce ending at 23:01 on 1 January. The alert in the capital was lifted a few minutes later.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "truce",
+      "kyiv",
+      "air-alert"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-ukraines-security-service-said-it-arrested",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Ukraine's security service said it arrested a 19-year-old barista in Mykolaiv who was allegedly recruited by Russia through Telegram to poison the coffee of soldiers.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/sbu-arrests-barista-allegedly-recruited-by-russia-to-poison-ukrainian-soldiers-coffee/",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "gray-zone",
+      "sabotage",
+      "telegram",
+      "mykolaiv"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-polish-prime-minister-donald-tusk-warned",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Polish Prime Minister Donald Tusk warned in his New Year address that pressure from Russia 'may intensify significantly' in 2027, above all through disinformation and cyberattacks.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/hybrid-warfare-from-russia-may-intensify-significantly-in-2027-donald-tusk-says/",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "gray-zone",
+      "poland",
+      "hybrid-threat"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2027-01-01-the-pentagon-is-moving-equipment-into",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "The Pentagon is moving equipment into place for a possible second round of strikes on Cuba, should Trump order them, the Wall Street Journal reported, citing US officials.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/uk-withdraws-iran-staff-amid-war-fears-israel-kills-20-gaza",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "cuba",
+      "pentagon",
+      "strikes"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-cuba-relies-heavily-on-china-for",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Cuba relies 'heavily on China' for drone technology, according to a US intelligence letter to Congress. US agencies had not identified an imminent threat from the island before the 28 December strike, the Associated Press reported. Cuba says the drones made at the bombed site were only for defence.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "cuba",
+      "china",
+      "drones",
+      "intelligence"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
+    ]
+  },
+  {
+    "id": "2027-01-01-ethiopias-prime-minister-abiy-ahmed-accused",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Ethiopia's Prime Minister Abiy Ahmed accused Egypt and unnamed 'external parties' of using Sudan's war against his country. A day earlier Sudan's army chief Abdel Fattah al-Burhan said he had proof that attacks came from Ethiopia and that Sudan has the right to respond.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "The New Arab",
+        "url": "https://www.newarab.com/news/sudans-burhan-says-evidence-attacks-ethiopia",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "ethiopia",
+      "sudan",
+      "egypt",
+      "abiy",
+      "burhan"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-01-shelling-hit-a-mosque-in-the",
+    "event_date": "2027-01-01",
+    "source_time": null,
+    "headline": "Shelling hit a mosque in the besieged Yemeni city of Taiz and wounded three civilians. A government-linked office blamed the Houthis, who called the charge a fabrication.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "red-sea-shipping"
+    ],
+    "tags": [
+      "yemen",
+      "taiz",
+      "houthi"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-the-united-states-and-israel-launched",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "The United States and Israel launched joint strikes across Iran early on 2 January local time, the evening of 1 January in Washington, resuming major combat after a months-long lull. Iran's Red Crescent said at least 27 of the country's 31 provinces were hit.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/2027/jan/02/us-and-israel-launch-joint-attack-on-iran-what-we-know-so-far-about-latest-strikes",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 5,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "us-iran",
+      "israel-iran",
+      "strikes",
+      "epic-fury",
+      "true-alliance"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-the-opening-strikes-targeted-supreme-leader",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "The opening strikes targeted Supreme Leader Mojtaba Khamenei at a compound in Mashhad. Trump put the chance that he and the head of the Revolutionary Guards were killed at '50-50, maybe 70-30'. Israel told Washington it thinks Khamenei is dead but has not confirmed it, Axios reports; Iran has not commented on his condition.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Axios",
+        "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202701029854",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 5,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "khamenei",
+      "vahidi",
+      "leadership",
+      "mashhad"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-iranian-state-television-confirmed-that-saeed",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Iranian state television confirmed that Saeed Jalili, the supreme leader's representative on the Supreme National Security Council and a former nuclear negotiator, was killed in the strikes. Iranian media also reported the death of Ali Bagheri Kani, the council's deputy secretary.",
+    "body": "",
+    "sources": [
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202701025928",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 4,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "jalili",
+      "bagheri-kani",
+      "leadership"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-us-central-command-said-it-dropped",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "US Central Command said it dropped a GBU-43 bomb, known as the 'Mother of All Bombs' and the most powerful non-nuclear weapon in the US arsenal, on an island used by Iran's Revolutionary Guards. The New York Times and CBS identified it as Farsi Island in the middle of the Gulf. The bomb was last used in Afghanistan in 2017.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Axios",
+        "url": "https://www.axios.com/2027/01/02/us-iran-island-moab-c130",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 4,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "moab",
+      "farsi-island",
+      "centcom",
+      "irgc"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-irans-atomic-energy-agency-said-its",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Iran's atomic energy agency said its Fordow nuclear site was attacked and that people living nearby face no radiation risk. The UN nuclear watchdog said it had asked Iran for information and had not yet had a reply.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "CNN",
+        "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 4,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "fordow",
+      "nuclear",
+      "iaea"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-us-intelligence-chiefs-said-iran-was",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "US intelligence chiefs said Iran was speeding up work on chemical warheads, and a partly blacked-out US document says it 'will likely have enough material to arm at least one missile' within weeks. Sources told CNN that US agencies had identified no imminent threat. Iran denies developing such weapons.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202701026769",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "CNN",
+        "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "disputed",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "chemical-weapons",
+      "intelligence",
+      "wmd"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-at-least-20-people-were-killed",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "At least 42 people were killed in Iran and scores more wounded, state-affiliated media reported. Deaths were reported in Fars province, Bandar Abbas, Tabriz and Mashhad, among them a one-year-old and a two-year-old. The Red Crescent said it had no accurate national total yet.",
+    "body": "",
+    "sources": [
+      {
+        "name": "CNN",
+        "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 4,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "civilian-casualties",
+      "bandar-abbas",
+      "fars",
+      "tabriz"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-iran-fired-missiles-and-drones-at",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Iran fired missiles and drones at Israel and at six Arab states that host US forces: Saudi Arabia, the UAE, Qatar, Bahrain, Kuwait and Jordan. Israel's military counted 13 waves of missiles by the morning of 2 January.",
+    "body": "",
+    "sources": [
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Anadolu Agency",
+        "url": "https://www.aa.com.tr/en/middle-east/iran-targets-at-least-7-countries-in-retaliation-for-renewed-us-israeli-strikes/4179189",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 5,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "iran-hormuz",
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "retaliation",
+      "gulf",
+      "israel",
+      "missiles"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-falling-debris-from-an-airdefence-interception",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Falling debris from an air-defence interception killed an Indian national and injured two people in Dubai, the emirate's media office said. Debris also hurt a Nepali in the Sweihan area of Abu Dhabi. The UAE partly closed its airspace for the first time in several months.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2027-01-02/uae-partially-closes-airspace-as-fresh-iran-conflict-breaks-out",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 4,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "uae",
+      "dubai",
+      "airspace"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-saudi-arabia-said-it-destroyed-seven",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Saudi Arabia said it destroyed seven ballistic missiles fired from Iran at Al-Kharj, where US forces use Prince Sultan Air Base; its first statement said five. Riyadh called the attack 'blatant and irresponsible' and said it has the right to respond.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 4,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "saudi-arabia",
+      "al-kharj",
+      "missiles"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-irans-revolutionary-guards-said-they-fired",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Iran's Revolutionary Guards said they fired at bases used by US forces in Kuwait, Saudi Arabia, Qatar and the UAE, and later at US Fifth Fleet facilities in Bahrain and radar sites in Oman. No damage at a US facility had been reported in the first hours, CNN said.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "CNN",
+        "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/liveblog/202701023937",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 4,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "irgc",
+      "us-bases",
+      "ali-al-salem",
+      "al-udeid",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-irans-revolutionary-guards-banned-oil-tankers",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Iran's Revolutionary Guards banned oil tankers from loading at terminals in the Gulf and the Gulf of Oman from 17:00 Tehran time on 2 January, and said any terminal that defies the order will be a 'legitimate target'.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "CNN",
+        "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 4,
+    "confidence": "high",
+    "status": "confirmed",
+    "theaters": [
+      "iran-hormuz",
+      "markets-risk-transmission"
+    ],
+    "tags": [
+      "hormuz",
+      "oil",
+      "irgc",
+      "terminals",
+      "threat"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-strikes-hit-bases-of-the-popular",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Strikes hit bases of the Popular Mobilisation Forces in Iraq, including their headquarters in Baghdad's Green Zone, and killed 10 fighters, the group said. Iraq's military said an air strike on an army base near Rutba killed two soldiers. Neither said who was responsible.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "PBS News",
+        "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 4,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "secondary-flashpoints"
+    ],
+    "tags": [
+      "iraq",
+      "pmf",
+      "baghdad",
+      "rutba"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-israel-said-it-plans-no-operation",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Israel said it plans no operation in Lebanon but will answer severely if Hezbollah attacks. Lebanese Prime Minister Nawaf Salam called for 'reason to prevail', and residents began leaving the south and Beirut's southern suburbs. Hezbollah had not yet commented.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "israel-lebanon-gaza",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "lebanon",
+      "hezbollah",
+      "salam"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-ukraines-general-staff-counted-9775-russian",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Ukraine's General Staff counted 9,775 Russian violations of the 48-hour New Year truce, which killed 16 civilians and injured 44, but no missile strikes or aerial bombs. US European Command called the absence of major long-range strikes a 'notable milestone'. Moscow accuses Ukraine of 4,007 violations.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 4,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "russia-ukraine-war"
+    ],
+    "tags": [
+      "truce",
+      "civilian-casualties",
+      "eucom"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": true,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-the-strikes-hit-nuclear-sites-that",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "The strikes hit nuclear sites that were untouched in the 2025 and 2026 rounds, as well as chemical weapons production sites, an Israeli military official told reporters. CBS's report named none of them.",
+    "body": "",
+    "sources": [
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "CNN",
+        "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 3,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "nuclear",
+      "chemical-weapons",
+      "israel",
+      "claim"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-the-strikes-destroyed-two-bridges-in",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "The strikes destroyed two bridges in north-west Iran and cut the road between Tabriz and Urmia, Iranian state television said. CNN verified video of heavy damage to the bridge across Lake Urmia. Iran's Guards say electricity substations were also hit.",
+    "body": "",
+    "sources": [
+      {
+        "name": "CNN",
+        "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "infrastructure",
+      "tabriz",
+      "urmia",
+      "bridges"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-internet-access-in-iran-fell-to",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Internet access in Iran fell to about 8 percent of its usual level as the strikes began, the monitoring group NetBlocks said. Schools switched to remote classes, and government offices in Tehran province were told to work remotely.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/world/2027/jan/02/us-and-israel-launch-joint-attack-on-iran-what-we-know-so-far-about-latest-strikes",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "PBS News",
+        "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "internet-blackout",
+      "netblocks"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-jordans-armed-forces-said-they-intercepted",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Jordan's armed forces said they intercepted seven missiles that entered the country's airspace.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+        "published_date": "2027-01-01"
+      },
+      {
+        "name": "Anadolu Agency",
+        "url": "https://www.aa.com.tr/en/middle-east/iran-targets-at-least-7-countries-in-retaliation-for-renewed-us-israeli-strikes/4179189",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "jordan",
+      "missiles"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-a-drone-damaged-a-logistics-site",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "A drone damaged a logistics site in Qatar without causing injuries, Doha said. Oman's state news agency said projectiles and fragments hit several sites there. Neither said who had fired.",
+    "body": "",
+    "sources": [
+      {
+        "name": "CNN",
+        "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "New York Times",
+        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "qatar",
+      "oman",
+      "drone"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-israel-closed-its-airspace-and-banned",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Israel closed its airspace and banned gatherings and most work until the evening of 3 January. Its ambulance service treated 108 people for minor injuries suffered on the way to shelters.",
+    "body": "",
+    "sources": [
+      {
+        "name": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "israel-lebanon-gaza"
+    ],
+    "tags": [
+      "israel",
+      "home-front",
+      "airspace"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-trump-and-israeli-prime-minister-gadi",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Trump and Israeli Prime Minister Gadi Eisenkot secretly agreed on 22 December to launch the joint strikes, Axios reported, citing US and Israeli officials. That day Trump said in public that they had 'no immediate plan' for new action against Iran.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Axios",
+        "url": "https://www.axios.com/2027/01/02/trump-eisenkot-decision-strike-iran-war",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/202701027759",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "trump",
+      "eisenkot",
+      "decision",
+      "disclosure"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-iran-asked-for-an-emergency-meeting",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Iran asked for an emergency meeting of the UN Security Council over the strikes. Portugal, which took over the council's presidency on 1 January, called for an end to hostilities.",
+    "body": "",
+    "sources": [
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Axios",
+        "url": "https://www.axios.com/2027/01/02/trump-iran-strikes-gulf-allies-retaliation",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+        "published_date": "2027-01-01"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "un-security-council",
+      "portugal"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-qatar-voiced-deep-concern-at-both",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Qatar voiced deep concern at both the strikes on Iran and Iran's attacks on its neighbours, and offered to keep mediating together with Pakistan.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Iran International",
+        "url": "https://www.iranintl.com/en/liveblog/202701023937",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz"
+    ],
+    "tags": [
+      "qatar",
+      "pakistan",
+      "mediation"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-governments-beyond-the-region-urged-restraint",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Governments beyond the region urged restraint. Australia's prime minister called the fighting 'deeply concerning' and told Iran to halt its attacks on shipping; Japan promised 'every diplomatic effort'; India warned of risks to energy security; Italy urged all sides to avoid escalation.",
+    "body": "",
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2027/01/02/japan/politics/japan-takaichi-us-israel-iran-attacks/",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "Axios",
+        "url": "https://www.axios.com/2027/01/02/trump-iran-strikes-gulf-allies-retaliation",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "iran-hormuz",
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "australia",
+      "japan",
+      "india",
+      "italy",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "allies-cohesion"
+    ]
+  },
+  {
+    "id": "2027-01-02-us-crude-futures-rose-nearly-8",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "US crude futures rose nearly 8 percent in weekend trading on the platform IG after the strikes. Brent had settled at 90.33 dollars a barrel on 31 December, the last trading day, up 7.1 percent. Regular trading resumes on Sunday night.",
+    "body": "",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+        "published_date": "2027-01-02"
+      },
+      {
+        "name": "NBC",
+        "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "status": "reported",
+    "theaters": [
+      "markets-risk-transmission",
+      "iran-hormuz"
+    ],
+    "tags": [
+      "oil",
+      "brent",
+      "wti"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false
+  },
+  {
+    "id": "2027-01-02-taiwans-vice-president-hsiao-bikhim-returned",
+    "event_date": "2027-01-02",
+    "source_time": null,
+    "headline": "Taiwan's Vice President Hsiao Bi-khim returned from Austria, a rare trip to Europe for so senior a Taiwanese leader because Beijing may punish the host country.",
+    "body": "",
+    "sources": [
+      {
+        "name": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/taiwan-vice-president-austria-visit/",
+        "published_date": "2027-01-02"
+      }
+    ],
+    "severity": 2,
+    "confidence": "medium",
+    "status": "reported",
+    "theaters": [
+      "us-brics-rivalry"
+    ],
+    "tags": [
+      "taiwan",
+      "austria",
+      "diplomacy"
+    ],
+    "feed_visibility": true,
+    "timeline_visibility": false,
+    "chapter_label": null,
+    "chapter_kicker": null,
+    "is_chapter_divider": false,
+    "lenses": [
+      "bilateral-us-china"
     ]
   }
 ]

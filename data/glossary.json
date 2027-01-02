@@ -2005,6 +2005,51 @@
       "expansion": "Farsi Island",
       "definition": "A small Iranian island in the middle of the Persian Gulf, between Iran and Saudi Arabia, used by the Revolutionary Guards.",
       "category": "place"
+    },
+    {
+      "term": "Ras Tanura",
+      "aliases": [
+        "Ras Tanura"
+      ],
+      "expansion": "Ras Tanura",
+      "definition": "Saudi Arabia's largest oil refinery and a major port for its oil exports, on the Gulf coast.",
+      "category": "place"
+    },
+    {
+      "term": "Ras Laffan",
+      "aliases": [
+        "Ras Laffan"
+      ],
+      "expansion": "Ras Laffan Industrial City",
+      "definition": "The port in Qatar from which it ships its liquefied natural gas, one of the largest such sites in the world.",
+      "category": "place"
+    },
+    {
+      "term": "Natanz",
+      "aliases": [
+        "Natanz"
+      ],
+      "expansion": "Natanz Fuel Enrichment Plant",
+      "definition": "Iran's main site for enriching uranium. The US and Israel bombed it in June 2025 and again in 2026.",
+      "category": "nuclear"
+    },
+    {
+      "term": "Akrotiri",
+      "aliases": [
+        "Akrotiri"
+      ],
+      "expansion": "RAF Akrotiri",
+      "definition": "A British air force base on the island of Cyprus.",
+      "category": "place"
+    },
+    {
+      "term": "NetBlocks",
+      "aliases": [
+        "NetBlocks"
+      ],
+      "expansion": "NetBlocks",
+      "definition": "An independent group that measures internet shutdowns and outages around the world.",
+      "category": "organization"
     }
   ]
 }

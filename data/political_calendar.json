@@ -147,8 +147,8 @@
       "role": "prime minister",
       "name": "Andy Burnham",
       "since": "2026-07-20",
-      "last_verified": "2027-01-01",
-      "source": "BBC 1 Jan 2027, read: 'Prime Minister Andy Burnham' in a call with Trump on the strikes",
+      "last_verified": "2027-01-02",
+      "source": "CBS and PBS 2 Jan 2027, read: Prime Minister Andy Burnham says Britain does 'not support' the strikes",
       "note": "Replaced Keir Starmer. The board discovered this six days late on 2026-07-26 while carrying no UK actor entry — the failure this file exists to prevent."
     },
     {
@@ -174,8 +174,8 @@
       "role": "federal chancellor",
       "name": "Friedrich Merz",
       "since": "2025-05",
-      "last_verified": "2026-12-31",
-      "source": "New York Times 31 Dec 2026, read: 'Chancellor Friedrich Merz of Germany Delivers New Year's Speech'",
+      "last_verified": "2027-01-02",
+      "source": "New York Times 2 Jan 2027, read: 'Friedrich Merz, the German chancellor, convened an emergency call'",
       "note": "The file carried no Germany entry at all until 2026-09-07, on the day a German state election became the alliance story. Third instance of the failure class this file exists to prevent, after the UK in July and Hungary in May."
     },
     {
@@ -201,8 +201,8 @@
       "role": "prime minister (caretaker)",
       "name": "Bart De Wever",
       "since": "2025-02-03",
-      "last_verified": "2026-12-13",
-      "source": "BBC and New York Times 12 Dec 2026, read: King Philippe accepted the resignation; government continues in a caretaker capacity",
+      "last_verified": "2027-01-02",
+      "source": "Eurobridges, early Jan 2027, read: De Wever still caretaker; no working federal government at the start of the year",
       "note": "Resigned 12 Dec 2026 after budget talks failed; caretaker until a new coalition or an early election."
     }
   ],

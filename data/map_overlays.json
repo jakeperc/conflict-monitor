@@ -16,7 +16,7 @@
       "colorLit": "#8a9a5b",
       "kind": "war",
       "delay": 0,
-      "note": "Ukraine counts 16 civilians killed in a truce that ended at 23:01 Kyiv time on 1 Jan, but no missile strikes during it."
+      "note": "Russia launched 107 drones and guided missiles after the truce ended, Ukraine says, 2 Jan; Kryvyi Rih lost power."
     },
     {
       "id": "ukraine-deepstrike",
@@ -25,15 +25,15 @@
         50.45
       ],
       "to": [
-        32.05,
-        54.78
+        38.3,
+        54.05
       ],
       "color": "var(--c-ukraine-war)",
       "colorLit": "#8a9a5b",
       "kind": "strike",
       "delay": 1.1,
-      "endLabel": "SMOLENSK",
-      "note": "A Ukrainian drone attack on Lgov killed 19, the Kursk governor says, 30 Dec."
+      "endLabel": "TULA",
+      "note": "Ukrainian drones hit the Azot chemical plant in Novomoskovsk, Tula region, 2 Jan, Kyiv Post reports."
     },
     {
       "id": "houthi-yanbu",
@@ -66,7 +66,7 @@
       "colorLit": "#c1554d",
       "kind": "war",
       "delay": 3.3,
-      "note": "US and Israeli forces resumed major strikes across Iran on 2 Jan; the US dropped a GBU-43 bomb on Farsi Island in the Gulf."
+      "note": "The US says it struck more than 1,000 targets in Iran on 2 Jan; Trump says its supreme leader was killed, which Iran denies."
     },
     {
       "id": "israel-lebanon",
@@ -82,7 +82,7 @@
       "colorLit": "#fb923c",
       "kind": "strike",
       "delay": 4.4,
-      "note": "Israel says it will answer any Hezbollah attack severely, 2 Jan; it killed the group's military chief near Beirut on 26 Dec."
+      "note": "Hezbollah condemned the strikes on Iran but announced no attack, 2 Jan; Israel killed its military chief near Beirut on 26 Dec."
     },
     {
       "id": "israel-gaza",
@@ -149,7 +149,7 @@
       "kind": "strike",
       "delay": 2.8,
       "endLabel": "ABHA",
-      "note": "UKMTO logged a tanker struck at the Jizan refinery, 29 Dec; the Houthis claim attacks on energy sites in Najran and Jazan the same day."
+      "note": "UKMTO logged tankers struck near Jizan on 29 Dec and 2 Jan; the Houthis claimed attacks on energy sites there on 29 Dec."
     },
     {
       "id": "iran-jordan",
@@ -192,7 +192,7 @@
         47.52,
         29.35
       ],
-      "note": "Kuwait says it intercepted Iranian missiles, 2 Jan; Iran's Guards claim a hit at Ali Al Salem air base."
+      "note": "Debris from intercepted Iranian missiles killed three Egyptians in Kuwait, 2 Jan; diplomats say the US embassy was hit."
     },
     {
       "id": "pakistan-afghanistan",
@@ -222,7 +222,7 @@
       "kind": "strike",
       "delay": 1.6,
       "endLabel": "HAVANA",
-      "note": "US F-35s struck a naval shipyard in the Port of Havana, 28 Dec; satellite images show at least eight buildings damaged. Cuba cut diplomatic ties."
+      "note": "Cuba acknowledges drones at the shipyard the US bombed on 28 Dec; the US is preparing for a possible second strike."
     },
     {
       "id": "houthi-riyadh",
@@ -268,7 +268,7 @@
       "colorLit": "#c1554d",
       "kind": "war",
       "delay": 0.6,
-      "note": "Israel struck leaders, missile sites and air defences in Iran on 2 Jan; Iran fired 13 waves of missiles at Israel by morning."
+      "note": "Israel says it struck more than 300 targets in Iran on 2 Jan; Iran has fired repeated waves of missiles at Israel."
     },
     {
       "id": "iran-saudi",
@@ -277,15 +277,15 @@
         32
       ],
       "to": [
-        47.5,
-        24.06
+        50.1,
+        26.7
       ],
       "color": "var(--c-iran)",
       "colorLit": "#c1554d",
       "kind": "strike",
       "delay": 1.4,
-      "endLabel": "AL-KHARJ",
-      "note": "Saudi Arabia says it destroyed seven Iranian ballistic missiles aimed at Al-Kharj, 2 Jan."
+      "endLabel": "RAS TANURA",
+      "note": "Saudi Arabia says Iran attacked its Ras Tanura refinery, a gas plant and the US embassy in Riyadh, 2 Jan; debris killed 12."
     },
     {
       "id": "iran-uae",
@@ -302,7 +302,7 @@
       "kind": "strike",
       "delay": 2,
       "endLabel": "DUBAI",
-      "note": "Debris from an air-defence interception killed one person in Dubai, 2 Jan; Iran's Guards say they targeted Al-Minhad air base."
+      "note": "The UAE counts one dead and 14 injured, 2 Jan; it engaged 21 ballistic missiles, six cruise missiles and 75 drones."
     },
     {
       "id": "iran-qatar",
@@ -318,7 +318,24 @@
       "colorLit": "#c1554d",
       "kind": "strike",
       "delay": 2.7,
-      "note": "Qatar intercepted missiles on 2 Jan; Iran's Guards say they targeted Al Udeid air base."
+      "note": "Qatar says Iranian drones hit a school and the US embassy in Doha, 2 Jan; it has cleared its main gas port of ships."
+    },
+    {
+      "id": "iran-cyprus",
+      "from": [
+        53.5,
+        32
+      ],
+      "to": [
+        32.98,
+        34.6
+      ],
+      "color": "var(--c-iran)",
+      "colorLit": "#c1554d",
+      "kind": "strike",
+      "delay": 3.2,
+      "endLabel": "AKROTIRI",
+      "note": "Two threats were intercepted near Britain's base at Akrotiri and one fell into the sea, 2 Jan; Iran's Guards claim a strike."
     }
   ],
   "hotspots": [
@@ -331,7 +348,7 @@
       ],
       "color": "#eab308",
       "delay": 1.3,
-      "sub": "Houthis hold Yemen's Red Sea coast and the Hanish islands · 12 Sep"
+      "sub": "Tanker struck near Jizan, 2 Jan; the Saudi-led coalition says it cleared 26 mines, 31 Dec"
     },
     {
       "id": "taiwan-strait",
@@ -342,7 +359,7 @@
       ],
       "color": "#6366f1",
       "delay": 2.6,
-      "sub": "grey zone · no Chinese aircraft 23–25 Oct after Typhoon Champi; 3 on 25–26 Oct",
+      "sub": "Chinese government ships ran a second patrol operation east of Taiwan, 24 Dec",
       "labelSide": "start"
     },
     {
@@ -354,7 +371,7 @@
       ],
       "color": "#84cc16",
       "delay": 2,
-      "sub": "Sea drones hit a container ship in Bulgaria's EEZ, 28 Oct; Khoryv sunk off Constanta 23 Oct"
+      "sub": "Drones hit three merchant ships near Sulina, 18 Dec; French NATO troops shot one down over Romania, 2 Jan"
     },
     {
       "id": "south-china-sea-sabina",
@@ -376,7 +393,7 @@
       ],
       "color": "#a855f7",
       "delay": 2.5,
-      "sub": "North Korea threatens strike weapons on the DMZ; hypersonic and submarine missile tests 3–14 Oct"
+      "sub": "Kim says two more mobile intercontinental missile units will be ready from January, 29 Dec; unconfirmed"
     }
   ],
   "fills": {
@@ -391,8 +408,8 @@
     "Taiwan": "rgba(99,102,241,.30)",
     "Dem. Rep. Korea": "rgba(185,28,60,.30)",
     "Pakistan": "rgba(245,158,11,.18)",
-    "Saudi Arabia": "rgba(234,179,8,.48)",
-    "Iraq": "rgba(245,158,11,.36)",
+    "Saudi Arabia": "rgba(245,158,11,.46)",
+    "Iraq": "rgba(245,158,11,.46)",
     "Syria": "rgba(245,158,11,.18)",
     "Turkey": "rgba(245,158,11,.13)",
     "Egypt": "rgba(245,158,11,.10)",

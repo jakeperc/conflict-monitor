@@ -9,16 +9,16 @@
     },
     {
       "key": "oil",
-      "title": "Oil: Strikes on Iran and a Tanker Ban Threaten Gulf Exports",
+      "title": "Oil: Attack on Saudi Refinery and Halted Ports Point to a Sharp Rise",
       "color": "amber",
-      "body": "Brent is at {BRENT} and WTI at {WTI}. Regular trading is closed until Sunday night, but US crude rose nearly 8 percent in weekend trading on the platform IG after the strikes (Reuters, via France 24). Brent had settled at 90.33 dollars on 31 December. Iran's Guards threaten to strike any terminal in the Gulf or the Gulf of Oman that loads tankers after 17:00 Tehran time on 2 January. About 11 million barrels a day crossed the Strait of Hormuz in the week to 29 December, against about 17 million before the war (Kpler, via the New York Times). No attack on a Gulf oil site was found by early on 2 January.",
+      "body": "Brent is at {BRENT} and WTI at {WTI}. Regular trading is closed until Sunday night. Weekend market indicators point to a rise of about 12 percent for Brent, to more than 100 dollars, and almost 15 percent for US crude (NBC); they cover a small market and can mislead. Saudi Arabia says Iran attacked its Ras Tanura refinery, which can process more than 500,000 barrels a day, and gave no details of damage (Bloomberg). Qatar cleared its Ras Laffan gas port, Iraq stopped loading in the south, and the US suspended its support for ships in the Strait of Hormuz. About 10 million barrels of crude a day had passed there between September and mid-December (Kpler, via Iran International).",
       "updated_at": "2027-01-02"
     },
     {
       "key": "crypto",
-      "title": "Crypto: Bitcoin Falls After the Strikes as US Pays Out Seized Iranian Funds",
+      "title": "Crypto: Bitcoin Hits Its Lowest Since 22 December After the Strikes",
       "color": "violet",
-      "body": "Bitcoin trades at {BTC} and Ether at {ETH}. Crypto markets stay open at weekends, so they moved first: Bitcoin was down about 5 percent over 24 hours at 02:45 EST on 2 January (CoinGecko). Separately, US Central Command says nearly 475 million dollars in crypto seized from Iran in 2026 is being paid to more than 1,300 victims of Iranian-backed attacks. All of it was held as the stablecoin USDT in six wallets, which Tether froze, and a judge ruled it belonged to Iran's central bank (TheStreet, via Yahoo Finance). The case shows both sides of stablecoins: Iran could store dollars outside the banks, but the issuer could freeze them.",
+      "body": "Bitcoin trades at {BTC} and Ether at {ETH}. Crypto markets stay open at weekends, so they reacted first: Bitcoin fell to about 46,100 dollars on 2 January, its lowest since 22 December (Yahoo Finance headline). Traders also used crypto platforms to bet on oil while regular markets were closed (Yahoo Finance). On Polymarket, 62 accounts won about 437,000 dollars by betting that the ceasefire with Iran would not hold, and analysts saw some signs of possible insider activity (CNN). Separately, the US is paying nearly 475 million dollars in crypto seized from Iran in 2026 to more than 1,300 victims of Iranian-backed attacks.",
       "updated_at": "2027-01-02"
     },
     {

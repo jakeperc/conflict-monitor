@@ -56,25 +56,25 @@
       "key": "kinetic",
       "label": "Kinetic Intensity",
       "score": 75,
-      "currentLabel": "The US and Israel resume major strikes across Iran, which fires on Israel and six Arab states; major powers are still not fighting each other."
+      "currentLabel": "The US and Israel keep striking Iran, which has attacked a Saudi refinery, US embassies and ships; major powers are still not fighting each other."
     },
     {
       "key": "greatpower",
       "label": "Great-Power Involvement",
       "score": 75,
-      "currentLabel": "The US has struck both Cuba and Iran within five days; no Russian or Chinese military step was found."
+      "currentLabel": "Russia and China condemned the strikes on Iran; neither has announced military help."
     },
     {
       "key": "wmd",
       "label": "WMD / Nuclear Posture",
       "score": 65,
-      "currentLabel": "Iran says its Fordow nuclear site was attacked; US intelligence chiefs say Iran was working towards chemical warheads, which Iran denies."
+      "currentLabel": "Iran reports attacks on its Fordow, Natanz and Isfahan nuclear sites; the CIA says Iran authorised the use of chemical agents, which Iran denies."
     },
     {
       "key": "alliance",
       "label": "Alliance Cohesion (inverse)",
       "score": 60,
-      "currentLabel": "Britain, Saudi Arabia and Qatar urged Trump not to strike Iran, but no ally was found closing a base or its airspace to US forces."
+      "currentLabel": "Britain does not support the strikes and France wants them stopped, but no ally was found closing a base or its airspace to US forces."
     }
   ]
 }

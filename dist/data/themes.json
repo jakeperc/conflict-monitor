@@ -1,50 +1,50 @@
 {
   "stories": [
     {
-      "headline": "Democrats promise a vote within days to end the war with Iran as they take over Congress",
+      "headline": "US says its first shots at Iran were cyber and space strikes",
       "arc": "iran",
       "status": "reported",
-      "body": "The new Congress meets on 3 January. House Democrats have published a resolution that would order the president to withdraw US forces from hostilities against Iran unless Congress approves them. Representative Ro Khanna plans to file articles of impeachment. Trump can veto the resolution, and an override needs a two-thirds majority. Leading Republicans in both chambers back the strikes."
+      "body": "General Dan Caine said they disrupted communications, ports and arms factories before the bombs fell. No independent check was found. Iran's internet access is down to 2 percent of normal. An Iranian official threatens undersea cables if the strikes go on. No successful Iranian cyberattack in reply was found."
     },
     {
-      "headline": "US says Iran was close to arming a missile with a chemical agent; the evidence is disputed",
+      "headline": "French, Italian and Greek warships head to Cyprus after missiles approach a British base",
       "arc": "iran",
-      "status": "claimed",
-      "body": "The White House released one heavily blacked-out page that says Iran 'will likely have enough material to arm at least one missile' within weeks. Sources told CNN that US agencies had identified no imminent threat, and the incoming head of the House Intelligence Committee says he has seen no sign of one. Iran denies developing chemical weapons."
+      "status": "confirmed",
+      "body": "Two of three incoming threats were intercepted on 2 January, and one fell into the sea. Iran's Guards claim to have struck a base there. Britain says it does 'not support' the strikes on Iran and that its bases in Cyprus were not used. In Romania, French troops serving with NATO shot down a drone near the Ukrainian border."
     },
     {
-      "headline": "Strikes in Iraq kill 10 militia fighters and two soldiers",
-      "arc": "iran",
-      "status": "reported",
-      "body": "The Popular Mobilisation Forces, an umbrella of mostly Shia armed groups that belongs to Iraq's military, says its headquarters in Baghdad's Green Zone was among the places hit. Iraq's army reported an air strike on a base near Rutba. Neither said who was responsible. Iraq closed its airspace for 24 hours."
+      "headline": "Cuba's military acknowledges drones at the shipyard the US bombed",
+      "status": "confirmed",
+      "body": "It says up to 30 air and 50 naval drones were there, all 'purely defensive'. The CIA judged that Cuban-made drones could not reach the United States, officials told CBS. Washington has renewed 'sweeping demands' and is moving equipment for a possible second strike. The Pentagon has refined plans for an attack on Guantanamo and for a collapse of the government."
     },
     {
-      "headline": "US pays out 475 million dollars in seized Iranian crypto to victims of Iranian-backed attacks",
-      "arc": "iran",
-      "status": "reported",
-      "body": "More than 1,300 Americans are being paid: wounded service members and contractors, and families of the dead. The money was held as the dollar-pegged stablecoin USDT in six wallets on the Tron network. Its issuer, Tether, froze the wallets, working with US authorities. In October a judge in New York ruled that they belonged to Iran's central bank."
-    },
-    {
-      "headline": "Oil is set to jump when trading resumes after the strikes on Iran",
+      "headline": "Attacks across Iraq kill at least 47 people",
       "arc": "iran",
       "status": "reported",
-      "body": "US crude futures rose nearly 8 percent in weekend trading on the platform IG. Brent had already gained 7.1 percent on 31 December, to 90.33 dollars a barrel, on reports that strikes were coming. About 11 million barrels a day passed through the Strait of Hormuz in the week to 29 December, against about 17 million before the war, according to Kpler."
+      "body": "Iraq's military counts 252 injured and has not said who was responsible. The Shia coalition that leads parliament blames the US and Israel. Strikes hit bases of the Popular Mobilisation Forces, an army base and the holy city of Karbala. Drones also hit the US embassy in Baghdad."
     },
     {
-      "headline": "Ethiopian border town stands empty after heavy bombardment, residents say",
+      "headline": "Democrats take over Congress on 3 January and plan votes to end the war",
+      "arc": "iran",
       "status": "reported",
-      "body": "Residents of Metema told AFP that houses were bombed and people killed. Many fled to Kokit, about 16 kilometres away, which they say drones have also hit. Ethiopia blames Sudan's army, which denies shelling the town. Sudan's army chief says he has proof that attacks came from Ethiopia. Ethiopian Prime Minister Abiy Ahmed accuses Egypt of working against his country."
+      "body": "Chuck Schumer, who will lead the Senate, says Congress will use its war powers and its control of military funding. House Democrats plan early votes on resolutions covering Iran and Cuba. Trump can veto them, and an override needs a two-thirds majority in both chambers. Trump calls the Democrats Iran's 'best weapon'."
     },
     {
-      "headline": "US prepares for a possible second round of strikes on Cuba, newspaper reports",
+      "headline": "US chip law takes effect without Trump's signature; China threatens countermeasures",
       "status": "reported",
-      "body": "The Pentagon is moving equipment into place in case Trump orders new strikes, the Wall Street Journal says, citing US officials. Cuba showed foreign media the site bombed on 28 December and said it had housed up to 30 aerial and 50 naval drones, all for defence."
+      "body": "The law tightens limits on exports of AI chips and gives Congress more say over export decisions. Companies must be able to locate any chip they export. Beijing has promised countermeasures but named none. The trade truce between the two countries runs to 10 July."
     },
     {
-      "headline": "Israeli attacks kill 20 people in Gaza on New Year's Day, medical sources say",
+      "headline": "Brent could pass 100 dollars when oil trading reopens on Sunday night",
+      "arc": "iran",
       "status": "reported",
-      "body": "Seven were members of one family whose home in Gaza City was shelled minutes after midnight. Israel's military said it had targeted more than five militants, among them a man it accuses of taking part in the October 2023 attack."
+      "body": "Weekend market indicators point to a rise of about 12 percent for Brent and almost 15 percent for US crude (NBC). Such indicators cover a small market and can mislead. Qatar and Iraq have stopped loading at main ports. Brent closed at 90.33 dollars a barrel on 31 December."
+    },
+    {
+      "headline": "At least nine people die in clashes over Bangladesh's ousted leader",
+      "status": "reported",
+      "body": "Security forces clashed with supporters of former prime minister Sheikh Hasina in Gopalganj, her home district. The police chief says at least nine people were killed and 25 injured. Hospital officials say most had gunshot wounds. Her supporters were protesting against a crackdown that followed her failed attempt to return from exile in India."
     }
   ],
-  "since_last_visit_brief": "The US and Israel have resumed major strikes on Iran; its supreme leader's fate is unknown, and Iran is firing on Israel and six Arab states."
+  "since_last_visit_brief": "Trump says Iran's supreme leader is dead and Iran denies it; Iran has attacked a Saudi refinery and US embassies, and Russia is striking Ukraine again."
 }
